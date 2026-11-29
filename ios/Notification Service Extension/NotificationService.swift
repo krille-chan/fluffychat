@@ -318,9 +318,21 @@ class NotificationService: UNNotificationServiceExtension {
 
     /// Loads homeserver and access token which the Dart SDK stores in the secure
     /// storage (`client_data_<clientName>`). With Matrix native OIDC, the token
-    /// gets refreshed if it expires in under 15s (the app itself refreshes 30s+
+    /// gets refreshed if it expires in under 5s (the app itself refreshes 30s+
     /// before, so we do not race it) and written back for the app.
-    func getMatrixClient(clientName: String) async throws -> MatrixClient {
+    @MainActor func getMatrixClient(clientName: String) async throws -> MatrixClient {
+        // Chain calls of parallel notifications, so they don't refresh with the same refresh token:
+        let task = Task { [previous = Self.lastMatrixClientTask] in
+            _ = try? await previous?.value
+            return try await self.loadMatrixClient(clientName: clientName)
+        }
+        Self.lastMatrixClientTask = task
+        return try await task.value
+    }
+
+    @MainActor private static var lastMatrixClientTask: Task<MatrixClient, Error>?
+
+    private func loadMatrixClient(clientName: String) async throws -> MatrixClient {
         let storageKey = "client_data_\(clientName)"
         var client = try JSONDecoder().decode(
             [String: String].self,
@@ -336,7 +348,7 @@ class NotificationService: UNNotificationServiceExtension {
         guard let oidcClientId = client["oidc_client_id"],
             let refreshToken = client["refresh_token"],
             let expiresAtMs = client["token_expires_at"].flatMap(Double.init),
-            Date(timeIntervalSince1970: expiresAtMs / 1000).timeIntervalSinceNow <= 15
+            Date(timeIntervalSince1970: expiresAtMs / 1000).timeIntervalSinceNow <= 5
         else {
             return (homeserver, accessToken, userId)
         }
