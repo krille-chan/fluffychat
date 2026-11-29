@@ -150,15 +150,27 @@ class NotificationService: UNNotificationServiceExtension {
         Task {
             do {
                 let client = try await getMatrixClient(clientName: clientName)
-                var event = try await downloadEvent(client: client, roomId: roomId, eventId: eventId)
-                if event.type == "m.room.encrypted" {
-                    do {
-                        event = try decryptEvent(event: event, database: database, roomId: roomId, userId: client.userId)
-                    } catch {
-                        // Keep the encrypted fallback, e.g. when the megolm session is not in the database yet.
-                        os_log("[FluffyChatPushHelper] Unable to decrypt event: %{public}@", type: .error, String(describing: error))
-                    }
+                var eventData = try await downloadEvent(client: client, roomId: roomId, eventId: eventId)
+                do {
+                    eventData = try decryptEvent(eventData: eventData, database: database, roomId: roomId, userId: client.userId)
+                } catch {
+                    // Keep the encrypted fallback, e.g. when the megolm session is not in the database yet.
+                    os_log("[FluffyChatPushHelper] Unable to decrypt event: %{public}@", type: .error, String(describing: error))
                 }
+                let event = try JSONDecoder().decode(MatrixEventJson.self, from: eventData)
+
+                // Pass the event to the Dart SDK so it does not download it again.
+                if let json = try JSONSerialization.jsonObject(with: eventData) as? [String: Any],
+                    let content = json["content"]
+                {
+                    bestAttemptContent.userInfo["content"] = String(
+                        decoding: try JSONSerialization.data(withJSONObject: content),
+                        as: UTF8.self
+                    )
+                    bestAttemptContent.userInfo["type"] = event.type
+                    bestAttemptContent.userInfo["sender"] = event.sender
+                }
+
                 let senderName = getUserFromDatabase(database: database, userId: event.sender, roomId: roomId)?
                     .content.displayname ?? event.sender
                 if let body = eventToString(event: event, senderName: senderName, roomName: roomName) {
@@ -211,7 +223,10 @@ class NotificationService: UNNotificationServiceExtension {
         return session.pickle
     }
 
-    func decryptEvent(event: MatrixEventJson, database: SqlCipherDatabase, roomId: String, userId: String) throws -> MatrixEventJson {
+    /// Returns the event JSON with decrypted type and content, or unchanged if it is not encrypted.
+    func decryptEvent(eventData: Data, database: SqlCipherDatabase, roomId: String, userId: String) throws -> Data {
+        let event = try JSONDecoder().decode(MatrixEventJson.self, from: eventData)
+        guard event.type == "m.room.encrypted" else { return eventData }
         guard let ciphertext = event.content.ciphertext, let sessionId = event.content.session_id else {
             throw DecryptError.invalidEvent
         }
@@ -236,25 +251,28 @@ class NotificationService: UNNotificationServiceExtension {
             throw DecryptError.failed(result.error.map { String(cString: $0) } ?? "unknown error")
         }
 
-        let decrypted = try JSONDecoder().decode(DecryptedEventJson.self, from: Data(String(cString: plaintext).utf8))
-        guard decrypted.room_id == roomId else { throw DecryptError.roomMismatch }
-        return MatrixEventJson(type: decrypted.type, sender: event.sender, content: decrypted.content)
+        let plaintextData = Data(String(cString: plaintext).utf8)
+        guard var json = try JSONSerialization.jsonObject(with: eventData) as? [String: Any],
+            let decrypted = try JSONSerialization.jsonObject(with: plaintextData) as? [String: Any]
+        else { throw DecryptError.invalidEvent }
+        guard decrypted["room_id"] as? String == roomId else { throw DecryptError.roomMismatch }
+        // Plaintext has no sender, event_id etc., so only replace type and content.
+        json["type"] = decrypted["type"]
+        json["content"] = decrypted["content"]
+        return try JSONSerialization.data(withJSONObject: json)
     }
 
     func downloadEvent(
         client: MatrixClient,
         roomId: String,
         eventId: String
-    ) async throws -> MatrixEventJson {
+    ) async throws -> Data {
         let url = client.homeserver
             .appendingPathComponent("_matrix/client/v3/rooms")
             .appendingPathComponent(roomId)
             .appendingPathComponent("event")
             .appendingPathComponent(eventId)
-        return try JSONDecoder().decode(
-            MatrixEventJson.self,
-            from: await httpRequest(url, headers: ["Authorization": "Bearer \(client.accessToken)"])
-        )
+        return try await httpRequest(url, headers: ["Authorization": "Bearer \(client.accessToken)"])
     }
 
     override func serviceExtensionTimeWillExpire() {
@@ -562,12 +580,6 @@ struct MatrixEventJson: Decodable {
     let type: String
     let sender: String
     let content: MatrixEventContentJson
-}
-
-struct DecryptedEventJson: Decodable {
-    let type: String
-    let room_id: String
-    let content: MatrixEventJson.MatrixEventContentJson
 }
 
 struct StoredInboundGroupSessionJson: Decodable {
