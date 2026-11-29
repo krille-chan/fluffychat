@@ -207,3 +207,6 @@ test/vodozemac
 
 # FVM Version Cache
 .fvm/
+
+# Copied in by scripts/add-firebase-messaging.sh
+android/app/src/main/kotlin/chat/fluffy/fluffychat/FcmPushService.kt
