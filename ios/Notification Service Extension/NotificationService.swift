@@ -283,10 +283,15 @@ class NotificationService: UNNotificationServiceExtension {
         
         let host = String(mxcComponents[0]).replacingOccurrences(of: ".", with: "_")
         let mediaId = String(mxcComponents[1])
-        let fileName = "notification_\(host)_\(mediaId).jpg"
+        let fileName = "notification_\(host)_\(mediaId).png"
         let fileUrl = downloadDirectory.appendingPathComponent(fileName)
-        
-        return try UNNotificationAttachment(identifier: "image", url: fileUrl, options: nil)
+
+        // UNNotificationAttachment moves the file, so attach a copy to keep the cache:
+        let tmpUrl = FileManager.default.temporaryDirectory
+            .appendingPathComponent("\(UUID().uuidString).png")
+        try FileManager.default.copyItem(at: fileUrl, to: tmpUrl)
+
+        return try UNNotificationAttachment(identifier: "image", url: tmpUrl, options: nil)
     }
 }
 
