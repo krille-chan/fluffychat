@@ -3,6 +3,5 @@
     "editor.codeActionsOnSave": [
       "source.organizeImports"
     ]
-  },
-  "dart.flutterSdkPath": ".fvm/versions/3.47.7"
+  }
 }

@@ -46,6 +46,7 @@ analyzer:
     - lib/l10n/*.dart
     - build/**
     - android/**
+    - scripts/firebase/**
     - ios/**
     - web/**
     - windows/**

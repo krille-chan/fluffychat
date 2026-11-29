@@ -52,6 +52,12 @@ jobs:
             echo "❌ Found commented-out Dart code ending with semicolon."
             exit 1
           fi
+      - name: Check for checked in google services
+        run: |
+          if grep -niE 'firebase|fcm_shared_isolate' pubspec.lock; then
+            echo "❌ Found Firebase in pubspec.lock. Did you commit the result of add-firebase-messaging.sh?"
+            exit 1
+          fi
       - name: Add Firebase Messaging
         run: ./scripts/add-firebase-messaging.sh
       - run: flutter analyze
