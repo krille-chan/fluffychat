@@ -125,10 +125,10 @@ class NotificationService: UNNotificationServiceExtension {
                         }.joined(separator: ", ")
                     roomAvatarUrl = roomAvatarUrl ?? heroes.first?.content.avatar_url
                 } else {
-                    roomName = roomName ?? String(localized: "Empty chat")
+                    roomName = roomName ?? String(localized: "emptyChat", defaultValue: "Empty chat")
                 }
             } else {
-                roomName = roomName ?? String(localized: "New chat")
+                roomName = roomName ?? String(localized: "newChat", defaultValue: "New chat")
             }
         }
 
@@ -178,18 +178,18 @@ class NotificationService: UNNotificationServiceExtension {
         let body = event.content.body.map { senderName == roomName ? $0 : "\(senderName): \($0)" }
         switch event.type {
         case "m.room.encrypted":
-            return String(localized: "Encrypted message - Open app to read")
+            return String(localized: "encryptedMessage", defaultValue: "Encrypted message")
         case "m.sticker":
-            return String(localized: "😊 \(senderName) sent a sticker")
+            return String(localized: "sentASticker", defaultValue: "😊 \(senderName) sent a sticker")
         case "m.room.message":
             switch event.content.msgtype {
-            case "m.image": return String(localized: "🖼️ \(senderName) sent a picture")
-            case "m.file": return String(localized: "📁 \(senderName) sent a file")
-            case "m.audio" where event.content.voice != nil: return String(localized: "Voice message")
-            case "m.audio": return String(localized: "🎤 \(senderName) sent an audio")
-            case "m.video": return String(localized: "🎥 \(senderName) sent a video")
-            case "m.location": return String(localized: "\(senderName) shared their location")
-            case "m.sticker": return String(localized: "😊 \(senderName) sent a sticker")
+            case "m.image": return String(localized: "sentAPicture", defaultValue: "🖼️ \(senderName) sent a picture")
+            case "m.file": return String(localized: "sentAFile", defaultValue: "📁 \(senderName) sent a file")
+            case "m.audio" where event.content.voice != nil: return String(localized: "voiceMessage", defaultValue: "Voice message")
+            case "m.audio": return String(localized: "sentAnAudio", defaultValue: "🎤 \(senderName) sent an audio")
+            case "m.video": return String(localized: "sentAVideo", defaultValue: "🎥 \(senderName) sent a video")
+            case "m.location": return String(localized: "sharedTheLocation", defaultValue: "\(senderName) shared their location")
+            case "m.sticker": return String(localized: "sentASticker", defaultValue: "😊 \(senderName) sent a sticker")
             case "m.emote": return event.content.body.map { "* \($0)" }
             default: return body
             }
