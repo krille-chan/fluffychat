@@ -13,6 +13,7 @@ jobs:
       - name: Check licenses
         uses: fsfe/reuse-action@v6
       - run: ./scripts/generate-locale-config.sh
+      - run: ./scripts/sync-ios-localizations.sh
       - run: git diff --exit-code
       - uses: subosito/flutter-action@v2
         with:
