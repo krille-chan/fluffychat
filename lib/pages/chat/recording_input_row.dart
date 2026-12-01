@@ -7,6 +7,7 @@ import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat/chat_input_row.dart';
 import 'package:fluffychat/pages/chat/recording_view_model.dart';
+import 'package:fluffychat/widgets/play_pause_icon.dart';
 import 'package:material_ui/material_ui.dart';
 
 class RecordingInputRow extends StatelessWidget {
@@ -41,26 +42,17 @@ class RecordingInputRow extends StatelessWidget {
               onPressed: state.cancel,
             ),
           ),
-          if (state.isPaused)
-            Container(
-              alignment: .center,
-              width: 48,
-              child: IconButton(
-                tooltip: L10n.of(context).resume,
-                icon: const Icon(Icons.play_circle_outline_outlined),
-                onPressed: state.resume,
-              ),
-            )
-          else
-            Container(
-              alignment: .center,
-              width: 48,
-              child: IconButton(
-                tooltip: L10n.of(context).pause,
-                icon: const Icon(Icons.pause_circle_outline_outlined),
-                onPressed: state.pause,
-              ),
+          Container(
+            alignment: .center,
+            width: 48,
+            child: IconButton(
+              tooltip: state.isPaused
+                  ? L10n.of(context).resume
+                  : L10n.of(context).pause,
+              icon: PlayPauseIcon(playing: !state.isPaused),
+              onPressed: state.isPaused ? state.resume : state.pause,
             ),
+          ),
           Text(time),
           Expanded(
             child: LayoutBuilder(
