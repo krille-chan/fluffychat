@@ -369,11 +369,14 @@ class AudioPlayerState extends State<AudioPlayerWidget> {
                                   child: Material(
                                     color: widget.color.withAlpha(64),
                                     borderRadius: BorderRadius.circular(64),
-                                    child: PlayPauseIcon(
-                                      playing:
-                                          audioPlayer?.playing == true &&
-                                          audioPlayer?.isAtEndPosition == false,
-                                      color: widget.color,
+                                    child: Center(
+                                      child: PlayPauseIcon(
+                                        playing:
+                                            audioPlayer?.playing == true &&
+                                            audioPlayer?.isAtEndPosition ==
+                                                false,
+                                        color: widget.color,
+                                      ),
                                     ),
                                   ),
                                 ),
