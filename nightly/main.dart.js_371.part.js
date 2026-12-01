@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIc(){return new B.N6(A.dv("sk"))},
-N6:function N6(d){this.a=d}}
+dIs(){return new B.N8(A.dv("sk"))},
+N8:function N8(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[46],B)
-B.N6.prototype={
+B.N8.prototype={
 gpA(){return"Upravi\u0165 obr\xe1zok"},
 grt(){return"Nato\u010di\u0165 v\u013eavo"},
 gru(){return"Nato\u010di\u0165 vpravo"},
@@ -49,7 +49,7 @@ iC(d){return d+" prevzal hovor"},
 gfW(){return"Ktoko\u013evek sa m\xf4\u017ee pripoji\u0165"},
 gfX(){return"Archivova\u0165"},
 giD(){return"M\xf4\u017eu sa pripoji\u0165 hostia"},
-gdU(){return"Ste si ist\xed?"},
+gdV(){return"Ste si ist\xed?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Ste si ist\xed, \u017ee sa chcete odhl\xe1si\u0165?"},
 giF(){return'Na overenie tejto osoby, pros\xedm zadajte pr\xedstupovu fr\xe1zu k "bezpe\u010d\xe9mu \xfalo\u017eisku" alebo "kl\xfa\u010d na obnovu".'},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N6,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N6":{"aX":[]}}'))};
-(a=>{a["kmqE3ifzsAvFFNQxrXobNj6GLGM="]=a.current})($__dart_deferred_initializers__);
+y(B.N8,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N8":{"aX":[]}}'))};
+(a=>{a["Y2yzg03DNrJwy5CIuQQPSWQxSj0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_371.part.js.map

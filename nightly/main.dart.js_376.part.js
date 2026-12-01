@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIg(){return new B.Na(A.dv("sv"))},
-Na:function Na(d){this.a=d}}
+dIw(){return new B.Nc(A.dv("sv"))},
+Nc:function Nc(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[50],B)
-B.Na.prototype={
+B.Nc.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" besvarade samtalet"},
 gfW(){return"Vem som helst kan g\xe5 med"},
 gfX(){return"Arkiv"},
 giD(){return"F\xe5r g\xe4stanv\xe4ndare g\xe5 med?"},
-gdU(){return"\xc4r du s\xe4ker?"},
+gdV(){return"\xc4r du s\xe4ker?"},
 gpw(){return"Du har \xe4ndringar som inte sparats. Kasta bort dina \xe4ndringar?"},
 giE(){return"\xc4r du s\xe4ker p\xe5 att du vill logga ut?"},
 giF(){return"F\xf6r att kunna signera den andra personen, v\xe4nligen ange din l\xf6senfras eller \xe5terst\xe4llningsnyckel f\xf6r s\xe4ker lagring."},
@@ -498,7 +498,7 @@ go7(){return"En av dina enheter \xe4r inte verifierade"},
 gnt(){return"Notis: N\xe4r du ansluter alla dina enheter till chatt-backupen, \xe4r de automatiskt verifierade."},
 gf0(){return"Forts\xe4tt"},
 gmp(d){return"Blurra:"},
-gcf(d){return"Opacitet:"},
+gc9(d){return"Opacitet:"},
 gfL(){return"St\xe4ll in bakgrundsbild"},
 gnk(){return"Hantera konto"},
 gkF(){return"Servern bist\xe5r inte med n\xe5gon giltig kontaktinformation"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Na,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
-(a=>{a["a584VPEpl/vZl4j6tOmzpZ9y7X4="]=a.current})($__dart_deferred_initializers__);
+y(B.Nc,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
+(a=>{a["APKXkIRe/+Hnl8nWuCNQe9Vytk8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_376.part.js.map

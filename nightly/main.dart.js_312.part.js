@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHI(){return new B.MD(A.dv("et"))},
-MD:function MD(d){this.a=d}}
+dHY(){return new B.MF(A.dv("et"))},
+MF:function MF(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[18],B)
-B.MD.prototype={
+B.MF.prototype={
 gpA(){return"Muuda pilti"},
 grt(){return"P\xf6\xf6ra vasakule"},
 gru(){return"P\xf6\xf6ra paremale"},
@@ -49,7 +49,7 @@ iC(d){return d+" vastas k\xf5nele"},
 gfW(){return"K\xf5ik v\xf5ivad liituda"},
 gfX(){return"Arhiiv"},
 giD(){return"Kas k\xfclalised v\xf5ivad liituda?"},
-gdU(){return"Kas sa oled kindel?"},
+gdV(){return"Kas sa oled kindel?"},
 gpw(){return"Sul on salvestamata muudatusi. Kas loobud neist?"},
 giE(){return"Kas sa oled kindel, et soovid v\xe4lja logida?"},
 giF(){return"Selleks, et teist osapoolt identifitseerivat allkirja anda, palun sisesta oma turvahoidla salafraas v\xf5i taastev\xf5ti."},
@@ -499,7 +499,7 @@ go7(){return"\xdcks sinu seadmetest pole verifitseeritud"},
 gnt(){return"M\xe4rkus: kui liidad k\xf5ik oma seadmed vestluste varundamisega, siis on nad sellega ka automaatselt verifitseeritud."},
 gf0(){return"J\xe4tka"},
 gmp(d){return"H\xe4gusus:"},
-gcf(d){return"L\xe4bipaistmatus:"},
+gc9(d){return"L\xe4bipaistmatus:"},
 gfL(){return"M\xe4\xe4ra taustapildiks"},
 gnk(){return"Halda kasutajakontot"},
 gkF(){return"Server ei jaga asjakohast kontaktteavet"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" on saatnud sulle kutse osalemaks kogukonnas '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MD,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MD":{"aX":[]}}'))};
-(a=>{a["9hgSfk9/B26NkfJm9Fo41mOzxY8="]=a.current})($__dart_deferred_initializers__);
+y(B.MF,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MF":{"aX":[]}}'))};
+(a=>{a["NTzteTgSI7wjIB4e/U6sIdxxkow="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_312.part.js.map

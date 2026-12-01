@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHL(){return new B.MG(A.dv("fi"))},
-MG:function MG(d){this.a=d}}
+dI0(){return new B.MI(A.dv("fi"))},
+MI:function MI(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[21],B)
-B.MG.prototype={
+B.MI.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" vastasi puheluun"},
 gfW(){return"Kuka tahansa voi liitty\xe4"},
 gfX(){return"Arkisto"},
 giD(){return"Sallitaanko vieraiden liittyminen"},
-gdU(){return"Oletko varma?"},
+gdV(){return"Oletko varma?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Haluatko varmasti kirjautua ulos?"},
 giF(){return"Voidaksesi allekirjoittaa toisen henkil\xf6n, sy\xf6t\xe4 turvavaraston salalause tai palautusavain."},
@@ -498,7 +498,7 @@ go7(){return"Yht\xe4 laitteistasi ei ole vahvistettu"},
 gnt(){return"Huomautus: Kun yhdist\xe4t kaikki laitteesi keskustelun varmuuskopiointiin, ne vahvistetaan automaattisesti."},
 gf0(){return"Jatka"},
 gmp(d){return"Sumeus:"},
-gcf(d){return"L\xe4pin\xe4kym\xe4tt\xf6myys:"},
+gc9(d){return"L\xe4pin\xe4kym\xe4tt\xf6myys:"},
 gfL(){return"Aseta taustakuva"},
 gnk(){return"Hallinnoi tili\xe4"},
 gkF(){return"Palvelin ei ilmoittaa mit\xe4\xe4n kelvollisia yhteystietoja"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MG,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))};
-(a=>{a["nJQAkMFHfbOf7uk4SUkX8y9K3PY="]=a.current})($__dart_deferred_initializers__);
+y(B.MI,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MI":{"aX":[]}}'))};
+(a=>{a["zMsVnTBdEtB+xmoqepmh9hCIItI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_318.part.js.map

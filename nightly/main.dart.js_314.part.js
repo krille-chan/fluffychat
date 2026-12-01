@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHJ(){return new B.ME(A.dv("eu"))},
-ME:function ME(d){this.a=d}}
+dHZ(){return new B.MG(A.dv("eu"))},
+MG:function MG(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[19],B)
-B.ME.prototype={
+B.MG.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+"(e)k deia erantzun du"},
 gfW(){return"Edonor batu daiteke"},
 gfX(){return"Fitxategia"},
 giD(){return"Batu al daitezke bisitan dauden erabiltzaileak?"},
-gdU(){return"Ziur zaude?"},
+gdV(){return"Ziur zaude?"},
 gpw(){return"Gorde gabeko aldaketak daude. Baztertu nahi dituzu?"},
 giE(){return"Ziur zaude saioa amaitu nahi duzula?"},
 giF(){return"Beste pertsona egiaztatzeko, sartu zure biltegiratze segururako pasaesaldia edo berreskuratze-gakoa."},
@@ -498,7 +498,7 @@ go7(){return"Zure gailuetako bat ez dago egiaztatuta"},
 gnt(){return"Oharra: gailu guztiak txat-babeskopiarekin konektatzen dituzunean, automatikoki egiaztatzen dira."},
 gf0(){return"Jarraitu"},
 gmp(d){return"Lausotu:"},
-gcf(d){return"Opakutasuna:"},
+gc9(d){return"Opakutasuna:"},
 gfL(){return"Ezarri horma-irudia"},
 gnk(){return"Kudeatu kontua"},
 gkF(){return"Zerbitzariak ez du harremanetarako informaziorik zehaztu"},
@@ -749,8 +749,8 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.ME,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"ME":{"aX":[]}}'))
+x(B.MG,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["jaeM9kxuJyfMa9qlAJaEIlwoZfo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["1ptmvHNIK45b15OHowG9XE7ETl8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_314.part.js.map

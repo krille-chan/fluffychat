@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIf(){return new B.N9(A.dv("sr"))},
-N9:function N9(d){this.a=d}}
+dIv(){return new B.Nb(A.dv("sr"))},
+Nb:function Nb(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[49],B)
-B.N9.prototype={
+B.Nb.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" \u043e\u0434\u0433\u043e\u0432\u043e\u0440\u0438 \u043d\u0430 \
 gfW(){return"\u0441\u0432\u0430\u043a\u043e \u043c\u043e\u0436\u0435 \u0434\u0430 \u0441\u0435 \u043f\u0440\u0438\u0434\u0440\u0443\u0436\u0438"},
 gfX(){return"\u0410\u0440\u0445\u0438\u0432\u0430"},
 giD(){return"\u0414\u0430 \u043b\u0438 \u0458\u0435 \u0433\u043e\u0441\u0442\u0438\u043c\u0430 \u0434\u043e\u0437\u0432\u043e\u0459\u0435\u043d \u043f\u0440\u0438\u0441\u0442\u0443\u043f"},
-gdU(){return"\u0421\u0438\u0433\u0443\u0440\u043d\u0438 \u0441\u0442\u0435?"},
+gdV(){return"\u0421\u0438\u0433\u0443\u0440\u043d\u0438 \u0441\u0442\u0435?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"\u0417\u0430\u0438\u0441\u0442\u0430 \u0436\u0435\u043b\u0438\u0442\u0435 \u0434\u0430 \u0441\u0435 \u043e\u0434\u0458\u0430\u0432\u0438\u0442\u0435?"},
 giF(){return"\u0414\u0430 \u0431\u0438\u0441\u0442\u0435 \u043c\u043e\u0433\u043b\u0438 \u0434\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0438\u0442\u0435 \u0434\u0440\u0443\u0433\u0443 \u043e\u0441\u043e\u0431\u0443, \u0443\u043d\u0435\u0441\u0438\u0442\u0435 \u0441\u0432\u043e\u0458\u0443 \u0431\u0435\u0437\u0431\u0435\u0434\u043d\u043e\u0441\u043d\u0443 \u0444\u0440\u0430\u0437\u0443 \u0438\u043b\u0438 \u043a\u0459\u0443\u0447 \u043e\u043f\u043e\u0440\u0430\u0432\u043a\u0430."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N9,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
-(a=>{a["RMKOXRC6VtU/azQO6GO5UyEX/8M="]=a.current})($__dart_deferred_initializers__);
+y(B.Nb,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Nb":{"aX":[]}}'))};
+(a=>{a["usn1Kp1jQxn8EMdxmpOsRNzm3mE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_374.part.js.map

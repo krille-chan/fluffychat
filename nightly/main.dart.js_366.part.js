@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIa(){return new B.N4(A.dv("ro"))},
-N4:function N4(d){this.a=d}}
+dIq(){return new B.N6(A.dv("ro"))},
+N6:function N6(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[44],B)
-B.N4.prototype={
+B.N6.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" a acceptat apelul"},
 gfW(){return"Oricine se poate al\u0103tura"},
 gfX(){return"Arhiv\u0103"},
 giD(){return'Vizitatorii "guest" se pot al\u0103tura'},
-gdU(){return"E\u0219ti sigur?"},
+gdV(){return"E\u0219ti sigur?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Sunte\u021bi sigur c\u0103 dori\u021bi s\u0103 v\u0103 deconecta\u021bi?"},
 giF(){return"Pentru a putea conecta cealalt\u0103 persoan\u0103, te rog introdu parola sau cheia ta de recuperare."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N4,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N4":{"aX":[]}}'))};
-(a=>{a["mA8/PbRmkIR+ACtl0Pv52tp9THs="]=a.current})($__dart_deferred_initializers__);
+y(B.N6,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N6":{"aX":[]}}'))};
+(a=>{a["lgmJvEQiuOv1Ypj8TO3fDBeke7E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_366.part.js.map

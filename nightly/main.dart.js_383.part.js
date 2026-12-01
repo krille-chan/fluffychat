@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIm(){return new B.Ng(A.dv("uz"))},
-Ng:function Ng(d){this.a=d}}
+dIC(){return new B.Ni(A.dv("uz"))},
+Ni:function Ni(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[56],B)
-B.Ng.prototype={
+B.Ni.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" chaqiruvga javob berdi"},
 gfW(){return"Har kim qo\u2018shilishi mumkin"},
 gfX(){return"Arxiv"},
 giD(){return"Mehmon foydalanuvchilarga qo\u2018shilishga ruxsat berilganmi"},
-gdU(){return"Ishonchingiz komilmi?"},
+gdV(){return"Ishonchingiz komilmi?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Haqiqatan ham hisobingizdan chiqamoqchimisiz?"},
 giF(){return"Narigi foydalanuvchini imzolash uchun xavfsiz do\u2018kon parol iborasi yoki tiklash kalitini kiriting."},
@@ -498,7 +498,7 @@ go7(){return"Qurilmalaringizdan biri tasdiqlanmagan"},
 gnt(){return"Eslatma: Barcha qurilmalaringizni suhbat zaxira nusxasiga ulaganingizda, ular avtomatik ravishda tasdiqlanadi."},
 gf0(){return"Davom etish"},
 gmp(d){return"Xiralashtirish:"},
-gcf(d){return"Noaniqlik:"},
+gc9(d){return"Noaniqlik:"},
 gfL(){return"Fon rasmini sozlash"},
 gnk(){return"Hisobni boshqarish"},
 gkF(){return"Server hech qanday yaroqli kontakt axborotini taqdim etmaydi"},
@@ -749,8 +749,8 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Ng,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Ng":{"aX":[]}}'))
+x(B.Ni,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["v5a1sBlmQABHAbJYnBRqB0WnkYg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["OvqV5PTtUg8ffXpt0F3B3kNqp1U="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_383.part.js.map

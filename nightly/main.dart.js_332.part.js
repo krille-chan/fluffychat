@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHS(){return new B.MN(A.dv("hr"))},
-MN:function MN(d){this.a=d}}
+dI7(){return new B.MP(A.dv("hr"))},
+MP:function MP(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[28],B)
-B.MN.prototype={
+B.MP.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" je odgovorio/la na poziv"},
 gfW(){return"Svatko se mo\u017ee pridru\u017eiti"},
 gfX(){return"Arhiv"},
 giD(){return"Smiju li se gosti pridru\u017eiti?"},
-gdU(){return"Stvarno to \u017eeli\u0161?"},
+gdV(){return"Stvarno to \u017eeli\u0161?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Stvarno se \u017eeli\u0161 odjaviti?"},
 giF(){return"Za potpisivanje druge osobe, upi\u0161i svoju sigurnosnu lozinku ili klju\u010d za oporavak."},
@@ -499,7 +499,7 @@ go7(){return"Jedan od tvojih ure\u0111aja nije potvr\u0111en"},
 gnt(){return"Napomena: Kada spoji\u0161 sve svoje ure\u0111aje na sigurnosnu kopiju chata, oni se automatski potvr\u0111uju."},
 gf0(){return"Nastavi"},
 gmp(d){return"Zamu\u0107enost:"},
-gcf(d){return"Neprozirnost:"},
+gc9(d){return"Neprozirnost:"},
 gfL(){return"Postavi sliku pozadine"},
 gnk(){return"Upravljaj ra\u010dunom"},
 gkF(){return"Server ne pru\u017ea nikoje valjane kontakt podatke"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MN,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MN":{"aX":[]}}'))};
-(a=>{a["4Mb0oPMiwwk3IK7SIOG07+uszz4="]=a.current})($__dart_deferred_initializers__);
+y(B.MP,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MP":{"aX":[]}}'))};
+(a=>{a["ldZ4vx0tDarzzQ2xUkNsG6ZaR7c="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_332.part.js.map

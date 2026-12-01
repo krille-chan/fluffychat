@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dId(){return new B.N7(A.dv("sl"))},
-N7:function N7(d){this.a=d}}
+dIt(){return new B.N9(A.dv("sl"))},
+N9:function N9(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[47],B)
-B.N7.prototype={
+B.N9.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return"Oseba "+d+" je odgovorila na klic"},
 gfW(){return"Pridru\u017ei se lahko vsak"},
 gfX(){return"Arhiv"},
 giD(){return"Ali se lahko gostujo\u010di uporabniki pridru\u017eijo"},
-gdU(){return"Ali si prepri\u010dan?"},
+gdV(){return"Ali si prepri\u010dan?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Ali ste prepri\u010dani, da se \u017eelite odjaviti?"},
 giF(){return"\u010ce \u017eelite podpisati drugo osebo, vnesite geslo za varno trgovino ali obnovitveni klju\u010d."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N7,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N7":{"aX":[]}}'))};
-(a=>{a["dLNFbiUXfZbvrLn7YhA28zQOFT8="]=a.current})($__dart_deferred_initializers__);
+y(B.N9,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
+(a=>{a["avgOfnNgraFMquGt1kI4lmPqV9E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_372.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHT(){return new B.MO(A.dv("hu"))},
-MO:function MO(d){this.a=d}}
+dI8(){return new B.MQ(A.dv("hu"))},
+MQ:function MQ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[29],B)
-B.MO.prototype={
+B.MQ.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" v\xe1laszolt a h\xedv\xe1sra"},
 gfW(){return"B\xe1rki csatlakozhat"},
 gfX(){return"Arch\xedvum"},
 giD(){return"Csatlakozhatnak-e vend\xe9gek"},
-gdU(){return"Biztos benne?"},
+gdV(){return"Biztos benne?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Biztosan kijelentkezik?"},
 giF(){return"A m\xe1sik f\xe9l igazol\xe1s\xe1hoz meg kell adnia a biztons\xe1gos t\xe1rol\xf3 jelmondat\xe1t vagy a vissza\xe1ll\xedt\xe1si kulcsot\xe1t."},
@@ -498,7 +498,7 @@ go7(){return"Egyik k\xe9sz\xfcl\xe9ke nem hiteles\xedtett"},
 gnt(){return"Megjegyz\xe9s: Minden eszk\xf6ze amit a cseveg\xe9s ment\xe9shez kapcsol, automatikusan hiteles\xedt\xe9sre ker\xfcl."},
 gf0(){return"Folytat\xe1s"},
 gmp(d){return"Hom\xe1lyos\xedt:"},
-gcf(d){return"\xc1tl\xe1tsz\xf3s\xe1g:"},
+gc9(d){return"\xc1tl\xe1tsz\xf3s\xe1g:"},
 gfL(){return"H\xe1tt\xe9r be\xe1ll\xedt\xe1s"},
 gnk(){return"Fi\xf3k kezel\xe9se"},
 gkF(){return"A szervert\u0151l nem \xe9rkezett vissza kapcsolati inform\xe1ci\xf3"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MO,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MO":{"aX":[]}}'))};
-(a=>{a["QxqwPrEkJm0rw0VCrO19I89wjSg="]=a.current})($__dart_deferred_initializers__);
+y(B.MQ,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MQ":{"aX":[]}}'))};
+(a=>{a["Vr0+W1pTBXk2L0/vteOdK+ibf0I="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_339.part.js.map

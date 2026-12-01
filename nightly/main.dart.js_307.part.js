@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHH(){return new B.MC(A.dv("es"))},
-MC:function MC(d){this.a=d}}
+dHX(){return new B.ME(A.dv("es"))},
+ME:function ME(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[17],B)
-B.MC.prototype={
+B.ME.prototype={
 gpA(){return"Esitar imagen"},
 grt(){return"Rotar a la izquierda"},
 gru(){return"Rotar a la derecha"},
@@ -49,7 +49,7 @@ iC(d){return d+" respondi\xf3 a la llamada"},
 gfW(){return"Cualquiera puede unirse"},
 gfX(){return"Archivo"},
 giD(){return"\xbfPueden los usuarios invitados unirse?"},
-gdU(){return"\xbfEst\xe1s seguro?"},
+gdV(){return"\xbfEst\xe1s seguro?"},
 gpw(){return"Tienes cambios sin guardar \xbfQuieres descartarlos?"},
 giE(){return"\xbfConfirma que quiere cerrar sesi\xf3n?"},
 giF(){return"Para poder confirmar a la otra persona, ingrese su contrase\xf1a de almacenamiento segura o la clave de recuperaci\xf3n."},
@@ -498,7 +498,7 @@ go7(){return"Uno de tus dispositivos no est\xe1 verificado"},
 gnt(){return"Nota: Cuando conectas todos tus dispositivos a la copia de seguridad del chat, son verificados autom\xe1ticamente."},
 gf0(){return"Continuar"},
 gmp(d){return"Difuminar:"},
-gcf(d){return"Opacidad:"},
+gc9(d){return"Opacidad:"},
 gfL(){return"Poner fondo"},
 gnk(){return"Gestionar cuenta"},
 gkF(){return"El servidor no suministra ninguna informaci\xf3n de contacto v\xe1lida"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" te ha invitado al espacio '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MC,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MC":{"aX":[]}}'))};
-(a=>{a["YZDmfWH66xMBF42Pqrkv2YHXgno="]=a.current})($__dart_deferred_initializers__);
+y(B.ME,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"ME":{"aX":[]}}'))};
+(a=>{a["ANPKGM/HbHUObHXBVotGCK2rej8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_307.part.js.map

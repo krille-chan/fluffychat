@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIn(){return new B.Nh(A.dv("vi"))},
-Nh:function Nh(d){this.a=d}}
+dID(){return new B.Nj(A.dv("vi"))},
+Nj:function Nj(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[57],B)
-B.Nh.prototype={
+B.Nj.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" \u0111\xe3 tr\u1ea3 l\u1eddi cu\u1ed9c g\u1ecdi"},
 gfW(){return"M\u1ecdi ng\u01b0\u1eddi \u0111\u1ec1u c\xf3 th\u1ec3 gia nh\u1eadp"},
 gfX(){return"L\u01b0u tr\u1eef"},
 giD(){return"Kh\xe1ch v\xe3ng lai c\xf3 \u0111\u01b0\u1ee3c tham gia kh\xf4ng"},
-gdU(){return"B\u1ea1n ch\u1eafc ch\u1ee9?"},
+gdV(){return"B\u1ea1n ch\u1eafc ch\u1ee9?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"B\u1ea1n c\xf3 ch\u1eafc b\u1ea1n mu\u1ed1n \u0111\u0103ng xu\u1ea5t kh\xf4ng?"},
 giF(){return"\u0110\u1ec3 c\xf3 th\u1ec3 k\xfd t\xean cho ng\u01b0\u1eddi kh\xe1c, vui l\xf2ng nh\u1eadp m\u1eadt kh\u1ea9u l\u01b0u tr\u1eef an to\xe0n ho\u1eb7c kh\xf3a kh\xf4i ph\u1ee5c c\u1ee7a b\u1ea1n."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Ti\u1ebfp"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nh,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Nh":{"aX":[]}}'))};
-(a=>{a["m5J0Mc3ZM4ulhXfYxD+A20jqZXw="]=a.current})($__dart_deferred_initializers__);
+y(B.Nj,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Nj":{"aX":[]}}'))};
+(a=>{a["a1tRi/7N8ufiyBJKfzwFWSQdzZc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_384.part.js.map

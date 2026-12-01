@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHD(){return new B.My(A.dv("de"))},
-My:function My(d){this.a=d}}
+dHT(){return new B.MA(A.dv("de"))},
+MA:function MA(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[13],B)
-B.My.prototype={
+B.MA.prototype={
 gpA(){return"Bild bearbeiten"},
 grt(){return"Nach links drehen"},
 gru(){return"Nach rechts drehen"},
@@ -49,7 +49,7 @@ iC(d){return d+" hat den Anruf angenommen"},
 gfW(){return"Jeder darf beitreten"},
 gfX(){return"Archiv"},
 giD(){return"D\xfcrfen G\xe4ste teilnehmen?"},
-gdU(){return"Bist du sicher?"},
+gdV(){return"Bist du sicher?"},
 gpw(){return"Du hast ungespeicherte \xc4nderungen. M\xf6chtest du deine \xc4nderungen verwerfen?"},
 giE(){return"Willst du dich wirklich abmelden?"},
 giF(){return"Bitte gib, um die andere Person signieren zu k\xf6nnen, dein Sicherheitsschl\xfcssel oder Wiederherstellungsschl\xfcssel ein."},
@@ -499,7 +499,7 @@ go7(){return"Eines deiner Ger\xe4te ist nicht verifiziert"},
 gnt(){return"Hinweis: Wenn du alle deine Ger\xe4te mit dem Chat-Backup verbindest, sind sie automatisch verifiziert."},
 gf0(){return"Fortfahren"},
 gmp(d){return"Verwischen:"},
-gcf(d){return"Deckkraft:"},
+gc9(d){return"Deckkraft:"},
 gfL(){return"Hintergrund \xe4ndern"},
 gnk(){return"Konto verwalten"},
 gkF(){return"Der Server stellt keine g\xfcltigen Kontaktinformationen bereit"},
@@ -750,8 +750,8 @@ q0(d,e){return d+" hat Dich zum Bereich '"+e+"' eingeladen."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.My,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"My":{"aX":[]}}'))
+x(B.MA,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MA":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["F3c0iSvX22N/aQEPbJovnKWQNt4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["gdCVQSQR2DwE4cYpZt0xurwnPKE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_297.part.js.map

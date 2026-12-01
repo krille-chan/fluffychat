@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI4(){return new B.N_(A.dv("nb"))},
-N_:function N_(d){this.a=d}}
+dIk(){return new B.N1(A.dv("nb"))},
+N1:function N1(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[41],B)
-B.N_.prototype={
+B.N1.prototype={
 gpA(){return"Rediger bilde"},
 grt(){return"Roter til venstre"},
 gru(){return"Roter til h\xf8yre"},
@@ -49,7 +49,7 @@ iC(d){return d+" besvarte anropet"},
 gfW(){return"Hvem som helst kan delta"},
 gfX(){return"Arkiv"},
 giD(){return"Kan gjester bli med?"},
-gdU(){return"Er du sikker?"},
+gdV(){return"Er du sikker?"},
 gpw(){return"Du har endringer som ikke er lagret. Vil du forkaste endringene?"},
 giE(){return"Er du sikker p\xe5 at du vil logge ut?"},
 giF(){return"For \xe5 kunne signere den andre personen, skriv inn ditt sikre lagerpassord eller gjenopprettingsn\xf8kkel."},
@@ -499,7 +499,7 @@ go7(){return"En av dine enheter er ikke verifisert"},
 gnt(){return"Merk: N\xe5r du kobler alle enhetene dine til chat-sikkerhetskopien, blir de automatisk bekreftet."},
 gf0(){return"Fortsett"},
 gmp(d){return"Uskarphet:"},
-gcf(d){return"Ugjennomsiktighet:"},
+gc9(d){return"Ugjennomsiktighet:"},
 gfL(){return"Sett bakgrunnsbilde"},
 gnk(){return"Administrer konto"},
 gkF(){return"Serveren oppgir ingen gyldig kontaktinformasjon"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" har invitert deg til romgruppen '"+e+"'.."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N_,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
-(a=>{a["y1OrAfS9KasCnKdffmjtWHe87lU="]=a.current})($__dart_deferred_initializers__);
+y(B.N1,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
+(a=>{a["VA7eenEQS1bOFgCJGYTkAiT3nKA="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_360.part.js.map

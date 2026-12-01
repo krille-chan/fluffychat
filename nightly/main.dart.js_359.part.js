@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI3(){return new B.MZ(A.dv("lv"))},
-MZ:function MZ(d){this.a=d}}
+dIj(){return new B.N0(A.dv("lv"))},
+N0:function N0(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[40],B)
-B.MZ.prototype={
+B.N0.prototype={
 gpA(){return"Labot att\u0113lu"},
 grt(){return"Pagriezt pa kreisi"},
 gru(){return"Pagriezt pa labi"},
@@ -49,7 +49,7 @@ iC(d){return d+" atbild\u0113ja uz zvanu"},
 gfW(){return"Ikviens var pievienoties"},
 gfX(){return"Arh\u012bvs"},
 giD(){return"Vai vieslietot\u0101ji dr\u012bkst pievienoties?"},
-gdU(){return"Vai tie\u0161\u0101m?"},
+gdV(){return"Vai tie\u0161\u0101m?"},
 gpw(){return"Ir nesaglab\u0101tas izmai\u0146as. Atmest labojumus?"},
 giE(){return"Vai tie\u0161\u0101m atteikties?"},
 giF(){return"Lai var\u0113tu parakst\u012bt otru cilv\u0113ku, l\u016bgums ievad\u012bt savu dro\u0161o kr\u0101tuves paroles v\u0101rdkopu vai atkopes atsl\u0113gu."},
@@ -500,7 +500,7 @@ go7(){return"Viena no ier\u012bc\u0113m nav apliecin\u0101ta"},
 gnt(){return"Piez\u012bme: kad visas ier\u012bces tiek savienotas ar t\u0113rz\u0113\u0161anu rezerves kopiju, t\u0101s tiek autom\u0101tiski apliecin\u0101tas."},
 gf0(){return"Turpin\u0101t"},
 gmp(d){return"Aizmiglojums:"},
-gcf(d){return"Necaurredzam\u012bba:"},
+gc9(d){return"Necaurredzam\u012bba:"},
 gfL(){return"Iestat\u012bt ekr\u0101ntapeti"},
 gnk(){return"P\u0101rvald\u012bt kontu"},
 gkF(){return"Serveris nesniedz nek\u0101du der\u012bgu sazi\u0146as inform\u0101ciju"},
@@ -753,7 +753,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MZ,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
-(a=>{a["WEMfb8koN3VRbY39mzqqpMNa1ns="]=a.current})($__dart_deferred_initializers__);
+y(B.N0,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N0":{"aX":[]}}'))};
+(a=>{a["O3YOmbjF7aExlh0N7ykXkhXy9bU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_359.part.js.map

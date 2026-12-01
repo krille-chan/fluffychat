@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dI7(d){return new A.FY(B.dv(d))},
-dI8(){return new A.N2(B.dv("pt_BR"))},
-dI9(){return new A.N3(B.dv("pt_PT"))},
-FY:function FY(d){this.a=d},
-N2:function N2(d){this.a=d},
-N3:function N3(d){this.a=d}},C
+dIn(d){return new A.FZ(B.dv(d))},
+dIo(){return new A.N4(B.dv("pt_BR"))},
+dIp(){return new A.N5(B.dv("pt_PT"))},
+FZ:function FZ(d){this.a=d},
+N4:function N4(d){this.a=d},
+N5:function N5(d){this.a=d}},C
 B=c[0]
 A=a.updateHolder(c[4],A)
 C=c[59]
-A.FY.prototype={
+A.FZ.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -53,7 +53,7 @@ iC(d){return d+" answered the call"},
 gfW(){return"Anyone can join"},
 gfX(){return"Archive"},
 giD(){return"Are guest users allowed to join?"},
-gdU(){return"Tens a certeza?"},
+gdV(){return"Tens a certeza?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Are you sure you want to log out?"},
 giF(){return"To be able to sign the other person, please enter your secure store passphrase or recovery key."},
@@ -503,7 +503,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -753,7 +753,7 @@ q_(d,e){return d+" has invited you to the chat '"+e+"'."},
 q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
-A.N2.prototype={
+A.N4.prototype={
 glc(){return"Repita a senha"},
 gkM(){return"N\xe3o \xe9 um arquivo de imagem."},
 gbC(d){return"Remover"},
@@ -786,7 +786,7 @@ iC(d){return d+" atendeu \xe0 chamada"},
 gfW(){return"Qualquer pessoa pode entrar"},
 gfX(){return"Arquivo"},
 giD(){return"Visitantes podem entrar"},
-gdU(){return"Tem certeza?"},
+gdV(){return"Tem certeza?"},
 giE(){return"Tem certeza que deseja se desconectar?"},
 giF(){return"Para poder validar a outra pessoa, digite sua frase secreta ou chave de recupera\xe7\xe3o."},
 iG(d){return"Aceitar esta solicita\xe7\xe3o de verifica\xe7\xe3o de "+d+"?"},
@@ -1234,7 +1234,7 @@ go7(){return"Um dos seus dispositivos n\xe3o est\xe1 verificado"},
 gnt(){return"Observa\xe7\xe3o: Quando voc\xea conecta todos os seus dispositivos ao backup de conversas, eles s\xe3o verificados automaticamente."},
 gf0(){return"Continuar"},
 gmp(d){return"Borrar:"},
-gcf(d){return"Opacidade:"},
+gc9(d){return"Opacidade:"},
 gfL(){return"Configurar plano de fundo"},
 gnk(){return"Gerenciar conta"},
 gkF(){return"O servidor n\xe3o fornece nenhuma informa\xe7\xe3o v\xe1lida de contato"},
@@ -1360,7 +1360,7 @@ gp8(){return"Pular backup de conversas"},
 gp9(){return"Tem certeza? Se n\xe3o ativar o backup de conversas, voc\xea pode perder o acesso \xe0s suas mensagens se trocar de dispositivo."},
 pS(d){return"Vers\xe3o: "+d},
 C(d,e){return this.gbC(this).$1(e)}}
-A.N3.prototype={
+A.N5.prototype={
 glc(){return"Repete a palavra-passe"},
 gkM(){return"N\xe3o \xe9 um ficheiro de imagem."},
 gbC(d){return"Remover"},
@@ -1393,7 +1393,7 @@ iC(d){return d+" atendeu a chamada"},
 gfW(){return"Qualquer pessoa pode entrar"},
 gfX(){return"Arquivo"},
 giD(){return"Os utilizadores convidados t\xeam permiss\xe3o para se juntarem?"},
-gdU(){return"Tens a certeza?"},
+gdV(){return"Tens a certeza?"},
 gpw(){return"Tem mudan\xe7as n\xe3o guardadas. Descartar as suas edi\xe7\xf5es?"},
 giE(){return"Tens a certeza que queres sair?"},
 giF(){return"Para poderes assinar a outra pessoa, por favor, insere a tua senha de armazenamento seguro ou a chave de recupera\xe7\xe3o."},
@@ -1703,9 +1703,9 @@ gkX(){return"Por favor introduza um n\xfamero maior que 0"},
 gfg(){return"O chat ser\xe1 movido para o arquivo. Outros utilizadores poder\xe3o ver deixou o chat."},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.FY,C.aX)
-w(A.FY,[A.N2,A.N3])})()
-B.ef(b.typeUniverse,JSON.parse('{"FY":{"aX":[]},"N2":{"aX":[]},"N3":{"aX":[]}}'))
+x(A.FZ,C.aX)
+w(A.FZ,[A.N4,A.N5])})()
+B.ef(b.typeUniverse,JSON.parse('{"FZ":{"aX":[]},"N4":{"aX":[]},"N5":{"aX":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["LY4nAT0gyC/CeoZXdttXeOdr/KU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["xNrBvk1yY+06yt6wcWAECsf5C08="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_18.part.js.map

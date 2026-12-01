@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIo(){return new B.Ni(A.dv("yue"))},
-Ni:function Ni(d){this.a=d}}
+dIE(){return new B.Nk(A.dv("yue"))},
+Nk:function Nk(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[58],B)
-B.Ni.prototype={
+B.Nk.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" \u807d\u5497\u4f60\u5605\u96fb\u8a71"},
 gfW(){return"\u4efb\u4f55\u4eba\u90fd\u53ef\u4ee5 Join"},
 gfX(){return"\u5b58\u6a94"},
 giD(){return"\u7540\u5514\u7540\u964c\u751f\u4eba Join"},
-gdU(){return"\u54aa\u4f4f\u5148\uff1f"},
+gdV(){return"\u54aa\u4f4f\u5148\uff1f"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"\u4fc2\u54aa\u78ba\u5b9a\u8981 log out\uff1f"},
 giF(){return"\u8981\u5411\u5176\u4ed6\u4eba\u7c3d\u540d\uff0c\u8acb\u8f38\u5165\u4f60 Keep \u597d\u5497\u5605\u5bc6\u78bc\u6216\u8005\u6062\u5fa9\u5bc6\u9470\u3002"},
@@ -499,7 +499,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Ni,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))};
-(a=>{a["iD79/7MyleTnhSL2P6R3Wy0Rwog="]=a.current})($__dart_deferred_initializers__);
+y(B.Nk,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Nk":{"aX":[]}}'))};
+(a=>{a["BzLL9E88Ro2g0zRbfRfBT3ciDrQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_385.part.js.map

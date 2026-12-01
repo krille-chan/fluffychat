@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI0(){return new B.MW(A.dv("ko"))},
-MW:function MW(d){this.a=d}}
+dIg(){return new B.MY(A.dv("ko"))},
+MY:function MY(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[37],B)
-B.MW.prototype={
+B.MY.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+"\ub2d8\uc774 \uc804\ud654\uc5d0 \uc751\ub2f5\ud588\uc2b5\ub2c8\u
 gfW(){return"\ub204\uad6c\ub098 \ucc38\uac00\ud560 \uc218 \uc788\uc74c"},
 gfX(){return"\uc800\uc7a5"},
 giD(){return"\uac8c\uc2a4\ud2b8 \uc720\uc800\uc758 \ucc38\uac00 \uc5ec\ubd80"},
-gdU(){return"\ud655\uc2e4\ud55c\uac00\uc694?"},
+gdV(){return"\ud655\uc2e4\ud55c\uac00\uc694?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"\ub85c\uadf8\uc544\uc6c3\ud558\uace0 \uc2f6\uc740 \uac83\uc774 \ud655\uc2e4\ud55c\uac00\uc694?"},
 giF(){return"\ub2e4\ub978 \uc0ac\ub78c\uc744 \uc11c\uba85\ud558\uae30 \uc704\ud574\uc11c, \uc800\uc7a5 \ube44\ubc00\ubc88\ud638\ub098 \ubcf5\uad6c \ud0a4\ub97c \uc785\ub825\ud574\uc8fc\uc138\uc694."},
@@ -498,7 +498,7 @@ go7(){return"\ub2f9\uc2e0\uc758 \uae30\uae30 \uc911 \ud558\ub098\uac00 \uc778\uc
 gnt(){return"\ucc38\uace0: \ubaa8\ub4e0 \uae30\uae30\uc5d0 \ucc44\ud305 \ubc31\uc5c5\uc744 \uc124\uc815\ud558\uba74 \uc790\ub3d9\uc73c\ub85c \uc11c\ub85c \uc778\uc99d\ub429\ub2c8\ub2e4."},
 gf0(){return"\uacc4\uc18d\ud558\uae30"},
 gmp(d){return"\ube14\ub7ec:"},
-gcf(d){return"\ubd88\ud22c\uba85:"},
+gc9(d){return"\ubd88\ud22c\uba85:"},
 gfL(){return"\ubc30\uacbd\ud654\uba74 \uc124\uc815\ud558\uae30"},
 gnk(){return"\uacc4\uc815 \uad00\ub9ac\ud558\uae30"},
 gkF(){return"\uc11c\ubc84\uac00 \uc720\ud6a8\ud55c \uc5f0\ub77d\ucc98 \uc815\ubcf4\ub97c \uc81c\uacf5\ud558\uc9c0 \uc54a\uc74c"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MW,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MW":{"aX":[]}}'))};
-(a=>{a["xPRQL51MHTUmU6+/4/MDztaSxQQ="]=a.current})($__dart_deferred_initializers__);
+y(B.MY,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
+(a=>{a["ntS5kfxM4CAj+5Biq2uK74pgygg="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

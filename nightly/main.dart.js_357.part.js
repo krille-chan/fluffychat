@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI2(){return new B.MY(A.dv("lt"))},
-MY:function MY(d){this.a=d}}
+dIi(){return new B.N_(A.dv("lt"))},
+N_:function N_(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[39],B)
-B.MY.prototype={
+B.N_.prototype={
 gpA(){return"Redaguoti vaizd\u0105"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" atsiliep\u0117 \u012f skambut\u012f"},
 gfW(){return"Bet kas gali prisijungti"},
 gfX(){return"Archyvas"},
 giD(){return"Ar sve\u010diams leid\u017eiama prisijungti"},
-gdU(){return"Ar esate tikri?"},
+gdV(){return"Ar esate tikri?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Ar tikrai norite atsijungti?"},
 giF(){return"Kad gal\u0117tum\u0117te prijungti kit\u0105 asmen\u012f, \u012fveskite savo saugyklos slaptafraz\u0119 arba atk\u016brimo rakt\u0105."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MY,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
-(a=>{a["Bku5CuaBSY1LdNOW61pN09hDZG4="]=a.current})($__dart_deferred_initializers__);
+y(B.N_,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
+(a=>{a["cC1FfPxv30XDQZoEEgSlsL730OY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_357.part.js.map

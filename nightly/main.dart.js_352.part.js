@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHY(){return new B.MT(A.dv("ja"))},
-MT:function MT(d){this.a=d}}
+dId(){return new B.MV(A.dv("ja"))},
+MV:function MV(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[34],B)
-B.MT.prototype={
+B.MV.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+"\u306f\u901a\u8a71\u306b\u51fa\u307e\u3057\u305f"},
 gfW(){return"\u8ab0\u3067\u3082\u53c2\u52a0\u3067\u304d\u308b"},
 gfX(){return"\u30a2\u30fc\u30ab\u30a4\u30d6"},
 giD(){return"\u30b2\u30b9\u30c8\u30e6\u30fc\u30b6\u30fc\u306e\u53c2\u52a0\u306f\u8a31\u53ef\u3055\u308c\u3066\u3044\u307e\u3059\u304b\uff1f"},
-gdU(){return"\u3053\u308c\u3067\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"},
+gdV(){return"\u3053\u308c\u3067\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"},
 gpw(){return"\u4fdd\u5b58\u3055\u308c\u3066\u3044\u306a\u3044\u5909\u66f4\u304c\u3042\u308a\u307e\u3059\u3002\u7de8\u96c6\u5185\u5bb9\u3092\u7834\u68c4\u3057\u307e\u3059\u304b\uff1f"},
 giE(){return"\u30ed\u30b0\u30a2\u30a6\u30c8\u3057\u3066\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"},
 giF(){return"\u4ed6\u306e\u4eba\u3092\u7f72\u540d\u3059\u308b\u305f\u3081\u306b\u306f\u30d1\u30b9\u30d5\u30ec\u30fc\u30ba\u3084\u30ea\u30ab\u30d0\u30ea\u30fc\u30ad\u30fc\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044\u3002"},
@@ -498,7 +498,7 @@ go7(){return"\u3044\u305a\u308c\u304b\u306e\u30c7\u30d0\u30a4\u30b9\u304c\u8a8d\
 gnt(){return"\u6ce8\u610f\uff1a\u3059\u3079\u3066\u306e\u30c7\u30d0\u30a4\u30b9\u3092\u30c1\u30e3\u30c3\u30c8\u306e\u30d0\u30c3\u30af\u30a2\u30c3\u30d7\u306b\u63a5\u7d9a\u3057\u3066\u3044\u308b\u5834\u5408\u3001\u305d\u308c\u3089\u306f\u81ea\u52d5\u7684\u306b\u8a8d\u8a3c\u3055\u308c\u307e\u3059\u3002"},
 gf0(){return"\u7d9a\u3051\u308b"},
 gmp(d){return"\u307c\u304b\u3057\uff1a"},
-gcf(d){return"\u900f\u904e\u5ea6\uff1a"},
+gc9(d){return"\u900f\u904e\u5ea6\uff1a"},
 gfL(){return"\u58c1\u7d19\u3092\u8a2d\u5b9a\u3059\u308b"},
 gnk(){return"\u30a2\u30ab\u30a6\u30f3\u30c8\u7ba1\u7406"},
 gkF(){return"\u30b5\u30fc\u30d0\u30fc\u304b\u3089\u6709\u52b9\u306a\u9023\u7d61\u5148\u60c5\u5831\u304c\u63d0\u4f9b\u3055\u308c\u3066\u3044\u307e\u305b\u3093"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MT,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))};
-(a=>{a["hc33YGaONKZaGl7oZWG+SSTRZj4="]=a.current})($__dart_deferred_initializers__);
+y(B.MV,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
+(a=>{a["HRjiof9b765m50YA3lEySkTvcuc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_352.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHO(){return new B.MJ(A.dv("ga"))},
-MJ:function MJ(d){this.a=d}}
+dI3(){return new B.ML(A.dv("ga"))},
+ML:function ML(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[24],B)
-B.MJ.prototype={
+B.ML.prototype={
 gpA(){return"Cuir \xedomh\xe1 in eagar"},
 grt(){return"Rothlaigh ar chl\xe9"},
 gru(){return"Rothlaigh ar dheis"},
@@ -49,7 +49,7 @@ iC(d){return"D'fhreagair "+d+" an glao"},
 gfW(){return"Is f\xe9idir le aon duine dul isteach"},
 gfX(){return"Cartlann"},
 giD(){return"An bhfuil cead ag \xfas\xe1ideoir\xed aoi p\xe1irt a ghlacadh?"},
-gdU(){return"An bhfuil t\xfa cinnte?"},
+gdV(){return"An bhfuil t\xfa cinnte?"},
 gpw(){return"T\xe1 athruithe neamhsh\xe1bh\xe1ilte agat. Ar mhaith leat do chuid eagarth\xf3ireachta\xed a chaitheamh amach?"},
 giE(){return"An bhfuil t\xfa cinnte gur mhaith leat log\xe1il amach?"},
 giF(){return"Chun a bheith in ann an duine eile a sh\xedni\xfa, cuir isteach do phasfhr\xe1sa st\xf3ir s\xe1bh\xe1ilte n\xf3 d'eochair t\xe9arnaimh."},
@@ -498,7 +498,7 @@ go7(){return"N\xed fh\xedora\xedtear ceann de do ghl\xe9asanna"},
 gnt(){return"N\xf3ta: Nuair a nascann t\xfa do ghl\xe9asanna go l\xe9ir leis an gc\xfaltaca comhr\xe1, d\xe9antar iad a fh\xedor\xfa go huathoibr\xedoch."},
 gf0(){return"Lean ar aghaidh"},
 gmp(d){return"Doil\xe9irigh:"},
-gcf(d){return"Teimhneacht:"},
+gc9(d){return"Teimhneacht:"},
 gfL(){return"Socraigh c\xfalbhrat"},
 gnk(){return"Bainistigh cuntas"},
 gkF(){return"N\xed shol\xe1thra\xedonn an freastala\xed aon fhaisn\xe9is teagmh\xe1la bhail\xed"},
@@ -749,8 +749,8 @@ q0(d,e){return"Thug "+d+" cuireadh duit chuig an sp\xe1s '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MJ,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))
+x(B.ML,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"ML":{"aX":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["Q3ckLcj+Mt2VRnvUi5Hyw98fTcg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zHHyCpYDBtv85cz0p6ZLMaASP3Q="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_326.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI6(){return new B.N1(A.dv("pl"))},
-N1:function N1(d){this.a=d}}
+dIm(){return new B.N3(A.dv("pl"))},
+N3:function N3(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[43],B)
-B.N1.prototype={
+B.N3.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" odebra\u0142/-a po\u0142\u0105czenie"},
 gfW(){return"Ka\u017cdy mo\u017ce do\u0142\u0105czy\u0107"},
 gfX(){return"Archiwum"},
 giD(){return"Czy go\u015bcie mog\u0105 do\u0142\u0105czy\u0107?"},
-gdU(){return"Czy na pewno?"},
+gdV(){return"Czy na pewno?"},
 gpw(){return"Masz niezapisane zmiany. Porzuci\u0107 je?"},
 giE(){return"Czy na pewno chcesz si\u0119 wylogowa\u0107?"},
 giF(){return"Aby zalogowa\u0107 inn\u0105 osob\u0119, prosz\u0119 wpisa\u0107 has\u0142o przechowywania lub klucz odzyskiwania."},
@@ -498,7 +498,7 @@ go7(){return"Jedno z Twoich urz\u0105dze\u0144 nie jest zweryfikowane"},
 gnt(){return"Uwaga: Urz\u0105dzenia dodane do kopii zapasowej czatu automatycznie zostaj\u0105 zweryfikowane."},
 gf0(){return"Kontynuuj"},
 gmp(d){return"Rozmazanie:"},
-gcf(d){return"Przezroczysto\u015b\u0107:"},
+gc9(d){return"Przezroczysto\u015b\u0107:"},
 gfL(){return"Ustaw tapet\u0119"},
 gnk(){return"Zarz\u0105dzaj kontem"},
 gkF(){return"Serwer nie dostarcza \u017cadnych poprawnych danych kontaktowych"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N1,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
-(a=>{a["qOQU9r+XcGJH6F3SWvWSRH/lcbE="]=a.current})($__dart_deferred_initializers__);
+y(B.N3,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
+(a=>{a["xgyy88T/ay2ZUAgxpnGZvJrYOm8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_365.part.js.map

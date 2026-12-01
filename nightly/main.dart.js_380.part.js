@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIk(){return new B.Ne(A.dv("tr"))},
-Ne:function Ne(d){this.a=d}}
+dIA(){return new B.Ng(A.dv("tr"))},
+Ng:function Ng(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[54],B)
-B.Ne.prototype={
+B.Ng.prototype={
 gpA(){return"G\xf6rseli d\xfczenle"},
 grt(){return"Sola d\xf6nd\xfcr"},
 gru(){return"Sa\u011fa d\xf6nd\xfcr"},
@@ -49,7 +49,7 @@ iC(d){return d+" aramay\u0131 yan\u0131tlad\u0131"},
 gfW(){return"Herkes kat\u0131labilir"},
 gfX(){return"Ar\u015fiv"},
 giD(){return"Misafir kullan\u0131c\u0131lar\u0131n kat\u0131lmas\u0131na izin veriliyor mu"},
-gdU(){return"Emin misiniz?"},
+gdV(){return"Emin misiniz?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Oturumu a\xe7mak istedi\u011finizden emin misiniz?"},
 giF(){return"Di\u011fer ki\u015fiyi imzalayabilmek i\xe7in l\xfctfen g\xfcvenli depolama parolan\u0131z\u0131 veya kurtarma anahtar\u0131n\u0131z\u0131 girin."},
@@ -498,7 +498,7 @@ go7(){return"Ayg\u0131tlar\u0131n\u0131zdan biri do\u011frulanmad\u0131"},
 gnt(){return"Not: T\xfcm ayg\u0131tlar\u0131n\u0131z\u0131 sohbet yedeklemesine ba\u011flad\u0131\u011f\u0131n\u0131zda, otomatik olarak do\u011frulan\u0131rlar."},
 gf0(){return"Devam et"},
 gmp(d){return"Blur:"},
-gcf(d){return"\u015eeffafl\u0131k:"},
+gc9(d){return"\u015eeffafl\u0131k:"},
 gfL(){return"Duvar ka\u011f\u0131d\u0131 se\xe7"},
 gnk(){return"Hesab\u0131 y\xf6net"},
 gkF(){return"Sunucu ge\xe7erli bir ileti\u015fim bilgisi sunmad\u0131"},
@@ -749,8 +749,8 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Ne,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Ne":{"aX":[]}}'))
+x(B.Ng,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Ng":{"aX":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["vZJGPLmPC7NPDtnPbO+w/woo61M="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["+7XEGN0Lj2jUcU6wZsN/Po6cJQg="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_380.part.js.map

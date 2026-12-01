@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHA(){return new B.Mv(A.dv("ca"))},
-Mv:function Mv(d){this.a=d}}
+dHQ(){return new B.Mx(A.dv("ca"))},
+Mx:function Mx(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[10],B)
-B.Mv.prototype={
+B.Mx.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" ha respost a la trucada"},
 gfW(){return"Qualsevol pot unir-se"},
 gfX(){return"Arxiu"},
 giD(){return"Es pot entrar al xat com a convidadi?"},
-gdU(){return"N\u2019esteu seguri?"},
+gdV(){return"N\u2019esteu seguri?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Segur que voleu finalitzar la sessi\xf3?"},
 giF(){return"Per a poder donar acc\xe9s a l\u2019altra persona, introdu\xefu la frase de seguretat o clau de recuperaci\xf3."},
@@ -498,7 +498,7 @@ go7(){return"Un dels teus dispositius no est\xe0 verificat"},
 gnt(){return"Nota: quan connectes tots els dispositius al backup del xat, es verifiquen autom\xe0ticament."},
 gf0(){return"Continua"},
 gmp(d){return"Difumina:"},
-gcf(d){return"Opacitat:"},
+gc9(d){return"Opacitat:"},
 gfL(){return"Tria imatge de fons"},
 gnk(){return"Gestiona el compte"},
 gkF(){return"El servidor no ofereix cap informaci\xf3 de contacte v\xe0lida"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Mv,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Mv":{"aX":[]}}'))};
-(a=>{a["RNhbO9rknrWOfmrdNHTYsVJv7G8="]=a.current})($__dart_deferred_initializers__);
+y(B.Mx,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Mx":{"aX":[]}}'))};
+(a=>{a["9uVPk5keZCzEyIdOM34efp0wWec="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_273.part.js.map

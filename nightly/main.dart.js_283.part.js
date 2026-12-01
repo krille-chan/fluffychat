@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHB(){return new B.Mw(A.dv("cs"))},
-Mw:function Mw(d){this.a=d}}
+dHR(){return new B.My(A.dv("cs"))},
+My:function My(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[11],B)
-B.Mw.prototype={
+B.My.prototype={
 gpA(){return"Upravit obraz"},
 grt(){return"Oto\u010dit doleva"},
 gru(){return"Oto\u010dit doprava"},
@@ -49,7 +49,7 @@ iC(d){return d+" odpov\u011bd\u011bl na hovor"},
 gfW(){return"Kdokoliv se m\u016f\u017ee p\u0159ipojit"},
 gfX(){return"Archivovat"},
 giD(){return"Mohou se p\u0159ipojit host\xe9?"},
-gdU(){return"Jste si jist\xfd?"},
+gdV(){return"Jste si jist\xfd?"},
 gpw(){return"M\xe1te neulo\u017een\xe9 zm\u011bny. Opravdu je chcete zahodit?"},
 giE(){return"Opravdu se chcete odhl\xe1sit?"},
 giF(){return"Pro ov\u011b\u0159en\xed t\xe9to osoby zadejte pros\xedm p\u0159\xedstupovou fr\xe1zi k \u201ebezpe\u010dn\xe9mu \xfalo\u017ei\u0161ti\u201c anebo \u201ekl\xed\u010d pro obnovu\u201c."},
@@ -498,7 +498,7 @@ go7(){return"Jedno z va\u0161ich za\u0159\xedzen\xed nen\xed ov\u011b\u0159eno"}
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Pokra\u010dovat"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Nastavit tapetu"},
 gnk(){return"Spravovat \xfa\u010det"},
 gkF(){return"Server neposkytl \u017e\xe1dn\xe9 platn\xe9 kontaktn\xed informace"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Mw,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Mw":{"aX":[]}}'))};
-(a=>{a["GwSZiNTSFwB1d6lP7fqLKaQ4TvA="]=a.current})($__dart_deferred_initializers__);
+y(B.My,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"My":{"aX":[]}}'))};
+(a=>{a["Ego2MHYJiiYlITZz8q3FlLYze1Q="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_283.part.js.map

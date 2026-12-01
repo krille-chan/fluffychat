@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHP(){return new B.MK(A.dv("gl"))},
-MK:function MK(d){this.a=d}}
+dI4(){return new B.MM(A.dv("gl"))},
+MM:function MM(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[25],B)
-B.MK.prototype={
+B.MM.prototype={
 gpA(){return"Editar imaxe"},
 grt(){return"Rotar \xe1 esquerda"},
 gru(){return"Rotar \xe1 dereita"},
@@ -49,7 +49,7 @@ iC(d){return d+" respondeu \xe1 chamada"},
 gfW(){return"Calquera pode unirse"},
 gfX(){return"Arquivo"},
 giD(){return"Poden entrar as usuarias convidadas?"},
-gdU(){return"Tes a certeza?"},
+gdV(){return"Tes a certeza?"},
 gpw(){return"Ten cambios sen gardar. Desbotar a edici\xf3n?"},
 giE(){return"Tes a certeza de querer sa\xedr?"},
 giF(){return"Para poder asinar a outra persoa, escribe a t\xfaa frase de paso ou chave de recuperaci\xf3n."},
@@ -498,7 +498,7 @@ go7(){return"Un dos teus dispositivos non est\xe1 verificado"},
 gnt(){return"Nota: Cando conectas todos os teus dispositivos \xe1 copia de apoio da conversa quedan verificados automaticamente."},
 gf0(){return"Continuar"},
 gmp(d){return"N\xe9boa:"},
-gcf(d){return"Opacidade:"},
+gc9(d){return"Opacidade:"},
 gfL(){return"Establecer fondo"},
 gnk(){return"Xestionar conta"},
 gkF(){return"O servidor non proporciona informaci\xf3n de contacto v\xe1lida"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" convidoute ao espazo '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MK,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MK":{"aX":[]}}'))};
-(a=>{a["9v0kRc4EPHuyVpZNbVt2FiqcU2o="]=a.current})($__dart_deferred_initializers__);
+y(B.MM,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MM":{"aX":[]}}'))};
+(a=>{a["XIlF2FKi5Lergb/JNfYh8SjwkcU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_327.part.js.map

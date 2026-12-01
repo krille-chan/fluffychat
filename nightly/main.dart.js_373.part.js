@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIe(){return new B.N8(A.dv("sq"))},
-N8:function N8(d){this.a=d}}
+dIu(){return new B.Na(A.dv("sq"))},
+Na:function Na(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[48],B)
-B.N8.prototype={
+B.Na.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" answered the call"},
 gfW(){return"Anyone can join"},
 gfX(){return"Archive"},
 giD(){return"Are guest users allowed to join?"},
-gdU(){return"Are you sure?"},
+gdV(){return"Are you sure?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Are you sure you want to log out?"},
 giF(){return"To be able to sign the other person, please enter your secure store passphrase or recovery key."},
@@ -499,7 +499,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N8,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"N8":{"aX":[]}}'))};
-(a=>{a["PvYWia9RCDsB/b2pfTXv8PE0eiQ="]=a.current})($__dart_deferred_initializers__);
+y(B.Na,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
+(a=>{a["6H/Q37uxb2GjlP26Qa2UP+YGLZ4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_373.part.js.map

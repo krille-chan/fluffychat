@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI_(){return new B.MV(A.dv("kab"))},
-MV:function MV(d){this.a=d}}
+dIf(){return new B.MX(A.dv("kab"))},
+MX:function MX(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[36],B)
-B.MV.prototype={
+B.MX.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" yerra-d i usiwel"},
 gfW(){return"Yal yiwen yezmer ad yettekki"},
 gfX(){return"A\u0263ba\u1e5b"},
 giD(){return"Iseqdacen inebgiwen ttusirgen ad ttekkin"},
-gdU(){return"Tet\u1e25eqqe\u1e0d?"},
+gdV(){return"Tet\u1e25eqqe\u1e0d?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"D tidet teb\u0263i\u1e0d ad teff\u0263e\u1e0d?"},
 giF(){return"Iwakken ad teszmele\u1e0d amdan-nni\u1e0den, ttxil-k\xb7m sekcem tafyirt-ik\xb7im n u\u1e25raz s wudem a\u0263elsan ne\u0263 tasarut n tririt."},
@@ -498,7 +498,7 @@ go7(){return"iwen seg ibenkan-ik\xb7im ur yettusenqed ara"},
 gnt(){return"Tamawt: Mi ara teqqne\u1e0d akk ibenkan-ik\xb7im \u0263er we\u1e25raz udiwenni, ttusneqden s wudem awurman."},
 gf0(){return"Ddu"},
 gmp(d){return"Aslu\u0263u:"},
-gcf(d){return"Ti\u1e0dullest:"},
+gc9(d){return"Ti\u1e0dullest:"},
 gfL(){return"Sbadu tugna ugilal"},
 gnk(){return"Sefrek ami\u1e0dan"},
 gkF(){return"Aqeddac ur yezmir ara ad d-yefk tal\u0263ut n unermis tame\u0263tut"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MV,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
-(a=>{a["DEqpBul3MX8X5nRCJjI9NMGChaM="]=a.current})($__dart_deferred_initializers__);
+y(B.MX,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MX":{"aX":[]}}'))};
+(a=>{a["uN4gbd9WTqqm5c1uUnkeKLWmU9o="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

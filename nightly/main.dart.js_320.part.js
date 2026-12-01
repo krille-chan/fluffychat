@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHM(){return new B.MH(A.dv("fil"))},
-MH:function MH(d){this.a=d}}
+dI1(){return new B.MJ(A.dv("fil"))},
+MJ:function MJ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[22],B)
-B.MH.prototype={
+B.MJ.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return"Sinagot ni "+d+" ang tawag"},
 gfW(){return"Pwede sumali ang anumang tao"},
 gfX(){return"Archive"},
 giD(){return"Pwede ba sumali ang mga bisita"},
-gdU(){return"Sigurado ka?"},
+gdV(){return"Sigurado ka?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"Sigurado kang gusto mong mag-log out?"},
 giF(){return"Para i-sign ang isa pang tao, pakilagay ang iyong secure store passphrase o recovery key."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MH,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))};
-(a=>{a["uM+sGYlFPebzTKMkjlQE2dfy8uM="]=a.current})($__dart_deferred_initializers__);
+y(B.MJ,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))};
+(a=>{a["1TW6nmupRJd4ygMEF+GlBBTrURk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_320.part.js.map

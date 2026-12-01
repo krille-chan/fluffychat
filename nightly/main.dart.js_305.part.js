@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHG(){return new B.MB(A.dv("eo"))},
-MB:function MB(d){this.a=d}}
+dHW(){return new B.MD(A.dv("eo"))},
+MD:function MD(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[16],B)
-B.MB.prototype={
+B.MD.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" respondis la vokon"},
 gfW(){return"\u0108iu ajn povas ali\u011di"},
 gfX(){return"Ar\u0125ivo"},
 giD(){return"\u0108u gastoj rajtas ali\u011di"},
-gdU(){return"\u0108u vi certas?"},
+gdV(){return"\u0108u vi certas?"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"\u0108u vi certe volas adia\u016di?"},
 giF(){return"Por ke vi povu kontroli (subskribi) la alian personon, bonvolu enigi pasfrazon de via sekreta deponejo a\u016d vian rehavan \u015dlosilon."},
@@ -498,7 +498,7 @@ go7(){return"One of your devices is not verified"},
 gnt(){return"Note: When you connect all your devices to the chat backup, they are automatically verified."},
 gf0(){return"Continue"},
 gmp(d){return"Blur:"},
-gcf(d){return"Opacity:"},
+gc9(d){return"Opacity:"},
 gfL(){return"Set wallpaper"},
 gnk(){return"Manage account"},
 gkF(){return"Server does not provide any valid contact information"},
@@ -749,7 +749,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MB,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MB":{"aX":[]}}'))};
-(a=>{a["WO4h5ulCd6w69ULWjbpFaaKVbrI="]=a.current})($__dart_deferred_initializers__);
+y(B.MD,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MD":{"aX":[]}}'))};
+(a=>{a["2XqqcWK6BrfwvSOBowrXQkLq9QA="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_305.part.js.map

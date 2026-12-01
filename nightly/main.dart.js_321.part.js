@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHN(){return new B.MI(A.dv("fr"))},
-MI:function MI(d){this.a=d}}
+dI2(){return new B.MK(A.dv("fr"))},
+MK:function MK(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[23],B)
-B.MI.prototype={
+B.MK.prototype={
 gpA(){return"\xc9diter l\u2019image"},
 grt(){return"Tourner vers la gauche"},
 gru(){return"Tourner vers la droite"},
@@ -49,7 +49,7 @@ iC(d){return d+" a r\xe9pondu \xe0 l'appel"},
 gfW(){return"Tout le monde peut rejoindre"},
 gfX(){return"Archiver"},
 giD(){return"Les invit\xe9s peuvent-i\xb7e\xb7ls rejoindre\u202f?"},
-gdU(){return"\xcates-vous s\xfbr\xb7e\xa0?"},
+gdV(){return"\xcates-vous s\xfbr\xb7e\xa0?"},
 gpw(){return"Vous avez des modifications non sauvegard\xe9es. Voulez-vous les supprimer\u202f?"},
 giE(){return"Voulez-vous vraiment vous d\xe9connecter ?"},
 giF(){return"Pour pouvoir faire signer l'autre personne, veuillez entrer la phrase de passe de votre trousseau s\xe9curis\xe9 ou votre cl\xe9 de r\xe9cup\xe9ration."},
@@ -499,7 +499,7 @@ go7(){return"Un de vos appareils n'est pas v\xe9rifi\xe9"},
 gnt(){return"Note\xa0: Lorsque vous connectez vos appareils \xe0 la sauvegarde de discussion, ils sont automatiquement v\xe9rifi\xe9s."},
 gf0(){return"Continuer"},
 gmp(d){return"Flou\xa0:"},
-gcf(d){return"Opacit\xe9\xa0:"},
+gc9(d){return"Opacit\xe9\xa0:"},
 gfL(){return"Changer le fond d'\xe9cran"},
 gnk(){return"Param\xe8trer le compte"},
 gkF(){return"Le serveur ne poss\xe8de pas d'informations de contact valides"},
@@ -750,7 +750,7 @@ q0(d,e){return d+" vous a invit\xe9 dans l'espace '"+e+"'."},
 fG(d,e){return d+"\xa0: "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MI,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MI":{"aX":[]}}'))};
-(a=>{a["P26ii5aw3DIBHc89KQ6KTNa6msw="]=a.current})($__dart_deferred_initializers__);
+y(B.MK,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MK":{"aX":[]}}'))};
+(a=>{a["rBrl4ywkZ9eZ/WrZpQViYa4qeMI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_321.part.js.map

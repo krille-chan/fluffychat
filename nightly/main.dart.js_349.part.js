@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHX(){return new B.MS(A.dv("it"))},
-MS:function MS(d){this.a=d}}
+dIc(){return new B.MU(A.dv("it"))},
+MU:function MU(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[33],B)
-B.MS.prototype={
+B.MU.prototype={
 gpA(){return"Modifica immagine"},
 grt(){return"Ruota a sinistra"},
 gru(){return"Ruota a destra"},
@@ -49,7 +49,7 @@ iC(d){return d+" ha risposto alla chiamata"},
 gfW(){return"Tutti possono partecipare"},
 gfX(){return"Archivia"},
 giD(){return"Gli utenti ospiti possono partecipare?"},
-gdU(){return"Sei sicuro/a?"},
+gdV(){return"Sei sicuro/a?"},
 gpw(){return"Hai dei cambiamenti non salvati. Elimina le tue modifiche?"},
 giE(){return"Sei sicuro/a di voler uscire?"},
 giF(){return"Per far accedere l'altra persona, per favore inserisci la tua frase segreta o chiave di recupero."},
@@ -499,7 +499,7 @@ go7(){return"Uno dei tuoi dispositivi non \xe8 verificato"},
 gnt(){return"Nota: quando colleghi tutti i tuoi dispositivi al backup della chat, vengono verificati automaticamente."},
 gf0(){return"Continua"},
 gmp(d){return"Sfocatura:"},
-gcf(d){return"Opacit\xe0:"},
+gc9(d){return"Opacit\xe0:"},
 gfL(){return"Imposta sfondo"},
 gnk(){return"Gestisci account"},
 gkF(){return"Il server non fornisce alcuna informazione di contatto valida"},
@@ -751,7 +751,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MS,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"MS":{"aX":[]}}'))};
-(a=>{a["zPZp163DmRtroeeoF10tHW5ycv8="]=a.current})($__dart_deferred_initializers__);
+y(B.MU,C.aX)})()
+A.ef(b.typeUniverse,JSON.parse('{"MU":{"aX":[]}}'))};
+(a=>{a["Kywwbr89ofKjolkQDAFI8Lgb6W8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map

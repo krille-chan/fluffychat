@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
-dHK(){return new A.MF(B.dv("fa"))},
-MF:function MF(d){this.a=d}}
+dI_(){return new A.MH(B.dv("fa"))},
+MH:function MH(d){this.a=d}}
 B=c[0]
 C=c[59]
 A=a.updateHolder(c[20],A)
-A.MF.prototype={
+A.MH.prototype={
 gpA(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -49,7 +49,7 @@ iC(d){return d+" \u0628\u0647 \u062a\u0645\u0627\u0633 \u067e\u0627\u0633\u062e 
 gfW(){return"\u0647\u0631\u06a9\u0633\u06cc \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u062f \u0628\u067e\u06cc\u0648\u0646\u062f\u062f"},
 gfX(){return"\u0628\u0627\u06cc\u06af\u0627\u0646\u06cc"},
 giD(){return"\u0622\u06cc\u0627 \u0645\u0647\u0645\u0627\u0646\u0627\u0646 \u0627\u062c\u0627\u0632\u0647 \u067e\u06cc\u0648\u0633\u062a\u0646 \u062f\u0627\u0631\u0646\u062f\u061f"},
-gdU(){return"\u0645\u0637\u0645\u0626\u0646 \u0647\u0633\u062a\u06cc\u062f\u061f"},
+gdV(){return"\u0645\u0637\u0645\u0626\u0646 \u0647\u0633\u062a\u06cc\u062f\u061f"},
 gpw(){return"You have unsaved changes. Discard your edits?"},
 giE(){return"\u0645\u0637\u0645\u0626\u0646 \u0647\u0633\u062a\u06cc\u062f \u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u06cc\u062f \u062e\u0627\u0631\u062c \u0634\u0648\u06cc\u062f\u061f"},
 giF(){return"\u0644\u0637\u0641\u0627\u064b \u0639\u0628\u0627\u0631\u062a \u0639\u0628\u0648\u0631 \u06cc\u0627 \u06a9\u0644\u06cc\u062f \u0628\u0627\u0632\u06cc\u0627\u0628\u06cc \u062d\u0627\u0641\u0638\u0647 \u0627\u0645\u0646 \u0631\u0627 \u0648\u0627\u0631\u062f \u06a9\u0646\u06cc\u062f \u062a\u0627 \u0634\u062e\u0635 \u062f\u06cc\u06af\u0631\u06cc \u0631\u0627 \u0627\u0645\u0636\u0627 \u06a9\u0646\u06cc\u062f."},
@@ -498,7 +498,7 @@ go7(){return"\u06cc\u06a9\u06cc \u0627\u0632 \u062f\u0633\u062a\u06af\u0627\u064
 gnt(){return"\u062a\u0648\u062c\u0647: \u0648\u0642\u062a\u06cc \u0647\u0645\u0647 \u062f\u0633\u062a\u06af\u0627\u0647\u200c\u0647\u0627\u06cc \u062e\u0648\u062f \u0631\u0627 \u0628\u0647 \u067e\u0634\u062a\u06cc\u0628\u0627\u0646 \u0686\u062a \u0645\u062a\u0635\u0644 \u06a9\u0646\u06cc\u062f\u060c \u0628\u0647\u200c\u0635\u0648\u0631\u062a \u062e\u0648\u062f\u06a9\u0627\u0631 \u0628\u0627\u0632\u0628\u06cc\u0646\u06cc \u0645\u06cc\u0634\u0648\u0646\u062f."},
 gf0(){return"\u0627\u062f\u0627\u0645\u0647"},
 gmp(d){return"\u0645\u062d\u0648 \u06a9\u0631\u062f\u0646:"},
-gcf(d){return"\u0634\u0641\u0627\u0641\u06cc\u062a:"},
+gc9(d){return"\u0634\u0641\u0627\u0641\u06cc\u062a:"},
 gfL(){return"\u062a\u0646\u0638\u06cc\u0645 \u06a9\u0627\u063a\u0630\u062f\u06cc\u0648\u0627\u0631\u06cc"},
 gnk(){return"\u0645\u062f\u06cc\u0631\u06cc\u062a \u062d\u0633\u0627\u0628"},
 gkF(){return"\u0633\u0631\u0648\u0631 \u0647\u06cc\u0686 \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u062a\u0645\u0627\u0633 \u0645\u0639\u062a\u0628\u0631\u06cc \u0646\u0645\u06cc\u062f\u0647\u062f"},
@@ -747,7 +747,7 @@ q0(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(A.MF,C.aX)})()
-B.ef(b.typeUniverse,JSON.parse('{"MF":{"aX":[]}}'))};
-(a=>{a["rHUAoLFuZI1kovaUdDW3xaxKzO4="]=a.current})($__dart_deferred_initializers__);
+y(A.MH,C.aX)})()
+B.ef(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))};
+(a=>{a["3+6tehWj33WTjm1bFZ7dB6HMo1E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_316.part.js.map
