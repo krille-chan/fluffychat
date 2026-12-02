@@ -750,7 +750,7 @@ fG(d,e){return d+": "+e},
 C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.Ni,C.aX)})()
-A.ef(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
+A.ee(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["OvqV5PTtUg8ffXpt0F3B3kNqp1U="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["NCe5FgcolemgDfxX9bHv9YVKIio="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_383.part.js.map

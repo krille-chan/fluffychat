@@ -1705,7 +1705,7 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(A.FZ,C.aX)
 w(A.FZ,[A.N4,A.N5])})()
-B.ef(b.typeUniverse,JSON.parse('{"FZ":{"aX":[]},"N4":{"aX":[]},"N5":{"aX":[]}}'))
+B.ee(b.typeUniverse,JSON.parse('{"FZ":{"aX":[]},"N4":{"aX":[]},"N5":{"aX":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["xNrBvk1yY+06yt6wcWAECsf5C08="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["aJ41htYUUooi6k+suwXKky5umnM="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_18.part.js.map
