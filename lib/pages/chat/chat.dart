@@ -1253,7 +1253,11 @@ class ChatController extends State<ChatPageWithRoom>
       context: context,
       builder: (context) => ShareScaffoldDialog(
         items: forwardEvents
-            .map((event) => ContentShareItem(event.content.copy()))
+            .map(
+              (event) => ContentShareItem(
+                event.content.copy()..remove('m.relates_to'),
+              ),
+            )
             .toList(),
       ),
     );
