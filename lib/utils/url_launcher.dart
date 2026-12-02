@@ -177,8 +177,7 @@ class UrlLauncher {
       if (!context.mounted) return;
       if (room != null) {
         if (room.isSpace) {
-          // TODO: Implement navigate to space
-          context.go('/rooms/${room.id}');
+          context.go('/rooms?spaceId=${room.id}');
 
           return;
         }
