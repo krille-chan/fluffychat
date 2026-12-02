@@ -1928,7 +1928,7 @@
         }
     },
     "pinMessage": "Pin to room",
-    "confirmEventUnpin": "Are you sure to permanently unpin the event?",
+    "confirmEventUnpin": "Are you sure you want to permanently unpin the event?",
     "emojis": "Emojis",
     "unsupportedAndroidVersion": "Unsupported Android version",
     "unsupportedAndroidVersionLong": "This feature requires a newer Android version. Please check for updates or Lineage OS support.",
