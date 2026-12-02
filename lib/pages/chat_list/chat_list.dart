@@ -793,6 +793,7 @@ class ChatListController extends State<ChatList>
         final space = await showModalActionPopup(
           context: context,
           title: L10n.of(context).space,
+          cancelLabel: L10n.of(context).cancel,
           actions: spacesWithPowerLevels
               .map(
                 (space) => AdaptiveModalAction(
