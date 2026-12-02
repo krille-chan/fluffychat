@@ -29,7 +29,7 @@ fR(d){return"Informazioni su "+d},
 gfS(d){return"Accetta"},
 it(d){return"\ud83d\udc4d "+d+" ha accettato l'invito"},
 giu(){return"Account"},
-gqm(){return"Accounts and settings"},
+gqm(){return"Account e impostazioni"},
 iv(d){return"\ud83d\udd10 "+d+" ha abilitato la crittografia end to end"},
 giw(){return"Aggiungi e-mail"},
 gjr(){return"Per eliminare il tuo account, conferma il tuo Matrix ID."},
@@ -687,7 +687,7 @@ gq5(){return"Set Up Crypto Identity"},
 grG(){return"Waiting for keys... Please keep the other device active."},
 gr3(){return"No keys transmitted. Please try again."},
 gpP(d){return"Unlock"},
-gr6(){return"Open file"},
+gr6(){return"Apri file"},
 grm(){return"When you reset your account you will lose the access to your old messages forever. All your current devices need to be verified again. Please only perform this action when you have no other devices left to verify your session and you have lost your recovery key and passphrase!"},
 gr0(){return"FluffyChat uses end to end encryption. To not lose your messages, please choose a strong passphrase to secure your crypto identity and your encrypted message backup."},
 gr_(){return"New passphrase"},
@@ -753,5 +753,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MU,C.aX)})()
 A.ef(b.typeUniverse,JSON.parse('{"MU":{"aX":[]}}'))};
-(a=>{a["Kywwbr89ofKjolkQDAFI8Lgb6W8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["kfig7Z/jvRQk7UHLvVKGuYVCsks="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map
