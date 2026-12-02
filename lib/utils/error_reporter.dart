@@ -45,7 +45,9 @@ class ErrorReporter {
   Future<void> onErrorCallback(Object error, [StackTrace? stackTrace]) async {
     if (error is SocketException ||
         error is TlsException ||
-        error is http.ClientException) {
+        error is http.ClientException ||
+        (error is MatrixException &&
+            error.error == MatrixError.M_UNKNOWN_TOKEN)) {
       return;
     }
     Logs().e(message ?? 'Error caught', error, stackTrace);
