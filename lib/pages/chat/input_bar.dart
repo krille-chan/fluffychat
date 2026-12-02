@@ -322,14 +322,15 @@ class InputBar extends StatelessWidget {
   }
 
   String insertSuggestion(Map<String, String?> suggestion) {
-    final replaceText = controller!.text.substring(
-      0,
-      controller!.selection.baseOffset,
-    );
+    // baseOffset is -1 when there is no valid selection.
+    final cursor = controller!.selection.baseOffset < 0
+        ? controller!.text.length
+        : controller!.selection.baseOffset;
+    final replaceText = controller!.text.substring(0, cursor);
     var startText = '';
     final afterText = replaceText == controller!.text
         ? ''
-        : controller!.text.substring(controller!.selection.baseOffset + 1);
+        : controller!.text.substring(cursor + 1);
     var insertText = '';
     if (suggestion['type'] == 'command') {
       insertText = '${suggestion['name']!} ';

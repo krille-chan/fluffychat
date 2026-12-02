@@ -179,7 +179,7 @@ class SettingsNotificationsView extends StatelessWidget {
                                     showNoDistribDialog: false,
                                     onNoDistribDialogDismissed:
                                         () {}, // TODO: Implement me
-                                  ).registerAppWithDialog(),
+                                  ).onManyDistributorFound(distributors),
                                   icon: Icon(Icons.edit_outlined),
                                   style: IconButton.styleFrom(
                                     backgroundColor:

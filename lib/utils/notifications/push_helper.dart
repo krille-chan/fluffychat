@@ -59,10 +59,17 @@ Future<void> pushHelper(
       Logs().w('Ignore push notification, when not logged in', e);
       return;
     }
+    // Event was redacted or is not accessible anymore.
+    if (e.toString() ==
+        'Exception: Unable to find event for this push notification!') {
+      Logs().w('Ignore push notification for unavailable event', e);
+      return;
+    }
     if (PlatformInfos.isAndroid &&
         e is! TimeoutException &&
         e is! IOException &&
-        e is! http.ClientException) {
+        e is! http.ClientException &&
+        e is! MatrixException) {
       Logs().e('Push Helper has crashed! Writing into temporary file...', e, s);
       final store = await SharedPreferences.getInstance();
       await store.setStringList(AppConfig.pushHelperCrashReportKey, [
@@ -97,6 +104,11 @@ Future<void> pushHelper(
           ),
         ),
       );
+    }
+    if (e is TimeoutException ||
+        e is IOException ||
+        e is http.ClientException) {
+      return;
     }
     rethrow;
   } finally {

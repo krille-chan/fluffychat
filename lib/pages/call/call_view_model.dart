@@ -254,7 +254,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     if (room.isDirectChat && room.hasActiveMatrixRtcCall) {
       await connect();
     } else {
-      value.localVideoTrack = await lk.LocalVideoTrack.createCameraTrack();
+      value.localVideoTrack = await _tryCreateCameraTrack();
       if (room.getActiveMatrixRtcMembers().firstOrNull?.callIntent == .voice) {
         value.localVideoTrack?.mute();
       }
@@ -272,7 +272,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     }
     track.removeListener(notifyListeners);
     await track.stop();
-    value.localVideoTrack = await lk.LocalVideoTrack.createCameraTrack();
+    value.localVideoTrack = await _tryCreateCameraTrack();
     value.localVideoTrack?.addListener(notifyListeners);
 
     notifyListeners();
@@ -322,6 +322,16 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     }
   }
 
+  /// Returns null when no camera is available, so calls still work audio-only.
+  Future<lk.LocalVideoTrack?> _tryCreateCameraTrack() async {
+    try {
+      return await lk.LocalVideoTrack.createCameraTrack();
+    } on lk.TrackCreateException catch (e) {
+      Logs().w('Unable to create camera track', e);
+      return null;
+    }
+  }
+
   Future<void> connect() async {
     try {
       value.isLoading = true;
@@ -359,7 +369,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       await value.localVideoTrack?.stop();
       await value.localVideoTrack?.dispose();
       value.localVideoTrack = null;
-      await value.room!.connect(
+      final liveKitRoom = value.room;
+      // Call was hung up while we were connecting.
+      if (liveKitRoom == null) return;
+      await liveKitRoom.connect(
         credentials.url,
         credentials.jwt,
         fastConnectOptions: lk.FastConnectOptions(
@@ -367,9 +380,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
             track: startWithAudio ? await lk.LocalAudioTrack.create() : null,
           ),
           camera: lk.TrackOption(
-            track: startWithVideo
-                ? await lk.LocalVideoTrack.createCameraTrack()
-                : null,
+            track: startWithVideo ? await _tryCreateCameraTrack() : null,
           ),
         ),
       );
@@ -421,6 +432,8 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     } catch (e, s) {
       Logs().e('Error while connecting', e, s);
       value.error = e;
+      // Camera or microphone permission denied by the user.
+      if (e is String && e.contains('NotAllowedError')) return;
       ErrorReporter(null, 'Unable to connect').onErrorCallback(e, s);
     } finally {
       value.isLoading = false;
