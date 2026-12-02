@@ -98,6 +98,11 @@ Future<void> pushHelper(
         ),
       );
     }
+    if (e is TimeoutException ||
+        e is IOException ||
+        e is http.ClientException) {
+      return;
+    }
     rethrow;
   } finally {
     if (!_pushLock.locked) ForegroundServices.stopService('background_push');
