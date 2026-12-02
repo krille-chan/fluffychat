@@ -554,7 +554,7 @@ class HtmlMessage extends StatelessWidget {
           style: switch (node.localName) {
             'body' => TextStyle(fontSize: fontSize, color: textColor),
             'a' => linkStyle,
-            'strong' => const TextStyle(fontWeight: FontWeight.bold),
+            'strong' || 'b' => const TextStyle(fontWeight: FontWeight.bold),
             'em' || 'i' => const TextStyle(fontStyle: FontStyle.italic),
             'del' || 's' || 'strikethrough' => const TextStyle(
               decoration: TextDecoration.lineThrough,
