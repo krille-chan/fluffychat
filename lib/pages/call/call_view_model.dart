@@ -359,7 +359,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       await value.localVideoTrack?.stop();
       await value.localVideoTrack?.dispose();
       value.localVideoTrack = null;
-      await value.room!.connect(
+      final liveKitRoom = value.room;
+      // Call was hung up while we were connecting.
+      if (liveKitRoom == null) return;
+      await liveKitRoom.connect(
         credentials.url,
         credentials.jwt,
         fastConnectOptions: lk.FastConnectOptions(
