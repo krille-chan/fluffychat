@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/setting_keys.dart';
@@ -25,14 +26,6 @@ class ErrorReporter {
 
   const ErrorReporter(this.context, [this.message]);
 
-  static const Set<String> ingoredTypes = {
-    'IOException',
-    'ClientException',
-    'SocketException',
-    'TlsException',
-    'HandshakeException',
-  };
-
   static void onFlutterError(Object error, [StackTrace? stackTrace]) {
     if (AppSettings.autoSendErrorReports.value != true) {
       debugPrint('Exception caught but auto send crash reports is disabled.');
@@ -50,7 +43,11 @@ class ErrorReporter {
   }
 
   Future<void> onErrorCallback(Object error, [StackTrace? stackTrace]) async {
-    if (ingoredTypes.contains(error.runtimeType.toString())) return;
+    if (error is SocketException ||
+        error is TlsException ||
+        error is http.ClientException) {
+      return;
+    }
     Logs().e(message ?? 'Error caught', error, stackTrace);
     WidgetsBinding.instance.addPostFrameCallback(
       (_) => _onErrorCallback(error, stackTrace),
