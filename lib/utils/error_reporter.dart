@@ -47,7 +47,10 @@ class ErrorReporter {
         error is TlsException ||
         error is http.ClientException ||
         (error is MatrixException &&
-            error.error == MatrixError.M_UNKNOWN_TOKEN)) {
+            {
+              MatrixError.M_UNKNOWN_TOKEN,
+              MatrixError.M_LIMIT_EXCEEDED,
+            }.contains(error.error))) {
       return;
     }
     Logs().e(message ?? 'Error caught', error, stackTrace);
