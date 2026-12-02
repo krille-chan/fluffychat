@@ -822,10 +822,20 @@ class ChatController extends State<ChatPageWithRoom>
 
   Future<void> sendImageFromClipBoard(Uint8List? image) async {
     if (image == null) return;
+    final mimeType = lookupMimeType('', headerBytes: image) ?? 'image/png';
+    final ext = extensionFromMime(mimeType) ?? 'png';
+    final fileName = 'image_${DateTime.now().millisecondsSinceEpoch}.$ext';
     await showAdaptiveDialog(
       context: context,
       builder: (c) => SendFileDialog(
-        files: [XFile.fromData(image)],
+        files: [
+          XFile.fromData(
+            image,
+            mimeType: mimeType,
+            name: fileName,
+            path: fileName,
+          ),
+        ],
         room: room,
         outerContext: context,
         threadRootEventId: activeThreadId,
