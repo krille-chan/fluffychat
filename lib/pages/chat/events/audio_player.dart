@@ -221,9 +221,15 @@ class AudioPlayerState extends State<AudioPlayerWidget> {
     }
     if (!mounted) return;
 
-    audioPlayer.play().onError(
-      ErrorReporter(context, 'Unable to play audio message').onErrorCallback,
+    final errorReporter = ErrorReporter(
+      context,
+      'Unable to play audio message',
     );
+    audioPlayer.play().onError((Object e, s) {
+      // Happens when the user starts another audio message while loading.
+      if (e is PlayerInterruptedException) return;
+      errorReporter.onErrorCallback(e, s);
+    });
   }
 
   Future<void> _toggleSpeed() async {
