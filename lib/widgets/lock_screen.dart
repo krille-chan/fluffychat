@@ -180,7 +180,7 @@ class _LockScreenState extends State<LockScreen> {
                 if (_inputBlocked)
                   const Padding(
                     padding: EdgeInsets.all(16.0),
-                    child: CircularProgressIndicator.adaptive(),
+                    child: Center(child: CircularProgressIndicator.adaptive()),
                   ),
               ],
             ),
