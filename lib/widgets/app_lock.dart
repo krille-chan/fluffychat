@@ -95,11 +95,17 @@ class AppLock extends State<AppLockWidget> with WidgetsBindingObserver {
   Future<bool> unlockWithBiometrics() async {
     _triedAutoBiometrics = true;
     final localAuth = LocalAuthentication();
-    final unlocked = await localAuth.authenticate(
-      localizedReason: 'Please authenticate to unlock the app.',
-      persistAcrossBackgrounding: true,
-      biometricOnly: true,
-    );
+    final bool unlocked;
+    try {
+      unlocked = await localAuth.authenticate(
+        localizedReason: 'Please authenticate to unlock the app.',
+        persistAcrossBackgrounding: true,
+        biometricOnly: true,
+      );
+    } on LocalAuthException {
+      // E.g. biometric lockout. The user can still unlock with the PIN.
+      return false;
+    }
     if (unlocked) {
       setState(() {
         _isLocked = false;
