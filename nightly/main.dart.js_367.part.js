@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIr(){return new B.N7(A.dv("ru"))},
+dIs(){return new B.N7(A.dv("ru"))},
 N7:function N7(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"\u0410\u0434\u043c\u0438\u043d \u0441\u0435\u0440\u0432\u0435\u0440
 gmN(){return"\u0411\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c \u043a\u043e\u043d\u0442\u0430\u043a\u0442\u043e\u0432 \u0441\u0435\u0440\u0432\u0435\u0440\u0430"},
 gmc(){return"\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0438"},
 gm5(){return"\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f \u043e \u0441\u0435\u0440\u0432\u0435\u0440\u0435:"},
-gc5(d){return"\u0418\u043c\u044f"},
+gc2(d){return"\u0418\u043c\u044f"},
 goM(d){return"\u0412\u0435\u0440\u0441\u0438\u044f"},
 goU(){return"\u0421\u0430\u0439\u0442"},
 gmK(){return"\u0421\u0436\u0430\u0442\u0438\u0435"},
@@ -752,5 +752,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N7,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"N7":{"aX":[]}}'))};
-(a=>{a["V2BDCP8FzFgjtvRqLodHzIBSOTg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["yqZW0bf7Qvydm26XulRn2rCC85Q="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_367.part.js.map

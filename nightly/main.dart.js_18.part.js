@@ -1,8 +1,8 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dIn(d){return new A.FZ(B.dv(d))},
-dIo(){return new A.N4(B.dv("pt_BR"))},
-dIp(){return new A.N5(B.dv("pt_PT"))},
+dIo(d){return new A.FZ(B.dv(d))},
+dIp(){return new A.N4(B.dv("pt_BR"))},
+dIq(){return new A.N5(B.dv("pt_PT"))},
 FZ:function FZ(d){this.a=d},
 N4:function N4(d){this.a=d},
 N5:function N5(d){this.a=d}},C
@@ -511,7 +511,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc5(d){return"Name"},
+gc2(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -1242,7 +1242,7 @@ gmM(){return"Contatar o administrador do servidor"},
 gmN(){return"Contatar a seguran\xe7a do servidor"},
 gmc(){return"P\xe1gina de ajuda"},
 gm5(){return"Informa\xe7\xf5es do servidor:"},
-gc5(d){return"Nome"},
+gc2(d){return"Nome"},
 goM(d){return"Vers\xe3o"},
 goU(){return"Site"},
 gmK(){return"Comprimir"},
@@ -1707,5 +1707,5 @@ x(A.FZ,C.aX)
 w(A.FZ,[A.N4,A.N5])})()
 B.ee(b.typeUniverse,JSON.parse('{"FZ":{"aX":[]},"N4":{"aX":[]},"N5":{"aX":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["aJ41htYUUooi6k+suwXKky5umnM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["kG+7TR93NfrT4ASgoq5Bb77IhgI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_18.part.js.map

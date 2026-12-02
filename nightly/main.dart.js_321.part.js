@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI2(){return new B.MK(A.dv("fr"))},
+dI3(){return new B.MK(A.dv("fr"))},
 MK:function MK(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Contacter l'administrateur/trice du serveur"},
 gmN(){return"Contacter l'\xe9quipe de s\xe9curit\xe9 du serveur"},
 gmc(){return"Page de support"},
 gm5(){return"Information du serveur\xa0:"},
-gc5(d){return"Nom"},
+gc2(d){return"Nom"},
 goM(d){return"Version"},
 goU(){return"Site web"},
 gmK(){return"Compresser"},
@@ -752,5 +752,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MK,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MK":{"aX":[]}}'))};
-(a=>{a["jiovPRDhqBCGokRqbaSHW9dVJs0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["86EIHv0Gdxu8zkm4DxR6pcF5KXQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_321.part.js.map

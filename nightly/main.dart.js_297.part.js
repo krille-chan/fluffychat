@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHT(){return new B.MA(A.dv("de"))},
+dHU(){return new B.MA(A.dv("de"))},
 MA:function MA(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Serveradministrator kontaktieren"},
 gmN(){return"Server-Sicherheit kontaktieren"},
 gmc(){return"Support-Seite"},
 gm5(){return"Server-Informationen:"},
-gc5(d){return"Name"},
+gc2(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Komprimieren"},
@@ -753,5 +753,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MA,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MA":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["kQKIg+Bkjoc7jQk+hf+xfsWE06Y="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["EFKXEjdiJpuikaeWtuGujqZDi50="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_297.part.js.map

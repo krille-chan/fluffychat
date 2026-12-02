@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI8(){return new B.MQ(A.dv("hu"))},
+dI9(){return new B.MQ(A.dv("hu"))},
 MQ:function MQ(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Kapcsolatfelv\xe9tel a szerver adminnal"},
 gmN(){return"Kapcsolatfelv\xe9tel a szerver biztons\xe1ggal"},
 gmc(){return"T\xe1mogat\xe1si oldal"},
 gm5(){return"Szerver inform\xe1ci\xf3:"},
-gc5(d){return"N\xe9v"},
+gc2(d){return"N\xe9v"},
 goM(d){return"Verzi\xf3"},
 goU(){return"Weboldal"},
 gmK(){return"T\xf6m\xf6r\xedt\xe9s"},
@@ -751,5 +751,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MQ,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MQ":{"aX":[]}}'))};
-(a=>{a["OcaHSXG+Pbs6riQlB1fEnL4R41k="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["y9HPolU1jXIe2yVRkaBmHX9FtRM="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_339.part.js.map

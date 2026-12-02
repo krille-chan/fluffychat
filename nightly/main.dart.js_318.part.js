@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI0(){return new B.MI(A.dv("fi"))},
+dI1(){return new B.MI(A.dv("fi"))},
 MI:function MI(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Ota yhteytt\xe4 palvelimen yll\xe4pit\xe4j\xe4\xe4n"},
 gmN(){return"Ota yhteytt\xe4 palvelimen tietoturvaosastoon"},
 gmc(){return"Tukisivu"},
 gm5(){return"Palvelimen tiedot:"},
-gc5(d){return"Nimi"},
+gc2(d){return"Nimi"},
 goM(d){return"Versio"},
 goU(){return"Verkkosivu"},
 gmK(){return"Pakkaa"},
@@ -751,5 +751,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MI,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MI":{"aX":[]}}'))};
-(a=>{a["3j4BWw/2X6dLfnBe88WEA03svrE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["RV9XLA5TWoo2ycHJRK23c6H46vQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_318.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIc(){return new B.MU(A.dv("it"))},
+dId(){return new B.MU(A.dv("it"))},
 MU:function MU(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Contatta l'amministratore del server"},
 gmN(){return"Contatta la sicurezza del server"},
 gmc(){return"Pagina di supporto"},
 gm5(){return"Informazioni sul server:"},
-gc5(d){return"Nome"},
+gc2(d){return"Nome"},
 goM(d){return"Versione"},
 goU(){return"Sito web"},
 gmK(){return"Comprimere"},
@@ -753,5 +753,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MU,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MU":{"aX":[]}}'))};
-(a=>{a["yXRuFvs3SLSVKSGjsTtY3CX1k/U="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Ekl3eNuNCmsN8V+P7RH1uumTRR0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHX(){return new B.ME(A.dv("es"))},
+dHY(){return new B.ME(A.dv("es"))},
 ME:function ME(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Contactar con el administrador del servidor"},
 gmN(){return"Contactar con seguridad del servidor"},
 gmc(){return"P\xe1gina de atenci\xf3n"},
 gm5(){return"Informaci\xf3n del servidor:"},
-gc5(d){return"Nombre"},
+gc2(d){return"Nombre"},
 goM(d){return"Versi\xf3n"},
 goU(){return"Web"},
 gmK(){return"Comprimir"},
@@ -751,5 +751,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.ME,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"ME":{"aX":[]}}'))};
-(a=>{a["civKFUV924B33yoXtavWM7uU2F4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["geQE7Q1ICHd+Biae8LfGKpovzS8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_307.part.js.map

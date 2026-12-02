@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIa(){return new B.MS(A.dv("id"))},
+dIb(){return new B.MS(A.dv("id"))},
 MS:function MS(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Hubungi admin server"},
 gmN(){return"Hubungi keamanan server"},
 gmc(){return"Laman dukungan"},
 gm5(){return"Informasi server:"},
-gc5(d){return"Nama"},
+gc2(d){return"Nama"},
 goM(d){return"Versi"},
 goU(){return"Situs Web"},
 gmK(){return"Kompres"},
@@ -753,5 +753,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MS,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MS":{"aX":[]}}'))
 var y={a:"Memberi tahu pengguna tentang pesan dalam ruangan satu ke satu."}};
-(a=>{a["k3lVuYc50BqcEIWtFBcKfrucE3c="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["gXt9TTcPB5QlVzEVVjNJfYDTJto="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_342.part.js.map

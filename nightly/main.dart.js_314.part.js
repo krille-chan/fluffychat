@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHZ(){return new B.MG(A.dv("eu"))},
+dI_(){return new B.MG(A.dv("eu"))},
 MG:function MG(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Jarri harremanetan zerbitzariaren administratzailearekin"},
 gmN(){return"Jakinarazi segurtasun arazo bat"},
 gmc(){return"Laguntza orria"},
 gm5(){return"Zerbitzariaren informazioa:"},
-gc5(d){return"Izena"},
+gc2(d){return"Izena"},
 goM(d){return"Bertsioa"},
 goU(){return"Webgunea"},
 gmK(){return"Konprimatu"},
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MG,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["klqUtHt4YUTHw0tMIVbCRUi34qE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["aVEe1CMV4uFv8qCOPnUq+hVgHzA="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_314.part.js.map

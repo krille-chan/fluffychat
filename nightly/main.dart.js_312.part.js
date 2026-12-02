@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHY(){return new B.MF(A.dv("et"))},
+dHZ(){return new B.MF(A.dv("et"))},
 MF:function MF(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"V\xf5ta \xfchendust serveri haldajaga"},
 gmN(){return"V\xf5ta \xfchendust serveri andmeturbe eest vastutajaga"},
 gmc(){return"Kasutajatugi"},
 gm5(){return"Serveri teave:"},
-gc5(d){return"Nimi"},
+gc2(d){return"Nimi"},
 goM(d){return"Versioon"},
 goU(){return"Veebisait"},
 gmK(){return"Paki kokku"},
@@ -752,5 +752,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MF,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MF":{"aX":[]}}'))};
-(a=>{a["CJDk+k7ebeH2p53T7E+s4sFuy8U="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["nBRBfMiFsZYCKZaOi6+Jbc8eWyc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_312.part.js.map

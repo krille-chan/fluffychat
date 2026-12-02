@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIy(){return new B.Ne(A.dv("te"))},
+dIz(){return new B.Ne(A.dv("te"))},
 Ne:function Ne(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc5(d){return"Name"},
+gc2(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -752,5 +752,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Ne,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"Ne":{"aX":[]}}'))};
-(a=>{a["zkotGn0ZH4ju5UqX77B22Ca9Ges="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dsloupHGeRjnqVT8ot2VgqpcECo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_378.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIA(){return new B.Ng(A.dv("tr"))},
+dIB(){return new B.Ng(A.dv("tr"))},
 Ng:function Ng(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Sunucu y\xf6neticisiyle ileti\u015fime ge\xe7in"},
 gmN(){return"Sunucu g\xfcvenli\u011fiyle ileti\u015fime ge\xe7in"},
 gmc(){return"Destek sayfas\u0131"},
 gm5(){return"Sunucu bilgisi:"},
-gc5(d){return"\u0130sim"},
+gc2(d){return"\u0130sim"},
 goM(d){return"Versiyon"},
 goU(){return"Web sitesi"},
 gmK(){return"S\u0131k\u0131\u015ft\u0131rma"},
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.Ng,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"Ng":{"aX":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["AFwMeQ89bcwwc5oUS1cybQZayOc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["PXY1LGvNZ4+SYFw/58F2cR+5APE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_380.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIE(){return new B.Nk(A.dv("yue"))},
+dIF(){return new B.Nk(A.dv("yue"))},
 Nk:function Nk(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -507,7 +507,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc5(d){return"Name"},
+gc2(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -752,5 +752,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nk,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"Nk":{"aX":[]}}'))};
-(a=>{a["4N1g6Lm/2CrNmx3CiS2CyWJ4pdI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["aAhCvnMMsFNqOHGGxREdiTANeXA="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_385.part.js.map

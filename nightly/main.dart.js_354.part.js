@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIf(){return new B.MX(A.dv("kab"))},
+dIg(){return new B.MX(A.dv("kab"))},
 MX:function MX(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Nermes anedbal n uqeddac"},
 gmN(){return"Ta\u0263ellist uqeddac n unermis"},
 gmc(){return"Asebter n tallalt"},
 gm5(){return"Tal\u0263ut n uqeddac:"},
-gc5(d){return"Isem"},
+gc2(d){return"Isem"},
 goM(d){return"Lqem"},
 goU(){return"Asmel Web"},
 gmK(){return"Sekussem"},
@@ -751,5 +751,5 @@ C(d,e){return this.gbC(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MX,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"MX":{"aX":[]}}'))};
-(a=>{a["18zQ/b9/M4r6lDhrM5EMcBTlves="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["joL2gzVsvWnGTVKlbBN8fBCcw2A="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

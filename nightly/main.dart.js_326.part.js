@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI3(){return new B.ML(A.dv("ga"))},
+dI4(){return new B.ML(A.dv("ga"))},
 ML:function ML(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"D\xe9an teagmh\xe1il le admin an fhreastala\xed"},
 gmN(){return"D\xe9an teagmh\xe1il le sl\xe1nd\xe1il an fhreastala\xed"},
 gmc(){return"Leathanach taca\xedochta"},
 gm5(){return"Eolas freastala\xed:"},
-gc5(d){return"Ainm"},
+gc2(d){return"Ainm"},
 goM(d){return"Leagan"},
 goU(){return"Su\xedomh Gr\xe9as\xe1in"},
 gmK(){return"Comhbhr\xfaigh"},
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.ML,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"ML":{"aX":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["Gh1eTK61BZk7e+ETWT1Mtx2JRqs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["UuM85T1CSIpTLsFYw9P6zcRPaFs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_326.part.js.map

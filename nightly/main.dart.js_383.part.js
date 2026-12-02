@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIC(){return new B.Ni(A.dv("uz"))},
+dID(){return new B.Ni(A.dv("uz"))},
 Ni:function Ni(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -506,7 +506,7 @@ gmM(){return"Server administratori bilan bog\u2018lanish"},
 gmN(){return"Aloqa serveri xavfsizligi"},
 gmc(){return"Yordam sahifasi"},
 gm5(){return"Server haqida ma\u2019lumot:"},
-gc5(d){return"Nomi"},
+gc2(d){return"Nomi"},
 goM(d){return"Versiya"},
 goU(){return"Sayt"},
 gmK(){return"Siqmoq"},
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.Ni,C.aX)})()
 A.ee(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["NCe5FgcolemgDfxX9bHv9YVKIio="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["7qUABr+iS/4BevOwxbxXGfa764Y="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_383.part.js.map
