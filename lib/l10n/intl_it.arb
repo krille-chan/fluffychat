@@ -2544,5 +2544,15 @@
     "removeTag": "Rimuovi l'etichetta",
     "tagName": "Nome dell'etichetta",
     "createNewTag": "Crea una nuova etichetta",
-    "hideRoomsInSpaces": "Nascondi le stanze che sono in uno spazio"
+    "hideRoomsInSpaces": "Nascondi le stanze che sono in uno spazio",
+    "accountsAndSettings": "Account e impostazioni",
+    "@accountsAndSettings": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "openFile": "Apri file",
+    "@openFile": {
+        "type": "String",
+        "placeholders": {}
+    }
 }
