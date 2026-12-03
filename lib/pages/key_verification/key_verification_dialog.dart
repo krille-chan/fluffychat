@@ -324,9 +324,9 @@ class KeyVerificationPageState extends State<KeyVerificationDialog> {
             const SizedBox(height: 16),
             Icon(Icons.cancel, color: theme.colorScheme.error, size: 64.0),
             const SizedBox(height: 16),
-            // TODO: Add better error UI to user
             Text(
-              'Error ${widget.request.canceledCode}: ${widget.request.canceledReason}',
+              widget.request.canceledReason ??
+                  L10n.of(context).theProcessWasCanceled,
               textAlign: TextAlign.center,
             ),
           ],

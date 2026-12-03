@@ -531,6 +531,7 @@ class ChatListController extends State<ChatList>
         .where(
           (space) =>
               space.isSpace &&
+              space.id != room.id &&
               space.canChangeStateEvent(EventTypes.SpaceChild) &&
               !space.spaceChildren.any((c) => c.roomId == room.id),
         )
@@ -792,6 +793,7 @@ class ChatListController extends State<ChatList>
         final space = await showModalActionPopup(
           context: context,
           title: L10n.of(context).space,
+          cancelLabel: L10n.of(context).cancel,
           actions: spacesWithPowerLevels
               .map(
                 (space) => AdaptiveModalAction(
