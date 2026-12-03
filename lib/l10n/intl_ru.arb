@@ -1034,7 +1034,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "numUsersTyping": "{count} пользователей печатают…",
+    "numUsersTyping": "{count, plural, one{{count} пользователь печатает} few{{count} пользователя печатают} other{{count} пользователей печатают}}…",
     "@numUsersTyping": {
         "type": "String",
         "placeholders": {
@@ -2383,7 +2383,7 @@
     "skipChatBackup": "Пропустить резервную копию чата",
     "skipChatBackupWarning": "Вы уверены? Без включения резервного копирования чата вы можете потерять доступ к своим сообщениям, если переключите устройство.",
     "createNewAccount": "Создать новый аккаунт",
-    "theProcessWasCanceled": "Процесс был отменен.",
+    "theProcessWasCanceled": "Процесс отменён.",
     "noMoreResultsFound": "Ничего не найдено",
     "countInvited": "{count} приглашенных",
     "@countInvited": {
@@ -2412,11 +2412,11 @@
             }
         }
     },
-    "logs": "Архивные записи",
-    "advancedConfigs": "Расширенные Настройки",
-    "advancedConfigurations": "Расширенные конфигурации",
+    "logs": "Логи",
+    "advancedConfigs": "Расширенные настройки",
+    "advancedConfigurations": "Расширенные настройки",
     "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер, где вы хотите сделать свой аккаунт и заходите!",
-    "signInGreeting": "У вас есть уже аккаунт в Matrix? Добро пожаловать! Выберите свой сервер и войдите.",
+    "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",
     "join": "Присоединиться",
     "countFiles": "{count} файлов",
     "@countFiles": {
