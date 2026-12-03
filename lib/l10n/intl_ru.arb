@@ -1503,7 +1503,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "userAndOthersAreTyping": "{username} и еще {count} печатают…",
+    "userAndOthersAreTyping": "{username} и ещё {count, plural, one{# участник} few{# участника} other{# участников} =1{один участник} =2{двое}} печатают…",
     "@userAndOthersAreTyping": {
         "type": "String",
         "placeholders": {
@@ -2202,7 +2202,7 @@
     "name": "Имя",
     "version": "Версия",
     "website": "Сайт",
-    "sendImages": "Отправить {count} изображение",
+    "sendImages": "Отправить {count, plural, one{# изображение} few{# изображения} other{# изображений} =1{изображение}}",
     "@sendImages": {
         "type": "String",
         "placeholders": {
@@ -2443,7 +2443,7 @@
         "type": "String",
         "count": {}
     },
-    "countVotes": "{count, plural, =1{Один голос} other{{count} голоса(-ов)}}",
+    "countVotes": "{count, plural, one{# голос} few{# голоса} other{# голосов}}",
     "@countVotes": {
         "type": "int",
         "placeholders": {
@@ -2452,7 +2452,7 @@
             }
         }
     },
-    "countReplies": "{count, plural, =1{Один ответ} other{{count} ответа(-ов)}}",
+    "countReplies": "{count, plural, one{# ответ} few{# ответа} other{# ответов}}",
     "@countReplies": {
         "type": "int",
         "placeholders": {
