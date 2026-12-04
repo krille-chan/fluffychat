@@ -194,7 +194,7 @@ packages:
     source: hosted
     version: "0.2.0"
   cli_util:
-    dependency: "direct overridden"
+    dependency: transitive
     description:
       name: cli_util
       sha256: "71e43f1976c3eae2d9468a5b4d6600bf8cae61508b87f27fa1799228935d48ab"
@@ -587,14 +587,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "11.0.3"
-  flutter_launcher_icons:
-    dependency: "direct dev"
-    description:
-      name: flutter_launcher_icons
-      sha256: "10f13781741a2e3972126fae08393d3c4e01fa4cd7473326b94b72cf594195e7"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.14.4"
   flutter_linkify:
     dependency: "direct main"
     description:
