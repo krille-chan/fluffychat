@@ -47,8 +47,11 @@ class EventVideoPlayer extends StatelessWidget {
     final fileDescription = event.fileDescription;
     const maxDimension = 300.0;
     final infoMap = event.content.tryGetMap<String, Object?>('info');
-    final videoWidth = infoMap?.tryGet<int>('w') ?? maxDimension;
-    final videoHeight = infoMap?.tryGet<int>('h') ?? maxDimension;
+    final w = infoMap?.tryGet<int>('w');
+    final h = infoMap?.tryGet<int>('h');
+    final hasSize = w != null && h != null && w > 0 && h > 0;
+    final videoWidth = hasSize ? w : maxDimension;
+    final videoHeight = hasSize ? h : maxDimension;
 
     final modifier = max(videoWidth, videoHeight) / maxDimension;
     final width = videoWidth / modifier;
