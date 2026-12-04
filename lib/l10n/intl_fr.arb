@@ -490,7 +490,7 @@
             }
         }
     },
-    "countParticipants": "{count, plural, =1{1 participant} other{{count} participants}}",
+    "countParticipants": "{count, plural, =1{1 participant} other{{count} participant·e·s}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
