@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI7(){return new B.MP(A.dv("hr"))},
-MP:function MP(d){this.a=d}}
+dIj(){return new B.MQ(A.dv("hr"))},
+MQ:function MQ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[28],B)
-B.MP.prototype={
+B.MQ.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Ponovi lozinku"},
 gkM(){return"Nije slikovna datoteka."},
-gbC(d){return"Ukloni"},
+gbE(d){return"Ukloni"},
 gkb(){return"Uvezi sada"},
 gk9(){return"Uvezi emoji slike"},
 gka(){return"Uvezi iz .zip datoteke"},
@@ -66,7 +66,7 @@ gfY(){return"Isklju\u010di iz chata"},
 gfZ(){return"Isklju\u010den"},
 iJ(d,e){return d+" je isklju\u010dio/la "+e},
 gh0(){return"Blokiraj ure\u0111aj"},
-gcY(){return"Blokirano"},
+gcZ(){return"Blokirano"},
 gc_(d){return"Odustani"},
 h2(d){return"URI adresa "+d+" se ne mo\u017ee otvoriti"},
 gh3(){return"Promijeni ime ure\u0111aja"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" je promijenio/la pravila pridru\u017eivanja u: "+e},
 iV(d){return d+" je promijenio/la svoj avatar"},
 iW(d){return d+" je promijenio/la pseudonime soba"},
 iX(d){return d+" je promijenio/la poveznicu poziva"},
-geN(){return"Promijeni lozinku"},
+geM(){return"Promijeni lozinku"},
 giL(){return"Promijeni doma\u0107i server"},
 gh5(){return"Promijeni tvoj stil"},
 gh4(){return"Promijeni ime grupe"},
@@ -141,7 +141,7 @@ gjD(){return"Tamna"},
 hi(d,e){return d+", "+e},
 gjE(){return"Ovo \u0107e nepovratno deaktivirati tvoj korisni\u010dki ra\u010dun. Stvarno to \u017eeli\u0161?"},
 gjF(){return"Standardna razina dozvole za nove korisnike"},
-ge_(d){return"Izbri\u0161i"},
+ge0(d){return"Izbri\u0161i"},
 gjH(){return"Izbri\u0161i ra\u010dun"},
 gjI(){return"Izbri\u0161i poruku"},
 gfi(){return"Ure\u0111aji"},
@@ -162,7 +162,7 @@ gme(){return"Tko se smije pridru\u017eiti ovom chatu i kako se chat mo\u017ee ot
 ghh(){return"Prilago\u0111eni emojiji i naljepnice"},
 gmT(){return"Dodaj ili dijeli prilago\u0111ene emojije ili naljepnice koje se mogu koristiti u bilo kojem chatu."},
 ghm(){return"Kratica emotikona"},
-geR(){return"Prazan chat"},
+geQ(){return"Prazan chat"},
 gjS(){return"Aktiviraj paket emotikona globalno"},
 gf1(){return"Aktiviraj \u0161ifriranje"},
 gjT(){return"Vi\u0161e ne\u0107e\u0161 mo\u0107i deaktivirati \u0161ifriranje. Stvarno to \u017eeli\u0161?"},
@@ -233,7 +233,7 @@ gkw(){return"Voditelj"},
 ghE(){return"Isklju\u010di zvuk chata"},
 ghF(){return"Novi chat"},
 gkA(){return"Novi zahtjev za potvr\u0111ivanje!"},
-ge3(d){return"Dalje"},
+ge4(d){return"Dalje"},
 gf7(){return"Ne"},
 gkE(){return"Ne postoji veza sa serverom"},
 ghG(){return"Nema emotikona. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Verzija sobe"},
 gi1(){return"Spremi datoteku"},
 gem(d){return"Tra\u017ei"},
 gfC(){return"Sigurnost"},
-geK(d){return"Po\u0161alji"},
+geJ(d){return"Po\u0161alji"},
 gi3(){return"Po\u0161alji poruku"},
 gi4(){return"Po\u0161alji kao tekst"},
 gi5(){return"Po\u0161alji audio datoteku"},
@@ -407,7 +407,7 @@ gl2(){return"Pro\u010ditaj do ovdje"},
 gkj(){return"Sko\u010di"},
 gkT(){return"Otvori poveznicu u pregledniku"},
 glf(){return"\ud83d\ude2d Joj! Dogodila se gre\u0161ka. Poku\u0161aj ponovo kasnije. Ako \u017eeli\u0161, gre\u0161ku mo\u017ee\u0161 prijaviti programerima."},
-geJ(){return"prijavi"},
+geI(){return"prijavi"},
 gig(){return"Postavi boju teme:"},
 ght(){return"Pozovi"},
 gke(){return"\ud83d\udce8 Pozivnica u grupni chat"},
@@ -748,9 +748,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MP,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MP":{"aX":[]}}'))};
-(a=>{a["VmJRABoVUZnUpvsuiQQvn3d8878="]=a.current})($__dart_deferred_initializers__);
+y(B.MQ,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MQ":{"aX":[]}}'))};
+(a=>{a["mqH9mfBYUd1vx8jBqaGF4t9fwTs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_332.part.js.map

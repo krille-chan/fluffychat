@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHR(){return new B.My(A.dv("cs"))},
-My:function My(d){this.a=d}}
+dI2(){return new B.Mz(A.dv("cs"))},
+Mz:function Mz(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[11],B)
-B.My.prototype={
+B.Mz.prototype={
 gpA(){return"Upravit obraz"},
 gru(){return"Oto\u010dit doleva"},
 grv(){return"Oto\u010dit doprava"},
@@ -13,12 +13,12 @@ gkv(){return"Zrcadlit"},
 gpV(d){return"Ulo\u017eit"},
 gpz(){return"Kreslit"},
 glr(){return"Vr\xe1tit"},
-geO(d){return"Vymazat"},
+geN(d){return"Vymazat"},
 gqJ(){return"Guma"},
 gjB(){return"O\u0159\xedznout"},
 glc(){return"Zopakujte heslo"},
 gkM(){return"Nen\xed obr\xe1zek."},
-gbC(d){return"Odstranit"},
+gbE(d){return"Odstranit"},
 gkb(){return"Importovat nyn\xed"},
 gk9(){return"Importovat emod\u017ei"},
 gka(){return"Importovat ze .zip souboru"},
@@ -66,7 +66,7 @@ gfY(){return"Zak\xe1zat chat"},
 gfZ(){return"Zak\xe1z\xe1n"},
 iJ(d,e){return d+" zak\xe1zal "+e},
 gh0(){return"Blokovat za\u0159\xedzen\xed"},
-gcY(){return"Zak\xe1z\xe1n"},
+gcZ(){return"Zak\xe1z\xe1n"},
 gc_(d){return"Zru\u0161it"},
 h2(d){return"Nelze otev\u0159\xedt URI "+d},
 gh3(){return"Zm\u011bnit n\xe1zev za\u0159\xedzen\xed"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" zm\u011bnili nastaven\xed pravidel p\u0159ipojen\xed na: "+e}
 iV(d){return d+" zm\u011bnili sv\u016fj avatar"},
 iW(d){return d+" zm\u011bnili nastaven\xed alias\u016f m\xedstnosti"},
 iX(d){return d+" zm\u011bnili odkaz k pozv\xe1n\xed do m\xedstnosti"},
-geN(){return"Zm\u011bnit heslo"},
+geM(){return"Zm\u011bnit heslo"},
 giL(){return"Zm\u011bnit domovsk\xfd server"},
 gh5(){return"Zm\u011b\u0148te sv\u016fj styl"},
 gh4(){return"Zm\u011bnit n\xe1zev skupiny"},
@@ -140,7 +140,7 @@ gjD(){return"Tmav\xe9"},
 hi(d,e){return d+", "+e},
 gjE(){return"T\xedmto krokem se deaktivuje v\xe1\u0161 u\u017eivatelsk\xfd \xfa\u010det. Akci nelze vr\xe1tit zp\u011bt! Jste si jist\xed?"},
 gjF(){return"V\xfdchoz\xed \xfarove\u0148 opr\xe1vn\u011bn\xed nov\xfdch u\u017eivatel\u016f"},
-ge_(d){return"Smazat"},
+ge0(d){return"Smazat"},
 gjH(){return"Smazat \xfa\u010det"},
 gjI(){return"Smazat zpr\xe1vu"},
 gfi(){return"Za\u0159\xedzen\xed"},
@@ -161,7 +161,7 @@ gme(){return"Kdo se m\u016f\u017ee p\u0159ipojit a naj\xedt tuto konverzaci."},
 ghh(){return"Vlastn\xed emod\u017ei a n\xe1lepky"},
 gmT(){return"P\u0159idat nebo sd\xedlet vlastn\xed emod\u017ei \u010di n\xe1lepky, kter\xe9 lze pou\u017e\xedt v konverzaci."},
 ghm(){return"Kl\xe1vesov\xe1 zkratka emotikonu"},
-geR(){return"Pr\xe1zdn\xfd chat"},
+geQ(){return"Pr\xe1zdn\xfd chat"},
 gjS(){return"Povolit bal\xed\u010dek emotikon v\u0161ude"},
 gf1(){return"Povolit \u0161ifrov\xe1n\xed"},
 gjT(){return"\u0160ifrov\xe1n\xed ji\u017e nebude mo\u017en\xe9 vypnout. Jste si t\xedm jisti?"},
@@ -232,7 +232,7 @@ gkw(){return"Moder\xe1tor"},
 ghE(){return"Ztlumit chat"},
 ghF(){return"Nov\xfd chat"},
 gkA(){return"Nov\xe1 \u017e\xe1dost o ov\u011b\u0159en\xed!"},
-ge3(d){return"Dal\u0161\xed"},
+ge4(d){return"Dal\u0161\xed"},
 gf7(){return"Ne"},
 gkE(){return"\u017d\xe1dn\xe9 p\u0159ipojen\xed k serveru"},
 ghG(){return"Nebyly nalezeny \u017e\xe1dn\xe9 emotikony. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Verze m\xedstnosti"},
 gi1(){return"Ulo\u017eit soubor"},
 gem(d){return"Hledat"},
 gfC(){return"Bezpe\u010dnostn\xed"},
-geK(d){return"Odeslat"},
+geJ(d){return"Odeslat"},
 gi3(){return"Odeslat zpr\xe1vu"},
 gi4(){return"Odeslat jako text"},
 gi5(){return"Odeslat audio"},
@@ -406,7 +406,7 @@ gl2(){return"\u010ct\u011bte a\u017e sem"},
 gkj(){return"Sko\u010dit"},
 gkT(){return"Otev\u0159\xedt odkaz v prohl\xed\u017ee\u010di"},
 glf(){return"\ud83d\ude2d Ale ne, n\u011bco se porouchalo. Pokud chcete, m\u016f\u017eete tento bug nahl\xe1sit v\xfdvoj\xe1\u0159\u016fm."},
-geJ(){return"hl\xe1\u0161en\xed"},
+geI(){return"hl\xe1\u0161en\xed"},
 gig(){return"Nastavit barvy:"},
 ght(){return"Pozv\xe1nka"},
 gke(){return"\ud83d\udce8 Skupinov\xe1 pozv\xe1nka"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.My,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"My":{"aX":[]}}'))};
-(a=>{a["f87zzwJ7Fcg6EASG6/GosSvIPLE="]=a.current})($__dart_deferred_initializers__);
+y(B.Mz,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Mz":{"aX":[]}}'))};
+(a=>{a["bTl4LIEUsrow7ru8m2GqFfjhhNo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_283.part.js.map

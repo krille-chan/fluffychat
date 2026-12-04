@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIt(){return new B.N9(A.dv("sl"))},
-N9:function N9(d){this.a=d}}
+dIF(){return new B.Na(A.dv("sl"))},
+Na:function Na(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[47],B)
-B.N9.prototype={
+B.Na.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Ponovite geslo"},
 gkM(){return"Not an image file."},
-gbC(d){return"Remove"},
+gbE(d){return"Remove"},
 gkb(){return"Import now"},
 gk9(){return"Import Emojis"},
 gka(){return"Import from .zip file"},
@@ -66,7 +66,7 @@ gfY(){return"Prepoved klepeta"},
 gfZ(){return"Prepovedano"},
 iJ(d,e){return d+" je prepovedan v "+e},
 gh0(){return"Blokirana naprava"},
-gcY(){return"Blokirano"},
+gcZ(){return"Blokirano"},
 gc_(d){return"Prekli\u010di"},
 h2(d){return"URI-ja "+d+" ni mogo\u010de odpreti"},
 gh3(){return"Spremenite ime naprave"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" je spremenila pravila pridru\u017eitve v: "+e},
 iV(d){return d+" je spremenil avatar"},
 iW(d){return d+" je spremenil vzdevke sobe"},
 iX(d){return d+" je spremenil povezavo za povabilo"},
-geN(){return"Spremeni geslo"},
+geM(){return"Spremeni geslo"},
 giL(){return"Spremenite doma\u010di stre\u017enik"},
 gh5(){return"Spremenite svoj slog"},
 gh4(){return"Spremenite ime skupine"},
@@ -140,7 +140,7 @@ gjD(){return"Temno"},
 hi(d,e){return d+", "+e},
 gjE(){return"S tem boste deaktivirali va\u0161 uporabni\u0161ki ra\u010dun. Tega ni mogo\u010de razveljaviti! Ali si prepri\u010dan?"},
 gjF(){return"Privzeta raven dovoljenja"},
-ge_(d){return"Delete"},
+ge0(d){return"Delete"},
 gjH(){return"Delete account"},
 gjI(){return"Delete message"},
 gfi(){return"Devices"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"Emote shortcode"},
-geR(){return"Empty chat"},
+geQ(){return"Empty chat"},
 gjS(){return"Enable emote pack globally"},
 gf1(){return"Enable encryption"},
 gjT(){return"You won't be able to disable the encryption anymore. Are you sure?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Mute chat"},
 ghF(){return"New chat"},
 gkA(){return"New verification request!"},
-ge3(d){return"Next"},
+ge4(d){return"Next"},
 gf7(){return"No"},
 gkE(){return"No connection to the server"},
 ghG(){return"No emotes found. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Room version"},
 gi1(){return"Save file"},
 gem(d){return"Search"},
 gfC(){return"Security"},
-geK(d){return"Send"},
+geJ(d){return"Send"},
 gi3(){return"Send a message"},
 gi4(){return"Send as text"},
 gi5(){return"Send audio"},
@@ -406,7 +406,7 @@ gl2(){return"Read up to here"},
 gkj(){return"Jump"},
 gkT(){return"Open link in browser"},
 glf(){return"\ud83d\ude2d Oh no. Something went wrong. If you want, you can report this bug to the developers."},
-geJ(){return"report"},
+geI(){return"report"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N9,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
-(a=>{a["iTrlej/g4iC0VswMl9VWJiw4jho="]=a.current})($__dart_deferred_initializers__);
+y(B.Na,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
+(a=>{a["kDyAOj21o1M0jUIg9fHSxM6UWbs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_372.part.js.map

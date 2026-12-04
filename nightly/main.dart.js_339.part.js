@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI8(){return new B.MQ(A.dv("hu"))},
-MQ:function MQ(d){this.a=d}}
+dIk(){return new B.MR(A.dv("hu"))},
+MR:function MR(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[29],B)
-B.MQ.prototype={
+B.MR.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Jelsz\xf3 ism\xe9tl\xe9se"},
 gkM(){return"Nem k\xe9p f\xe1jl."},
-gbC(d){return"Elt\xe1vol\xedt\xe1s"},
+gbE(d){return"Elt\xe1vol\xedt\xe1s"},
 gkb(){return"Import\xe1l\xe1s most"},
 gk9(){return"Emojik import\xe1l\xe1sa"},
 gka(){return"Import\xe1l\xe1s zip f\xe1jlb\xf3l"},
@@ -66,7 +66,7 @@ gfY(){return"Kitilt\xe1s a cseveg\xe9sb\u0151l"},
 gfZ(){return"Kitiltva"},
 iJ(d,e){return d+" kitiltva "+e+" \xe1ltal"},
 gh0(){return"Eszk\xf6z blokkol\xe1sa"},
-gcY(){return"Blokkolva"},
+gcZ(){return"Blokkolva"},
 gc_(d){return"M\xe9gse"},
 h2(d){return"Nem siker\xfclt a k\xf6vetkez\u0151 URI megnyit\xe1sa: "+d},
 gh3(){return"Eszk\xf6zn\xe9v m\xf3dos\xedt\xe1sa"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" m\xf3dos\xedtotta a csatlakoz\xe1si szab\xe1lyokat a k\xf6vet
 iV(d){return d+" m\xf3dos\xedtotta a profilk\xe9p\xe9t"},
 iW(d){return d+" m\xf3dos\xedtotta a szoba \xe1lneveit"},
 iX(d){return d+" m\xf3dos\xedtotta a megh\xedv\xf3 hivatkoz\xe1st"},
-geN(){return"Jelsz\xf3 m\xf3dos\xedt\xe1sa"},
+geM(){return"Jelsz\xf3 m\xf3dos\xedt\xe1sa"},
 giL(){return"Matrix-kiszolg\xe1l\xf3 v\xe1lt\xe1s"},
 gh5(){return"St\xedlus\xe1nak m\xf3dos\xedt\xe1sa"},
 gh4(){return"Csoport nev\xe9nek m\xf3dos\xedt\xe1sa"},
@@ -140,7 +140,7 @@ gjD(){return"S\xf6t\xe9t"},
 hi(d,e){return d+", "+e},
 gjE(){return"Ez deaktiv\xe1lja a felhaszn\xe1l\xf3i fi\xf3kj\xe1t. Ez nem vonhat\xf3 vissza! Biztos benne?"},
 gjF(){return"Alap\xe9rtelmezett hozz\xe1f\xe9r\xe9si szint \xfaj felhaszn\xe1l\xf3kn\xe1l"},
-ge_(d){return"T\xf6rl\xe9s"},
+ge0(d){return"T\xf6rl\xe9s"},
 gjH(){return"Fi\xf3k t\xf6rl\xe9se"},
 gjI(){return"\xdczenet t\xf6rl\xe9se"},
 gfi(){return"Eszk\xf6z\xf6k"},
@@ -161,7 +161,7 @@ gme(){return"Ki sz\xe1m\xe1ra enged\xe9lyezett a cseveg\xe9shez val\xf3 csatlako
 ghh(){return"Egyedi hangulatjelek \xe9s matric\xe1k"},
 gmT(){return"Egyedi hangulatjelek \xe9s matric\xe1k hozz\xe1ad\xe1sa, amelyek b\xe1rmely cseveg\xe9sben felhaszn\xe1lhat\xf3ak."},
 ghm(){return"Hangulatjel r\xf6vidk\xf3d"},
-geR(){return"\xdcres cseveg\xe9s"},
+geQ(){return"\xdcres cseveg\xe9s"},
 gjS(){return"Hangulatjel csomag enged\xe9lyez\xe9se glob\xe1lisan"},
 gf1(){return"Titkos\xedt\xe1s enged\xe9lyez\xe9se"},
 gjT(){return"T\xf6bb\xe9 nem fogja tudni kikapcsolni a titkos\xedt\xe1st. Biztos benne?"},
@@ -232,7 +232,7 @@ gkw(){return"Moder\xe1tor"},
 ghE(){return"Cseveg\xe9s n\xe9m\xedt\xe1sa"},
 ghF(){return"\xdaj cseveg\xe9s"},
 gkA(){return"\xdaj hiteles\xedt\xe9si k\xe9relem!"},
-ge3(d){return"K\xf6vetkez\u0151"},
+ge4(d){return"K\xf6vetkez\u0151"},
 gf7(){return"Nem"},
 gkE(){return"Nem el\xe9rhet\u0151 a szerver"},
 ghG(){return"Nem tal\xe1lhat\xf3ak hangulatjelek. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Szoba verzi\xf3"},
 gi1(){return"F\xe1jl ment\xe9se"},
 gem(d){return"Keres\xe9s"},
 gfC(){return"Biztons\xe1g"},
-geK(d){return"K\xfcld\xe9s"},
+geJ(d){return"K\xfcld\xe9s"},
 gi3(){return"\xdczenet k\xfcld\xe9se"},
 gi4(){return"K\xfcld\xe9s sz\xf6vegk\xe9nt"},
 gi5(){return"Hang\xfczenet k\xfcld\xe9se"},
@@ -406,7 +406,7 @@ gl2(){return"Olvas\xe1s id\xe1ig"},
 gkj(){return"Ugr\xe1s"},
 gkT(){return"Hivatkoz\xe1s megnyit\xe1sa b\xf6ng\xe9sz\u0151ben"},
 glf(){return"\ud83d\ude2d Sajnos, valami f\xe9lresiklott. Ha k\xedv\xe1nja, jelezheti a bugot a fejleszt\u0151knek."},
-geJ(){return"jelent\xe9s"},
+geI(){return"jelent\xe9s"},
 gig(){return"Sz\xedn s\xe9ma be\xe1ll\xedt\xe1sa:"},
 ght(){return"Megh\xedv\xe1s"},
 gke(){return"\ud83d\udce8 Megh\xedv\xf3 a csoportba"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MQ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MQ":{"aX":[]}}'))};
-(a=>{a["OQ1Q9CCkpJHeklxb35Pfk6+NdI8="]=a.current})($__dart_deferred_initializers__);
+y(B.MR,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MR":{"aX":[]}}'))};
+(a=>{a["Y6+rHETlCUzAbBVlHL4jw3dBZFE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_339.part.js.map

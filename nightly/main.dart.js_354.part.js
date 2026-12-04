@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIf(){return new B.MX(A.dv("kab"))},
-MX:function MX(d){this.a=d}}
+dIr(){return new B.MY(A.dv("kab"))},
+MY:function MY(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[36],B)
-B.MX.prototype={
+B.MY.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Ales awal n u\u025beddi"},
 gkM(){return"Ma\u010d\u010di d afaylu n tugna."},
-gbC(d){return"Kkes"},
+gbE(d){return"Kkes"},
 gkb(){return"Kter tura"},
 gk9(){return"Kter imujiten"},
 gka(){return"Kter seg ufaylu .zip"},
@@ -66,7 +66,7 @@ gfY(){return"Gdel seg adiwenni"},
 gfZ(){return"Yettwagdel"},
 iJ(d,e){return d+" yegdel "+e},
 gh0(){return"Sew\u1e25el ibenk"},
-gcY(){return"Yettusew\u1e25el"},
+gcZ(){return"Yettusew\u1e25el"},
 gc_(d){return"Sefsex"},
 h2(d){return"Ur yezmir ara ad yeldi URl "+d},
 gh3(){return"Snifel isem n yibenk"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" changed the join rules to: "+e},
 iV(d){return d+" changed their avatar"},
 iW(d){return d+" changed the room aliases"},
 iX(d){return d+" changed the invitation link"},
-geN(){return"Asnifel n wawal n u\u025beddi"},
+geM(){return"Asnifel n wawal n u\u025beddi"},
 giL(){return"Change the homeserver"},
 gh5(){return"Change your style"},
 gh4(){return"Change the name of the group"},
@@ -140,7 +140,7 @@ gjD(){return"Ubrik"},
 hi(d,e){return e+", "+d},
 gjE(){return"Ayagi ad yekkes armed i umi\u1e0dan-ik\xb7im n useqdac. Aya ur yezmir ara ad yettwasefsex. Tet\u1e25eqqe\u1e0d s tidet?"},
 gjF(){return"Aswir n turagt amezwer i yiseqdacen imaynuten"},
-ge_(d){return"kkes"},
+ge0(d){return"kkes"},
 gjH(){return"kkes ami\u1e0dan"},
 gjI(){return"kkes izen"},
 gfi(){return"Ibenkan"},
@@ -161,7 +161,7 @@ gme(){return"Anwa i yes\u025ban turagt ad yernu \u0263er udiwenni-agi u amek adi
 ghh(){return"Imujiten yugnen akked tc\u1e5be\u1e6d n tesfift"},
 gmT(){return"Rnu ne\u0263 b\u1e0du imujiten yugnen ne\u0263 tc\u1e5be\u1e6d n tesfift i zemren ad ttwasqedcen deg yal adiwenni."},
 ghm(){return"Emote shortcode"},
-geR(){return"Adiwenni d ilem"},
+geQ(){return"Adiwenni d ilem"},
 gjS(){return"Sermed akemmus n uzamul u\u1e25ulfu s wudem amatu"},
 gf1(){return"Rmed awgelhen"},
 gjT(){return"Ur tettizmire\u1e0d ara ad tessense\u1e0d awgelhen syagi \u0263er zdat. Tet\u1e25eqqe\u1e0d s tidet?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Sgugem adiwenni"},
 ghF(){return"Adiwenni Amaynut"},
 gkA(){return"Asuter amaynut n uselken!"},
-ge3(d){return"U\u1e0dfir"},
+ge4(d){return"U\u1e0dfir"},
 gf7(){return"Ala"},
 gkE(){return"Ulac tuqqna \u0263er uqeddac"},
 ghG(){return"Ulac izamulen u\u1e25ulfu yettwafen. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Lqem n texxamt"},
 gi1(){return"Sekles afaylu"},
 gem(d){return"Nadi"},
 gfC(){return"Ta\u0263ellist"},
-geK(d){return"Azen"},
+geJ(d){return"Azen"},
 gi3(){return"Azen izen"},
 gi4(){return"Azen am u\u1e0dris"},
 gi5(){return"Azen ameslaw"},
@@ -406,7 +406,7 @@ gl2(){return"\u0194e\u1e5b dagi"},
 gkj(){return"Neggez"},
 gkT(){return"Ldi ase\u0263wen deg yiminig"},
 glf(){return"\ud83d\ude2d Uhu. Yella kra n wugur ay yellan. Ma teb\u0263i\u1e0d, tzemre\u1e0d ad tazne\u1e0d aneqqis-a i yineflayen."},
-geJ(){return"aneqqis"},
+geI(){return"aneqqis"},
 gig(){return"Sbadu asentel n yini:"},
 ght(){return"Snubget"},
 gke(){return"\ud83d\udce8Snubget \u0263er udiwenni n ugraw"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MX,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MX":{"aX":[]}}'))};
-(a=>{a["zWqxY/UnR8iIqFfPntn45KjSrkU="]=a.current})($__dart_deferred_initializers__);
+y(B.MY,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
+(a=>{a["uaaLFlYdt/XjIpXPKAdvuWV4so8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

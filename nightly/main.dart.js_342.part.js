@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIa(){return new B.MS(A.dv("id"))},
-MS:function MS(d){this.a=d}}
+dIm(){return new B.MT(A.dv("id"))},
+MT:function MT(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[31],B)
-B.MS.prototype={
+B.MT.prototype={
 gpA(){return"Edit gambar"},
 gru(){return"Putar ke kiri"},
 grv(){return"Putar ke kanan"},
@@ -13,12 +13,12 @@ gkv(){return"Cermin"},
 gpV(d){return"Simpan"},
 gpz(){return"Gambar"},
 glr(){return"Urungkan"},
-geO(d){return"Hapus"},
+geN(d){return"Hapus"},
 gqJ(){return"Penghapus"},
 gjB(){return"Potong"},
 glc(){return"Ulangi kata sandi"},
 gkM(){return"Bukan berkas gambar."},
-gbC(d){return"Hapus"},
+gbE(d){return"Hapus"},
 gkb(){return"Impor sekarang"},
 gk9(){return"Impor Emoji"},
 gka(){return"Impor dari berkas .zip"},
@@ -66,7 +66,7 @@ gfY(){return"Cekal dari obrolan"},
 gfZ(){return"Dicekal"},
 iJ(d,e){return d+" mencekal "+e},
 gh0(){return"Blokir Perangkat"},
-gcY(){return"Diblokir"},
+gcZ(){return"Diblokir"},
 gc_(d){return"Batal"},
 h2(d){return"Tidak bisa membuka URI ini "+d},
 gh3(){return"Ganti nama perangkat"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" mengubah aturan bergabung ke: "+e},
 iV(d){return d+" mengubah avatarnya"},
 iW(d){return d+" mengubah alias ruangan"},
 iX(d){return d+" mengubah tautan undangan"},
-geN(){return"Ubah kata sandi"},
+geM(){return"Ubah kata sandi"},
 giL(){return"Ubah homeserver"},
 gh5(){return"Ubah tema"},
 gh4(){return"Ubah nama grup"},
@@ -141,7 +141,7 @@ gjD(){return"Gelap"},
 hi(d,e){return e+", "+d},
 gjE(){return"Ini akan menonaktifkan akun penggunamu. Ini tidak bisa dibatalkan! Apakah kamu yakin?"},
 gjF(){return"Level izin bawaan untuk pengguna baru"},
-ge_(d){return"Hapus"},
+ge0(d){return"Hapus"},
 gjH(){return"Hapus akun"},
 gjI(){return"Hapus pesan"},
 gfi(){return"Perangkat"},
@@ -162,7 +162,7 @@ gme(){return"Siapa yang diperbolehkan bergabung ke obrolan ini dan bagaimana obr
 ghh(){return"Emoji dan stiker kustom"},
 gmT(){return"Tambakan atau bagikan emoji atau stiker kustom yang dapat digunakan dalam obrolan apa pun."},
 ghm(){return"Shortcode emote"},
-geR(){return"Chat kosong"},
+geQ(){return"Chat kosong"},
 gjS(){return"Aktifkan paket emote secara global"},
 gf1(){return"Aktifkan enkripsi"},
 gjT(){return"Kamu tidak akan bisa menonaktifkan enkripsi. Apakah kamu yakin?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderator"},
 ghE(){return"Bisukan obrolan"},
 ghF(){return"Chat baru"},
 gkA(){return"Permintaan verifikasi baru!"},
-ge3(d){return"Lanjut"},
+ge4(d){return"Lanjut"},
 gf7(){return"Tidak"},
 gkE(){return"Tidak ada koneksi ke server"},
 ghG(){return"Tidak ada emote yang ditemukan. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Versi ruangan"},
 gi1(){return"Simpan file"},
 gem(d){return"Cari"},
 gfC(){return"Keamanan"},
-geK(d){return"Kirim"},
+geJ(d){return"Kirim"},
 gi3(){return"Kirim pesan"},
 gi4(){return"Kirim sebagai teks"},
 gi5(){return"Kirim suara"},
@@ -407,7 +407,7 @@ gl2(){return"Baca sampai sini"},
 gkj(){return"Lompat"},
 gkT(){return"Buka tautan dalam peramban"},
 glf(){return"\ud83d\ude2d Aduh. Ada yang salah. Jika kamu mau, kamu bisa melaporkan kutu ini kepada para pengembang."},
-geJ(){return"laporkan"},
+geI(){return"laporkan"},
 gig(){return"Atur tema warna:"},
 ght(){return"Undang"},
 gke(){return"\ud83d\udce8 Undangan percakapan grup"},
@@ -748,10 +748,10 @@ gqB(){return"Tolak dan blokir"},
 q0(d,e){return d+" telah mengundang Anda ke obrolan '"+e+"'."},
 q1(d,e){return d+" telah mengundang Anda ke space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MS,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MS":{"aX":[]}}'))
+x(B.MT,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))
 var y={a:"Memberi tahu pengguna tentang pesan dalam ruangan satu ke satu."}};
-(a=>{a["oLYZ/ifY1S37Qw9dhwgybp6J+Ao="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["xTd4D+fxZ8FZMqfAibEkLkaIBxQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_342.part.js.map

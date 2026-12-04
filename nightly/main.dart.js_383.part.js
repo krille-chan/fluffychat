@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIC(){return new B.Ni(A.dv("uz"))},
-Ni:function Ni(d){this.a=d}}
+dIO(){return new B.Nj(A.dv("uz"))},
+Nj:function Nj(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[56],B)
-B.Ni.prototype={
+B.Nj.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Parolni takrorlang"},
 gkM(){return"Rasm fayli emas."},
-gbC(d){return"O\u2018chirish"},
+gbE(d){return"O\u2018chirish"},
 gkb(){return"Hozir import qilish"},
 gk9(){return"Emojilarni import qilish"},
 gka(){return".zip faylidan import qilish"},
@@ -66,7 +66,7 @@ gfY(){return"Suhbatdan taqiqlash"},
 gfZ(){return"Taqiqlangan"},
 iJ(d,e){return d+" taqiqladi "+e+"(ni)"},
 gh0(){return"Qurilmani bloklash"},
-gcY(){return"Bloklandi"},
+gcZ(){return"Bloklandi"},
 gc_(d){return"Bekor qilish"},
 h2(d){return d+" URIni ochib bo\u02bblmadi"},
 gh3(){return"Qurilma nomini o\u02bbzgartirish"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" qo\u02bbshilish qoidalarini: "+e+"ga o\u02bbzgartirdi"},
 iV(d){return d+" avatarini o\u02bbzgartirdi"},
 iW(d){return d+" xona taxalluslarini o\u02bbzgartirdi"},
 iX(d){return d+" taklif havolasini o\u02bbzgartirdi"},
-geN(){return"Parolni o\u2018zgartirish"},
+geM(){return"Parolni o\u2018zgartirish"},
 giL(){return"Homeserverni almashtirish"},
 gh5(){return"Uslubingizni o\u2018zgartiring"},
 gh4(){return"Guruh nomini o\u2018zgartirish"},
@@ -140,7 +140,7 @@ gjD(){return"Qorong\u02bbi"},
 hi(d,e){return d+", "+e},
 gjE(){return"Bu sizning foydalanuvchi hisobingizni o\u02bbchirib qo\u02bbyadi. Buni qaytarib bo\u02bblmaydi! Ishonchingiz komilmi?"},
 gjF(){return"Yangi foydalanuvchilar uchun standart ruxsat darajasi"},
-ge_(d){return"O\u02bbchirish"},
+ge0(d){return"O\u02bbchirish"},
 gjH(){return"Hisobni o\u02bbchirish"},
 gjI(){return"Xabarni o\u02bbchirish"},
 gfi(){return"Qurilmalar"},
@@ -161,7 +161,7 @@ gme(){return"Bu suhbatga kim qo\u02bbshilishi mumkin va suhbatni qanday topish m
 ghh(){return"Maxsus emojilar va stikerlar"},
 gmT(){return"Istalgan suhbatda ishlatilishi mumkin bo\u02bblgan maxsus emojilar yoki stikerlarni qo\u02bbshing yoki ulashing."},
 ghm(){return"Emote qisqa kodi"},
-geR(){return"Bo\u02bbsh suhbat"},
+geQ(){return"Bo\u02bbsh suhbat"},
 gjS(){return"Emote paketini global miqyosda yoqish"},
 gf1(){return"Shifrlashni yoqish"},
 gjT(){return"Siz endi shifrlashni o\u02bbchira olmaysiz. Ishonchingiz komilmi?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Suhbatni ovozsizlantirish"},
 ghF(){return"Yangi suhbat"},
 gkA(){return"Yangi tasdiqlash so'rovi!"},
-ge3(d){return"Keyingi"},
+ge4(d){return"Keyingi"},
 gf7(){return"Yo\u02bbq"},
 gkE(){return"Serverga ulanish yo\u02bbq"},
 ghG(){return"Hech qanday emote\u02bclar topilmadi \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Guruh versiyasi"},
 gi1(){return"Fayl saqlash"},
 gem(d){return"Qidiruv"},
 gfC(){return"Xavfsizlik"},
-geK(d){return"Yuborish"},
+geJ(d){return"Yuborish"},
 gi3(){return"Xabar yuborish"},
 gi4(){return"Matn sifatida yuborish"},
 gi5(){return"Audio yuborish"},
@@ -406,7 +406,7 @@ gl2(){return"Bu yerga qadar o\u2018qish"},
 gkj(){return"Sakrash"},
 gkT(){return"Havolani brauzerda ochish"},
 glf(){return"\ud83d\ude2d Voy yo\u2018q. Nimadir xato ketdi. Agar xohlasangiz, bu xato haqida dasturchilarga xabar berishingiz mumkin."},
-geJ(){return"hisobot"},
+geI(){return"hisobot"},
 gig(){return"Rang mavzusini sozlash:"},
 ght(){return"Taklif qilish"},
 gke(){return"\ud83d\udce8 Guruh suhbatiga taklif"},
@@ -747,10 +747,10 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Ni,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
+x(B.Nj,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nj":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["eCZSGjJ6EMYfNUPPuy+SgmykRlI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["8RoKXpk4o8WXsNUu4xk5yODTJ/E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_383.part.js.map

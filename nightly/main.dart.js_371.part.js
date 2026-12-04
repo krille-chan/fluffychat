@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIs(){return new B.N8(A.dv("sk"))},
-N8:function N8(d){this.a=d}}
+dIE(){return new B.N9(A.dv("sk"))},
+N9:function N9(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[46],B)
-B.N8.prototype={
+B.N9.prototype={
 gpA(){return"Upravi\u0165 obr\xe1zok"},
 gru(){return"Nato\u010di\u0165 v\u013eavo"},
 grv(){return"Nato\u010di\u0165 vpravo"},
@@ -13,12 +13,12 @@ gkv(){return"Zrkadlit"},
 gpV(d){return"Ulo\u017eit"},
 gpz(){return"Kreslit"},
 glr(){return"Krok sp\xe4\u0165"},
-geO(d){return"Zmaza\u0165"},
+geN(d){return"Zmaza\u0165"},
 gqJ(){return"Guma"},
 gjB(){return"Orezat"},
 glc(){return"Zopakujte heslo"},
 gkM(){return"S\xfabor nie je obr\xe1zok."},
-gbC(d){return"Odstr\xe1ni\u0165"},
+gbE(d){return"Odstr\xe1ni\u0165"},
 gkb(){return"Importova\u0165 teraz"},
 gk9(){return"Importovat Emoji"},
 gka(){return"Importovat zo .zip s\xfaboru"},
@@ -66,7 +66,7 @@ gfY(){return"Zabanova\u0165 z chatu"},
 gfZ(){return"Zabanovan\xfd"},
 iJ(d,e){return d+" zabanoval "+e},
 gh0(){return"Zak\xe1za\u0165 zariadenie"},
-gcY(){return"Blocked"},
+gcZ(){return"Blocked"},
 gc_(d){return"Zru\u0161i\u0165"},
 h2(d){return"Nemo\u017eno otvori\u0165 identifik\xe1tor prostriedku "+d},
 gh3(){return"Zmeni\u0165 n\xe1zov zariadenia"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" zmenili nastavenie pravidiel pripojenia na: "+e},
 iV(d){return d+" si zmenili profilov\xfd obr\xe1zok"},
 iW(d){return d+" zmenili nastavenie aliasov chatu"},
 iX(d){return d+" zmenili odkaz k pozv\xe1nke do miestnosti"},
-geN(){return"Zmeni\u0165 heslo"},
+geM(){return"Zmeni\u0165 heslo"},
 giL(){return"Zmeni\u0165 pou\u017eit\xfd server"},
 gh5(){return"Zmena \u0161t\xfdlu"},
 gh4(){return"Zmeni\u0165 n\xe1zov skupiny"},
@@ -140,7 +140,7 @@ gjD(){return"Tmav\xe1"},
 hi(d,e){return d+", "+e},
 gjE(){return"This will deactivate your user account. This can not be undone! Are you sure?"},
 gjF(){return"Default permission level for new users"},
-ge_(d){return"Odstr\xe1ni\u0165"},
+ge0(d){return"Odstr\xe1ni\u0165"},
 gjH(){return"Delete account"},
 gjI(){return"Odstr\xe1ni\u0165 spr\xe1vu"},
 gfi(){return"Zariadenia"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"K\xf3d emotikonu"},
-geR(){return"Pr\xe1zdny chat"},
+geQ(){return"Pr\xe1zdny chat"},
 gjS(){return"Enable emote pack globally"},
 gf1(){return"Enable encryption"},
 gjT(){return"\u0160ifrovanie u\u017e nebude mo\u017en\xe9 vypn\xfa\u0165. Ste si t\xfdm ist\xed?"},
@@ -232,7 +232,7 @@ gkw(){return"Moder\xe1tor"},
 ghE(){return"Stlmi\u0165 chat"},
 ghF(){return"New chat"},
 gkA(){return"Nov\xe1 \u017eiados\u0165 o verifik\xe1ciu!"},
-ge3(d){return"Next"},
+ge4(d){return"Next"},
 gf7(){return"No"},
 gkE(){return"No connection to the server"},
 ghG(){return"Nena\u0161li sa \u017eiadne emotikony. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Verzia miestnosti"},
 gi1(){return"Save file"},
 gem(d){return"H\u013eada\u0165"},
 gfC(){return"Bezpe\u010dnos\u0165"},
-geK(d){return"Odosla\u0165"},
+geJ(d){return"Odosla\u0165"},
 gi3(){return"Odosla\u0165 spr\xe1vu"},
 gi4(){return"Posla\u0165 ako text"},
 gi5(){return"Posla\u0165 zvuk"},
@@ -406,7 +406,7 @@ gl2(){return"Read up to here"},
 gkj(){return"Jump"},
 gkT(){return"Open link in browser"},
 glf(){return"\ud83d\ude2d Oh no. Something went wrong. If you want, you can report this bug to the developers."},
-geJ(){return"report"},
+geI(){return"report"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N8,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N8":{"aX":[]}}'))};
-(a=>{a["Hr9smy6N1y4rodHdp0noYkQAsUM="]=a.current})($__dart_deferred_initializers__);
+y(B.N9,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
+(a=>{a["NQ0poTrTAsXGNJS+ReLgb7CQHS8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_371.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIg(){return new B.MY(A.dv("ko"))},
-MY:function MY(d){this.a=d}}
+dIs(){return new B.MZ(A.dv("ko"))},
+MZ:function MZ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[37],B)
-B.MY.prototype={
+B.MZ.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"\ube44\ubc00\ubc88\ud638 \ub2e4\uc2dc \uc785\ub825"},
 gkM(){return"\uc774\ubbf8\uc9c0 \ud30c\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."},
-gbC(d){return"\uc9c0\uc6b0\uae30"},
+gbE(d){return"\uc9c0\uc6b0\uae30"},
 gkb(){return"\uc9c0\uae08 \ubd88\ub7ec\uc624\uae30"},
 gk9(){return"\uc774\ubaa8\uc9c0 \ubd88\ub7ec\uc624\uae30"},
 gka(){return".zip \ud30c\uc77c\uc5d0\uc11c \ubd88\ub7ec\uc624\uae30"},
@@ -66,7 +66,7 @@ gfY(){return"\ucc44\ud305\uc5d0\uc11c \uc601\uad6c \ucd94\ubc29"},
 gfZ(){return"\uc601\uad6c \ucd94\ubc29\ub428"},
 iJ(d,e){return d+"\ub2d8\uc774 "+e+"\ub2d8\uc744 \uc601\uad6c \ucd94\ubc29\ud568"},
 gh0(){return"\uae30\uae30 \ucc28\ub2e8"},
-gcY(){return"\ucc28\ub2e8\ub428"},
+gcZ(){return"\ucc28\ub2e8\ub428"},
 gc_(d){return"\ucde8\uc18c"},
 h2(d){return"URI "+d+"\ub97c \uc5f4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4"},
 gh3(){return"\uae30\uae30 \uc774\ub984 \ubc14\uafb8\uae30"},
@@ -84,7 +84,7 @@ iU(d,e){return d+"\ub2d8\uc774 \ucc38\uac00 \uaddc\uce59\uc744 "+e+" \ub85c \ubc
 iV(d){return d+"\ub2d8\uc774 \uc790\uc2e0\uc758 \uc544\ubc14\ud0c0\ub97c \ubc14\uafc8"},
 iW(d){return d+"\ub2d8\uc774 \ubc29 \ubcc4\uba85\uc744 \ubc14\uafc8"},
 iX(d){return d+"\ub2d8\uc774 \ucd08\ub300 \ub9c1\ud06c\ub97c \ubc14\uafc8"},
-geN(){return"\ube44\ubc00\ubc88\ud638 \ubc14\uafb8\uae30"},
+geM(){return"\ube44\ubc00\ubc88\ud638 \ubc14\uafb8\uae30"},
 giL(){return"\ud648\uc11c\ubc84 \ubc14\uafb8\uae30"},
 gh5(){return"\uc2a4\ud0c0\uc77c \ubc14\uafb8\uae30"},
 gh4(){return"\ucc44\ud305\uc758 \uc774\ub984 \ubc14\uafb8\uae30"},
@@ -140,7 +140,7 @@ gjD(){return"\ub2e4\ud06c"},
 hi(d,e){return d+", "+e},
 gjE(){return"\uc774\uac83\uc740 \ub2f9\uc2e0\uc758 \uacc4\uc815\uc744 \ube44\ud65c\uc131\ud654\ud560 \uac83\uc785\ub2c8\ub2e4. \uc774\uac83\uc740 \ub418\ub3cc\ub9b4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4! \ud655\uc2e4\ud55c\uac00\uc694?"},
 gjF(){return"\uc0c8\ub85c \ucc38\uac00\ud558\ub294 \uc720\uc800\ub4e4\uc758 \uae30\ubcf8 \uad8c\ud55c \ub808\ubca8"},
-ge_(d){return"\uc0ad\uc81c"},
+ge0(d){return"\uc0ad\uc81c"},
 gjH(){return"\uacc4\uc815 \uc0ad\uc81c"},
 gjI(){return"\uba54\uc2dc\uc9c0 \uc0ad\uc81c"},
 gfi(){return"\uae30\uae30"},
@@ -161,7 +161,7 @@ gme(){return"\ucc44\ud305\uc5d0 \ucc38\uac00 \ud560 \uc218 \uc788\ub294 \uc0ac\u
 ghh(){return"\ucee4\uc2a4\ud140 \uc774\ubaa8\uc9c0\uc640 \uc2a4\ud2f0\ucee4"},
 gmT(){return"\ubaa8\ub4e0 \ucc44\ud305\uc5d0\uc11c \uc0ac\uc6a9\ud560 \uc218\uc788\ub294 \ucee4\uc2a4\ud140 \uc774\ubaa8\uc9c0\uc640 \uc2a4\ud2f0\ucee4\ub97c \ucd94\uac00\ud558\uac70\ub098 \uacf5\uc720\ud569\ub2c8\ub2e4."},
 ghm(){return"\uc774\ubaa8\ud2b8 \ub2e8\ucd95\ud0a4"},
-geR(){return"\ube48 \ucc44\ud305"},
+geQ(){return"\ube48 \ucc44\ud305"},
 gjS(){return"\uc774\ubaa8\ud2b8 \ud329 \ud56d\uc0c1 \uc0ac\uc6a9\ud558\uae30"},
 gf1(){return"\uc554\ud638\ud654 \uc0ac\uc6a9"},
 gjT(){return"\ub2f9\uc2e0\uc740 \ub2e4\uc2dc \uc554\ud638\ud654\ub97c \ube44\ud65c\uc131\ud654\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. \ud655\uc2e4\ud55c\uac00\uc694?"},
@@ -232,7 +232,7 @@ gkw(){return"\uad00\ub9ac\uc790"},
 ghE(){return"\ucc44\ud305 \uc74c\uc18c\uac70"},
 ghF(){return"\uc0c8 \ucc44\ud305"},
 gkA(){return"\uc0c8\ub85c\uc6b4 \ud655\uc778 \uc694\uccad!"},
-ge3(d){return"\ub2e4\uc74c"},
+ge4(d){return"\ub2e4\uc74c"},
 gf7(){return"\uc544\ub2c8\uc694"},
 gkE(){return"\uc11c\ubc84\uc5d0 \uc5f0\uacb0 \uc5c6\uc74c"},
 ghG(){return"\uc774\ubaa8\ud2b8 \ubc1c\uacac\ub418\uc9c0 \uc54a\uc74c. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"\ubc29 \ubc84\uc804"},
 gi1(){return"\ud30c\uc77c \uc800\uc7a5"},
 gem(d){return"\uac80\uc0c9"},
 gfC(){return"\ubcf4\uc548"},
-geK(d){return"\ubcf4\ub0b4\uae30"},
+geJ(d){return"\ubcf4\ub0b4\uae30"},
 gi3(){return"\uba54\uc2dc\uc9c0 \ubcf4\ub0b4\uae30"},
 gi4(){return"\ud14d\uc2a4\ud2b8\ub85c \ubcf4\ub0b4\uae30"},
 gi5(){return"\uc624\ub514\uc624 \ubcf4\ub0b4\uae30"},
@@ -406,7 +406,7 @@ gl2(){return"\uc5ec\uae30\uae4c\uc9c0 \uc77d\uc74c"},
 gkj(){return"\uc810\ud504"},
 gkT(){return"\ube0c\ub77c\uc6b0\uc800\uc5d0\uc11c \ub9c1\ud06c \uc5f4\uae30"},
 glf(){return"\ud83d\ude2d \uc774\ub7f0. \ubb34\uc5b8\uac00 \uc798\ubabb\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc6d0\ud55c\ub2e4\uba74, \uac1c\ubc1c\uc790\uc5d0\uac8c \ubc84\uadf8\ub97c \uc2e0\uace0\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4."},
-geJ(){return"\uc2e0\uace0"},
+geI(){return"\uc2e0\uace0"},
 gig(){return"\uc0c9\uc0c1 \ud14c\ub9c8 \uc124\uc815:"},
 ght(){return"\ucd08\ub300"},
 gke(){return"\ud83d\udce8 \uadf8\ub8f9 \ucc44\ud305\uc5d0 \ucd08\ub300"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MY,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
-(a=>{a["14avyziH0xUm7xmADJe9e+Da154="]=a.current})($__dart_deferred_initializers__);
+y(B.MZ,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
+(a=>{a["90ZVJRiLiyZNndioUuJIUzJMIMk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

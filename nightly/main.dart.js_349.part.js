@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIc(){return new B.MU(A.dv("it"))},
-MU:function MU(d){this.a=d}}
+dIo(){return new B.MV(A.dv("it"))},
+MV:function MV(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[33],B)
-B.MU.prototype={
+B.MV.prototype={
 gpA(){return"Modifica immagine"},
 gru(){return"Ruota a sinistra"},
 grv(){return"Ruota a destra"},
@@ -13,12 +13,12 @@ gkv(){return"Specchia"},
 gpV(d){return"Salva"},
 gpz(){return"Disegna"},
 glr(){return"Annulla"},
-geO(d){return"Ripulisci"},
+geN(d){return"Ripulisci"},
 gqJ(){return"Cancellino"},
 gjB(){return"Ritaglia"},
 glc(){return"Ripeti password"},
 gkM(){return"Non \xe8 un file immagine."},
-gbC(d){return"Rimuovi"},
+gbE(d){return"Rimuovi"},
 gkb(){return"Importa ora"},
 gk9(){return"Importa Emoji"},
 gka(){return"Importa da file .zip"},
@@ -66,7 +66,7 @@ gfY(){return"Bandisci dalla chat"},
 gfZ(){return"Bandito"},
 iJ(d,e){return d+" ha bandito "+e},
 gh0(){return"Blocca dispositivo"},
-gcY(){return"Bloccato"},
+gcZ(){return"Bloccato"},
 gc_(d){return"Annulla"},
 h2(d){return"Impossibile aprire l'URI "+d},
 gh3(){return"Cambia nome dispositivo"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" ha cambiato le regole per unirsi in: "+e},
 iV(d){return d+" ha cambiato il suo avatar"},
 iW(d){return d+" ha modificato gli alias della stanza"},
 iX(d){return d+" ha cambiato il link di invito"},
-geN(){return"Cambia la password"},
+geM(){return"Cambia la password"},
 giL(){return"Cambia il server principale"},
 gh5(){return"Cambia il tuo stile"},
 gh4(){return"Cambia il nome del gruppo"},
@@ -141,7 +141,7 @@ gjD(){return"Scuro"},
 hi(d,e){return d+", "+e},
 gjE(){return"Disabiliter\xe0 il tuo account. Non puoi tornare indietro! Sei sicuro/a?"},
 gjF(){return"Livello di autorizzazione predefinito per i nuovi utenti"},
-ge_(d){return"Cancella"},
+ge0(d){return"Cancella"},
 gjH(){return"Elimina l'account"},
 gjI(){return"Elimina il messaggio"},
 gfi(){return"Dispositivi"},
@@ -162,7 +162,7 @@ gme(){return"Chi \xe8 autorizzato a partecipare a questa chat e come \xe8 possib
 ghh(){return"Emoji e adesivi personalizzati"},
 gmT(){return"Aggiungi o condividi emoji o adesivi personalizzati che possono essere utilizzati in qualsiasi chat."},
 ghm(){return"Scorciatoia emote"},
-geR(){return"Discussione vuota"},
+geQ(){return"Discussione vuota"},
 gjS(){return"Abilita i pacchetti emotes globalmente"},
 gf1(){return"Abilita la crittografia"},
 gjT(){return"Non potrai disabilitare la crittografia in futuro. Sei sicuro?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderatore"},
 ghE(){return"Silenzia discussione"},
 ghF(){return"Nuova discussione"},
 gkA(){return"Nuova richiesta di verifica!"},
-ge3(d){return"Avanti"},
+ge4(d){return"Avanti"},
 gf7(){return"No"},
 gkE(){return"Nessuna connessione al server"},
 ghG(){return"Nessun emote trovato. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Versione della stanza"},
 gi1(){return"Salva file"},
 gem(d){return"Cerca"},
 gfC(){return"Sicurezza"},
-geK(d){return"Invia"},
+geJ(d){return"Invia"},
 gi3(){return"Invia un messaggio"},
 gi4(){return"Invia come testo"},
 gi5(){return"Invia un file audio"},
@@ -407,7 +407,7 @@ gl2(){return"Letto fino a qui"},
 gkj(){return"Salta"},
 gkT(){return"Apri il collegamento nel browser"},
 glf(){return"\ud83d\ude2d Oh no. Qualcosa \xe8 andato storto. Se vuoi, puoi segnalare questo bug agli sviluppatori."},
-geJ(){return"segnala"},
+geI(){return"segnala"},
 gig(){return"Imposta tema colore:"},
 ght(){return"Invitare"},
 gke(){return"\ud83d\udce8 Invita a una chat di gruppo"},
@@ -749,9 +749,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MU,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MU":{"aX":[]}}'))};
-(a=>{a["Mb4vIuoT2YZUbV4VxukqBzKwARY="]=a.current})($__dart_deferred_initializers__);
+y(B.MV,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
+(a=>{a["+Z57waxrEmUDjnYFKQxh0OLweuU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map

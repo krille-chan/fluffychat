@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHT(){return new B.MA(A.dv("de"))},
-MA:function MA(d){this.a=d}}
+dI4(){return new B.MB(A.dv("de"))},
+MB:function MB(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[13],B)
-B.MA.prototype={
+B.MB.prototype={
 gpA(){return"Bild bearbeiten"},
 gru(){return"Nach links drehen"},
 grv(){return"Nach rechts drehen"},
@@ -13,12 +13,12 @@ gkv(){return"Spiegeln"},
 gpV(d){return"Speichern"},
 gpz(){return"Zeichnen"},
 glr(){return"R\xfcckg\xe4ngig"},
-geO(d){return"Alles entfernen"},
+geN(d){return"Alles entfernen"},
 gqJ(){return"Radierer"},
 gjB(){return"Zuschneiden"},
 glc(){return"Passwort wiederholen"},
 gkM(){return"Keine Bilddatei."},
-gbC(d){return"Entfernen"},
+gbE(d){return"Entfernen"},
 gkb(){return"Jetzt importieren"},
 gk9(){return"Emojis importieren"},
 gka(){return"Aus zip-Datei importieren"},
@@ -66,7 +66,7 @@ gfY(){return"Aus dem Chat verbannen"},
 gfZ(){return"Verbannt"},
 iJ(d,e){return d+" hat "+e+" verbannt"},
 gh0(){return"Blockiere Ger\xe4t"},
-gcY(){return"Blockiert"},
+gcZ(){return"Blockiert"},
 gc_(d){return"Abbrechen"},
 h2(d){return"Die URI "+d+" kann nicht ge\xf6ffnet werden"},
 gh3(){return"Ger\xe4tenamen \xe4ndern"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" hat die Zugangsregeln ge\xe4ndert zu: "+e},
 iV(d){return d+" hat das Profilbild ge\xe4ndert"},
 iW(d){return d+" hat die Raum-Aliasse ge\xe4ndert"},
 iX(d){return d+" hat den Einladungslink ge\xe4ndert"},
-geN(){return"Passwort \xe4ndern"},
+geM(){return"Passwort \xe4ndern"},
 giL(){return"Anderen Homeserver verwenden"},
 gh5(){return"\xc4ndere Deinen Style"},
 gh4(){return"Gruppenname \xe4ndern"},
@@ -141,7 +141,7 @@ gjD(){return"Dunkel"},
 hi(d,e){return d+", "+e},
 gjE(){return"Dies deaktiviert dein Konto. Es kann nicht r\xfcckg\xe4ngig gemacht werden! Bist du sicher?"},
 gjF(){return"Standardberechtigungsstufe f\xfcr neue Benutzer"},
-ge_(d){return"L\xf6schen"},
+ge0(d){return"L\xf6schen"},
 gjH(){return"Konto l\xf6schen"},
 gjI(){return"Nachricht l\xf6schen"},
 gfi(){return"Ger\xe4te"},
@@ -162,7 +162,7 @@ gme(){return"Wer darf dem Chat beitreten und wie kann der Chat gefunden werden."
 ghh(){return"Eigene Emojis und Sticker"},
 gmT(){return"Eigene Emojis oder Sticker zur Nutzung im Chat hinzuf\xfcgen oder teilen."},
 ghm(){return"Emoticon-K\xfcrzel"},
-geR(){return"Leerer Chat"},
+geQ(){return"Leerer Chat"},
 gjS(){return"Aktiviere Emoticon-B\xfcndel global"},
 gf1(){return"Verschl\xfcsselung anschalten"},
 gjT(){return"Du wirst die Verschl\xfcsselung nicht mehr ausstellen k\xf6nnen. Bist Du sicher?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderator"},
 ghE(){return"Stummschalten"},
 ghF(){return"Neuer Chat"},
 gkA(){return"Neue Verifikationsanfrage!"},
-ge3(d){return"Weiter"},
+ge4(d){return"Weiter"},
 gf7(){return"Nein"},
 gkE(){return"Keine Verbindung zum Server"},
 ghG(){return"Keine Emoticons gefunden. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Raumversion"},
 gi1(){return"Datei speichern"},
 gem(d){return"Suchen"},
 gfC(){return"Sicherheit"},
-geK(d){return"Senden"},
+geJ(d){return"Senden"},
 gi3(){return"Nachricht schreiben"},
 gi4(){return"Sende als Text"},
 gi5(){return"Sende Audiodatei"},
@@ -407,7 +407,7 @@ gl2(){return"Bis hier gelesen"},
 gkj(){return"Springen"},
 gkT(){return"Link im Browser \xf6ffnen"},
 glf(){return"\ud83d\ude2d Oh nein. Etwas ist schief gelaufen. Wenn du m\xf6chtest, kannst du den Bug bei den Entwicklern melden."},
-geJ(){return"Melden"},
+geI(){return"Melden"},
 gig(){return"Farbdesign einstellen:"},
 ght(){return"Einladen"},
 gke(){return"\ud83d\udce8 Einladungen zum Gruppenchat"},
@@ -748,10 +748,10 @@ gqB(){return"Ablehnen und blockieren"},
 q0(d,e){return d+" hat dich zum Chat '"+e+"' eingeladen."},
 q1(d,e){return d+" hat Dich zum Bereich '"+e+"' eingeladen."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MA,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MA":{"aX":[]}}'))
+x(B.MB,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MB":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["ygHGXDHnTP8sF7LBEBHB6NUScQE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WtaC/AQgRfiqoUTQwE5e0xhm4pI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_297.part.js.map

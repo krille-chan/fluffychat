@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIv(){return new B.Nb(A.dv("sr"))},
-Nb:function Nb(d){this.a=d}}
+dIH(){return new B.Nc(A.dv("sr"))},
+Nc:function Nc(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[49],B)
-B.Nb.prototype={
+B.Nc.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Ponovite lozinku"},
 gkM(){return"Not an image file."},
-gbC(d){return"\u0423\u043a\u043b\u043e\u043d\u0438"},
+gbE(d){return"\u0423\u043a\u043b\u043e\u043d\u0438"},
 gkb(){return"Import now"},
 gk9(){return"Import Emojis"},
 gka(){return"Import from .zip file"},
@@ -66,7 +66,7 @@ gfY(){return"\u0417\u0430\u0431\u0440\u0430\u043d\u0438 \u0443 \u045b\u0430\u044
 gfZ(){return"\u0417\u0430\u0431\u0440\u0430\u045a\u0435\u043d"},
 iJ(d,e){return d+" \u0437\u0430\u0431\u0440\u0430\u043d\u0438 \u043a\u043e\u0440\u0438\u0441\u043d\u0438\u043a\u0430 "+e},
 gh0(){return"\u0411\u043b\u043e\u043a\u0438\u0440\u0430\u0458 \u0443\u0440\u0435\u0452\u0430\u0458"},
-gcY(){return"\u0411\u043b\u043e\u043a\u0438\u0440\u0430\u043d"},
+gcZ(){return"\u0411\u043b\u043e\u043a\u0438\u0440\u0430\u043d"},
 gc_(d){return"\u041e\u0442\u043a\u0430\u0436\u0438"},
 h2(d){return"Can't open the URI "+d},
 gh3(){return"\u041f\u0440\u043e\u043c\u0435\u043d\u0438 \u043d\u0430\u0437\u0438\u0432 \u0443\u0440\u0435\u0452\u0430\u0458\u0430"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" \u0438\u0437\u043c\u0435\u043d\u0438 \u043f\u0440\u0430\u0432
 iV(d){return d+" \u0438\u0437\u043c\u0435\u043d\u0438 \u0441\u0432\u043e\u0458 \u0430\u0432\u0430\u0442\u0430\u0440"},
 iW(d){return d+" \u0438\u0437\u043c\u0435\u043d\u0438 \u0430\u043b\u0438\u0458\u0430\u0441 \u0441\u043e\u0431\u0435"},
 iX(d){return d+" \u0438\u0437\u043c\u0435\u043d\u0438 \u0432\u0435\u0437\u0443 \u043f\u043e\u0437\u0438\u0432\u043d\u0438\u0446\u0435"},
-geN(){return"\u0418\u0437\u043c\u0435\u043d\u0438 \u043b\u043e\u0437\u0438\u043d\u043a\u0443"},
+geM(){return"\u0418\u0437\u043c\u0435\u043d\u0438 \u043b\u043e\u0437\u0438\u043d\u043a\u0443"},
 giL(){return"\u041f\u0440\u043e\u043c\u0435\u043d\u0438 \u0434\u043e\u043c\u0430\u045b\u0438 \u0441\u0435\u0440\u0432\u0435\u0440"},
 gh5(){return"\u0418\u0437\u043c\u0435\u043d\u0438\u0442\u0435 \u0438\u0437\u0433\u043b\u0435\u0434"},
 gh4(){return"\u0418\u0437\u043c\u0435\u043d\u0438 \u043d\u0430\u0437\u0438\u0432 \u0433\u0440\u0443\u043f\u0435"},
@@ -140,7 +140,7 @@ gjD(){return"\u0442\u0430\u043c\u043d\u0438"},
 hi(d,e){return d+", "+e},
 gjE(){return"\u041e\u0432\u043e \u045b\u0435 \u0434\u0435\u0430\u043a\u0442\u0438\u0432\u0438\u0440\u0430\u0442\u0438 \u0432\u0430\u0448 \u043a\u043e\u0440\u0438\u0441\u043d\u0438\u0447\u043a\u0438 \u043d\u0430\u043b\u043e\u0433. \u041d\u0435 \u043c\u043e\u0436\u0435 \u0441\u0435 \u043f\u043e\u0432\u0440\u0430\u0442\u0438\u0442\u0438! \u0421\u0438\u0433\u0443\u0440\u043d\u0438 \u0441\u0442\u0435?"},
 gjF(){return"\u041f\u043e\u0434\u0440\u0430\u0437\u0443\u043c\u0435\u0432\u0430\u043d\u0438 \u043d\u0438\u0432\u043e \u043f\u0440\u0438\u0441\u0442\u0443\u043f\u0430"},
-ge_(d){return"\u041e\u0431\u0440\u0438\u0448\u0438"},
+ge0(d){return"\u041e\u0431\u0440\u0438\u0448\u0438"},
 gjH(){return"\u041e\u0431\u0440\u0438\u0448\u0438 \u043d\u0430\u043b\u043e\u0433"},
 gjI(){return"\u0411\u0440\u0438\u0441\u0430\u045a\u0435 \u043f\u043e\u0440\u0443\u043a\u0435"},
 gfi(){return"\u0423\u0440\u0435\u0452\u0430\u0458\u0438"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"\u0441\u043a\u0440\u0430\u045b\u0435\u043d\u0438\u0446\u0430"},
-geR(){return"\u043f\u0440\u0430\u0437\u043d\u043e \u045b\u0430\u0441\u043a\u0430\u045a\u0435"},
+geQ(){return"\u043f\u0440\u0430\u0437\u043d\u043e \u045b\u0430\u0441\u043a\u0430\u045a\u0435"},
 gjS(){return"\u0413\u043b\u043e\u0431\u0430\u043b\u043d\u043e \u0443\u043a\u0459\u0443\u0447\u0438 \u043f\u0430\u043a\u0435\u0442 \u0435\u043c\u043e\u0442\u0438\u0458\u0430"},
 gf1(){return"\u0423\u043a\u0459\u0443\u0447\u0443\u0458\u0435 \u0448\u0438\u0444\u0440\u043e\u0432\u0430\u045a\u0435"},
 gjT(){return"\u0428\u0438\u0444\u0440\u043e\u0432\u0430\u045a\u0435 \u0432\u0438\u0448\u0435 \u043d\u0435\u045b\u0435\u0442\u0435 \u043c\u043e\u045b\u0438 \u0434\u0430 \u0438\u0441\u043a\u0459\u0443\u0447\u0438\u0442\u0435. \u0421\u0438\u0433\u0443\u0440\u043d\u0438 \u0441\u0442\u0435?"},
@@ -232,7 +232,7 @@ gkw(){return"\u041c\u043e\u0434\u0435\u0440\u0430\u0442\u043e\u0440"},
 ghE(){return"\u0423\u045b\u0443\u0442\u043a\u0430\u0458 \u045b\u0430\u0441\u043a\u0430\u045a\u0435"},
 ghF(){return"\u041d\u043e\u0432\u043e \u045b\u0430\u0441\u043a\u0430\u045a\u0435"},
 gkA(){return"\u041d\u043e\u0432\u0438 \u0437\u0430\u0445\u0442\u0435\u0432 \u0437\u0430 \u0432\u0435\u0440\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u0458\u0443!"},
-ge3(d){return"\u0421\u043b\u0435\u0434\u0435\u045b\u0435"},
+ge4(d){return"\u0421\u043b\u0435\u0434\u0435\u045b\u0435"},
 gf7(){return"\u041d\u0435"},
 gkE(){return"\u041d\u0435\u043c\u0430 \u0432\u0435\u0437\u0435 \u0441\u0430 \u0441\u0435\u0440\u0432\u0435\u0440\u043e\u043c"},
 ghG(){return"\u041d\u0435\u043c\u0430 \u0435\u043c\u043e\u0442\u0438\u0458\u0430. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"\u0412\u0435\u0440\u0437\u0438\u0458\u0430 \u0441\u043e\u0431\u0435
 gi1(){return"Save file"},
 gem(d){return"\u041f\u0440\u0435\u0442\u0440\u0430\u0436\u0438"},
 gfC(){return"\u0411\u0435\u0437\u0431\u0435\u0434\u043d\u043e\u0441\u0442"},
-geK(d){return"\u041f\u043e\u0448\u0430\u0459\u0438"},
+geJ(d){return"\u041f\u043e\u0448\u0430\u0459\u0438"},
 gi3(){return"\u041f\u043e\u0448\u0430\u0459\u0438 \u043f\u043e\u0440\u0443\u043a\u0443"},
 gi4(){return"Send as text"},
 gi5(){return"\u041f\u043e\u0448\u0430\u0459\u0438 \u0430\u0443\u0434\u0438\u043e"},
@@ -406,7 +406,7 @@ gl2(){return"Read up to here"},
 gkj(){return"Jump"},
 gkT(){return"Open link in browser"},
 glf(){return"\ud83d\ude2d Oh no. Something went wrong. If you want, you can report this bug to the developers."},
-geJ(){return"report"},
+geI(){return"report"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nb,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nb":{"aX":[]}}'))};
-(a=>{a["ppwj03LijOXUpLnd5qaOoZLcFKY="]=a.current})($__dart_deferred_initializers__);
+y(B.Nc,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
+(a=>{a["H1SPxX7Q1c+WO3zB04RuI9SKyz8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_374.part.js.map

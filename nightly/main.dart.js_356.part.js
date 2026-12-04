@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIh(){return new B.MZ(A.dv("la"))},
-MZ:function MZ(d){this.a=d}}
+dIt(){return new B.N_(A.dv("la"))},
+N_:function N_(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[38],B)
-B.MZ.prototype={
+B.N_.prototype={
 gpA(){return"Pictura exercere"},
 gru(){return"Sinistrorsum torquere"},
 grv(){return"Dextrorsum torquere"},
@@ -13,12 +13,12 @@ gkv(){return"Repercutere"},
 gpV(d){return"Condere"},
 gpz(){return"Pingere"},
 glr(){return"Retexere"},
-geO(d){return"Vacuefacere"},
+geN(d){return"Vacuefacere"},
 gqJ(){return"Tersus"},
 gjB(){return"Secare"},
 glc(){return"Signum repetere"},
 gkM(){return"Pictura non est."},
-gbC(d){return"Removere"},
+gbE(d){return"Removere"},
 gkb(){return"Nunc importare"},
 gk9(){return"Emojis importare"},
 gka(){return"A tabulario zip importare"},
@@ -66,7 +66,7 @@ gfY(){return"Ban from chat"},
 gfZ(){return"Banned"},
 iJ(d,e){return d+" banned "+e},
 gh0(){return"Block Device"},
-gcY(){return"Blocked"},
+gcZ(){return"Blocked"},
 gc_(d){return"Cancel"},
 h2(d){return"Can't open the URI "+d},
 gh3(){return"Change device name"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" changed the join rules to: "+e},
 iV(d){return d+" changed their avatar"},
 iW(d){return d+" changed the room aliases"},
 iX(d){return d+" changed the invitation link"},
-geN(){return"Change password"},
+geM(){return"Change password"},
 giL(){return"Change the homeserver"},
 gh5(){return"Change your style"},
 gh4(){return"Change the name of the group"},
@@ -141,7 +141,7 @@ gjD(){return"Dark"},
 hi(d,e){return d+", "+e},
 gjE(){return"This will deactivate your user account. This can not be undone! Are you sure?"},
 gjF(){return"Default permission level for new users"},
-ge_(d){return"Delete"},
+ge0(d){return"Delete"},
 gjH(){return"Delete account"},
 gjI(){return"Delete message"},
 gfi(){return"Devices"},
@@ -162,7 +162,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"Emote shortcode"},
-geR(){return"Empty chat"},
+geQ(){return"Empty chat"},
 gjS(){return"Enable emote pack globally"},
 gf1(){return"Enable encryption"},
 gjT(){return"You won't be able to disable the encryption anymore. Are you sure?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderator"},
 ghE(){return"Mute chat"},
 ghF(){return"New chat"},
 gkA(){return"New verification request!"},
-ge3(d){return"Next"},
+ge4(d){return"Next"},
 gf7(){return"No"},
 gkE(){return"No connection to the server"},
 ghG(){return"No emotes found. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Room version"},
 gi1(){return"Save file"},
 gem(d){return"Search"},
 gfC(){return"Security"},
-geK(d){return"Send"},
+geJ(d){return"Send"},
 gi3(){return"Send a message"},
 gi4(){return"Send as text"},
 gi5(){return"Send audio"},
@@ -407,7 +407,7 @@ gl2(){return"Read up to here"},
 gkj(){return"Jump"},
 gkT(){return"Open link in browser"},
 glf(){return"\ud83d\ude2d Oh no. Something went wrong. If you want, you can report this bug to the developers."},
-geJ(){return"report"},
+geI(){return"report"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -748,9 +748,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MZ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
-(a=>{a["MJI6PPqPVd32OIXq10h3ow8yoWw="]=a.current})($__dart_deferred_initializers__);
+y(B.N_,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
+(a=>{a["xEa/JdQoxZnWUJsg38uHBsEVIZk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_356.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIj(){return new B.N0(A.dv("lv"))},
-N0:function N0(d){this.a=d}}
+dIv(){return new B.N1(A.dv("lv"))},
+N1:function N1(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[40],B)
-B.N0.prototype={
+B.N1.prototype={
 gpA(){return"Labot att\u0113lu"},
 gru(){return"Pagriezt pa kreisi"},
 grv(){return"Pagriezt pa labi"},
@@ -13,12 +13,12 @@ gkv(){return"Spogu\u013cot"},
 gpV(d){return"Saglab\u0101t"},
 gpz(){return"Z\u012bm\u0113t"},
 glr(){return"Atdar\u012bt"},
-geO(d){return"Not\u012br\u012bt"},
+geN(d){return"Not\u012br\u012bt"},
 gqJ(){return"Dz\u0113\u0161gumija"},
 gjB(){return"Apcirpt"},
 glc(){return"Atk\u0101rtot paroli"},
 gkM(){return"Nav att\u0113la datne."},
-gbC(d){return"No\u0146emt"},
+gbE(d){return"No\u0146emt"},
 gkb(){return"Ievietot tagad"},
 gk9(){return"Ievietot emocijz\u012bmes"},
 gka(){return"Ievietot no .zip datnes"},
@@ -66,7 +66,7 @@ gfY(){return"Izsl\u0113gt no t\u0113rz\u0113\u0161anas"},
 gfZ(){return"Izsl\u0113gts"},
 iJ(d,e){return d+" izsl\u0113dza "+e},
 gh0(){return"Liegt ier\u012bci"},
-gcY(){return"Liegta"},
+gcZ(){return"Liegta"},
 gc_(d){return"Atcelt"},
 h2(d){return"Nevar atv\u0113rt adresi "+d},
 gh3(){return"Main\u012bt ier\u012bces nosaukumu"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" nomain\u012bja pievieno\u0161an\u0101s nosac\u012bjumus uz "+
 iV(d){return d+" nomain\u012bja savu att\u0113lu"},
 iW(d){return d+" nomain\u012bja istabas aizst\u0101jv\u0101rdus"},
 iX(d){return d+" nomain\u012bja uzaicin\u0101juma saiti"},
-geN(){return"Nomain\u012bt paroli"},
+geM(){return"Nomain\u012bt paroli"},
 giL(){return"Main\u012bt m\u0101jasserveri"},
 gh5(){return"Main\u012bt izskatu"},
 gh4(){return"Main\u012bt kopas nosaukumu"},
@@ -141,7 +141,7 @@ gjD(){return"Tum\u0161s"},
 hi(d,e){return d+", "+e},
 gjE(){return"Tas atsp\u0113jos Tavu lietot\u0101ja kontu. To nevar atdar\u012bt. Vai tie\u0161\u0101m?"},
 gjF(){return"Noklus\u0113juma at\u013cauju l\u012bmenis jauniem lietot\u0101jiem"},
-ge_(d){return"Izdz\u0113st"},
+ge0(d){return"Izdz\u0113st"},
 gjH(){return"Izdz\u0113st kontu"},
 gjI(){return"Izdz\u0113st zi\u0146u"},
 gfi(){return"Ier\u012bces"},
@@ -162,7 +162,7 @@ gme(){return"Kam ir \u013cauts pievienoties \u0161ai t\u0113rz\u0113\u0161anai u
 ghh(){return"Piel\u0101gotas emocijz\u012bmes un uzl\u012bmes"},
 gmT(){return"Pievienot vai kop\u012bgot piel\u0101gotas emocijz\u012bmes vai uzl\u012bmes, kas var tikt izmantotas jebkur\u0101 t\u0113rz\u0113\u0161an\u0101."},
 ghm(){return"Emocijas \u012bskods"},
-geR(){return"Tuk\u0161a t\u0113rz\u0113\u0161ana"},
+geQ(){return"Tuk\u0161a t\u0113rz\u0113\u0161ana"},
 gjS(){return"Iesp\u0113jot k\u0101 visp\u0101r\u0113ju emociju paku"},
 gf1(){return"Iesp\u0113jot \u0161ifr\u0113\u0161anu"},
 gjT(){return"Vairs neb\u016bs iesp\u0113jams atsp\u0113jot \u0161ifr\u0113\u0161anu. Vai tie\u0161\u0101m to dar\u012bt?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderators"},
 ghE(){return"Apklusin\u0101t t\u0113rz\u0113\u0161anu"},
 ghF(){return"Jauna t\u0113rz\u0113\u0161ana"},
 gkA(){return"Jauns apliecin\u0101\u0161anas piepras\u012bjums."},
-ge3(d){return"N\u0101kamais"},
+ge4(d){return"N\u0101kamais"},
 gf7(){return"N\u0113"},
 gkE(){return"Nav savienojuma ar serveri"},
 ghG(){return"Netika atrasta neviena emocija. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Istabas versija"},
 gi1(){return"Saglab\u0101t datni"},
 gem(d){return"Mekl\u0113t"},
 gfC(){return"Dro\u0161\u012bba"},
-geK(d){return"Nos\u016bt\u012bt"},
+geJ(d){return"Nos\u016bt\u012bt"},
 gi3(){return"Nos\u016bt\u012bt zi\u0146u"},
 gi4(){return"Nos\u016bt\u012bt k\u0101 tekstu"},
 gi5(){return"Nos\u016bt\u012bt ska\u0146u"},
@@ -407,7 +407,7 @@ gl2(){return"Izlas\u012bts l\u012bdz \u0161ejienei"},
 gkj(){return"P\u0101rl\u0113kt"},
 gkT(){return"Atv\u0113rt saiti p\u0101rl\u016bk\u0101"},
 glf(){return"\ud83d\ude2d Ak n\u0113! Kaut kas nog\u0101ja greizi. Ja ir v\u0113l\u0113\u0161anas, par \u0161o nepiln\u012bbu var zi\u0146ot izstr\u0101d\u0101t\u0101jiem."},
-geJ(){return"Zi\u0146ot"},
+geI(){return"Zi\u0146ot"},
 gig(){return"Iestat\u012bt kr\u0101su izskatu:"},
 ght(){return"Uzaicin\u0101t"},
 gke(){return"\ud83d\udce8 Uzaicin\u0101jums uz kopas t\u0113rz\u0113\u0161anu"},
@@ -751,9 +751,9 @@ gqB(){return"Noraid\u012bt un liegt"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N0,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N0":{"aX":[]}}'))};
-(a=>{a["b9q7inJBPbXPdmtHHqb60gfh7tE="]=a.current})($__dart_deferred_initializers__);
+y(B.N1,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
+(a=>{a["NtZxs48dhELbVvmJhP1REp9X6u0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_359.part.js.map

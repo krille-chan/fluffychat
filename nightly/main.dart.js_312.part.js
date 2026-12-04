@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHY(){return new B.MF(A.dv("et"))},
-MF:function MF(d){this.a=d}}
+dI9(){return new B.MG(A.dv("et"))},
+MG:function MG(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[18],B)
-B.MF.prototype={
+B.MG.prototype={
 gpA(){return"Muuda pilti"},
 gru(){return"P\xf6\xf6ra vasakule"},
 grv(){return"P\xf6\xf6ra paremale"},
@@ -13,12 +13,12 @@ gkv(){return"Peegelda"},
 gpV(d){return"Salvesta"},
 gpz(){return"Joonista"},
 glr(){return"V\xf5ta tegevus tagasi"},
-geO(d){return"T\xfchjenda"},
+geN(d){return"T\xfchjenda"},
 gqJ(){return"Kustutuskumm"},
 gjB(){return"Kadreeri"},
 glc(){return"Korda salas\xf5na"},
 gkM(){return"See pole pildifail."},
-gbC(d){return"Eemalda"},
+gbE(d){return"Eemalda"},
 gkb(){return"Impordi kohe"},
 gk9(){return"Impordi emojid"},
 gka(){return"Impordi zip-failist"},
@@ -66,7 +66,7 @@ gfY(){return"Keela ligip\xe4\xe4s vestlusele"},
 gfZ(){return"Ligip\xe4\xe4s vestlusele on keelatud"},
 iJ(d,e){return d+" keelas ligip\xe4\xe4su kasutajale "+e},
 gh0(){return"Blokeeri seade"},
-gcY(){return"Blokeeritud"},
+gcZ(){return"Blokeeritud"},
 gc_(d){return"Katkesta"},
 h2(d){return d+" aadressi avamine ei \xf5nnestu"},
 gh3(){return"Muuda seadme nime"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" muutis liitumise reegleid j\xe4rgnevalt: "+e},
 iV(d){return d+" muutis oma tunnuspilti"},
 iW(d){return d+" muutis jututoa aliast"},
 iX(d){return d+" muutis kutse linki"},
-geN(){return"Muuda salas\xf5na"},
+geM(){return"Muuda salas\xf5na"},
 giL(){return"Muuda koduserverit"},
 gh5(){return"Muuda oma stiili"},
 gh4(){return"Muuda jututoa nime"},
@@ -141,7 +141,7 @@ gjD(){return"Tume kujundus"},
 hi(d,e){return d+", "+e},
 gjE(){return"J\xe4rgnevaga eemaldatakse sinu konto kasutusest. Seda tegevust ei saa tagasi p\xf6\xf6rata! Kas sa ikka oled kindel?"},
 gjF(){return"Vaikimisi \xf5igused uutele kasutajatele"},
-ge_(d){return"Kustuta"},
+ge0(d){return"Kustuta"},
 gjH(){return"Kustuta kasutajakonto"},
 gjI(){return"Kustuta s\xf5num"},
 gfi(){return"Seadmed"},
@@ -162,7 +162,7 @@ gme(){return"Kes v\xf5ib selle vestlusega liituda ja kuidas on v\xf5imalik seda 
 ghh(){return"Kohandatud emotikonid ja kleepsud"},
 gmT(){return"Lisa v\xf5i jaga kohandatud emotikone v\xf5i kleepsupakke, mida v\xf5iks kasutada igas vestluses."},
 ghm(){return"Emotsioonitegevuse l\xfchikood"},
-geR(){return"Vestlust pole olnud"},
+geQ(){return"Vestlust pole olnud"},
 gjS(){return"V\xf5ta emotsioonitegevuste pakid l\xe4bivalt kasutusele"},
 gf1(){return"Kasuta kr\xfcptimist"},
 gjT(){return"Sa ei saa hiljem enam kr\xfcptimist v\xe4lja l\xfclitada. Kas oled kindel?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderaator"},
 ghE(){return"Summuta vestlus"},
 ghF(){return"Uus vestlus"},
 gkA(){return"Uus verifitseerimisp\xe4ring!"},
-ge3(d){return"Edasi"},
+ge4(d){return"Edasi"},
 gf7(){return"Ei"},
 gkE(){return"Puudub \xfchendus koduserveriga"},
 ghG(){return"\xdchtegi emotsioonitegevust ei leidunud. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Jututoa versioon"},
 gi1(){return"Salvesta fail"},
 gem(d){return"Otsi"},
 gfC(){return"Turvalisus"},
-geK(d){return"Saada"},
+geJ(d){return"Saada"},
 gi3(){return"Saada s\xf5num"},
 gi4(){return"Saada tekstis\xf5numina"},
 gi5(){return"Saada helifail"},
@@ -407,7 +407,7 @@ gl2(){return"Siiamaani on loetud"},
 gkj(){return"H\xfcppa"},
 gkT(){return"Ava link veebibrauseris"},
 glf(){return"\ud83d\ude2d Vaat kus lops! Midagi l\xe4ks valesti. Kui soovid, v\xf5id sellest veast arendajatele teatada."},
-geJ(){return"teata"},
+geI(){return"teata"},
 gig(){return"Vali v\xe4rvikombinatsioon:"},
 ght(){return"Kutsu"},
 gke(){return"\ud83d\udce8 Kutse jututuppa"},
@@ -748,9 +748,9 @@ gqB(){return"Keeldu ja blokeeri"},
 q0(d,e){return d+" on saatnud sulle kutse osalemaks vestluses '"+e+"'."},
 q1(d,e){return d+" on saatnud sulle kutse osalemaks kogukonnas '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MF,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MF":{"aX":[]}}'))};
-(a=>{a["P9Psrz8Yb0ZNR0zKoj3rGkhQqe4="]=a.current})($__dart_deferred_initializers__);
+y(B.MG,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))};
+(a=>{a["mhbpf3O2GtYzqux8P9H29nrOx80="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_312.part.js.map

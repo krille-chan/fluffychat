@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIq(){return new B.N6(A.dv("ro"))},
-N6:function N6(d){this.a=d}}
+dIC(){return new B.N7(A.dv("ro"))},
+N7:function N7(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[44],B)
-B.N6.prototype={
+B.N7.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Repeta\u021bi parola"},
 gkM(){return"Not an image file."},
-gbC(d){return"Elimina\u021bi"},
+gbE(d){return"Elimina\u021bi"},
 gkb(){return"Import now"},
 gk9(){return"Import Emojis"},
 gka(){return"Import from .zip file"},
@@ -66,7 +66,7 @@ gfY(){return"Interzis din conversa\u021bie"},
 gfZ(){return"Interzis"},
 iJ(d,e){return d+" a interzis pe "+e},
 gh0(){return"Blocheaz\u0103 dispozitiv"},
-gcY(){return"Blocat"},
+gcZ(){return"Blocat"},
 gc_(d){return"Anuleaz\u0103"},
 h2(d){return"Nu se poate deschide URI-ul "+d},
 gh3(){return"Schimb\u0103 numele dispozitiv"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" a schimbat regulile de al\u0103turare la: "+e},
 iV(d){return d+" s-a schimbat avatarul"},
 iW(d){return d+" a schimbat pseudonimele camerei"},
 iX(d){return d+" a schimbat linkul de invita\u021bie"},
-geN(){return"Schimba\u021bi parola"},
+geM(){return"Schimba\u021bi parola"},
 giL(){return"Schimba\u021bi homeserver-ul"},
 gh5(){return"Schimba\u021bi tema aplica\u021biei"},
 gh4(){return"Schimba\u021bi numele grupului"},
@@ -140,7 +140,7 @@ gjD(){return"\xcentunecat"},
 hi(d,e){return d+", "+e},
 gjE(){return"Aceast\u0103 ac\u021biune va dezactiva contul vostru. Nu poate fi anulat! Sunte\u021bi sigur?"},
 gjF(){return"Nivel de permisiuni implicit\u0103"},
-ge_(d){return"\u0218terge\u021bi"},
+ge0(d){return"\u0218terge\u021bi"},
 gjH(){return"\u0218terge\u021bi contul"},
 gjI(){return"\u0218terge\u021bi mesajul"},
 gfi(){return"Dispozitive"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"Shortcode de emote"},
-geR(){return"Chat gol"},
+geQ(){return"Chat gol"},
 gjS(){return"Activa\u021bi pachet de emote global"},
 gf1(){return"Activa\u021bi criptare"},
 gjT(){return"Activ\xe2nd criptare, nu mai pute\u021bi s\u0103 o dezactiva\u021bi \xeen viitor. Sunte\u021bi sigur?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Amu\u021ba\u021bi chatul"},
 ghF(){return"Chat nou"},
 gkA(){return"Cerere de verificare nou\u0103!"},
-ge3(d){return"Urm\u0103tor"},
+ge4(d){return"Urm\u0103tor"},
 gf7(){return"Nu"},
 gkE(){return"F\u0103r\u0103 conexiune la server"},
 ghG(){return"Nu s-a g\u0103sit nici un emote. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Versiunea camerei"},
 gi1(){return"Salva\u021bi fi\u0219ierul"},
 gem(d){return"C\u0103uta\u021bi"},
 gfC(){return"Securitate"},
-geK(d){return"Trimite\u021bi"},
+geJ(d){return"Trimite\u021bi"},
 gi3(){return"Trimite\u021bi un mesaj"},
 gi4(){return"Trimite\u021bi ca text"},
 gi5(){return"Trimite\u021bi audio"},
@@ -406,7 +406,7 @@ gl2(){return"Citit p\xe2n\u0103 aici"},
 gkj(){return"S\u0103ri\u021bi"},
 gkT(){return"Deschide\u021bi linkul \xeen browser"},
 glf(){return"Ceva a e\u0219uat. V\u0103 rug\u0103m s\u0103 \xeencerca\u021bi din nou mai t\u0103rziu. Dac\u0103 dori\u021bi, pute\u021bi s\u0103 reporta\u021bi problema la dezvoltatori."},
-geJ(){return"reporta\u021bi"},
+geI(){return"reporta\u021bi"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N6,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N6":{"aX":[]}}'))};
-(a=>{a["HeeXFVzHdoJ+ztMAwzYsSiqru3A="]=a.current})($__dart_deferred_initializers__);
+y(B.N7,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N7":{"aX":[]}}'))};
+(a=>{a["l5uS9oO10vqvXQfkBlLl/D6y1uk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_366.part.js.map

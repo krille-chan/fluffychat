@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dId(){return new B.MV(A.dv("ja"))},
-MV:function MV(d){this.a=d}}
+dIp(){return new B.MW(A.dv("ja"))},
+MW:function MW(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[34],B)
-B.MV.prototype={
+B.MW.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"\u4fdd\u5b58"},
 gpz(){return"Draw"},
 glr(){return"\u53d6\u308a\u6d88\u3057"},
-geO(d){return"\u30af\u30ea\u30a2"},
+geN(d){return"\u30af\u30ea\u30a2"},
 gqJ(){return"\u6d88\u3057\u30b4\u30e0"},
 gjB(){return"\u5207\u308a\u629c\u304d"},
 glc(){return"\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u7e70\u308a\u8fd4\u305d"},
 gkM(){return"\u753b\u50cf\u30d5\u30a1\u30a4\u30eb\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002"},
-gbC(d){return"\u6d88\u53bb"},
+gbE(d){return"\u6d88\u53bb"},
 gkb(){return"\u4eca\u3059\u3050\u30a4\u30f3\u30dd\u30fc\u30c8"},
 gk9(){return"\u7d75\u6587\u5b57\u3092\u30a4\u30f3\u30dd\u30fc\u30c8"},
 gka(){return".zip\u30d5\u30a1\u30a4\u30eb\u304b\u3089\u30a4\u30f3\u30dd\u30fc\u30c8"},
@@ -66,7 +66,7 @@ gfY(){return"\u30c1\u30e3\u30c3\u30c8\u304b\u3089BAN\u3059\u308b"},
 gfZ(){return"BAN\u3055\u308c\u3066\u3044\u307e\u3059"},
 iJ(d,e){return d+"\u304c"+e+"\u3092BAN\u3057\u307e\u3057\u305f"},
 gh0(){return"\u30c7\u30d0\u30a4\u30b9\u3092\u30d6\u30ed\u30c3\u30af\u3059\u308b"},
-gcY(){return"\u30d6\u30ed\u30c3\u30af\u3057\u307e\u3057\u305f"},
+gcZ(){return"\u30d6\u30ed\u30c3\u30af\u3057\u307e\u3057\u305f"},
 gc_(d){return"\u30ad\u30e3\u30f3\u30bb\u30eb"},
 h2(d){return"URI\u304c\u958b\u3051\u307e\u305b\u3093 "+d},
 gh3(){return"\u30c7\u30d0\u30a4\u30b9\u540d\u3092\u5909\u66f4"},
@@ -84,7 +84,7 @@ iU(d,e){return d+"\u304c\u53c2\u52a0\u30eb\u30fc\u30eb\u3092"+e+"\u306b\u5909\u6
 iV(d){return d+"\u304c\u30a2\u30d0\u30bf\u30fc\u3092\u5909\u66f4\u3057\u307e\u3057\u305f"},
 iW(d){return d+"\u304c\u90e8\u5c4b\u306e\u30a8\u30a4\u30ea\u30a2\u30b9\u3092\u5909\u66f4\u3057\u307e\u3057\u305f"},
 iX(d){return d+"\u304c\u62db\u5f85\u30ea\u30f3\u30af\u3092\u5909\u66f4\u3057\u307e\u3057\u305f"},
-geN(){return"\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u5909\u66f4"},
+geM(){return"\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u5909\u66f4"},
 giL(){return"\u30db\u30fc\u30e0\u30b5\u30fc\u30d0\u30fc\u306e\u5909\u66f4"},
 gh5(){return"\u30b9\u30bf\u30a4\u30eb\u3092\u5909\u66f4\u3059\u308b"},
 gh4(){return"\u30b0\u30eb\u30fc\u30d7\u306e\u540d\u524d\u3092\u5909\u66f4\u3059\u308b"},
@@ -140,7 +140,7 @@ gjD(){return"\u30c0\u30fc\u30af"},
 hi(d,e){return d+", "+e},
 gjE(){return"\u3042\u306a\u305f\u306e\u30a2\u30ab\u30a6\u30f3\u30c8\u3092\u7121\u52b9\u5316\u3057\u307e\u3059\u3002\u3053\u306e\u64cd\u4f5c\u306f\u5143\u306b\u623b\u305b\u307e\u305b\u3093\uff01\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"},
 gjF(){return"\u30c7\u30d5\u30a9\u30eb\u30c8\u306e\u6a29\u9650\u30ec\u30d9\u30eb"},
-ge_(d){return"\u524a\u9664"},
+ge0(d){return"\u524a\u9664"},
 gjH(){return"\u30a2\u30ab\u30a6\u30f3\u30c8\u306e\u524a\u9664"},
 gjI(){return"\u30e1\u30c3\u30bb\u30fc\u30b8\u306e\u524a\u9664"},
 gfi(){return"\u30c7\u30d0\u30a4\u30b9"},
@@ -161,7 +161,7 @@ gme(){return"\u8ab0\u304c\u3053\u306e\u30c1\u30e3\u30c3\u30c8\u306b\u53c2\u52a0\
 ghh(){return"\u30ab\u30b9\u30bf\u30e0\u7d75\u6587\u5b57\u3068\u30b9\u30c6\u30c3\u30ab\u30fc"},
 gmT(){return"\u3069\u306e\u30c1\u30e3\u30c3\u30c8\u3067\u3082\u5229\u7528\u53ef\u80fd\u306a\u30ab\u30b9\u30bf\u30e0\u7d75\u6587\u5b57\u3084\u30b9\u30c6\u30c3\u30ab\u30fc\u3092\u8ffd\u52a0\u30fb\u5171\u6709\u3057\u307e\u3059\u3002"},
 ghm(){return"Emote\u30b7\u30e7\u30fc\u30c8\u30b3\u30fc\u30c9"},
-geR(){return"\u7a7a\u306e\u30c1\u30e3\u30c3\u30c8"},
+geQ(){return"\u7a7a\u306e\u30c1\u30e3\u30c3\u30c8"},
 gjS(){return"emote\u3092\u30b0\u30ed\u30fc\u30d0\u30eb\u306b\u6709\u52b9\u306b\u3059\u308b"},
 gf1(){return"\u6697\u53f7\u5316\u3092\u6709\u52b9\u306b\u3059\u308b"},
 gjT(){return"\u4e00\u5ea6\u6697\u53f7\u5316\u3092\u6709\u52b9\u306b\u3059\u308b\u3068\u3082\u3068\u306b\u623b\u305b\u307e\u305b\u3093\u3002\u3088\u308d\u3057\u3044\u3067\u3059\u304b\uff1f"},
@@ -232,7 +232,7 @@ gkw(){return"\u30e2\u30c7\u30ec\u30fc\u30bf"},
 ghE(){return"\u30c1\u30e3\u30c3\u30c8\u306e\u30df\u30e5\u30fc\u30c8"},
 ghF(){return"\u65b0\u898f\u30c1\u30e3\u30c3\u30c8"},
 gkA(){return"\u8a8d\u8a3c\u30ea\u30af\u30a8\u30b9\u30c8\uff01"},
-ge3(d){return"\u6b21\u3078"},
+ge4(d){return"\u6b21\u3078"},
 gf7(){return"\u3044\u3044\u3048"},
 gkE(){return"\u30b5\u30fc\u30d0\u30fc\u306b\u63a5\u7d9a\u3067\u304d\u307e\u305b\u3093"},
 ghG(){return"Emote\u306f\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f\ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"\u30eb\u30fc\u30e0\u30d0\u30fc\u30b8\u30e7\u30f3"},
 gi1(){return"\u30d5\u30a1\u30a4\u30eb\u3092\u4fdd\u5b58"},
 gem(d){return"\u691c\u7d22"},
 gfC(){return"\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3"},
-geK(d){return"\u9001\u4fe1"},
+geJ(d){return"\u9001\u4fe1"},
 gi3(){return"\u30e1\u30c3\u30bb\u30fc\u30b8\u3092\u9001\u4fe1"},
 gi4(){return"\u30c6\u30ad\u30b9\u30c8\u3068\u3057\u3066\u9001\u4fe1"},
 gi5(){return"\u97f3\u58f0\u306e\u9001\u4fe1"},
@@ -406,7 +406,7 @@ gl2(){return"\u3053\u3053\u307e\u3067\u65e2\u8aad\u3067\u3059"},
 gkj(){return"\u79fb\u52d5"},
 gkT(){return"\u30ea\u30f3\u30af\u3092\u30d6\u30e9\u30a6\u30b6\u3067\u958b\u304f"},
 glf(){return"\ud83d\ude2d \u304a\u3063\u3068\u3002\u554f\u984c\u304c\u767a\u751f\u3057\u307e\u3057\u305f\u3002\u5fc5\u8981\u304c\u3042\u308c\u3070\u3001\u3053\u306e\u30d0\u30b0\u3092\u958b\u767a\u8005\u306b\u5831\u544a\u3059\u308b\u3053\u3068\u304c\u3067\u304d\u307e\u3059\u3002"},
-geJ(){return"\u30ec\u30dd\u30fc\u30c8"},
+geI(){return"\u30ec\u30dd\u30fc\u30c8"},
 gig(){return"\u30ab\u30e9\u30fc\u30c6\u30fc\u30de\u306e\u8a2d\u5b9a\uff1a"},
 ght(){return"\u62db\u5f85"},
 gke(){return"\ud83d\udce8 \u30b0\u30eb\u30fc\u30d7\u30c1\u30e3\u30c3\u30c8\u3078\u62db\u5f85\u3059\u308b"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MV,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
-(a=>{a["oz6whqIrb2U7Yzxo/3xST81vgzA="]=a.current})($__dart_deferred_initializers__);
+y(B.MW,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MW":{"aX":[]}}'))};
+(a=>{a["cMJ7fzUxknpRKCQ+QasP/x5rwVw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_352.part.js.map

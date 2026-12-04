@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHZ(){return new B.MG(A.dv("eu"))},
-MG:function MG(d){this.a=d}}
+dIa(){return new B.MH(A.dv("eu"))},
+MH:function MH(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[19],B)
-B.MG.prototype={
+B.MH.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Idatzi berriro pasahitza"},
 gkM(){return"Ez da irudi-fitxategia."},
-gbC(d){return"Kendu"},
+gbE(d){return"Kendu"},
 gkb(){return"Inportatu orain"},
 gk9(){return"Inportatu emojiak"},
 gka(){return"Inportatu .zip fitxategi batetik"},
@@ -66,7 +66,7 @@ gfY(){return"Txatera batzeko debekua ezarri"},
 gfZ(){return"Kanporatuta"},
 iJ(d,e){return d+"(e)k "+e+"(r)i debekua ezarri dio"},
 gh0(){return"Blokeatu gailua"},
-gcY(){return"Blokeatuta"},
+gcZ(){return"Blokeatuta"},
 gc_(d){return"Utzi"},
 h2(d){return"Ezin da "+d+" URIa ireki"},
 gh3(){return"Aldatu gailuaren izena"},
@@ -84,7 +84,7 @@ iU(d,e){return d+"(e)k batzeko arauak aldatu ditu: "+e},
 iV(d){return d+"(e)k profileko abatarra aldatu du"},
 iW(d){return d+"(e)k gelaren ezizena aldatu du"},
 iX(d){return d+"(e)k gonbidapen-esteka aldatu du"},
-geN(){return"Aldatu pasahitza"},
+geM(){return"Aldatu pasahitza"},
 giL(){return"Aldatu zerbitzaria"},
 gh5(){return"Aldatu itxura"},
 gh4(){return"Taldearen izena aldatu"},
@@ -140,7 +140,7 @@ gjD(){return"Iluna"},
 hi(d,e){return d+", "+e},
 gjE(){return"Honek zure kontua desaktibatuko du. Ezin da desegin! Ziur zaude?"},
 gjF(){return"Erabiltzaile berrien defektuzko botere-maila"},
-ge_(d){return"Ezabatu"},
+ge0(d){return"Ezabatu"},
 gjH(){return"Ezabatu kontua"},
 gjI(){return"Mezuak ezabatu"},
 gfi(){return"Gailuak"},
@@ -161,7 +161,7 @@ gme(){return"Nork du txat honetara batzeko baimena eta nola aurkitu daiteke txat
 ghh(){return"Emoji eta pegatina propioak"},
 gmT(){return"Gehitu edo partekatu edozein txatetan erabil daitezkeen emoji edo pegatina propioak."},
 ghm(){return"Laburdura"},
-geR(){return"Txata hutsik dago"},
+geQ(){return"Txata hutsik dago"},
 gjS(){return"Gaitu emote-sorta txat guztietarako"},
 gf1(){return"Gaitu zifratzea"},
 gjT(){return"Ezingo duzu zifratzea ezgaitu. Ziur zaude?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderatzailea"},
 ghE(){return"Mututu txata"},
 ghF(){return"Txat berria"},
 gkA(){return"Egiaztaketa-eskaera berria!"},
-ge3(d){return"Hurrengoa"},
+ge4(d){return"Hurrengoa"},
 gf7(){return"Ez"},
 gkE(){return"Ez dago konexiorik zerbitzariarekin"},
 ghG(){return"Ez da emoterik aurkitu. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Gelaren bertsioa"},
 gi1(){return"Gorde fitxategia"},
 gem(d){return"Bilatu"},
 gfC(){return"Segurtasuna"},
-geK(d){return"Bidali"},
+geJ(d){return"Bidali"},
 gi3(){return"Bidali mezua"},
 gi4(){return"Bidali testu bezala"},
 gi5(){return"Bidali audioa"},
@@ -406,7 +406,7 @@ gl2(){return"Honaino irakurrita"},
 gkj(){return"Joan"},
 gkT(){return"Ireki esteka nabigatzailean"},
 glf(){return"\ud83d\ude2d O ez! Zerbaitek huts egin du. Nahi izanez gero, eman garatzaileei errorearen berri."},
-geJ(){return"salatu"},
+geI(){return"salatu"},
 gig(){return"Ezarri kolore-gaia:"},
 ght(){return"Gonbidatu"},
 gke(){return"\ud83d\udce8 Taldeko txatera gonbidapena"},
@@ -747,10 +747,10 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MG,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))
+x(B.MH,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["GchfbcR5zKaunzdU0bHozSOjVxQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["UEa57WAlwqhxUP6B+aqlowmQ2Iw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_314.part.js.map

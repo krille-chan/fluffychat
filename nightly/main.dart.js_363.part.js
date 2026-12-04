@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIl(){return new B.N2(A.dv("nl"))},
-N2:function N2(d){this.a=d}}
+dIx(){return new B.N3(A.dv("nl"))},
+N3:function N3(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[42],B)
-B.N2.prototype={
+B.N3.prototype={
 gpA(){return"Afbeelding wijzigen"},
 gru(){return"Linksom draaien"},
 grv(){return"Rechtsom draaien"},
@@ -13,12 +13,12 @@ gkv(){return"Spiegelen"},
 gpV(d){return"Opslaan"},
 gpz(){return"Tekenen"},
 glr(){return"Herstel"},
-geO(d){return"Ongedaan maken"},
+geN(d){return"Ongedaan maken"},
 gqJ(){return"Gummen"},
 gjB(){return"Bijsnijden"},
 glc(){return"Wachtwoord herhalen"},
 gkM(){return"Geen afbeeldingsbestand."},
-gbC(d){return"Verwijder"},
+gbE(d){return"Verwijder"},
 gkb(){return"Nu importeren"},
 gk9(){return"Emoji's importeren"},
 gka(){return"Uit zip-bestand importeren"},
@@ -66,7 +66,7 @@ gfY(){return"Van chat verbannen"},
 gfZ(){return"Verbannen"},
 iJ(d,e){return d+" verbant "+e},
 gh0(){return"Apparaat blokkeren"},
-gcY(){return"Geblokkeerd"},
+gcZ(){return"Geblokkeerd"},
 gc_(d){return"Annuleren"},
 h2(d){return"Kan de URI "+d+" niet openen"},
 gh3(){return"Apparaatnaam wijzigen"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" heeft de toetredingsregels gewijzigd in: "+e},
 iV(d){return d+"'s avatar is gewijzigd"},
 iW(d){return d+" heeft de chat aliassen gewijzigd"},
 iX(d){return d+" heeft de uitnodigingslink gewijzigd"},
-geN(){return"Wachtwoord wijzigen"},
+geM(){return"Wachtwoord wijzigen"},
 giL(){return"Homeserver wijzigen"},
 gh5(){return"Je stijl veranderen"},
 gh4(){return"Groepsnaam wijzigen"},
@@ -141,7 +141,7 @@ gjD(){return"Donker"},
 hi(d,e){return d+", "+e},
 gjE(){return"Hierdoor wordt je account gedeactiveerd. Dit kan niet ongedaan gemaakt worden! Weet je het zeker?"},
 gjF(){return"Standaard rechten-niveau voor nieuwe personen"},
-ge_(d){return"Verwijderen"},
+ge0(d){return"Verwijderen"},
 gjH(){return"Account verwijderen"},
 gjI(){return"Bericht verwijderen"},
 gfi(){return"Apparaten"},
@@ -162,7 +162,7 @@ gme(){return"Wie mag toetreden tot deze chat en hoe de chat ontdekt kan worden."
 ghh(){return"Aangepaste emoji's en stickers"},
 gmT(){return"Voeg toe of deel aangepaste emoji's en stickers die in elke chat gebruikt kunnen worden."},
 ghm(){return"Emoticon korte code"},
-geR(){return"Lege chat"},
+geQ(){return"Lege chat"},
 gjS(){return"Emoticonpakket overal inschakelen"},
 gf1(){return"Versleuteling inschakelen"},
 gjT(){return"Je kunt de versleuteling hierna niet meer uitschakelen. Weet je het zeker?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderator"},
 ghE(){return"Chat dempen"},
 ghF(){return"Nieuwe chat"},
 gkA(){return"Nieuw verificatieverzoek!"},
-ge3(d){return"Volgende"},
+ge4(d){return"Volgende"},
 gf7(){return"Nee"},
 gkE(){return"Geen verbinding met de server"},
 ghG(){return"Geen emoticons gevonden. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Kamerversie"},
 gi1(){return"Bestand opslaan"},
 gem(d){return"Zoeken"},
 gfC(){return"Beveiliging"},
-geK(d){return"Verstuur"},
+geJ(d){return"Verstuur"},
 gi3(){return"Stuur een bericht"},
 gi4(){return"Als tekst versturen"},
 gi5(){return"Audio versturen"},
@@ -407,7 +407,7 @@ gl2(){return"Lees tot hier"},
 gkj(){return"Spring"},
 gkT(){return"Link in browser openen"},
 glf(){return"\ud83d\ude2d Oh nee. Er is iets misgegaan. Probeer het later nog eens. Als je wilt, kun je de bug rapporteren aan de ontwikkelaars."},
-geJ(){return"Rapporteer"},
+geI(){return"Rapporteer"},
 gig(){return"Kleurthema instellen:"},
 ght(){return"Uitnodigen"},
 gke(){return"\ud83d\udce8 Groeps-chat uitnodiging"},
@@ -748,9 +748,9 @@ gqB(){return"Afwijzen en blokkeren"},
 q0(d,e){return d+" heeft je uitgenodigd voor de chat '"+e+"'."},
 q1(d,e){return d+" heeft je uitgenodigd voor de space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N2,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
-(a=>{a["azY73OzCnJP/Khi/HkXlWis6VAk="]=a.current})($__dart_deferred_initializers__);
+y(B.N3,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
+(a=>{a["kyiYZVvHEzOD4spMZQrz9i/MEPY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_363.part.js.map

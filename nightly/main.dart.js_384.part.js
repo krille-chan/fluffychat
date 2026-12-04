@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dID(){return new B.Nj(A.dv("vi"))},
-Nj:function Nj(d){this.a=d}}
+dIP(){return new B.Nk(A.dv("vi"))},
+Nk:function Nk(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[57],B)
-B.Nj.prototype={
+B.Nk.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Nh\u1eadp l\u1ea1i m\u1eadt kh\u1ea9u"},
 gkM(){return"Kh\xf4ng ph\u1ea3i t\u1ec7p \u1ea3nh."},
-gbC(d){return"Lo\u1ea1i b\u1ecf"},
+gbE(d){return"Lo\u1ea1i b\u1ecf"},
 gkb(){return"Nh\u1eadp v\xe0o"},
 gk9(){return"Nh\u1eadp Bi\u1ec3u c\u1ea3m"},
 gka(){return"Nh\u1eadp v\xe0o t\u1eeb t\u1ec7p .zip"},
@@ -66,7 +66,7 @@ gfY(){return"C\u1ea5m kh\u1ecfi cu\u1ed9c tr\xf2 chuy\u1ec7n"},
 gfZ(){return"\u0110\xe3 b\u1ecb c\u1ea5m"},
 iJ(d,e){return d+" \u0111\xe3 c\u1ea5m "+e},
 gh0(){return"Thi\u1ebft b\u1ecb b\u1ecb ch\u1eb7n"},
-gcY(){return"\u0110\xe3 ch\u1eb7n"},
+gcZ(){return"\u0110\xe3 ch\u1eb7n"},
 gc_(d){return"H\u1ee7y"},
 h2(d){return"Can't open the URI "+d},
 gh3(){return"Thay \u0111\u1ed5i t\xean thi\u1ebft b\u1ecb"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" changed the join rules to: "+e},
 iV(d){return d+" \u0111\xe3 thay \u0111\u1ed5i \u1ea3nh \u0111\u1ea1i di\u1ec7n c\u1ee7a m\xecnh"},
 iW(d){return d+" \u0111\xe3 \u0111\u1ed5i \u0111\u1ecba ch\u1ec9 ph\xf2ng chat"},
 iX(d){return d+" \u0111\xe3 thay \u0111\u1ed5i \u0111\u01b0\u1eddng d\u1eabn m\u1eddi"},
-geN(){return"Thay \u0111\u1ed5i m\u1eadt kh\u1ea9u"},
+geM(){return"Thay \u0111\u1ed5i m\u1eadt kh\u1ea9u"},
 giL(){return"Thay \u0111\u1ed5i m\xe1y ch\u1ee7 nh\xe0"},
 gh5(){return"Change your style"},
 gh4(){return"Thay \u0111\u1ed5i t\xean nh\xf3m"},
@@ -140,7 +140,7 @@ gjD(){return"Dark"},
 hi(d,e){return d+", "+e},
 gjE(){return"Vi\u1ec7c n\xe0y s\u1ebd v\xf4 hi\u1ec7u ho\xe1 t\xe0i kho\u1ea3n c\u1ee7a b\u1ea1n. \u0110i\u1ec1u n\xe0y kh\xf4ng th\u1ec3 \u0111\u1ea3o ng\u01b0\u1ee3c \u0111\u01b0\u1ee3c! B\u1ea1n ch\u1eafc l\xe0 v\u1eabn mu\u1ed1n ti\u1ebfp t\u1ee5c ch\u1ee9?"},
 gjF(){return"Default permission level for new users"},
-ge_(d){return"Xo\xe1"},
+ge0(d){return"Xo\xe1"},
 gjH(){return"Xo\xe1 t\xe0i kho\u1ea3n"},
 gjI(){return"Xo\xe1 tin nh\u1eafn"},
 gfi(){return"C\xe1c thi\u1ebft b\u1ecb"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"Emote shortcode"},
-geR(){return"Empty chat"},
+geQ(){return"Empty chat"},
 gjS(){return"Enable emote pack globally"},
 gf1(){return"Enable encryption"},
 gjT(){return"You won't be able to disable the encryption anymore. Are you sure?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Mute chat"},
 ghF(){return"New chat"},
 gkA(){return"New verification request!"},
-ge3(d){return"Ti\u1ebfp"},
+ge4(d){return"Ti\u1ebfp"},
 gf7(){return"No"},
 gkE(){return"No connection to the server"},
 ghG(){return"No emotes found. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Room version"},
 gi1(){return"Save file"},
 gem(d){return"Search"},
 gfC(){return"Security"},
-geK(d){return"Send"},
+geJ(d){return"Send"},
 gi3(){return"Send a message"},
 gi4(){return"Send as text"},
 gi5(){return"Send audio"},
@@ -406,7 +406,7 @@ gl2(){return"\u0110\u1ecdc t\u1edbi \u0111\xe2y"},
 gkj(){return"\u0110i t\u1edbi"},
 gkT(){return"M\u1edf \u0111\u01b0\u1eddng d\u1eabn trong tr\xecnh duy\u1ec7t"},
 glf(){return"\ud83d\ude2d \xd4i. C\xf3 l\u1ed7i x\u1ea3y ra. B\u1ea1n c\xf3 th\u1ec3 b\xe1o c\xe1o l\u1ed7i t\u1edbi nh\xe0 ph\xe1t tri\u1ec3n n\u1ebfu mu\u1ed1n."},
-geJ(){return"b\xe1o c\xe1o"},
+geI(){return"b\xe1o c\xe1o"},
 gig(){return"Ch\u1ecdn m\xe0u giao di\u1ec7n:"},
 ght(){return"M\u1eddi"},
 gke(){return"\ud83d\udce8 M\u1eddi nh\xf3m tr\xf2 chuy\u1ec7n"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nj,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nj":{"aX":[]}}'))};
-(a=>{a["IsfQ4V7zIQ7QwZt+uh4IP1mmr4E="]=a.current})($__dart_deferred_initializers__);
+y(B.Nk,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nk":{"aX":[]}}'))};
+(a=>{a["g4k134RnRsNlbiDaRuYfIcoGNGw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_384.part.js.map

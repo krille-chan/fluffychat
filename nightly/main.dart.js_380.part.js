@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIA(){return new B.Ng(A.dv("tr"))},
-Ng:function Ng(d){this.a=d}}
+dIM(){return new B.Nh(A.dv("tr"))},
+Nh:function Nh(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[54],B)
-B.Ng.prototype={
+B.Nh.prototype={
 gpA(){return"G\xf6rseli d\xfczenle"},
 gru(){return"Sola d\xf6nd\xfcr"},
 grv(){return"Sa\u011fa d\xf6nd\xfcr"},
@@ -13,12 +13,12 @@ gkv(){return"Yans\u0131t"},
 gpV(d){return"Kaydet"},
 gpz(){return"\xc7iz"},
 glr(){return"Geri"},
-geO(d){return"Sil"},
+geN(d){return"Sil"},
 gqJ(){return"Silgi"},
 gjB(){return"K\u0131rpmak"},
 glc(){return"Parolay\u0131 tekrarlay\u0131n"},
 gkM(){return"Bir resim dosyas\u0131 de\u011fil."},
-gbC(d){return"Kald\u0131r"},
+gbE(d){return"Kald\u0131r"},
 gkb(){return"\u015eimdi i\xe7e aktar"},
 gk9(){return"\u0130fadeleri \u0130\xe7e Aktar"},
 gka(){return".zip dosyas\u0131ndan i\xe7e aktar"},
@@ -66,7 +66,7 @@ gfY(){return"Sohbetten engelle"},
 gfZ(){return"Engellendi"},
 iJ(d,e){return d+", "+e+" ki\u015fisini engelledi"},
 gh0(){return"Ayg\u0131t\u0131 Engelle"},
-gcY(){return"Engellendi"},
+gcZ(){return"Engellendi"},
 gc_(d){return"\u0130ptal"},
 h2(d){return d+" URI'si a\xe7\u0131lam\u0131yor"},
 gh3(){return"Ayg\u0131t ad\u0131n\u0131 de\u011fi\u015ftir"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" kat\u0131l\u0131m kurallar\u0131n\u0131 de\u011fi\u015ftirdi:
 iV(d){return d+" avatar\u0131n\u0131 de\u011fi\u015ftirdi"},
 iW(d){return d+" oda takma adlar\u0131n\u0131 de\u011fi\u015ftirdi"},
 iX(d){return d+" davet ba\u011flant\u0131s\u0131n\u0131 de\u011fi\u015ftirdi"},
-geN(){return"Parolay\u0131 de\u011fi\u015ftir"},
+geM(){return"Parolay\u0131 de\u011fi\u015ftir"},
 giL(){return"Ana sunucuyu de\u011fi\u015ftir"},
 gh5(){return"Tarz\u0131n\u0131z\u0131 de\u011fi\u015ftirin"},
 gh4(){return"Grubun ad\u0131n\u0131 de\u011fi\u015ftir"},
@@ -140,7 +140,7 @@ gjD(){return"Koyu"},
 hi(d,e){return d+", "+e},
 gjE(){return"Bu, kullan\u0131c\u0131 hesab\u0131n\u0131z\u0131 devre d\u0131\u015f\u0131 b\u0131rakacak. Bu geri al\u0131namaz! Emin misiniz?"},
 gjF(){return"Yeni kullan\u0131c\u0131lar i\xe7i \xf6ntan\u0131ml\u0131 izin seviyesi"},
-ge_(d){return"Sil"},
+ge0(d){return"Sil"},
 gjH(){return"Hesab\u0131 sil"},
 gjI(){return"Mesaj\u0131 sil"},
 gfi(){return"Ayg\u0131tlar"},
@@ -161,7 +161,7 @@ gme(){return"Bu sohbete kimlerin kat\u0131lmas\u0131na izin verilir ve sohbet na
 ghh(){return"\xd6zel emojiler ve \xe7\u0131kartmalar"},
 gmT(){return"Herhangi bir sohbette kullan\u0131labilecek \xf6zel emojiler veya \xe7\u0131kartmalar ekleyin veya payla\u015f\u0131n."},
 ghm(){return"\u0130fade k\u0131sa kodu"},
-geR(){return"Bo\u015f sohbet"},
+geQ(){return"Bo\u015f sohbet"},
 gjS(){return"\u0130fade paketini k\xfcresel olarak etkinle\u015ftir"},
 gf1(){return"\u015eifrelemeyi etkinle\u015ftir"},
 gjT(){return"Art\u0131k \u015fifrelemeyi devre d\u0131\u015f\u0131 b\u0131rakamayacaks\u0131n\u0131z. Emin misiniz?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderat\xf6r"},
 ghE(){return"Sohbeti sessize al"},
 ghF(){return"Yeni sohbet"},
 gkA(){return"Yeni do\u011frulama iste\u011fi!"},
-ge3(d){return"\u0130leri"},
+ge4(d){return"\u0130leri"},
 gf7(){return"Hay\u0131r"},
 gkE(){return"Sunucuyla ba\u011flant\u0131 yok"},
 ghG(){return"\u0130fade bulunamad\u0131. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Oda s\xfcr\xfcm\xfc"},
 gi1(){return"Dosyay\u0131 kaydet"},
 gem(d){return"Ara"},
 gfC(){return"G\xfcvenlik"},
-geK(d){return"G\xf6nder"},
+geJ(d){return"G\xf6nder"},
 gi3(){return"Bir mesaj g\xf6nder"},
 gi4(){return"Metin olarak g\xf6nder"},
 gi5(){return"Ses g\xf6nder"},
@@ -406,7 +406,7 @@ gl2(){return"Buraya kadar oku"},
 gkj(){return"Atla"},
 gkT(){return"Ba\u011flant\u0131y\u0131 taray\u0131c\u0131da a\xe7"},
 glf(){return"\ud83d\ude2d Olamaz. Bir \u015feyler yanl\u0131\u015f gitti. \u0130sterseniz bu hatay\u0131 geli\u015ftiricilere bildirebilirsiniz."},
-geJ(){return"bildir"},
+geI(){return"bildir"},
 gig(){return"Renk temas\u0131n\u0131 ayarla:"},
 ght(){return"Davet et"},
 gke(){return"\ud83d\udce8 Grup sohbetine davet et"},
@@ -747,10 +747,10 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Ng,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Ng":{"aX":[]}}'))
+x(B.Nh,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nh":{"aX":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["PgYr2M3jw5kF/jRQheuUR+qpPeU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ka8msKpwIQBn7cydZcGCwmICARM="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_380.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIw(){return new B.Nc(A.dv("sv"))},
-Nc:function Nc(d){this.a=d}}
+dII(){return new B.Nd(A.dv("sv"))},
+Nd:function Nd(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[50],B)
-B.Nc.prototype={
+B.Nd.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Upprepa l\xf6senord"},
 gkM(){return"Inte en bildfil."},
-gbC(d){return"Ta bort"},
+gbE(d){return"Ta bort"},
 gkb(){return"Importera nu"},
 gk9(){return"Importera emojier"},
 gka(){return"Importera fr\xe5n .zip-fil"},
@@ -66,7 +66,7 @@ gfY(){return"Bannlys fr\xe5n chatt"},
 gfZ(){return"Bannlyst"},
 iJ(d,e){return d+" bannl\xf6s "+e},
 gh0(){return"Blockera Enhet"},
-gcY(){return"Blockerad"},
+gcZ(){return"Blockerad"},
 gc_(d){return"Avbryt"},
 h2(d){return"Kan inte \xf6ppna URL "+d},
 gh3(){return"\xc4ndra enhetsnamn"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" \xe4ndrade anslutningsreglerna till "+e},
 iV(d){return d+" \xe4ndrade sin avatar"},
 iW(d){return d+" \xe4ndrade rummets alias"},
 iX(d){return d+" \xe4ndrade inbjudningsl\xe4nken"},
-geN(){return"\xc4ndra l\xf6senord"},
+geM(){return"\xc4ndra l\xf6senord"},
 giL(){return"\xc4ndra hemserver"},
 gh5(){return"\xc4ndra din stil"},
 gh4(){return"\xc4ndra namn p\xe5 gruppen"},
@@ -140,7 +140,7 @@ gjD(){return"M\xf6rkt"},
 hi(d,e){return d+", "+e},
 gjE(){return"Detta kommer att avaktivera ditt konto. Det h\xe4r g\xe5r inte att \xe5ngra! \xc4r du s\xe4ker?"},
 gjF(){return"Standard beh\xf6righetsniv\xe5"},
-ge_(d){return"Radera"},
+ge0(d){return"Radera"},
 gjH(){return"Ta bort konto"},
 gjI(){return"Ta bort meddelande"},
 gfi(){return"Enheter"},
@@ -161,7 +161,7 @@ gme(){return"Vem som \xe4r till\xe5ten att g\xe5 med i chatten och hur chatten k
 ghh(){return"Egna emojis och klisterm\xe4rken"},
 gmT(){return"L\xe4gg till eller dela egna emojis eller klisterm\xe4rken som kan anv\xe4ndas i alla chattar."},
 ghm(){return"Dekal kod"},
-geR(){return"Tom chatt"},
+geQ(){return"Tom chatt"},
 gjS(){return"Aktivera dekal-paket globalt"},
 gf1(){return"Aktivera kryptering"},
 gjT(){return"Du kommer inte ha fortsatt m\xf6jlighet till att inaktivera krypteringen. \xc4r du s\xe4ker?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Tysta chatt"},
 ghF(){return"Ny chatt"},
 gkA(){return"Ny verifikationsbeg\xe4ran!"},
-ge3(d){return"N\xe4sta"},
+ge4(d){return"N\xe4sta"},
 gf7(){return"Nej"},
 gkE(){return"Ingen anslutning till servern"},
 ghG(){return"Hittade inga dekaler. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Rum version"},
 gi1(){return"Spara fil"},
 gem(d){return"S\xf6k"},
 gfC(){return"S\xe4kerhet"},
-geK(d){return"Skicka"},
+geJ(d){return"Skicka"},
 gi3(){return"Skicka ett meddelande"},
 gi4(){return"Skicka som text"},
 gi5(){return"Skicka ljud"},
@@ -406,7 +406,7 @@ gl2(){return"L\xe4s upp till hit"},
 gkj(){return"Hoppa"},
 gkT(){return"\xd6ppna l\xe4nk i webbl\xe4sare"},
 glf(){return"\ud83d\ude2d \xc5h nej. N\xe5got gick fel. Om du vill ian du rapportera denna bugg till utvecklarna."},
-geJ(){return"rapportera"},
+geI(){return"rapportera"},
 gig(){return"V\xe4lj f\xe4rgtema:"},
 ght(){return"Bjud in"},
 gke(){return"\ud83d\udce8 Gruppchattsinbjudan"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nc,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
-(a=>{a["+4ABTgKQwoCpTBGN/yGWPEpjODo="]=a.current})($__dart_deferred_initializers__);
+y(B.Nd,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nd":{"aX":[]}}'))};
+(a=>{a["YovW8zw7TverneFGznm9rHe+11Y="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_376.part.js.map

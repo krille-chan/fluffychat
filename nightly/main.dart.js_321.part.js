@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI2(){return new B.MK(A.dv("fr"))},
-MK:function MK(d){this.a=d}}
+dIe(){return new B.ML(A.dv("fr"))},
+ML:function ML(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[23],B)
-B.MK.prototype={
+B.ML.prototype={
 gpA(){return"\xc9diter l\u2019image"},
 gru(){return"Tourner vers la gauche"},
 grv(){return"Tourner vers la droite"},
@@ -13,12 +13,12 @@ gkv(){return"Miroir"},
 gpV(d){return"Sauvegarder"},
 gpz(){return"Dessiner"},
 glr(){return"Annuler"},
-geO(d){return"Effacer"},
+geN(d){return"Effacer"},
 gqJ(){return"Gomme"},
 gjB(){return"Rogner"},
 glc(){return"R\xe9p\xe9tez le mot de passe"},
 gkM(){return"Pas un fichier image."},
-gbC(d){return"Supprimer"},
+gbE(d){return"Supprimer"},
 gkb(){return"Importer maintenant"},
 gk9(){return"Importer des \xc9motic\xf4nes"},
 gka(){return"Importer depuis un fichier .zip"},
@@ -66,7 +66,7 @@ gfY(){return"Bannir de la discussion"},
 gfZ(){return"Banni"},
 iJ(d,e){return d+" a banni "+e},
 gh0(){return"Bloquer l'appareil"},
-gcY(){return"Bloqu\xe9"},
+gcZ(){return"Bloqu\xe9"},
 gc_(d){return"Annuler"},
 h2(d){return"Impossible d'ouvrir l'URI "+d},
 gh3(){return"Modifier le nom de l'appareil"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" a chang\xe9 les r\xe8gles d'acc\xe8s \xe0 la discussion en : 
 iV(d){return d+" a chang\xe9 son avatar"},
 iW(d){return d+" a chang\xe9 les adresses du salon"},
 iX(d){return d+" a chang\xe9 le lien d'invitation"},
-geN(){return"Changer de mot de passe"},
+geM(){return"Changer de mot de passe"},
 giL(){return"Changer le serveur d'accueil"},
 gh5(){return"Changez votre style"},
 gh4(){return"Changer le nom du groupe"},
@@ -141,7 +141,7 @@ gjD(){return"Sombre"},
 hi(d,e){return d+", "+e},
 gjE(){return"Cette op\xe9ration va d\xe9sactiver votre compte. Une fois cette action effectu\xe9e, aucun retour en arri\xe8re n'est possible\xa0! \xcates-vous s\xfbr\xb7e\xa0?"},
 gjF(){return"Niveau d'autorisation par d\xe9faut pour les arrivants"},
-ge_(d){return"Supprimer"},
+ge0(d){return"Supprimer"},
 gjH(){return"Supprimer le compte"},
 gjI(){return"Supprimer le message"},
 gfi(){return"Appareils"},
@@ -162,7 +162,7 @@ gme(){return"Qui est autoris\xe9 \xe0 rejoindre cette discussion et comment la d
 ghh(){return"\xc9motic\xf4nes et autocollants personnalis\xe9s"},
 gmT(){return"Ajoutez ou partagez des \xe9motic\xf4nes ou autocollants personnalis\xe9s qui peuvent \xeatre utilis\xe9s dans n'importe quelle discussion."},
 ghm(){return"Raccourci de l'\xe9motic\xf4ne"},
-geR(){return"Discussion vide"},
+geQ(){return"Discussion vide"},
 gjS(){return"Activer globalement le pack d'\xe9motic\xf4nes"},
 gf1(){return"Activer le chiffrement"},
 gjT(){return"Vous ne pourrez plus d\xe9sactiver le chiffrement. \xcates-vous s\xfbr(e)\xa0?"},
@@ -233,7 +233,7 @@ gkw(){return"Mod\xe9rateur\xb7rice"},
 ghE(){return"Mettre la discussion en sourdine"},
 ghF(){return"Nouvelle discussion"},
 gkA(){return"Nouvelle demande de v\xe9rification !"},
-ge3(d){return"Suivant"},
+ge4(d){return"Suivant"},
 gf7(){return"Non"},
 gkE(){return"Aucune connexion au serveur"},
 ghG(){return"Aucune \xe9motic\xf4ne trouv\xe9e. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Version du salon"},
 gi1(){return"Enregistrer le fichier"},
 gem(d){return"Rechercher"},
 gfC(){return"S\xe9curit\xe9"},
-geK(d){return"Envoyer"},
+geJ(d){return"Envoyer"},
 gi3(){return"Envoyer un message"},
 gi4(){return"Envoyer un texte"},
 gi5(){return"Envoyer un fichier audio"},
@@ -407,7 +407,7 @@ gl2(){return"Lisez jusqu\u2019ici"},
 gkj(){return"Sauter"},
 gkT(){return"Ouvrir le lien dans le navigateur"},
 glf(){return"\ud83d\ude2d Oh non. Quelque chose s'est mal pass\xe9. Si vous le souhaitez, vous pouvez signaler ce bogue aux d\xe9veloppeurs."},
-geJ(){return"signaler"},
+geI(){return"signaler"},
 gig(){return"D\xe9finir la couleur du th\xe8me\xa0:"},
 ght(){return"Inviter"},
 gke(){return"\ud83d\udce8 Inviter \xe0 une discussion de groupe"},
@@ -748,9 +748,9 @@ gqB(){return"Refuser et bloquer"},
 q0(d,e){return d+" vous a invit\xe9 dans la discussion '"+e+"'."},
 q1(d,e){return d+" vous a invit\xe9 dans l'espace '"+e+"'."},
 fG(d,e){return d+"\xa0: "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MK,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MK":{"aX":[]}}'))};
-(a=>{a["w9Zh6OgvlUhwYQ05WKJXeBbbunU="]=a.current})($__dart_deferred_initializers__);
+y(B.ML,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"ML":{"aX":[]}}'))};
+(a=>{a["PParkPrlPQtlSmgkMVc4BoZlq+Q="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_321.part.js.map

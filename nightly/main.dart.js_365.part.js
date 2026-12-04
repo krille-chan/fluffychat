@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIm(){return new B.N3(A.dv("pl"))},
-N3:function N3(d){this.a=d}}
+dIy(){return new B.N4(A.dv("pl"))},
+N4:function N4(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[43],B)
-B.N3.prototype={
+B.N4.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Powt\xf3rz has\u0142o"},
 gkM(){return"To nie jest plik obrazu."},
-gbC(d){return"Usu\u0144"},
+gbE(d){return"Usu\u0144"},
 gkb(){return"Zaimportuj teraz"},
 gk9(){return"Zaimportuj emoji"},
 gka(){return"Zaimportuj z pliku .zip"},
@@ -66,7 +66,7 @@ gfY(){return"Ban w czacie"},
 gfZ(){return"Zbanowany/-a"},
 iJ(d,e){return d+" zbanowa\u0142/-a "+e},
 gh0(){return"Zablokuj urz\u0105dzenie"},
-gcY(){return"Zablokowane"},
+gcZ(){return"Zablokowane"},
 gc_(d){return"Anuluj"},
 h2(d){return"Nie mo\u017cna otworzy\u0107 linku "+d},
 gh3(){return"Zmie\u0144 nazw\u0119 urz\u0105dzenia"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" zmieni\u0142(a) zasady wej\u015bcia na "+e},
 iV(d){return d+" zmieni\u0142(a) zdj\u0119cie profilowe"},
 iW(d){return d+" zmieni\u0142(a) alias pokoju"},
 iX(d){return d+" zmieni\u0142(a) link z zaproszeniem do pokoju"},
-geN(){return"Zmie\u0144 has\u0142o"},
+geM(){return"Zmie\u0144 has\u0142o"},
 giL(){return"Zmie\u0144 serwer domy\u015blny"},
 gh5(){return"Zmie\u0144 sw\xf3j styl"},
 gh4(){return"Zmie\u0144 nazw\u0119 grupy"},
@@ -140,7 +140,7 @@ gjD(){return"Ciemny"},
 hi(d,e){return d+" "+e},
 gjE(){return"To zdezaktywuje twoje konto. To jest nieodwracalne! Na pewno chcesz to zrobi\u0107?"},
 gjF(){return"Domy\u015blny poziom uprawnie\u0144 dla nowych u\u017cytkownik\xf3w"},
-ge_(d){return"Usu\u0144"},
+ge0(d){return"Usu\u0144"},
 gjH(){return"Usu\u0144 konto"},
 gjI(){return"Usu\u0144 wiadomo\u015b\u0107"},
 gfi(){return"Urz\u0105dzenia"},
@@ -161,7 +161,7 @@ gme(){return"Kto mo\u017ce do\u0142\u0105czy\u0107 do tego czatu i w jaki spos\x
 ghh(){return"W\u0142asne emotikony i naklejki"},
 gmT(){return"Dodaj lub podziel si\u0119 w\u0142asnymi emotikonami i naklejkami, kt\xf3re b\u0119d\u0105 mog\u0142y by\u0107 u\u017cyte w dowolnym czacie."},
 ghm(){return"Skr\xf3cony kod emotikonu"},
-geR(){return"Pusty czat"},
+geQ(){return"Pusty czat"},
 gjS(){return"W\u0142\u0105cz paczk\u0119 emotikon\xf3w globalnie"},
 gf1(){return"W\u0142\u0105cz szyfowanie"},
 gjT(){return"Nie b\u0119dziesz ju\u017c m\xf3g\u0142 wy\u0142\u0105czy\u0107 szyfrowania. Jeste\u015b pewny?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderator"},
 ghE(){return"Wycisz czat"},
 ghF(){return"Nowa rozmowa"},
 gkA(){return"Nowa pro\u015bba o weryfikacj\u0119!"},
-ge3(d){return"Dalej"},
+ge4(d){return"Dalej"},
 gf7(){return"Nie"},
 gkE(){return"Brak po\u0142\u0105czenia z serwerem"},
 ghG(){return"Nie znaleziono \u017cadnych emotikon\xf3w. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Wersja pokoju"},
 gi1(){return"Zapisz plik"},
 gem(d){return"Szukaj"},
 gfC(){return"Bezpiecze\u0144stwo"},
-geK(d){return"Wy\u015blij"},
+geJ(d){return"Wy\u015blij"},
 gi3(){return"Wy\u015blij wiadomo\u015b\u0107"},
 gi4(){return"Wy\u015blij jako tekst"},
 gi5(){return"Wy\u015blij d\u017awi\u0119k"},
@@ -406,7 +406,7 @@ gl2(){return"Czytaj do tego miejsca"},
 gkj(){return"Przejd\u017a"},
 gkT(){return"Otw\xf3rz link w przegl\u0105darce"},
 glf(){return"\ud83d\ude2d O nie! Co\u015b posz\u0142o nie tak. Spr\xf3buj ponownie p\xf3\u017aniej. Je\u015bli chcesz, mo\u017cesz zg\u0142osi\u0107 ten b\u0142\u0105d autorom programu."},
-geJ(){return"zg\u0142o\u015b"},
+geI(){return"zg\u0142o\u015b"},
 gig(){return"Ustal styl kolor\xf3w:"},
 ght(){return"Zaproszenie"},
 gke(){return"\ud83d\udce8 Zaproszenie do rozmowy grupowej"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N3,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
-(a=>{a["3IU3opZgN695qvCoOqADophoi1M="]=a.current})($__dart_deferred_initializers__);
+y(B.N4,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N4":{"aX":[]}}'))};
+(a=>{a["/omPuQIsQ3X5EB6gf6fY8W1vsJk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_365.part.js.map

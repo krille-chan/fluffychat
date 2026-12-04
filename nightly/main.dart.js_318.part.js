@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI0(){return new B.MI(A.dv("fi"))},
-MI:function MI(d){this.a=d}}
+dIc(){return new B.MJ(A.dv("fi"))},
+MJ:function MJ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[21],B)
-B.MI.prototype={
+B.MJ.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"Save"},
 gpz(){return"Draw"},
 glr(){return"Undo"},
-geO(d){return"Clear"},
+geN(d){return"Clear"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Salasana uudelleen"},
 gkM(){return"T\xe4m\xe4 ei ole kuvatiedosto."},
-gbC(d){return"Poista"},
+gbE(d){return"Poista"},
 gkb(){return"Tuo nyt"},
 gk9(){return"Tuo emojit"},
 gka(){return"Tuo .zip -tiedostosta"},
@@ -66,7 +66,7 @@ gfY(){return"Anna porttikielto keskusteluun"},
 gfZ(){return"Porttikiellossa"},
 iJ(d,e){return d+" antoi porttikiellon k\xe4ytt\xe4j\xe4lle "+e},
 gh0(){return"Est\xe4 laite"},
-gcY(){return"Estetty"},
+gcZ(){return"Estetty"},
 gc_(d){return"Peruuta"},
 h2(d){return"URI-osoitetta "+d+" ei voida avata"},
 gh3(){return"Vaihda laitteen nime\xe4"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" asetti liittymiss\xe4\xe4nn\xf6iksi: "+e},
 iV(d){return d+" vaihtoi profiilikuvaansa"},
 iW(d){return d+" muutti huoneen aliaksia"},
 iX(d){return d+" muutti kutsulinkki\xe4"},
-geN(){return"Vaihda salasana"},
+geM(){return"Vaihda salasana"},
 giL(){return"Vaihda kotipalvelinta"},
 gh5(){return"Vaihda tyyli\xe4si"},
 gh4(){return"Vaihda ryhm\xe4n nime\xe4"},
@@ -140,7 +140,7 @@ gjD(){return"Tumma"},
 hi(d,e){return d+", "+e},
 gjE(){return"T\xe4m\xe4 poistaa tunnuksesi k\xe4yt\xf6st\xe4. T\xe4t\xe4 ei voi kumota! Oletko varma?"},
 gjF(){return"Uusien k\xe4ytt\xe4jien oikeuksien oletustaso"},
-ge_(d){return"Poista"},
+ge0(d){return"Poista"},
 gjH(){return"Poista tunnus"},
 gjI(){return"Poista viesti"},
 gfi(){return"Laitteet"},
@@ -161,7 +161,7 @@ gme(){return"Kuka voi liitty\xe4 t\xe4h\xe4n pikakeskusteluun ja miten pikakesku
 ghh(){return"Mukautetut emojit ja tarrat"},
 gmT(){return"Lis\xe4\xe4 tai jaa mukautettuja emojeja tai tarroja, joita voidaan k\xe4ytt\xe4\xe4 miss\xe4 tahansa pikakeskustelussa."},
 ghm(){return"Emote-lyhytkoodi"},
-geR(){return"Tyhj\xe4 keskustelu"},
+geQ(){return"Tyhj\xe4 keskustelu"},
 gjS(){return"Ota emote-paketti k\xe4ytt\xf6\xf6n kaikkialla"},
 gf1(){return"Ota salaus k\xe4ytt\xf6\xf6n"},
 gjT(){return"Et voi poistaa salausta my\xf6hemmin. Oletko varma?"},
@@ -232,7 +232,7 @@ gkw(){return"Valvoja"},
 ghE(){return"Vaienna keskustelu"},
 ghF(){return"Uusi keskustelu"},
 gkA(){return"Uusi varmennuspyynt\xf6!"},
-ge3(d){return"Seuraava"},
+ge4(d){return"Seuraava"},
 gf7(){return"Ei"},
 gkE(){return"Ei yhteytt\xe4 palvelimeen"},
 ghG(){return"Emoteja ei l\xf6ytynyt. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Huoneen versio"},
 gi1(){return"Tallenna tiedosto"},
 gem(d){return"Hae"},
 gfC(){return"Turvallisuus"},
-geK(d){return"L\xe4het\xe4"},
+geJ(d){return"L\xe4het\xe4"},
 gi3(){return"L\xe4het\xe4 viesti"},
 gi4(){return"L\xe4het\xe4 tekstin\xe4"},
 gi5(){return"L\xe4het\xe4 \xe4\xe4niviesti"},
@@ -406,7 +406,7 @@ gl2(){return"Luettu t\xe4h\xe4n asti"},
 gkj(){return"Hypp\xe4\xe4"},
 gkT(){return"Avaa linkki selaimessa"},
 glf(){return"\ud83d\ude2d Voi ei. Jokin meni pieleen. Halutessasi voit ilmoittaa ongelman kehitt\xe4jille."},
-geJ(){return"ilmoita"},
+geI(){return"ilmoita"},
 gig(){return"Aseta v\xe4riteema:"},
 ght(){return"Kutsu"},
 gke(){return"\ud83d\udce8 Kutsu ryhm\xe4keskusteluun"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MI,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MI":{"aX":[]}}'))};
-(a=>{a["tpoctjp3sMQZhG6qIuYjtsuCZuc="]=a.current})($__dart_deferred_initializers__);
+y(B.MJ,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))};
+(a=>{a["e/75QWptyTXvV/wwCqD0yxBRUq4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_318.part.js.map

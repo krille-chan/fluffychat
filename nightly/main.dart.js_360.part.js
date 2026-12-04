@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIk(){return new B.N1(A.dv("nb"))},
-N1:function N1(d){this.a=d}}
+dIw(){return new B.N2(A.dv("nb"))},
+N2:function N2(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[41],B)
-B.N1.prototype={
+B.N2.prototype={
 gpA(){return"Rediger bilde"},
 gru(){return"Roter til venstre"},
 grv(){return"Roter til h\xf8yre"},
@@ -13,12 +13,12 @@ gkv(){return"Speil"},
 gpV(d){return"Lagre"},
 gpz(){return"Tegn"},
 glr(){return"Angre"},
-geO(d){return"T\xf8m"},
+geN(d){return"T\xf8m"},
 gqJ(){return"Viskel\xe6r"},
 gjB(){return"Beskj\xe6r"},
 glc(){return"Gjenta passord"},
 gkM(){return"Ikke en bildefil."},
-gbC(d){return"Fjern"},
+gbE(d){return"Fjern"},
 gkb(){return"Importer n\xe5"},
 gk9(){return"Importer emojier"},
 gka(){return"Importer fra .zip-fil"},
@@ -66,7 +66,7 @@ gfY(){return"Bannlys fra sludring"},
 gfZ(){return"Bannlyst"},
 iJ(d,e){return d+" bannlyste "+e},
 gh0(){return"Blokker enhet"},
-gcY(){return"Blokkert"},
+gcZ(){return"Blokkert"},
 gc_(d){return"Avbryt"},
 h2(d){return"Kan ikke \xe5pne URI "+d},
 gh3(){return"Endre enhetsnavn"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" endret tilgangsreglene til: "+e},
 iV(d){return d+" endret avataren sin"},
 iW(d){return d+" endret rom-aliasene"},
 iX(d){return d+" endret invitasjonslenken"},
-geN(){return"Endre passord"},
+geM(){return"Endre passord"},
 giL(){return"Endre hjemmetjener"},
 gh5(){return"Endre din stil"},
 gh4(){return"Endre gruppens navn"},
@@ -141,7 +141,7 @@ gjD(){return"M\xf8rk"},
 hi(d,e){return e+", "+d},
 gjE(){return"Dette vil skru av din brukerkonto for godt, og kan ikke angres! Er du sikker?"},
 gjF(){return"Forvalgt tilgangsniv\xe5"},
-ge_(d){return"Slett"},
+ge0(d){return"Slett"},
 gjH(){return"Slett konto"},
 gjI(){return"Slett melding"},
 gfi(){return"Enheter"},
@@ -162,7 +162,7 @@ gme(){return"Hvem som har lov til \xe5 bli med i denne chatten og hvordan chatte
 ghh(){return"Egendefinerte emojier og klistremerker"},
 gmT(){return"Legg til eller del tilpassede emojier eller klistremerker som kan brukes i hvilken som helst chat."},
 ghm(){return"Smilefjes-kode"},
-geR(){return"Tom sludring"},
+geQ(){return"Tom sludring"},
 gjS(){return"Skru p\xe5 smilefjespakke for hele programmet"},
 gf1(){return"Skru p\xe5 kryptering"},
 gjT(){return"Du vil ikke kunne skru av kryptering lenger. Er du sikker?"},
@@ -233,7 +233,7 @@ gkw(){return"Moderator"},
 ghE(){return"Forstum sludring"},
 ghF(){return"Ny sludring"},
 gkA(){return"Ny bekreftelsesforesp\xf8rsel!"},
-ge3(d){return"Neste"},
+ge4(d){return"Neste"},
 gf7(){return"Nei"},
 gkE(){return"Ingen tilkobling til tjeneren"},
 ghG(){return"Fant ingen smilefjes. \ud83d\ude15"},
@@ -291,7 +291,7 @@ gli(){return"Rom versjon"},
 gi1(){return"Lagre fil"},
 gem(d){return"S\xf8k"},
 gfC(){return"Sikkerhet"},
-geK(d){return"Send"},
+geJ(d){return"Send"},
 gi3(){return"Send en melding"},
 gi4(){return"Send som tekst"},
 gi5(){return"Send lyd"},
@@ -407,7 +407,7 @@ gl2(){return"Lest frem til her"},
 gkj(){return"Hopp"},
 gkT(){return"\xc5pne lenke i nettleser"},
 glf(){return"\ud83d\ude2d \xc5 nei. Noe gikk galt. Hvis du \xf8nsker det, kan du rapportere denne feilen til utviklerne."},
-geJ(){return"rapportere"},
+geI(){return"rapportere"},
 gig(){return"Angi fargetema:"},
 ght(){return"Inviter"},
 gke(){return"\ud83d\udce8 Invitasjon til gruppechat"},
@@ -748,9 +748,9 @@ gqB(){return"Avsl\xe5 og blokker"},
 q0(d,e){return d+" har invitert deg til chatten '"+e+"'."},
 q1(d,e){return d+" har invitert deg til romgruppen '"+e+"'.."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N1,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
-(a=>{a["IY15rJlWcLIn+NVI8XisMahyB0Q="]=a.current})($__dart_deferred_initializers__);
+y(B.N2,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
+(a=>{a["E2JEnLSKcmgqHbFqmt4hiqcoaVg="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_360.part.js.map

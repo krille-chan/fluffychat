@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIi(){return new B.N_(A.dv("lt"))},
-N_:function N_(d){this.a=d}}
+dIu(){return new B.N0(A.dv("lt"))},
+N0:function N0(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[39],B)
-B.N_.prototype={
+B.N0.prototype={
 gpA(){return"Redaguoti vaizd\u0105"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -13,12 +13,12 @@ gkv(){return"Mirror"},
 gpV(d){return"I\u0161saugoti"},
 gpz(){return"Pie\u0161ti"},
 glr(){return"Undo"},
-geO(d){return"Valyti"},
+geN(d){return"Valyti"},
 gqJ(){return"Eraser"},
 gjB(){return"Crop"},
 glc(){return"Pakartokite slapta\u017eod\u012f"},
 gkM(){return"N\u0117ra vaizdo failas."},
-gbC(d){return"\u0160alinti"},
+gbE(d){return"\u0160alinti"},
 gkb(){return"Importuoti dabar"},
 gk9(){return"Importuoti jaustukus"},
 gka(){return"Importuoti i\u0161 .zip failo"},
@@ -66,7 +66,7 @@ gfY(){return"U\u017eblokuoti i\u0161 pokalbio"},
 gfZ(){return"U\u017eblokuotas"},
 iJ(d,e){return d+" u\u017eblokavo "+e},
 gh0(){return"Blokuoti \u012frengin\u012f"},
-gcY(){return"U\u017eblokuotas"},
+gcZ(){return"U\u017eblokuotas"},
 gc_(d){return"At\u0161aukti"},
 h2(d){return"Nepavyksta atidaryti URI "+d},
 gh3(){return"Pakeisti \u012frenginio vard\u0105"},
@@ -84,7 +84,7 @@ iU(d,e){return d+" pakeit\u0117 prisijungimo taisykles \u012f: "+e},
 iV(d){return d+" pakeit\u0117 savo avatar\u0105"},
 iW(d){return d+" pakeit\u0117 kambario pseudonimus"},
 iX(d){return d+" pakeit\u0117 pakvietimo nuorod\u0105"},
-geN(){return"Keisti slapta\u017eod\u012f"},
+geM(){return"Keisti slapta\u017eod\u012f"},
 giL(){return"Pakeisti nam\u0173 server\u012f"},
 gh5(){return"Keisti savo stili\u0173"},
 gh4(){return"Keisti grup\u0117s pavadinim\u0105"},
@@ -140,7 +140,7 @@ gjD(){return"Tamsi"},
 hi(d,e){return d+", "+e},
 gjE(){return"Tai deaktyvuos j\u016bs\u0173 vartotojo paskyr\u0105. Tai negali b\u016bti at\u0161aukta! Ar j\u016bs tuo tikri?"},
 gjF(){return"Numatytasis teisi\u0173 lygis"},
-ge_(d){return"I\u0161trinti"},
+ge0(d){return"I\u0161trinti"},
 gjH(){return"Panaikinti paskyra"},
 gjI(){return"I\u0161trinti \u017einut\u0119"},
 gfi(){return"\u012erenginiai"},
@@ -161,7 +161,7 @@ gme(){return"Who is allowed to join this chat and how the chat can be discovered
 ghh(){return"Custom emojis and stickers"},
 gmT(){return"Add or share custom emojis or stickers which can be used in any chat."},
 ghm(){return"Jaustuko trumpasis kodas"},
-geR(){return"Tu\u0161\u010dias pokalbis"},
+geQ(){return"Tu\u0161\u010dias pokalbis"},
 gjS(){return"\u012egalinti jaustuk\u0173 paket\u0105 visur"},
 gf1(){return"Aktyvuoti \u0161ifravim\u0105"},
 gjT(){return"\u0160ifravimo nebegal\u0117site i\u0161jungti. Ar j\u016bs tuo tikri?"},
@@ -232,7 +232,7 @@ gkw(){return"Moderatorius"},
 ghE(){return"Nutildyti pokalb\u012f"},
 ghF(){return"Naujas pokalbis"},
 gkA(){return"Nauja patvirtinimo u\u017eklausa!"},
-ge3(d){return"Toliau"},
+ge4(d){return"Toliau"},
 gf7(){return"Ne"},
 gkE(){return"N\u0117ra ry\u0161io su serveriu"},
 ghG(){return"Nerasta jaustuk\u0173. \ud83d\ude15"},
@@ -290,7 +290,7 @@ gli(){return"Kambario versija"},
 gi1(){return"I\u0161saugoti fail\u0105"},
 gem(d){return"Ie\u0161koti"},
 gfC(){return"Apsauga"},
-geK(d){return"Si\u0173sti"},
+geJ(d){return"Si\u0173sti"},
 gi3(){return"Si\u0173sti \u017einut\u0119"},
 gi4(){return"Si\u0173sti kaip tekst\u0105"},
 gi5(){return"Si\u0173sti garso \u012fra\u0161\u0105"},
@@ -406,7 +406,7 @@ gl2(){return"Read up to here"},
 gkj(){return"Jump"},
 gkT(){return"Open link in browser"},
 glf(){return"\ud83d\ude2d Oh no. Something went wrong. If you want, you can report this bug to the developers."},
-geJ(){return"report"},
+geI(){return"report"},
 gig(){return"Set color theme:"},
 ght(){return"Invite"},
 gke(){return"\ud83d\udce8 Group chat invite"},
@@ -747,9 +747,9 @@ gqB(){return"Decline and block"},
 q0(d,e){return d+" has invited you to the chat '"+e+"'."},
 q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
-C(d,e){return this.gbC(this).$1(e)}}
+C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N_,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
-(a=>{a["ljQjyiFFj3mh8mN1kG8IHjbn/Qc="]=a.current})($__dart_deferred_initializers__);
+y(B.N0,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N0":{"aX":[]}}'))};
+(a=>{a["nlcGip8+Fuf9pKF4tZfPiRZzFUs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_357.part.js.map
