@@ -108,7 +108,7 @@
             }
         }
     },
-    "autoplayImages": "Lire automatiquement les autocollants et les émojis animés",
+    "autoplayImages": "Lire automatiquement les autocollants et les émoticônes animés",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
@@ -194,7 +194,7 @@
             }
         }
     },
-    "changedTheDisplaynameTo": "{username} a changé son nom en : '{displayname}'",
+    "changedTheDisplaynameTo": "{username} a changé son nom d'affichage en : '{displayname}'",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -441,7 +441,7 @@
         },
         "description": "State that {command} is not a valid /command."
     },
-    "compareEmojiMatch": "Veuillez comparer les émojis",
+    "compareEmojiMatch": "Veuillez comparer les émoticônes",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
@@ -1034,7 +1034,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "noRoomsFound": "Aucun salon trouvé…",
+    "noRoomsFound": "Aucun salons trouvé…",
     "@noRoomsFound": {
         "type": "String",
         "placeholders": {}
@@ -1168,7 +1168,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "publicRooms": "Salons publics",
+    "publicRooms": "Salons Publics",
     "@publicRooms": {
         "type": "String",
         "placeholders": {}
@@ -1447,12 +1447,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "theyDontMatch": "Elles ne correspondent pas",
+    "theyDontMatch": "Elles Ne Correspondent Pas",
     "@theyDontMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "theyMatch": "Elles correspondent",
+    "theyMatch": "Elles Correspondent",
     "@theyMatch": {
         "type": "String",
         "placeholders": {}
@@ -1479,7 +1479,7 @@
             }
         }
     },
-    "unblockDevice": "Retirer le blocage sur l'appareil",
+    "unblockDevice": "Débloquer l'Appareil",
     "@unblockDevice": {
         "type": "String",
         "placeholders": {}
@@ -1572,7 +1572,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "verifyStart": "Commencer la vérification",
+    "verifyStart": "Commencer la Vérification",
     "@verifyStart": {
         "type": "String",
         "placeholders": {}
@@ -1612,7 +1612,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoji par le partenaire…",
+    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoticône par le partenaire…",
     "@waitingPartnerEmoji": {
         "type": "String",
         "placeholders": {}
@@ -1727,14 +1727,14 @@
             }
         }
     },
-    "emojis": "Émojis",
+    "emojis": "Émoticônes",
     "unsupportedAndroidVersion": "Version d'Android non prise en charge",
     "unsupportedAndroidVersionLong": "Cette fonctionnalité nécessite une nouvelle version d'Android. Veuillez vérifier les mises à jour ou la prise en charge de Lineage OS.",
     "pinMessage": "Épingler au salon",
     "confirmEventUnpin": "Voulez-vous vraiment désépingler définitivement l'événement ?",
     "youRejectedTheInvitation": "Vous avez rejeté l'invitation",
     "youJoinedTheChat": "Vous avez rejoint la discussion",
-    "youHaveWithdrawnTheInvitationFor": "Vous avez retiré l'invitation pour {user}",
+    "youHaveWithdrawnTheInvitationFor": "Vous avez invalidé l'invitation pour {user}",
     "@youHaveWithdrawnTheInvitationFor": {
         "placeholders": {
             "user": {
@@ -1767,7 +1767,7 @@
             }
         }
     },
-    "youKicked": "👞 Vous avez dégagé {user}",
+    "youKicked": "👞 Vous avez expulsé {user}",
     "@youKicked": {
         "placeholders": {
             "user": {
@@ -1775,7 +1775,7 @@
             }
         }
     },
-    "youKickedAndBanned": "🙅 Vous avez dégagé et banni {user}",
+    "youKickedAndBanned": "🙅 Vous avez expulsé et banni {user}",
     "@youKickedAndBanned": {
         "placeholders": {
             "user": {
