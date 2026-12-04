@@ -2778,7 +2778,7 @@
         }
     },
     "enterCall": "Entrer dans l'appel",
-    "videoCallsBetaWarning": "Les appels vidéos sont une fonctionnalité en beta. Il peut y avoir des bugs ou des comportements inattendus. Nous serons heureux d'entendre vos retours.",
+    "videoCallsBetaWarning": "Veuillez noter que les appels vidéo sont actuellement en version bêta. Ils peuvent ne pas fonctionner comme prévu ou ne pas fonctionner du tout sur toutes les plateformes.",
     "noDevicesFound": "Aucun appareil trouvé",
     "incomingCall": "Appel entrant",
     "videoCall": "Appel vidéo",
