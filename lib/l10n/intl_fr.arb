@@ -1881,7 +1881,7 @@
     },
     "fileIsTooBigForServer": "Impossible d'envoyer ! Le serveur accepte uniquement les pièces jointes jusqu'à {max}.",
     "jumpToLastReadMessage": "Aller au dernier message lu",
-    "readUpToHere": "Lisez jusqu’ici",
+    "readUpToHere": "Lu jusqu’ici",
     "chatPermissions": "Permissions du salon",
     "importFromZipFile": "Importer depuis un fichier .zip",
     "importEmojis": "Importer des Émoticônes",
