@@ -55,7 +55,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "answeredTheCall": "{senderName} a répondu à l'appel",
+    "answeredTheCall": "{senderName} a répondu à l’appel",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -94,7 +94,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "askSSSSSign": "Pour pouvoir faire signer l'autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",
+    "askSSSSSign": "Pour pouvoir faire signer l’autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
@@ -113,7 +113,7 @@
         "type": "String",
         "placeholder": {}
     },
-    "badServerLoginTypesException": "Le serveur d'accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",
+    "badServerLoginTypesException": "Le serveur d’accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -147,7 +147,7 @@
             }
         }
     },
-    "blockDevice": "Bloquer l'appareil",
+    "blockDevice": "Bloquer l’appareil",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
@@ -162,7 +162,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "cantOpenUri": "Impossible d'ouvrir l'URI {uri}",
+    "cantOpenUri": "Impossible d'ouvrir l’URI {uri}",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -171,12 +171,12 @@
             }
         }
     },
-    "changeDeviceName": "Modifier le nom de l'appareil",
+    "changeDeviceName": "Modifier le nom de l’appareil",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} a changé l'image de la discussion",
+    "changedTheChatAvatar": "{username} a changé l’image de la discussion",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -206,7 +206,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "{username} a changé les règles d'accès à la discussion pour les invités",
+    "changedTheGuestAccessRules": "{username} a changé les règles d’accès à la discussion pour les invités",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -227,7 +227,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "{username} a changé la visibilité de l'historique de la discussion",
+    "changedTheHistoryVisibility": "{username} a changé la visibilité de l’historique de la discussion",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -236,7 +236,7 @@
             }
         }
     },
-    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l'historique de la discussion en : {rules}",
+    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l’historique de la discussion en : {rules}",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -248,7 +248,7 @@
             }
         }
     },
-    "changedTheJoinRules": "{username} a changé les règles d'accès à la discussion",
+    "changedTheJoinRules": "{username} a changé les règles d’accès à la discussion",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -257,7 +257,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "{username} a changé les règles d'accès à la discussion en : {joinRules}",
+    "changedTheJoinRulesTo": "{username} a changé les règles d’accès à la discussion en : {joinRules}",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -287,7 +287,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "{username} a changé le lien d'invitation",
+    "changedTheRoomInvitationLink": "{username} a changé le lien d’invitation",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -301,7 +301,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "changeTheHomeserver": "Changer le serveur d'accueil",
+    "changeTheHomeserver": "Changer le serveur d’accueil",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
@@ -640,7 +640,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr(e) ?",
+    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr·e ?",
     "@enableEncryptionWarning": {
         "type": "String",
         "placeholders": {}
