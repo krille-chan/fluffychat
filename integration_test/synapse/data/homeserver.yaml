@@ -886,6 +886,15 @@ log_config: "/data/localhost.log.config"
 #    per_second: 0.17
 #    burst_count: 3
 #
+# Integration tests log in and out a lot from the same address:
+rc_login:
+  address:
+    per_second: 1000
+    burst_count: 1000
+  account:
+    per_second: 1000
+    burst_count: 1000
+
 #rc_admin_redaction:
 #  per_second: 1
 #  burst_count: 50
