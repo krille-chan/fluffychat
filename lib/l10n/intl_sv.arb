@@ -2462,7 +2462,6 @@
     "signUpGreeting": "FluffyChat är decentraliserad! Välj en server där du vill skapa ditt konto och kom igång!",
     "signInGreeting": "Har du redan ett konto i Matrix? Välkommen tillbaka! Välj din hemserver och logga in.",
     "theProcessWasCanceled": "Processen blev avbruten.",
-    "join": "Gå med",
     "searchOrEnterHomeserverAddress": "Sök eller ange hemserver-adress",
     "matrixId": "Matrix-ID",
     "setPowerLevel": "Ange styrkenivå",

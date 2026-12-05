@@ -2438,7 +2438,6 @@
     "signUpGreeting": "FluffyChat jest zdecentralizowany! Wybierz serwer, na którym chcesz utworzyć konto i zaczynamy!",
     "signInGreeting": "Masz już konto w sieci Matrix? Witaj z powrotem! Wybierz swój serwer macierzysty i zaloguj się.",
     "theProcessWasCanceled": "Proces został anulowany.",
-    "join": "Dołącz",
     "searchOrEnterHomeserverAddress": "Wyszukaj lub wprowadź adres serwera macierzystego",
     "matrixId": "Identyfikator Matrix",
     "setPowerLevel": "Ustaw poziom uprawnień",

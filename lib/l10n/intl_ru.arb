@@ -2417,7 +2417,6 @@
     "advancedConfigurations": "Расширенные настройки",
     "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер, где вы хотите сделать свой аккаунт и заходите!",
     "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",
-    "join": "Присоединиться",
     "countFiles": "{count} файлов",
     "@countFiles": {
         "placeholders": {

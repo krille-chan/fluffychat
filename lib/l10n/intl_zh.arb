@@ -2474,7 +2474,6 @@
     "signUpGreeting": "FluffyChat 是去中心化的！选择您希望创建账户的服务器！",
     "signInGreeting": "已经有 Matrix 账户了？欢迎回来！选择 homeserver 登录。",
     "theProcessWasCanceled": "过程被取消。",
-    "join": "加入",
     "searchOrEnterHomeserverAddress": "搜索或输入 homeserver 地址",
     "matrixId": "Matrix ID",
     "setPowerLevel": "设置权限级别",
