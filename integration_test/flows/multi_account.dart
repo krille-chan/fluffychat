@@ -4,7 +4,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '../data/environment_constants.dart';
 import '../utils/fluffy_chat_tester.dart';
@@ -19,19 +18,11 @@ extension on FluffyChatTester {
     await ensureLoggedIn();
 
     // Login user 2
-    await tapOn(Key('accounts_and_settings_buttons'));
-    await tapOn('Add account');
-    await login(username: user2Name, password: user2Pw);
-    await initCryptoIdentity(username: user2Name);
+    await addAccount(username: user2Name, password: user2Pw);
 
     // Logout user 2
-    await tapOn(Key('accounts_and_settings_buttons'));
-    await tapOn(user2Name);
-    await tapOn(Key('accounts_and_settings_buttons'));
-    await tapOn('Settings');
-    await scrollUntilVisible('Logout');
-    await tapOn('Logout');
-    await tapOn(Key('ok_cancel_alert_dialog_ok_button'));
+    await switchAccount(user2Name);
+    await logoutActiveAccount();
     await waitFor('One of your clients has been logged out');
   }
 }
