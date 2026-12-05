@@ -117,7 +117,7 @@ class _SpaceViewState extends State<SpaceView> {
       final hierarchy = await room.client.getSpaceHierarchy(
         widget.spaceId,
         suggestedOnly: false,
-        maxDepth: 2,
+        maxDepth: 1,
         from: _nextBatch,
       );
       if (!mounted) return;
@@ -373,7 +373,7 @@ class _SpaceViewState extends State<SpaceView> {
     final room = Matrix.of(context).client.getRoomById(widget.spaceId);
     final displayname =
         room?.getLocalizedDisplayname() ?? L10n.of(context).nothingFound;
-    const avatarSize = Avatar.defaultSize / 1.5;
+    const avatarSize = Avatar.defaultSize / 2;
     final isAdmin = room?.canChangeStateEvent(EventTypes.SpaceChild) == true;
     return Scaffold(
       body: room == null
@@ -519,16 +519,14 @@ class _SpaceViewState extends State<SpaceView> {
                                 : Colors.transparent,
                             child: HoverBuilder(
                               builder: (context, hovered) => ListTile(
-                                visualDensity: const VisualDensity(
-                                  vertical: -0.5,
-                                ),
+                                minTileHeight: 48,
                                 contentPadding: EdgeInsets.only(
                                   left: 8,
                                   right: joinedRoom == null ? 0 : 8,
                                 ),
                                 onTap: joinedRoom != null
                                     ? () => widget.onChatTab(joinedRoom!)
-                                    : null,
+                                    : () => _joinChildRoom(item),
                                 onLongPress: joinedRoom != null
                                     ? () => _showSpaceChildEditMenu(
                                         context,
@@ -621,11 +619,11 @@ class _SpaceViewState extends State<SpaceView> {
                                         ),
                                       ),
                                     if (joinedRoom != null)
-                                      UnreadBubble(room: joinedRoom)
-                                    else
-                                      TextButton(
-                                        onPressed: () => _joinChildRoom(item),
-                                        child: Text(L10n.of(context).join),
+                                      UnreadBubble(room: joinedRoom),
+                                    if (item.roomType == 'm.space')
+                                      Icon(
+                                        Icons.chevron_right_outlined,
+                                        size: 20,
                                       ),
                                   ],
                                 ),

@@ -2452,7 +2452,6 @@
     "signUpGreeting": "FluffyChat لا مركزي! اختر الخادم الذي تريد إنشاء حسابك عليه ولنبدأ!",
     "signInGreeting": "هل لديك حساب بالفعل في ماتريكس؟ أهلاً بك مجدداً! اختر خادمك المنزلي وسجّل الدخول.",
     "theProcessWasCanceled": "تم إلغاء العملية.",
-    "join": "انضمام",
     "searchOrEnterHomeserverAddress": "ابحث عن عنوان الخادم المنزلي أو أدخله",
     "matrixId": "معرف المصفوفة",
     "setPowerLevel": "ضبط مستوى الطاقة",

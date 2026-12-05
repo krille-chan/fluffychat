@@ -2480,7 +2480,6 @@
     "signUpGreeting": "Tá FluffyChat díláraithe! Roghnaigh freastalaí inar mian leat do chuntas a chruthú agus déanaimis é!",
     "signInGreeting": "An bhfuil cuntas agat i Matrix cheana féin? Fáilte ar ais! Roghnaigh do fhreastalaí baile agus sínigh isteach.",
     "theProcessWasCanceled": "Cuireadh an próiseas ar ceal.",
-    "join": "Téigh i",
     "searchOrEnterHomeserverAddress": "Cuardaigh nó cuir isteach seoladh an fhreastalaí baile",
     "matrixId": "Aitheantas Maitrís",
     "setPowerLevel": "Socraigh leibhéal cumhachta",

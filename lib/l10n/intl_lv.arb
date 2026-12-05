@@ -2459,7 +2459,6 @@
     "signInGreeting": "Jau ir Matrix konts? Laipni lūdzam atpakaļ! Jāatlasa savs mājasserveris un jāpiesakās.",
     "reset": "Atiestatīt",
     "createNewTag": "Izveidot jaunu birku",
-    "join": "Pievienoties",
     "createNewChat": "Izveidot jaunu tērzēšanu",
     "makeModerator": "Padarīt par satura pārraudzītāju",
     "tagName": "Birkas nosaukums",

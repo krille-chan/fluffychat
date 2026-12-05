@@ -2116,7 +2116,6 @@
     "notificationRuleMasterDescription": "全ルールを上書きして通知をすべて無効にします。",
     "notificationRuleIsUserMention": "ユーザーの言及",
     "notificationRuleIsUserMentionDescription": "ユーザーがメッセージ内で直接言及されたときに通知します。",
-    "join": "参加",
     "today": "今日",
     "yesterday": "昨日",
     "replyInThread": "スレッドで返信",

@@ -2545,7 +2545,6 @@
     "signUpGreeting": "FluffyChat is decentralized! Select a server where you want to create your account and let's go!",
     "signInGreeting": "You already have an account in Matrix? Welcome back! Select your homeserver and sign in.",
     "theProcessWasCanceled": "The process was canceled.",
-    "join": "Join",
     "searchOrEnterHomeserverAddress": "Search or enter homeserver address",
     "matrixId": "Matrix ID",
     "setPowerLevel": "Set power level",
