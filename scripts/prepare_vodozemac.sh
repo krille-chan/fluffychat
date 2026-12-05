@@ -7,7 +7,7 @@
 
 # Downloads the prebuilt native vodozemac library for running tests on this host.
 set -e
-version=$(yq ".packages.vodozemac.version" < pubspec.lock | tr -d '"')
+version=$(yq ".packages.vodozemac.version" pubspec.lock | tr -d '"')
 case "$(uname -s)-$(uname -m)" in
   Linux-x86_64) asset=linux-x64.so ext=so ;;
   Linux-aarch64 | Linux-arm64) asset=linux-arm64.so ext=so ;;
