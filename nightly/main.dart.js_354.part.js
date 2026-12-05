@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIr(){return new B.MY(A.dv("kab"))},
-MY:function MY(d){this.a=d}}
+dIE(){return new B.MZ(A.dv("kab"))},
+MZ:function MZ(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[36],B)
-B.MY.prototype={
+B.MZ.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Bundle name"},
 gkS(){return"Ldi-t deg maps"},
 geh(){return"Ase\u0263wen"},
 gkU(){return"Ne\u0263"},
-geu(){return"Imttekki"},
+ges(){return"Imttekki"},
 ghL(){return"tafyirt n u\u025beddi ne\u0263 tasarut n tririt"},
 gkV(d){return"Awal n u\u025beddi"},
 geU(){return"Awal n u\u025beddi yettwattun"},
@@ -288,7 +288,7 @@ glg(){return"Mmel-d izen"},
 glh(){return"Taxxamt tettwaleqqem"},
 gli(){return"Lqem n texxamt"},
 gi1(){return"Sekles afaylu"},
-gem(d){return"Nadi"},
+gel(d){return"Nadi"},
 gfC(){return"Ta\u0263ellist"},
 geJ(d){return"Azen"},
 gi3(){return"Azen izen"},
@@ -309,7 +309,7 @@ gm6(){return"Sbadu-t d taza\u1e93lut tagejdant"},
 gfI(){return"Sbadu aglam n udiwenni"},
 gfK(){return"Sbadu addad"},
 geY(){return"I\u0263ewwaren"},
-gev(d){return"B\u1e0du"},
+geu(d){return"B\u1e0du"},
 ii(d){return d+" yeb\u1e0da adig-is"},
 gih(){return"B\u1e0du adig"},
 geZ(d){return"Zgel"},
@@ -386,7 +386,7 @@ gkK(){return"Yiwen ur yezmir ad d-yernu"},
 gkm(){return"Sqe\u1e5bbeb"},
 glA(){return"Iseqdacen"},
 jx(d){return""+d+" n yifuyla"},
-gel(){return"Aseqdac"},
+gek(){return"Aseqdac"},
 ghg(){return"Yugnen"},
 glF(){return"Acu\u0263er izen-agi ur yettwa\u0263ri ara?"},
 gkH(){return"This can happen if the message was sent before you have signed in to your account at this device.\n\nIt is also possible that the sender has blocked your device or something went wrong with the internet connection.\n\nAre you able to read the message on another session? Then you can transfer the message from it! Go to Settings > Devices and make sure that your devices have verified each other. When you open the room the next time and both sessions are in the foreground, the keys will be transmitted automatically.\n\nDo you not want to lose the keys when logging out or switching devices? Make sure that you have enabled the chat backup in the settings."},
@@ -506,7 +506,7 @@ gmM(){return"Nermes anedbal n uqeddac"},
 gmN(){return"Ta\u0263ellist uqeddac n unermis"},
 gmc(){return"Asebter n tallalt"},
 gm5(){return"Tal\u0263ut n uqeddac:"},
-gc2(d){return"Isem"},
+gc1(d){return"Isem"},
 goM(d){return"Lqem"},
 goU(){return"Asmel Web"},
 gmK(){return"Sekussem"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Kkes izerfan n unedbal"},
 grg(){return"Aswir n tezmert"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Amli"},
+ger(){return"Amli"},
 gpF(){return"Mute"},
 gqz(){return"Snulfu-d adiwenni amaynut"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MY,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
-(a=>{a["uaaLFlYdt/XjIpXPKAdvuWV4so8="]=a.current})($__dart_deferred_initializers__);
+y(B.MZ,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
+(a=>{a["Or2JifOIG8o3/DTqpcoSQM4y6+0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

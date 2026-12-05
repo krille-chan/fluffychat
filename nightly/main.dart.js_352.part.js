@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIp(){return new B.MW(A.dv("ja"))},
-MW:function MW(d){this.a=d}}
+dIC(){return new B.MX(A.dv("ja"))},
+MX:function MX(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[34],B)
-B.MW.prototype={
+B.MX.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"\u30d0\u30f3\u30c9\u30eb\u540d"},
 gkS(){return"\u30de\u30c3\u30d7\u3067\u958b\u304f"},
 geh(){return"\u30ea\u30f3\u30af"},
 gkU(){return"\u307e\u305f\u306f"},
-geu(){return"\u53c2\u52a0\u8005"},
+ges(){return"\u53c2\u52a0\u8005"},
 ghL(){return"\u30d1\u30b9\u30d5\u30ec\u30fc\u30ba\u304b\u30ea\u30ab\u30d0\u30ea\u30fc\u30ad\u30fc"},
 gkV(d){return"\u30d1\u30b9\u30ef\u30fc\u30c9"},
 geU(){return"\u30d1\u30b9\u30ef\u30fc\u30c9\u3092\u5fd8\u308c\u305f"},
@@ -288,7 +288,7 @@ glg(){return"\u30e1\u30c3\u30bb\u30fc\u30b8\u3092\u901a\u5831"},
 glh(){return"\u90e8\u5c4b\u306f\u30a2\u30c3\u30d7\u30b0\u30ec\u30fc\u30c9\u3055\u308c\u307e\u3057\u305f"},
 gli(){return"\u30eb\u30fc\u30e0\u30d0\u30fc\u30b8\u30e7\u30f3"},
 gi1(){return"\u30d5\u30a1\u30a4\u30eb\u3092\u4fdd\u5b58"},
-gem(d){return"\u691c\u7d22"},
+gel(d){return"\u691c\u7d22"},
 gfC(){return"\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3"},
 geJ(d){return"\u9001\u4fe1"},
 gi3(){return"\u30e1\u30c3\u30bb\u30fc\u30b8\u3092\u9001\u4fe1"},
@@ -309,7 +309,7 @@ gm6(){return"\u30e1\u30a4\u30f3\u30a8\u30a4\u30ea\u30a2\u30b9\u306b\u8a2d\u5b9a"
 gfI(){return"\u30c1\u30e3\u30c3\u30c8\u306e\u8aac\u660e\u3092\u8a2d\u5b9a"},
 gfK(){return"\u30b9\u30c6\u30fc\u30bf\u30b9\u306e\u8a2d\u5b9a"},
 geY(){return"\u8a2d\u5b9a"},
-gev(d){return"\u5171\u6709"},
+geu(d){return"\u5171\u6709"},
 ii(d){return d+"\u306f\u73fe\u5728\u5730\u3092\u5171\u6709\u3057\u307e\u3057\u305f"},
 gih(){return"\u4f4d\u7f6e\u60c5\u5831\u306e\u5171\u6709"},
 geZ(d){return"\u30b9\u30ad\u30c3\u30d7"},
@@ -386,7 +386,7 @@ gkK(){return"\u8ab0\u3082\u53c2\u52a0\u3067\u304d\u307e\u305b\u3093"},
 gkm(){return"\u30ce\u30c3\u30af"},
 glA(){return"\u30e6\u30fc\u30b6\u30fc"},
 jx(d){return""+d+"\u500b\u306e\u30d5\u30a1\u30a4\u30eb"},
-gel(){return"\u30e6\u30fc\u30b6\u30fc"},
+gek(){return"\u30e6\u30fc\u30b6\u30fc"},
 ghg(){return"\u30ab\u30b9\u30bf\u30e0"},
 glF(){return"\u306a\u305c\u3053\u306e\u30e1\u30c3\u30bb\u30fc\u30b8\u306f\u8aad\u3081\u306a\u3044\u306e\u3067\u3059\u304b\uff1f"},
 gkH(){return"This can happen if the message was sent before you have signed in to your account at this device.\n\nIt is also possible that the sender has blocked your device or something went wrong with the internet connection.\n\nAre you able to read the message on another session? Then you can transfer the message from it! Go to Settings > Devices and make sure that your devices have verified each other. When you open the room the next time and both sessions are in the foreground, the keys will be transmitted automatically.\n\nDo you not want to lose the keys when logging out or switching devices? Make sure that you have enabled the chat backup in the settings."},
@@ -506,7 +506,7 @@ gmM(){return"\u30b5\u30fc\u30d0\u30fc\u7ba1\u7406\u8005\u306b\u9023\u7d61"},
 gmN(){return"Contact server security"},
 gmc(){return"\u30b5\u30dd\u30fc\u30c8\u30da\u30fc\u30b8"},
 gm5(){return"\u30b5\u30fc\u30d0\u30fc\u60c5\u5831\uff1a"},
-gc2(d){return"\u540d\u524d"},
+gc1(d){return"\u540d\u524d"},
 goM(d){return"\u30d0\u30fc\u30b8\u30e7\u30f3"},
 goU(){return"\u30a6\u30a7\u30d6\u30b5\u30a4\u30c8"},
 gmK(){return"\u5727\u7e2e"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MW,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MW":{"aX":[]}}'))};
-(a=>{a["cMJ7fzUxknpRKCQ+QasP/x5rwVw="]=a.current})($__dart_deferred_initializers__);
+y(B.MX,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MX":{"aX":[]}}'))};
+(a=>{a["028nJneI+pjnBj80xCn5qhlivZ4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_352.part.js.map

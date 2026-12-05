@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIu(){return new B.N0(A.dv("lt"))},
-N0:function N0(d){this.a=d}}
+dIH(){return new B.N1(A.dv("lt"))},
+N1:function N1(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[39],B)
-B.N0.prototype={
+B.N1.prototype={
 gpA(){return"Redaguoti vaizd\u0105"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Paketo vardas"},
 gkS(){return"Atidaryti \u017eem\u0117lapiuose"},
 geh(){return"Nuoroda"},
 gkU(){return"Arba"},
-geu(){return"Dalyvis"},
+ges(){return"Dalyvis"},
 ghL(){return"Slapta fraz\u0117 arba atk\u016brimo raktas"},
 gkV(d){return"Slapta\u017eodis"},
 geU(){return"Slapta\u017eodis u\u017emir\u0161tas"},
@@ -288,7 +288,7 @@ glg(){return"Prane\u0161ti apie \u017einut\u0119"},
 glh(){return"Kambarys buvo atnaujintas"},
 gli(){return"Kambario versija"},
 gi1(){return"I\u0161saugoti fail\u0105"},
-gem(d){return"Ie\u0161koti"},
+gel(d){return"Ie\u0161koti"},
 gfC(){return"Apsauga"},
 geJ(d){return"Si\u0173sti"},
 gi3(){return"Si\u0173sti \u017einut\u0119"},
@@ -309,7 +309,7 @@ gm6(){return"Nustatyti kaip pagrindin\u012f slapyvard\u012f"},
 gfI(){return"Set chat description"},
 gfK(){return"Nustatyti b\u016bsen\u0105"},
 geY(){return"Nustatytmai"},
-gev(d){return"Bendrinti"},
+geu(d){return"Bendrinti"},
 ii(d){return d+" bendrino savo viet\u0105"},
 gih(){return"Bendrinti viet\u0105"},
 geZ(d){return"Praleisti"},
@@ -386,7 +386,7 @@ gkK(){return"No one can join"},
 gkm(){return"Knock"},
 glA(){return"Vartotojai"},
 jx(d){return""+d+" failai"},
-gel(){return"Vartotojas"},
+gek(){return"Vartotojas"},
 ghg(){return"Pasirinktinis"},
 glF(){return"Kod\u0117l \u0161i \u017einut\u0117 neperskaitoma?"},
 gkH(){return"Taip gali atsitikti, jei \u017einut\u0117 buvo i\u0161si\u0173sta prie\u0161 prisijungiant prie paskyros \u0161iame prietaise.\n\nTaip pat gali b\u016bti, kad siunt\u0117jas u\u017eblokavo j\u016bs\u0173 prietais\u0105 arba ka\u017ekas sutriko su interneto ry\u0161iu.\n\nAr galite perskaityti \u017einut\u0119 kitoje sesijoje? Tada galite perkelti \u017einut\u0119 i\u0161 jos! Eikite \u012f Nustatymai > Prietaisai ir \u012fsitikinkite, kad j\u016bs\u0173 prietaisai patvirtino vienas kit\u0105. Kai kit\u0105 kart\u0105 atidarysite kambar\u012f ir abi sesijos bus pirmame plane, raktai bus perduoti automati\u0161kai.\n\nNenorite prarasti rakt\u0173 atsijungdami arba keisdami \u012frenginius? \u012esitikinkite, kad nustatymuose \u012fjung\u0117te pokalbi\u0173 atsargin\u0119 kopij\u0105."},
@@ -506,7 +506,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc2(d){return"Name"},
+gc1(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N0,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N0":{"aX":[]}}'))};
-(a=>{a["nlcGip8+Fuf9pKF4tZfPiRZzFUs="]=a.current})($__dart_deferred_initializers__);
+y(B.N1,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
+(a=>{a["AWuGOdS6j0M9pmVMufZT7oP4fAo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_357.part.js.map

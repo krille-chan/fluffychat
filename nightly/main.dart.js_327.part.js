@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIg(){return new B.MN(A.dv("gl"))},
-MN:function MN(d){this.a=d}}
+dIt(){return new B.MO(A.dv("gl"))},
+MO:function MO(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[25],B)
-B.MN.prototype={
+B.MO.prototype={
 gpA(){return"Editar imaxe"},
 gru(){return"Rotar \xe1 esquerda"},
 grv(){return"Rotar \xe1 dereita"},
@@ -257,7 +257,7 @@ gh1(){return"Nome do feixe"},
 gkS(){return"Abrir en mapas"},
 geh(){return"Ligaz\xf3n"},
 gkU(){return"Ou"},
-geu(){return"Participante"},
+ges(){return"Participante"},
 ghL(){return"frase de paso ou chave de recuperaci\xf3n"},
 gkV(d){return"Contrasinal"},
 geU(){return"Contrasinal esquecido"},
@@ -288,7 +288,7 @@ glg(){return"Denunciar mensaxe"},
 glh(){return"A sala foi actualizada"},
 gli(){return"Versi\xf3n da sala"},
 gi1(){return"Gardar ficheiro"},
-gem(d){return"Buscar"},
+gel(d){return"Buscar"},
 gfC(){return"Seguridade"},
 geJ(d){return"Enviar"},
 gi3(){return"Enviar unha mensaxe"},
@@ -309,7 +309,7 @@ gm6(){return"Establecer como alias principal"},
 gfI(){return"Escribir descrici\xf3n da conversa"},
 gfK(){return"Establecer estado"},
 geY(){return"Axustes"},
-gev(d){return"Compartir"},
+geu(d){return"Compartir"},
 ii(d){return d+" compartiu a s\xfaa localizaci\xf3n"},
 gih(){return"Compartir localizaci\xf3n"},
 geZ(d){return"Saltar"},
@@ -386,7 +386,7 @@ gkK(){return"Ningu\xe9n pode unirse"},
 gkm(){return"Solicitar acceso"},
 glA(){return"Usuarias"},
 jx(d){return""+d+" ficheiros"},
-gel(){return"Usuaria"},
+gek(){return"Usuaria"},
 ghg(){return"Personal"},
 glF(){return"Por que non podo ler esta mensaxe?"},
 gkH(){return"Pode ser que a mensaxe fose enviada antes de que ti accedeses \xe1 t\xfaa conta neste dispositivo.\n\nTam\xe9n \xe9 posible que a remitente non validase o teu dispositivo ou tam\xe9n que algo fallase na conexi\xf3n a internet.\n\nPodes ler a mensaxe noutro dispositivo? Ent\xf3n podes transferila desde el! Vai a Axustes > Dispositivos e comproba que tes t\xf3dolos dispositivos verificados. Ent\xf3n cando abras a sala a pr\xf3xima vez a sincronizaci\xf3n realizarase e as chaves transmitiranse autom\xe1ticamente.\n\nNon desexas perder as chaves cando pechas sesi\xf3n ou cambias de dispositivo? Comproba nos axustes que activaches a copia de apoio das conversas."},
@@ -506,7 +506,7 @@ gmM(){return"Contacto con Admin do servidor"},
 gmN(){return"Contacto con Seguridade do servidor"},
 gmc(){return"P\xe1xina de axuda"},
 gm5(){return"Informaci\xf3n do servidor:"},
-gc2(d){return"Nome"},
+gc1(d){return"Nome"},
 goM(d){return"Versi\xf3n"},
 goU(){return"P\xe1xina web"},
 gmK(){return"Comprimir"},
@@ -649,7 +649,7 @@ grk(){return"Retirar permiso de moderaci\xf3n"},
 grj(){return"Retirar permiso de administraci\xf3n"},
 grg(){return"Nivel responsabilidade"},
 gq5(){return"Os niveis de responsabilidade definen o que pode facer unha usuaria na sala, normalmente var\xeda de 0 a 100."},
-ges(){return"Propietaria"},
+ger(){return"Propietaria"},
 gpF(){return"Acalar"},
 gqz(){return"Crear nova conversa"},
 gpK(d){return"Restablecer"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" convidoute ao espazo '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MN,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MN":{"aX":[]}}'))};
-(a=>{a["oeVI5sJ2zzrHv3pgzjy8YqSB2iE="]=a.current})($__dart_deferred_initializers__);
+y(B.MO,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MO":{"aX":[]}}'))};
+(a=>{a["W2wh836z3QejhIto8emX3dFqqNk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_327.part.js.map

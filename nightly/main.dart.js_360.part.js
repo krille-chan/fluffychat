@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIw(){return new B.N2(A.dv("nb"))},
-N2:function N2(d){this.a=d}}
+dIJ(){return new B.N3(A.dv("nb"))},
+N3:function N3(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[41],B)
-B.N2.prototype={
+B.N3.prototype={
 gpA(){return"Rediger bilde"},
 gru(){return"Roter til venstre"},
 grv(){return"Roter til h\xf8yre"},
@@ -258,7 +258,7 @@ gh1(){return"Navn p\xe5 pakke"},
 gkS(){return"\xc5pne i kart"},
 geh(){return"Lenke"},
 gkU(){return"Eller"},
-geu(){return"Deltager"},
+ges(){return"Deltager"},
 ghL(){return"Passord eller gjenopprettingsn\xf8kkel"},
 gkV(d){return"Passord"},
 geU(){return"Passord glemt"},
@@ -289,7 +289,7 @@ glg(){return"Rapporter melding"},
 glh(){return"Rommet har blitt oppgradert"},
 gli(){return"Rom versjon"},
 gi1(){return"Lagre fil"},
-gem(d){return"S\xf8k"},
+gel(d){return"S\xf8k"},
 gfC(){return"Sikkerhet"},
 geJ(d){return"Send"},
 gi3(){return"Send en melding"},
@@ -310,7 +310,7 @@ gm6(){return"Angi som hovedalias"},
 gfI(){return"Sett chat beskrivelse"},
 gfK(){return"Angi status"},
 geY(){return"Innstilinger"},
-gev(d){return"Del"},
+geu(d){return"Del"},
 ii(d){return d+" delte sin lokasjon"},
 gih(){return"Del lokasjon"},
 geZ(d){return"Hopp over"},
@@ -387,7 +387,7 @@ gkK(){return"Ingen kan bli med"},
 gkm(){return"Bank p\xe5"},
 glA(){return"Brukere"},
 jx(d){return""+d+" filer"},
-gel(){return"Bruker"},
+gek(){return"Bruker"},
 ghg(){return"Egendefinert"},
 glF(){return"Hvorfor er denne meldingen uleselig?"},
 gkH(){return"Dette kan skje hvis meldingen ble sendt f\xf8r du logget inn p\xe5 kontoen din p\xe5 denne enheten.\n\nDet er ogs\xe5 mulig at senderen har blokkert enheten din, eller at noe gikk galt med internettforbindelsen.\n\nEr du i stand til \xe5 lese meldingen i en annen sesjon? Da kan du overf\xf8re meldingen fra den! G\xe5 til Innstillinger > Enheter og s\xf8rg for at enhetene dine har verifisert hverandre. Neste gang du \xe5pner rommet og begge sesjonene er i forgrunnen, vil n\xf8klene bli overf\xf8rt automatisk.\n\nVil du unng\xe5 \xe5 miste n\xf8klene n\xe5r du logger ut eller bytter enhet? S\xf8rg for at du har aktivert sikkerhetskopiering av chat i innstillingene."},
@@ -507,7 +507,7 @@ gmM(){return"Kontakt serveradministrator"},
 gmN(){return"Kontakt sikkerhetsansvarlig for serveren"},
 gmc(){return"Supportside"},
 gm5(){return"Serverinformasjon:"},
-gc2(d){return"Navn"},
+gc1(d){return"Navn"},
 goM(d){return"Versjon"},
 goU(){return"Nettside"},
 gmK(){return"Komprimer"},
@@ -650,7 +650,7 @@ grk(){return"Fjern moderator-rettigheter"},
 grj(){return"Fjern admin-rettigheter"},
 grg(){return"Styrkeniv\xe5"},
 gq5(){return"Styrkeniv\xe5er definerer hva et medlem har lov til \xe5 gj\xf8re i dette rommet, og varierer vanligvis mellom 0 og 100."},
-ges(){return"Eier"},
+ger(){return"Eier"},
 gpF(){return"Demp"},
 gqz(){return"Opprett ny chat"},
 gpK(d){return"Nullstill"},
@@ -750,7 +750,7 @@ q1(d,e){return d+" har invitert deg til romgruppen '"+e+"'.."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N2,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
-(a=>{a["E2JEnLSKcmgqHbFqmt4hiqcoaVg="]=a.current})($__dart_deferred_initializers__);
+y(B.N3,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
+(a=>{a["WzjHVB/iQrppDzClY3UEC7JjtZY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_360.part.js.map

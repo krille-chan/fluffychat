@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI1(){return new B.My(A.dv("ca"))},
-My:function My(d){this.a=d}}
+dIe(){return new B.Mz(A.dv("ca"))},
+Mz:function Mz(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[10],B)
-B.My.prototype={
+B.Mz.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Nom del paquet"},
 gkS(){return"Obre als mapes"},
 geh(){return"Enlla\xe7"},
 gkU(){return"O"},
-geu(){return"Participant"},
+ges(){return"Participant"},
 ghL(){return"contrasenya o clau de recuperaci\xf3"},
 gkV(d){return"Contrasenya"},
 geU(){return"Contrasenya oblidada"},
@@ -288,7 +288,7 @@ glg(){return"Denuncia el missatge"},
 glh(){return"La sala s'ha actualitzat"},
 gli(){return"Versi\xf3 de la sala"},
 gi1(){return"Desa el fitxer"},
-gem(d){return"Cerca"},
+gel(d){return"Cerca"},
 gfC(){return"Seguretat"},
 geJ(d){return"Envia"},
 gi3(){return"Envia un missatge"},
@@ -309,7 +309,7 @@ gm6(){return"Defineix com a \xe0lies principal"},
 gfI(){return"Posa una descripci\xf3 de xat"},
 gfK(){return"Defineix l\u2019estat"},
 geY(){return"Par\xe0metres"},
-gev(d){return"Comparteix"},
+geu(d){return"Comparteix"},
 ii(d){return d+" n\u2019ha compartit la ubicaci\xf3"},
 gih(){return"Comparteix la ubicaci\xf3"},
 geZ(d){return"Omet"},
@@ -386,7 +386,7 @@ gkK(){return"Ning\xfa s'hi pot ficar"},
 gkm(){return"Pica"},
 glA(){return"Usu\xe0r\xefis"},
 jx(d){return""+d+" arxius"},
-gel(){return"Usu\xe0r\xefi"},
+gek(){return"Usu\xe0r\xefi"},
 ghg(){return"Personalitzat"},
 glF(){return"Per qu\xe8 no es pot llegir aquest missatge?"},
 gkH(){return"Aix\xf2 pot passar si el missatge es va enviar abans que haguessis iniciat sessi\xf3 al teu compte des d'aquest dispositiu.\n\nTamb\xe9 pot ser que l'emissor hagi bloquejat el teu dispositiu o que la connexi\xf3 a internet an\xe9s malament.\n\nQue pots llegir el missatge des d'una altra sessi\xf3? Si \xe9s aix\xed, llavors pots transferir-lo! Ves a Par\xe0metres \u2192 Dispositius i assegura't que els teus dispositius s'ha verificat m\xfatuament. Quan obris la sala la propera vegada i totes dues sessions estiguin executant-se, en primer pla, llavors les claus es trasnsmetran autom\xe0ticament.\n\nVols evitar perdre les claus en tancar la sessi\xf3 o en canviar de dispositiu? Llavors assegura't que has activat la c\xf2pia de seguretat del xat als par\xe0metres."},
@@ -506,7 +506,7 @@ gmM(){return"Contacta l'admin del servidor"},
 gmN(){return"Contacta l'equip de seguretat del servidor"},
 gmc(){return"P\xe0gina de suport"},
 gm5(){return"Informaci\xf3 del servidor:"},
-gc2(d){return"Nom"},
+gc1(d){return"Nom"},
 goM(d){return"Versi\xf3"},
 goU(){return"Lloc web"},
 gmK(){return"Comprimeix"},
@@ -649,7 +649,7 @@ grk(){return"Treu els drets de moderadori"},
 grj(){return"Treu els drets d'admin"},
 grg(){return"Nivell de permisos"},
 gq5(){return"Els nivells de permisos defineixen qu\xe8 pot fer uni membre d'aquesta sala, i es defineix per un n\xfamero entre 0 i 100."},
-ges(){return"Propiet\xe0ri\xef"},
+ger(){return"Propiet\xe0ri\xef"},
 gpF(){return"Silencia"},
 gqz(){return"Crea un nou xat"},
 gpK(d){return"Reseteja"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.My,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"My":{"aX":[]}}'))};
-(a=>{a["kQ0psy+QIACjadXvTfAuR4oKTkg="]=a.current})($__dart_deferred_initializers__);
+y(B.Mz,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Mz":{"aX":[]}}'))};
+(a=>{a["wCTf0+jy8aVvAvHke0UDNXAAi+s="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_273.part.js.map

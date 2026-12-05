@@ -9800,6 +9800,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 --------------------------------------------------------------------------------
 flutter_web_auth_2
+flutter_web_auth_2_desktop_webview
 flutter_web_auth_2_platform_interface
 
 MIT License

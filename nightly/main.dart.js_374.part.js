@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIH(){return new B.Nc(A.dv("sr"))},
-Nc:function Nc(d){this.a=d}}
+dIU(){return new B.Nd(A.dv("sr"))},
+Nd:function Nd(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[49],B)
-B.Nc.prototype={
+B.Nd.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Bundle name"},
 gkS(){return"Open in maps"},
 geh(){return"Link"},
 gkU(){return"\u0438\u043b\u0438"},
-geu(){return"\u0423\u0447\u0435\u0441\u043d\u0438\u043a"},
+ges(){return"\u0423\u0447\u0435\u0441\u043d\u0438\u043a"},
 ghL(){return"\u0444\u0440\u0430\u0437\u0430 \u0438\u043b\u0438 \u043a\u0459\u0443\u0447 \u043e\u043f\u043e\u0440\u0430\u0432\u043a\u0430"},
 gkV(d){return"\u041b\u043e\u0437\u0438\u043d\u043a\u0430"},
 geU(){return"\u0417\u0430\u0431\u043e\u0440\u0430\u0432\u0459\u0435\u043d\u0430 \u043b\u043e\u0437\u0438\u043d\u043a\u0430"},
@@ -288,7 +288,7 @@ glg(){return"\u041f\u0440\u0438\u0458\u0430\u0432\u0438 \u043f\u043e\u0440\u0443
 glh(){return"\u0421\u043e\u0431\u0430 \u0458\u0435 \u043d\u0430\u0434\u043e\u0433\u0440\u0430\u0452\u0435\u043d\u0430"},
 gli(){return"\u0412\u0435\u0440\u0437\u0438\u0458\u0430 \u0441\u043e\u0431\u0435"},
 gi1(){return"Save file"},
-gem(d){return"\u041f\u0440\u0435\u0442\u0440\u0430\u0436\u0438"},
+gel(d){return"\u041f\u0440\u0435\u0442\u0440\u0430\u0436\u0438"},
 gfC(){return"\u0411\u0435\u0437\u0431\u0435\u0434\u043d\u043e\u0441\u0442"},
 geJ(d){return"\u041f\u043e\u0448\u0430\u0459\u0438"},
 gi3(){return"\u041f\u043e\u0448\u0430\u0459\u0438 \u043f\u043e\u0440\u0443\u043a\u0443"},
@@ -309,7 +309,7 @@ gm6(){return"\u041f\u043e\u0441\u0442\u0430\u0432\u0438 \u043a\u0430\u043e \u043
 gfI(){return"Set chat description"},
 gfK(){return"\u041f\u043e\u0441\u0442\u0430\u0432\u0438 \u0441\u0442\u0430\u0442\u0443\u0441"},
 geY(){return"\u041f\u043e\u0441\u0442\u0430\u0432\u043a\u0435"},
-gev(d){return"\u041f\u043e\u0434\u0435\u043b\u0438"},
+geu(d){return"\u041f\u043e\u0434\u0435\u043b\u0438"},
 ii(d){return d+" \u043f\u043e\u0434\u0435\u043b\u0438 \u043b\u043e\u043a\u0430\u0446\u0438\u0458\u0443"},
 gih(){return"Share location"},
 geZ(d){return"\u041f\u0440\u0435\u0441\u043a\u043e\u0447\u0438"},
@@ -386,7 +386,7 @@ gkK(){return"No one can join"},
 gkm(){return"Knock"},
 glA(){return"Users"},
 jx(d){return""+d+" files"},
-gel(){return"User"},
+gek(){return"User"},
 ghg(){return"Custom"},
 glF(){return"Why is this message unreadable?"},
 gkH(){return"This can happen if the message was sent before you have signed in to your account at this device.\n\nIt is also possible that the sender has blocked your device or something went wrong with the internet connection.\n\nAre you able to read the message on another session? Then you can transfer the message from it! Go to Settings > Devices and make sure that your devices have verified each other. When you open the room the next time and both sessions are in the foreground, the keys will be transmitted automatically.\n\nDo you not want to lose the keys when logging out or switching devices? Make sure that you have enabled the chat backup in the settings."},
@@ -506,7 +506,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc2(d){return"Name"},
+gc1(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nc,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
-(a=>{a["H1SPxX7Q1c+WO3zB04RuI9SKyz8="]=a.current})($__dart_deferred_initializers__);
+y(B.Nd,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nd":{"aX":[]}}'))};
+(a=>{a["kKWlQBQ5uT7Y5Wh7lsJEwWiSFPk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_374.part.js.map

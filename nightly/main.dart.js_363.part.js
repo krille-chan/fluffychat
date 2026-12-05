@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIx(){return new B.N3(A.dv("nl"))},
-N3:function N3(d){this.a=d}}
+dIK(){return new B.N4(A.dv("nl"))},
+N4:function N4(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[42],B)
-B.N3.prototype={
+B.N4.prototype={
 gpA(){return"Afbeelding wijzigen"},
 gru(){return"Linksom draaien"},
 grv(){return"Rechtsom draaien"},
@@ -258,7 +258,7 @@ gh1(){return"Bundelnaam"},
 gkS(){return"In kaarten openen"},
 geh(){return"Link"},
 gkU(){return"Of"},
-geu(){return"Deelnemer"},
+ges(){return"Deelnemer"},
 ghL(){return"wachtwoordzin of herstelsleutel"},
 gkV(d){return"Wachtwoord"},
 geU(){return"Wachtwoord vergeten"},
@@ -289,7 +289,7 @@ glg(){return"Bericht rapporteren"},
 glh(){return"Chat is ge\xfcpgrade"},
 gli(){return"Kamerversie"},
 gi1(){return"Bestand opslaan"},
-gem(d){return"Zoeken"},
+gel(d){return"Zoeken"},
 gfC(){return"Beveiliging"},
 geJ(d){return"Verstuur"},
 gi3(){return"Stuur een bericht"},
@@ -310,7 +310,7 @@ gm6(){return"Als hoofdalias instellen"},
 gfI(){return"Onderwerp instellen"},
 gfK(){return"Status instellen"},
 geY(){return"Instellingen"},
-gev(d){return"Delen"},
+geu(d){return"Delen"},
 ii(d){return d+" heeft deze locatie gedeeld"},
 gih(){return"Locatie delen"},
 geZ(d){return"Overslaan"},
@@ -387,7 +387,7 @@ gkK(){return"Niemand kan deelnemen"},
 gkm(){return"Klop"},
 glA(){return"Personen"},
 jx(d){return""+d+" bestanden"},
-gel(){return"Persoon"},
+gek(){return"Persoon"},
 ghg(){return"Aangepast"},
 glF(){return"Waarom is dit bericht onleesbaar?"},
 gkH(){return"Dit kan gebeuren als het bericht is verzonden voordat je bij je account op dit apparaat hebt aangemeld.\n\nHet is ook mogelijk dat de afzender je apparaat heeft geblokkeerd of dat er iets mis is gegaan met de internetverbinding.\n\nKan je het bericht wel lezen in een andere sessie? Dan kan je het bericht daarvandaan overzetten! Ga naar Instellingen > Apparaten en zorg ervoor dat je apparaten elkaar hebben geverifieerd. Wanneer je de chat de volgende keer opent en beide sessies op de voorgrond staan, zullen de sleutels automatisch worden verzonden.\n\nWil je de sleutels niet verliezen als je uitlogt of van apparaat wisselt? Zorg er dan voor dat je de chatback-up hebt aangezet in de instellingen."},
@@ -507,7 +507,7 @@ gmM(){return"Contact opnemen met serverbeheerder"},
 gmN(){return"Contact opnemen met serverbeveiliger"},
 gmc(){return"Supportpagina"},
 gm5(){return"Server-informatie:"},
-gc2(d){return"Naam"},
+gc1(d){return"Naam"},
 goM(d){return"Versie"},
 goU(){return"Website"},
 gmK(){return"Comprimeren"},
@@ -650,7 +650,7 @@ grk(){return"Verwijder moderator-rechten"},
 grj(){return"Verwijder beheerder-rechten"},
 grg(){return"Rechtenniveau"},
 gq5(){return"Rechtenniveau's defini\xebren wat een persoon mag doen in deze chat en vari\xebren meestal tussen 0 en 100."},
-ges(){return"Eigenaar"},
+ger(){return"Eigenaar"},
 gpF(){return"Demp"},
 gqz(){return"Cre\xeber nieuw chat"},
 gpK(d){return"Resetten"},
@@ -750,7 +750,7 @@ q1(d,e){return d+" heeft je uitgenodigd voor de space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N3,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
-(a=>{a["kyiYZVvHEzOD4spMZQrz9i/MEPY="]=a.current})($__dart_deferred_initializers__);
+y(B.N4,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N4":{"aX":[]}}'))};
+(a=>{a["O8w0buFGsqavUlR1AYF/mBXgDGw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_363.part.js.map

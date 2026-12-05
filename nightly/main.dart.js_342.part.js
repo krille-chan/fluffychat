@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIm(){return new B.MT(A.dv("id"))},
-MT:function MT(d){this.a=d}}
+dIz(){return new B.MU(A.dv("id"))},
+MU:function MU(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[31],B)
-B.MT.prototype={
+B.MU.prototype={
 gpA(){return"Edit gambar"},
 gru(){return"Putar ke kiri"},
 grv(){return"Putar ke kanan"},
@@ -258,7 +258,7 @@ gh1(){return"Nama bundel"},
 gkS(){return"Buka di peta"},
 geh(){return"Tautan"},
 gkU(){return"Atau"},
-geu(){return"Peserta"},
+ges(){return"Peserta"},
 ghL(){return"frasa sandi atau kunci pemulihan"},
 gkV(d){return"Kata sandi"},
 geU(){return"Lupa kata sandi"},
@@ -289,7 +289,7 @@ glg(){return"Laporkan pesan"},
 glh(){return"Ruangan telah ditingkatkan"},
 gli(){return"Versi ruangan"},
 gi1(){return"Simpan file"},
-gem(d){return"Cari"},
+gel(d){return"Cari"},
 gfC(){return"Keamanan"},
 geJ(d){return"Kirim"},
 gi3(){return"Kirim pesan"},
@@ -310,7 +310,7 @@ gm6(){return"Atur sebagai alias utama"},
 gfI(){return"Lihat deskripsi obrolan"},
 gfK(){return"Tetapkan status"},
 geY(){return"Pengaturan"},
-gev(d){return"Bagikan"},
+geu(d){return"Bagikan"},
 ii(d){return d+" membagikan lokasinya"},
 gih(){return"Bagikan lokasi"},
 geZ(d){return"Lewat"},
@@ -387,7 +387,7 @@ gkK(){return"Tidak ada siapa pun yang dapat bergabung"},
 gkm(){return"Ketuk"},
 glA(){return"Pengguna"},
 jx(d){return""+d+" file"},
-gel(){return"Pengguna"},
+gek(){return"Pengguna"},
 ghg(){return"Kustom"},
 glF(){return"Mengapa pesan ini tidak bisa dibaca?"},
 gkH(){return"Hal ini bisa terjadi jika pesan dikirim sebelum kamu masuk ke akunmu di perangkat ini.\n\nMungkin juga pengirim telah memblokir perangkatmu atau ada yang tidak beres dengan koneksi internet.\n\nApakah kamu bisa membaca pesan pada sesi lain? Maka kamu bisa mentransfer pesan dari sesi tersebut! Buka Pengaturan > Perangkat dan pastikan bahwa perangkat Anda telah ditandatangani secara silang. Ketika kamu membuka ruangan di lain waktu dan kedua sesi berada di latar depan, kunci akan ditransmisikan secara otomatis.\n\nApakah kamu tidak mau kehilangan kunci saat keluar atau berpindah perangkat? Pastikan bahwa kamu telah mengaktifkan cadangan obrolan dalam pengaturan."},
@@ -507,7 +507,7 @@ gmM(){return"Hubungi admin server"},
 gmN(){return"Hubungi keamanan server"},
 gmc(){return"Laman dukungan"},
 gm5(){return"Informasi server:"},
-gc2(d){return"Nama"},
+gc1(d){return"Nama"},
 goM(d){return"Versi"},
 goU(){return"Situs Web"},
 gmK(){return"Kompres"},
@@ -650,7 +650,7 @@ grk(){return"Hapus hak moderator"},
 grj(){return"Hapus hak admin"},
 grg(){return"Level kekuasaan"},
 gq5(){return"Level kekuasaan menentukan apa yang boleh dilakukan seorang anggota di ruangan ini dan biasanya berkisar antara 0 hingga 100."},
-ges(){return"Pemilik"},
+ger(){return"Pemilik"},
 gpF(){return"Bisukan"},
 gqz(){return"Buat obrolan baru"},
 gpK(d){return"Atur ulang"},
@@ -750,8 +750,8 @@ q1(d,e){return d+" telah mengundang Anda ke space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MT,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))
+x(B.MU,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MU":{"aX":[]}}'))
 var y={a:"Memberi tahu pengguna tentang pesan dalam ruangan satu ke satu."}};
-(a=>{a["xTd4D+fxZ8FZMqfAibEkLkaIBxQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2zAnCWsdmSbkLvOQH36bP0Se68o="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_342.part.js.map

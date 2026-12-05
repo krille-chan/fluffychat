@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI2(){return new B.Mz(A.dv("cs"))},
-Mz:function Mz(d){this.a=d}}
+dIf(){return new B.MA(A.dv("cs"))},
+MA:function MA(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[11],B)
-B.Mz.prototype={
+B.MA.prototype={
 gpA(){return"Upravit obraz"},
 gru(){return"Oto\u010dit doleva"},
 grv(){return"Oto\u010dit doprava"},
@@ -257,7 +257,7 @@ gh1(){return"N\xe1zev bal\xed\u010dku"},
 gkS(){return"Otev\u0159\xedt v map\xe1ch"},
 geh(){return"Odkaz"},
 gkU(){return"Nebo"},
-geu(){return"\xda\u010dastn\xedk"},
+ges(){return"\xda\u010dastn\xedk"},
 ghL(){return"heslo nebo kl\xed\u010d pro obnoven\xed"},
 gkV(d){return"Heslo"},
 geU(){return"Zapomenut\xe9 heslo"},
@@ -288,7 +288,7 @@ glg(){return"Nahl\xe1sit zpr\xe1vu"},
 glh(){return"M\xedstnost byla upgradov\xe1na"},
 gli(){return"Verze m\xedstnosti"},
 gi1(){return"Ulo\u017eit soubor"},
-gem(d){return"Hledat"},
+gel(d){return"Hledat"},
 gfC(){return"Bezpe\u010dnostn\xed"},
 geJ(d){return"Odeslat"},
 gi3(){return"Odeslat zpr\xe1vu"},
@@ -309,7 +309,7 @@ gm6(){return"Nastavit jako hlavn\xed alias"},
 gfI(){return"Nastavit popis konverzace"},
 gfK(){return"Nastavit stav"},
 geY(){return"Nastaven\xed"},
-gev(d){return"Sd\xedlet"},
+geu(d){return"Sd\xedlet"},
 ii(d){return d+" sd\xedlel jejich polohu"},
 gih(){return"Sd\xedlet polohu"},
 geZ(d){return"P\u0159esko\u010dit"},
@@ -386,7 +386,7 @@ gkK(){return"Nikdo se nem\u016f\u017ee p\u0159ipojit"},
 gkm(){return"Zaklepat"},
 glA(){return"U\u017eivatel\xe9"},
 jx(d){return""+d+" soubor\u016f"},
-gel(){return"U\u017eivatel"},
+gek(){return"U\u017eivatel"},
 ghg(){return"Vlastn\xed"},
 glF(){return"Pro\u010d nelze p\u0159e\u010d\xedst tuto zpr\xe1vu?"},
 gkH(){return"K tomuto m\u016f\u017ee doj\xedt, pokud byla zpr\xe1va odesl\xe1na p\u0159ed p\u0159ihl\xe1\u0161en\xedm k \xfa\u010dtu v tomto za\u0159\xedzen\xed.\n\nJe tak\xe9 mo\u017en\xe9, \u017ee odes\xedlatel zablokoval va\u0161e za\u0159\xedzen\xed nebo se n\u011bco pokazilo s internetov\xfdm p\u0159ipojen\xedm.\n\nJste schopni si zpr\xe1vu p\u0159e\u010d\xedst v jin\xe9 relaci? Pak m\u016f\u017eete zpr\xe1vu p\u0159en\xe9st z n\u011bj! P\u0159ejd\u011bte do Nastaven\xed > Za\u0159\xedzen\xed a zkontrolujte, zda se Va\u0161e za\u0159\xedzen\xed vz\xe1jemn\u011b ov\u011b\u0159ila. P\u0159i p\u0159\xed\u0161t\xedm otev\u0159en\xed m\xedstnosti, kdy budou ob\u011b relace v pop\u0159ed\xed, se kl\xed\u010de p\u0159enesou automaticky.\n\nNechcete kl\xed\u010de ztratit p\u0159i odhla\u0161ov\xe1n\xed nebo p\u0159ep\xedn\xe1n\xed za\u0159\xedzen\xed? Ujist\u011bte se, \u017ee jste v nastaven\xedch povolili z\xe1lohov\xe1n\xed konverzac\xed."},
@@ -506,7 +506,7 @@ gmM(){return"Kontaktovat administr\xe1tora serveru"},
 gmN(){return"Contact server security"},
 gmc(){return"Podpora"},
 gm5(){return"Informace o serveru:"},
-gc2(d){return"N\xe1zev"},
+gc1(d){return"N\xe1zev"},
 goM(d){return"Verze"},
 goU(){return"Webov\xe1 str\xe1nka"},
 gmK(){return"Komprimovat"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Mz,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Mz":{"aX":[]}}'))};
-(a=>{a["bTl4LIEUsrow7ru8m2GqFfjhhNo="]=a.current})($__dart_deferred_initializers__);
+y(B.MA,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MA":{"aX":[]}}'))};
+(a=>{a["L/hLag2YKWfwHaiHZzUYr75G+vc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_283.part.js.map

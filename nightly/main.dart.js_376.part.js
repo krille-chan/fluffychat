@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dII(){return new B.Nd(A.dv("sv"))},
-Nd:function Nd(d){this.a=d}}
+dIV(){return new B.Ne(A.dv("sv"))},
+Ne:function Ne(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[50],B)
-B.Nd.prototype={
+B.Ne.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Paketnamn"},
 gkS(){return"\xd6ppna i karta"},
 geh(){return"L\xe4nk"},
 gkU(){return"Eller"},
-geu(){return"Deltagare"},
+ges(){return"Deltagare"},
 ghL(){return"l\xf6senord eller \xe5terst\xe4llningsnyckel"},
 gkV(d){return"L\xf6senord"},
 geU(){return"Gl\xf6mt l\xf6senord"},
@@ -288,7 +288,7 @@ glg(){return"Rapportera meddelande"},
 glh(){return"Rummet har blivit uppgraderat"},
 gli(){return"Rum version"},
 gi1(){return"Spara fil"},
-gem(d){return"S\xf6k"},
+gel(d){return"S\xf6k"},
 gfC(){return"S\xe4kerhet"},
 geJ(d){return"Skicka"},
 gi3(){return"Skicka ett meddelande"},
@@ -309,7 +309,7 @@ gm6(){return"S\xe4tt som prim\xe4rt alias"},
 gfI(){return"\xc4ndra chattens beskrivning"},
 gfK(){return"St\xe4ll in status"},
 geY(){return"Inst\xe4llningar"},
-gev(d){return"Dela"},
+geu(d){return"Dela"},
 ii(d){return d+" delade sin position"},
 gih(){return"Dela plats"},
 geZ(d){return"Hoppa \xf6ver"},
@@ -386,7 +386,7 @@ gkK(){return"Ingen kan g\xe5 med"},
 gkm(){return"Knacka"},
 glA(){return"Anv\xe4ndare"},
 jx(d){return""+d+" filer"},
-gel(){return"Anv\xe4ndare"},
+gek(){return"Anv\xe4ndare"},
 ghg(){return"Anpassad"},
 glF(){return"Varf\xf6r kan inte detta meddelande l\xe4sas?"},
 gkH(){return"Detta kan h\xe4nda om meddelandet skickades innan du loggade in p\xe5 ditt konto i den h\xe4r enheten.\n\nDet kan ocks\xe5 vara s\xe5 att avs\xe4ndaren har blockerat din enhet eller att n\xe5got gick fel med internetanslutningen.\n\nKan du l\xe4sa meddelandet i en annan session? I s\xe5dana fall kan du \xf6verf\xf6ra meddelandet fr\xe5n den sessionen! G\xe5 till Inst\xe4llningar > Enhet och s\xe4kerst\xe4ll att dina enheter har verifierat varandra. N\xe4r du \xf6ppnar rummet n\xe4sta g\xe5ng och b\xe5da sessionerna \xe4r i f\xf6rgrunden, s\xe5 kommer nycklarna att \xf6verf\xf6ras automatiskt.\n\nVill du inte f\xf6rlora nycklarna vid utloggning eller n\xe4r du byter enhet? S\xe4kerst\xe4ll att du har aktiverat s\xe4kerhetskopiering f\xf6r chatten i inst\xe4llningarna."},
@@ -506,7 +506,7 @@ gmM(){return"Kontakta server-admin"},
 gmN(){return"Kontakta server-s\xe4kerheten"},
 gmc(){return"St\xf6dsida"},
 gm5(){return"Serverinformation:"},
-gc2(d){return"Namn"},
+gc1(d){return"Namn"},
 goM(d){return"Version"},
 goU(){return"Hemsida"},
 gmK(){return"Komprimera"},
@@ -649,7 +649,7 @@ grk(){return"Ta bort moderator-r\xe4ttigheter"},
 grj(){return"Ta bort admin-r\xe4ttigheter"},
 grg(){return"Styrkeniv\xe5"},
 gq5(){return"Styrkeniv\xe5er avg\xf6r vad en medlem \xe4r till\xe5ten att g\xf6ra i rummet och \xe4r oftast mellan 0 till 100."},
-ges(){return"\xc4gare"},
+ger(){return"\xc4gare"},
 gpF(){return"Tysta"},
 gqz(){return"Skapa ny chatt"},
 gpK(d){return"\xc5terst\xe4ll"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nd,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nd":{"aX":[]}}'))};
-(a=>{a["YovW8zw7TverneFGznm9rHe+11Y="]=a.current})($__dart_deferred_initializers__);
+y(B.Ne,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Ne":{"aX":[]}}'))};
+(a=>{a["DJGQCQDJUBvNa8E0FhBBF6ya4sI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_376.part.js.map

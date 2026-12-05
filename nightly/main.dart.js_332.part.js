@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIj(){return new B.MQ(A.dv("hr"))},
-MQ:function MQ(d){this.a=d}}
+dIw(){return new B.MR(A.dv("hr"))},
+MR:function MR(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[28],B)
-B.MQ.prototype={
+B.MR.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -258,7 +258,7 @@ gh1(){return"Ime paketa"},
 gkS(){return"Otvori u kartama"},
 geh(){return"Poveznica"},
 gkU(){return"Ili"},
-geu(){return"Sudionik"},
+ges(){return"Sudionik"},
 ghL(){return"tajni izraz ili klju\u010d za obnavljanje"},
 gkV(d){return"Lozinka"},
 geU(){return"Zaboravljena lozinka"},
@@ -289,7 +289,7 @@ glg(){return"Prijavi poruku"},
 glh(){return"Soba je nadogra\u0111ena"},
 gli(){return"Verzija sobe"},
 gi1(){return"Spremi datoteku"},
-gem(d){return"Tra\u017ei"},
+gel(d){return"Tra\u017ei"},
 gfC(){return"Sigurnost"},
 geJ(d){return"Po\u0161alji"},
 gi3(){return"Po\u0161alji poruku"},
@@ -310,7 +310,7 @@ gm6(){return"Postavi kao glavni pseudonim"},
 gfI(){return"Postavi opis rzgovora"},
 gfK(){return"Postavi stanje"},
 geY(){return"Postavke"},
-gev(d){return"Dijeli"},
+geu(d){return"Dijeli"},
 ii(d){return d+" je dijelio/la svoje mjesto"},
 gih(){return"Dijeli lokaciju"},
 geZ(d){return"Presko\u010di"},
@@ -387,7 +387,7 @@ gkK(){return"Nitko se ne mo\u017ee pridru\u017eiti"},
 gkm(){return"Pokucaj"},
 glA(){return"Korisnici"},
 jx(d){return"Broj datoteka: "+d},
-gel(){return"Korisnik"},
+gek(){return"Korisnik"},
 ghg(){return"Prilago\u0111eno"},
 glF(){return"Za\u0161to nije mogu\u0107e \u010ditati ovu poruku?"},
 gkH(){return"To se mo\u017ee dogoditi ako je poruka poslana prije prijave na tvoj ra\u010dun na ovom ure\u0111aju.\n\nTako\u0111er je mogu\u0107e da je po\u0161iljatelj blokirao tvoj ure\u0111aj ili je do\u0161lo do gre\u0161ke s internetskom vezom.\n\nMo\u017ee\u0161 li pro\u010ditati poruku na jednoj drugoj sesiji? U tom slu\u010daju mo\u017ee\u0161 prenijeti poruku iz nje! Idi na Postavke > Ure\u0111aji i uvjeri se da su se tvoji ure\u0111aji me\u0111usobno potvrdili. Kada sljede\u0107i put otvori\u0161 sobu i obje sesije su u prednjem planu, klju\u010devi \u0107e se automatski prenijeti.\n\nNe \u017eeli\u0161 izgubiti klju\u010deve kada se odjavi\u0161 ili zamijeni\u0161 ure\u0111aje? Aktiviraj spremanje sigurnosne kopije chata u postavkama."},
@@ -507,7 +507,7 @@ gmM(){return"Kontaktiraj administratora servera"},
 gmN(){return"Kontaktiraj zadu\u017eene za sigurnost servera"},
 gmc(){return"Stranica podr\u0161ke"},
 gm5(){return"Podaci servera:"},
-gc2(d){return"Ime"},
+gc1(d){return"Ime"},
 goM(d){return"Verzija"},
 goU(){return"Web-stranica"},
 gmK(){return"Komprimiraj"},
@@ -650,7 +650,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -750,7 +750,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MQ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MQ":{"aX":[]}}'))};
-(a=>{a["mqH9mfBYUd1vx8jBqaGF4t9fwTs="]=a.current})($__dart_deferred_initializers__);
+y(B.MR,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MR":{"aX":[]}}'))};
+(a=>{a["0RjtXPHcc5UU/HxaV8eR/ccbHfs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_332.part.js.map

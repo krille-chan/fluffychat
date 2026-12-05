@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI4(){return new B.MB(A.dv("de"))},
-MB:function MB(d){this.a=d}}
+dIh(){return new B.MC(A.dv("de"))},
+MC:function MC(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[13],B)
-B.MB.prototype={
+B.MC.prototype={
 gpA(){return"Bild bearbeiten"},
 gru(){return"Nach links drehen"},
 grv(){return"Nach rechts drehen"},
@@ -258,7 +258,7 @@ gh1(){return"Name des Bundles"},
 gkS(){return"In Maps \xf6ffnen"},
 geh(){return"Link"},
 gkU(){return"Oder"},
-geu(){return"Mitglied"},
+ges(){return"Mitglied"},
 ghL(){return"Passwort oder Wiederherstellungsschl\xfcssel"},
 gkV(d){return"Passwort"},
 geU(){return"Passwort vergessen"},
@@ -289,7 +289,7 @@ glg(){return"Nachricht melden"},
 glh(){return"Der Raum wurde ge-upgraded"},
 gli(){return"Raumversion"},
 gi1(){return"Datei speichern"},
-gem(d){return"Suchen"},
+gel(d){return"Suchen"},
 gfC(){return"Sicherheit"},
 geJ(d){return"Senden"},
 gi3(){return"Nachricht schreiben"},
@@ -310,7 +310,7 @@ gm6(){return"Als Haupt-Alias festlegen"},
 gfI(){return"Chatbeschreibung festlegen"},
 gfK(){return"Status \xe4ndern"},
 geY(){return"Einstellungen"},
-gev(d){return"Teilen"},
+geu(d){return"Teilen"},
 ii(d){return d+" hat den Standort geteilt"},
 gih(){return"Standort teilen"},
 geZ(d){return"\xdcberspringen"},
@@ -387,7 +387,7 @@ gkK(){return"Niemand kann beitreten"},
 gkm(){return"Anklopfen"},
 glA(){return"Benutzer"},
 jx(d){return""+d+" Dateien"},
-gel(){return"Benutzer"},
+gek(){return"Benutzer"},
 ghg(){return"Benutzerdefiniert"},
 glF(){return"Warum ist diese Nachricht nicht lesbar?"},
 gkH(){return"Dies kann passieren, wenn die Nachricht gesendet wurde, bevor du dich auf diesem Ger\xe4t bei deinem Konto angemeldet hast.\n\nEs ist auch m\xf6glich, dass der Absender dein Ger\xe4t blockiert hat oder etwas mit der Internetverbindung schief gelaufen ist.\n\nKannst du die Nachricht in einer anderen Sitzung lesen? Dann kannst du die Nachricht davon \xfcbertragen! Gehe zu den Einstellungen > Ger\xe4te und vergewissere dich, dass sich deine Ger\xe4te gegenseitig verifiziert haben. Wenn du den Raum das n\xe4chste Mal \xf6ffnest und beide Sitzungen im Vordergrund sind, werden die Schl\xfcssel automatisch \xfcbertragen.\n\nDu m\xf6chtest die Schl\xfcssel beim Abmelden oder Ger\xe4tewechsel nicht verlieren? Stelle sicher, dass du das Chat-Backup in den Einstellungen aktiviert hast."},
@@ -507,7 +507,7 @@ gmM(){return"Serveradministrator kontaktieren"},
 gmN(){return"Server-Sicherheit kontaktieren"},
 gmc(){return"Support-Seite"},
 gm5(){return"Server-Informationen:"},
-gc2(d){return"Name"},
+gc1(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Komprimieren"},
@@ -650,7 +650,7 @@ grk(){return"Moderatorenrechte entziehen"},
 grj(){return"Adminrechte entziehen"},
 grg(){return"Power-Level"},
 gq5(){return"Die Power-Level legen fest, was ein Mitglied in diesem Raum tun darf und liegen \xfcblicherweise zwischen 0 und 100."},
-ges(){return"Besitzer"},
+ger(){return"Besitzer"},
 gpF(){return"Stumm"},
 gqz(){return"Neuen Chat erstellen"},
 gpK(d){return"Zur\xfccksetzen"},
@@ -750,8 +750,8 @@ q1(d,e){return d+" hat Dich zum Bereich '"+e+"' eingeladen."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MB,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MB":{"aX":[]}}'))
+x(B.MC,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MC":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["WtaC/AQgRfiqoUTQwE5e0xhm4pI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["EKYaHVXMFj0t4TbjE1v2Z2UVRJs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_297.part.js.map

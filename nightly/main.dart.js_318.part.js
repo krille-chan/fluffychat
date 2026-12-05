@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIc(){return new B.MJ(A.dv("fi"))},
-MJ:function MJ(d){this.a=d}}
+dIp(){return new B.MK(A.dv("fi"))},
+MK:function MK(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[21],B)
-B.MJ.prototype={
+B.MK.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"K\xe4\xe4reen nimi"},
 gkS(){return"Avaa kartoissa"},
 geh(){return"Linkki"},
 gkU(){return"Tai"},
-geu(){return"Osallistuja"},
+ges(){return"Osallistuja"},
 ghL(){return"salalause tai palautusavain"},
 gkV(d){return"Salasana"},
 geU(){return"Salasana unohtunut"},
@@ -288,7 +288,7 @@ glg(){return"Ilmoita viesti"},
 glh(){return"Huone on p\xe4ivitetty"},
 gli(){return"Huoneen versio"},
 gi1(){return"Tallenna tiedosto"},
-gem(d){return"Hae"},
+gel(d){return"Hae"},
 gfC(){return"Turvallisuus"},
 geJ(d){return"L\xe4het\xe4"},
 gi3(){return"L\xe4het\xe4 viesti"},
@@ -309,7 +309,7 @@ gm6(){return"Aseta p\xe4\xe4alias"},
 gfI(){return"Asetti keskustelun kuvauksen"},
 gfK(){return"Aseta tila"},
 geY(){return"Asetukset"},
-gev(d){return"Jaa"},
+geu(d){return"Jaa"},
 ii(d){return d+" jakoi sijaintinsa"},
 gih(){return"Jaa sijainti"},
 geZ(d){return"Ohita"},
@@ -386,7 +386,7 @@ gkK(){return"Kukaan ei voi liitty\xe4"},
 gkm(){return"Koputa"},
 glA(){return"K\xe4ytt\xe4j\xe4t"},
 jx(d){return""+d+" tiedostoa"},
-gel(){return"K\xe4ytt\xe4j\xe4"},
+gek(){return"K\xe4ytt\xe4j\xe4"},
 ghg(){return"Mukautettu"},
 glF(){return"Miksei t\xe4t\xe4 viesti\xe4 voida lukea?"},
 gkH(){return"T\xe4m\xe4 voi tapahtua mik\xe4li viesti l\xe4hetettiin ennen sis\xe4\xe4nkirjautumistasi t\xe4lle laitteelle.\n\nOn my\xf6s mahdollista, ett\xe4 l\xe4hett\xe4j\xe4 on est\xe4nyt t\xe4m\xe4n laitteen tai jokin meni pieleen verkkoyhteyden kanssa.\n\nPystytk\xf6 lukemaan viestin toisella istunnolla? Siin\xe4 tapauksessa voit siirt\xe4\xe4 viestin silt\xe4! Mene Asetukset > Laitteet ja varmista, ett\xe4 laitteesi ovat varmistaneet toisensa. Seuraavankerran avatessasi huoneen ja molempien istuntojen ollessa etualalla, avaimet siirret\xe4\xe4n automaattisesti.\n\nHaluatko varmistaa ettet menet\xe4 avaimia uloskirjautuessa tai laitteita vaihtaessa? Varmista avainvarmuuskopion k\xe4yt\xf6ss\xe4olo asetuksista."},
@@ -506,7 +506,7 @@ gmM(){return"Ota yhteytt\xe4 palvelimen yll\xe4pit\xe4j\xe4\xe4n"},
 gmN(){return"Ota yhteytt\xe4 palvelimen tietoturvaosastoon"},
 gmc(){return"Tukisivu"},
 gm5(){return"Palvelimen tiedot:"},
-gc2(d){return"Nimi"},
+gc1(d){return"Nimi"},
 goM(d){return"Versio"},
 goU(){return"Verkkosivu"},
 gmK(){return"Pakkaa"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MJ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))};
-(a=>{a["e/75QWptyTXvV/wwCqD0yxBRUq4="]=a.current})($__dart_deferred_initializers__);
+y(B.MK,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MK":{"aX":[]}}'))};
+(a=>{a["wFgft53Qg2P/Cxy4+KnH5uYIlJY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_318.part.js.map

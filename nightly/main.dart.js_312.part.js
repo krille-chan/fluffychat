@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI9(){return new B.MG(A.dv("et"))},
-MG:function MG(d){this.a=d}}
+dIm(){return new B.MH(A.dv("et"))},
+MH:function MH(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[18],B)
-B.MG.prototype={
+B.MH.prototype={
 gpA(){return"Muuda pilti"},
 gru(){return"P\xf6\xf6ra vasakule"},
 grv(){return"P\xf6\xf6ra paremale"},
@@ -258,7 +258,7 @@ gh1(){return"K\xf6ite nimi"},
 gkS(){return"Ava kaardirakendusega"},
 geh(){return"Link"},
 gkU(){return"v\xf5i"},
-geu(){return"Osaleja"},
+ges(){return"Osaleja"},
 ghL(){return"salafraas v\xf5i taastev\xf5ti"},
 gkV(d){return"Salas\xf5na"},
 geU(){return"Salas\xf5na on ununenud"},
@@ -289,7 +289,7 @@ glg(){return"Teata s\xf5numist"},
 glh(){return"Jututoa versioon on uuendatud"},
 gli(){return"Jututoa versioon"},
 gi1(){return"Salvesta fail"},
-gem(d){return"Otsi"},
+gel(d){return"Otsi"},
 gfC(){return"Turvalisus"},
 geJ(d){return"Saada"},
 gi3(){return"Saada s\xf5num"},
@@ -310,7 +310,7 @@ gm6(){return"M\xe4\xe4ra p\xf5hinimeks"},
 gfI(){return"Lisa vestluse kirjeldus"},
 gfK(){return"M\xe4\xe4ra olek"},
 geY(){return"Seadistused"},
-gev(d){return"Jaga"},
+geu(d){return"Jaga"},
 ii(d){return d+" jagas oma asukohta"},
 gih(){return"Jaga asukohta"},
 geZ(d){return"J\xe4ta vahele"},
@@ -387,7 +387,7 @@ gkK(){return"Mitte keegi ei saa liituda"},
 gkm(){return"Koputa uksele"},
 glA(){return"Kasutajad"},
 jx(d){return""+d+" faili"},
-gel(){return"Kasutaja"},
+gek(){return"Kasutaja"},
 ghg(){return"Kohandatud"},
 glF(){return"Miks see s\xf5num pole loetav?"},
 gkH(){return"See v\xf5ib juhtuda, kui s\xf5num oli saadetud enne, kui siin seadmes oma kontoga sisse logisid.\n\nSamuti v\xf5ib juhtuda siis, kui saatja on lugemises selles seadmes blokeerinud v\xf5i on tekkinud t\xf5rkeid veebi\xfchenduses.\n\nAga m\xf5nes teises seadmes saad seda s\xf5numit lugeda? Siis sa v\xf5id s\xf5numi sealt \xfcle t\xf5sta. Ava Seadistused -> Seadmed ning kontrolli, et k\xf5ik sinu seadmed on omavahel verifitseeritud. Kui avad selle vestluse v\xf5i jututoa ning m\xf5lemad sessioonid on avatud, siis vajalikud kr\xfcptov\xf5tmed saadetakse automaatset.\n\nKas sa soovid v\xe4ltida kr\xfcptov\xf5tmete kadumist v\xe4ljalogimisel ja seadmete vahetusel? Siis palun kontrolli, et seadistuses on kr\xfcptov\xf5tmete varundus sisse l\xfclitatud."},
@@ -507,7 +507,7 @@ gmM(){return"V\xf5ta \xfchendust serveri haldajaga"},
 gmN(){return"V\xf5ta \xfchendust serveri andmeturbe eest vastutajaga"},
 gmc(){return"Kasutajatugi"},
 gm5(){return"Serveri teave:"},
-gc2(d){return"Nimi"},
+gc1(d){return"Nimi"},
 goM(d){return"Versioon"},
 goU(){return"Veebisait"},
 gmK(){return"Paki kokku"},
@@ -650,7 +650,7 @@ grk(){return"Eemalda moderaatori \xf5igused"},
 grj(){return"Eemalda peakasutaja \xf5igused"},
 grg(){return"\xd5iguste tase"},
 gq5(){return"\xd5iguste tase on \xfcks v\xf5imalusi kirjeldamaks seda, mida kasutaja saab jututoas teha ning see tavaliselt v\xe4ljendub numbriga vahemikust 0 kuni 100."},
-ges(){return"Omanik"},
+ger(){return"Omanik"},
 gpF(){return"Summuta"},
 gqz(){return"Loo uus vestlus"},
 gpK(d){return"L\xe4htesta"},
@@ -750,7 +750,7 @@ q1(d,e){return d+" on saatnud sulle kutse osalemaks kogukonnas '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MG,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))};
-(a=>{a["mhbpf3O2GtYzqux8P9H29nrOx80="]=a.current})($__dart_deferred_initializers__);
+y(B.MH,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))};
+(a=>{a["Rp042jmg1/Rx/KfI73kE1GgLwUE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_312.part.js.map

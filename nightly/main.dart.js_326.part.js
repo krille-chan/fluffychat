@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIf(){return new B.MM(A.dv("ga"))},
-MM:function MM(d){this.a=d}}
+dIs(){return new B.MN(A.dv("ga"))},
+MN:function MN(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[24],B)
-B.MM.prototype={
+B.MN.prototype={
 gpA(){return"Cuir \xedomh\xe1 in eagar"},
 gru(){return"Rothlaigh ar chl\xe9"},
 grv(){return"Rothlaigh ar dheis"},
@@ -257,7 +257,7 @@ gh1(){return"Ainm an bheart\xe1in"},
 gkS(){return"Oscail i l\xe9arsc\xe1ileanna"},
 geh(){return"Nasc"},
 gkU(){return"N\xf3"},
-geu(){return"Rannph\xe1irt\xed"},
+ges(){return"Rannph\xe1irt\xed"},
 ghL(){return"pasfhr\xe1sa n\xf3 eochair t\xe9arnaimh"},
 gkV(d){return"Pasfhocal"},
 geU(){return"Pasfhocal dearmadta"},
@@ -288,7 +288,7 @@ glg(){return"Tuairiscigh teachtaireacht"},
 glh(){return"Uasghr\xe1da\xedodh an seomra"},
 gli(){return"Leagan seomra"},
 gi1(){return"S\xe1bh\xe1il comhad"},
-gem(d){return"Cuardaigh"},
+gel(d){return"Cuardaigh"},
 gfC(){return"Sl\xe1nd\xe1il"},
 geJ(d){return"Seol"},
 gi3(){return"Seol teachtaireacht"},
@@ -309,7 +309,7 @@ gm6(){return"Socraigh mar phr\xedomh-ailias"},
 gfI(){return"Socraigh cur s\xedos ar an gcomhr\xe1"},
 gfK(){return"Cuir st\xe1das"},
 geY(){return"Socruithe"},
-gev(d){return"Roinn"},
+geu(d){return"Roinn"},
 ii(d){return"Roinn "+d+" a su\xedomh"},
 gih(){return"Roinn su\xedomh"},
 geZ(d){return"L\xe9im"},
@@ -386,7 +386,7 @@ gkK(){return"N\xed f\xe9idir le duine ar bith p\xe1irt a ghlacadh"},
 gkm(){return"Cnoc Mhuire"},
 glA(){return"\xdas\xe1ideoir\xed"},
 jx(d){return"Comhaid "+d},
-gel(){return"\xdas\xe1ideoir"},
+gek(){return"\xdas\xe1ideoir"},
 ghg(){return"Saincheaptha"},
 glF(){return"C\xe9n f\xe1th nach f\xe9idir an teachtaireacht seo a l\xe9amh?"},
 gkH(){return"F\xe9adfaidh s\xe9 seo tarl\xfa m\xe1 seoladh an teachtaireacht sular sh\xednigh t\xfa isteach ar do chuntas ag an ngl\xe9as seo.\n\nIs f\xe9idir freisin gur chuir an seolt\xf3ir bac ar do ghl\xe9as n\xf3 go ndeachaigh rud \xe9igin m\xedcheart leis an nasc idirl\xedn.\n\nAn bhfuil t\xfa in ann an teachtaireacht a l\xe9amh ar sheisi\xfan eile? Ansin is f\xe9idir leat an teachtaireacht a aistri\xfa uaidh! T\xe9igh go Socruithe > Gl\xe9asanna agus cinntigh go bhfuil do ghl\xe9asanna f\xedoraithe a ch\xe9ile. Nuair a oscla\xedonn t\xfa an seomra an ch\xe9ad uair eile agus an d\xe1 sheisi\xfan sa tulra, d\xe9anfar na heochracha a tharchur go huathoibr\xedoch.\n\nN\xe1r mhaith leat na heochracha a chailleadh agus t\xfa ag log\xe1il amach n\xf3 ag aistri\xfa gl\xe9asanna? D\xe9an cinnte go bhfuil an c\xfaltaca comhr\xe1 cumasaithe agat sna socruithe."},
@@ -506,7 +506,7 @@ gmM(){return"D\xe9an teagmh\xe1il le admin an fhreastala\xed"},
 gmN(){return"D\xe9an teagmh\xe1il le sl\xe1nd\xe1il an fhreastala\xed"},
 gmc(){return"Leathanach taca\xedochta"},
 gm5(){return"Eolas freastala\xed:"},
-gc2(d){return"Ainm"},
+gc1(d){return"Ainm"},
 goM(d){return"Leagan"},
 goU(){return"Su\xedomh Gr\xe9as\xe1in"},
 gmK(){return"Comhbhr\xfaigh"},
@@ -649,7 +649,7 @@ grk(){return"Bain cearta an mhodhn\xf3ra"},
 grj(){return"Bain cearta riarth\xf3ra"},
 grg(){return"Leibh\xe9al cumhachta"},
 gq5(){return"Sainmh\xedn\xedonn leibh\xe9il chumhachta cad a cheada\xedtear do bhall a dh\xe9anamh sa seomra seo agus is gn\xe1ch go mb\xedonn siad idir 0 agus 100."},
-ges(){return"\xdain\xe9ir"},
+ger(){return"\xdain\xe9ir"},
 gpF(){return"Balbhaigh"},
 gqz(){return"Cruthaigh comhr\xe1 nua"},
 gpK(d){return"Athshocraigh"},
@@ -749,8 +749,8 @@ q1(d,e){return"Thug "+d+" cuireadh duit chuig an sp\xe1s '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MM,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MM":{"aX":[]}}'))
+x(B.MN,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MN":{"aX":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["7zJJbJudy0M96YsUIsrA2cMDd0g="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["l1bnY05WMtSF7xpOKba21vqrFRc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_326.part.js.map

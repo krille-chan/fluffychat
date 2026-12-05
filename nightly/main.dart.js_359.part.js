@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIv(){return new B.N1(A.dv("lv"))},
-N1:function N1(d){this.a=d}}
+dII(){return new B.N2(A.dv("lv"))},
+N2:function N2(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[40],B)
-B.N1.prototype={
+B.N2.prototype={
 gpA(){return"Labot att\u0113lu"},
 gru(){return"Pagriezt pa kreisi"},
 grv(){return"Pagriezt pa labi"},
@@ -258,7 +258,7 @@ gh1(){return"Komplekta nosaukums"},
 gkS(){return"Atv\u0113rt kart\u0113s"},
 geh(){return"Saite"},
 gkU(){return"Vai"},
-geu(){return"Dal\u012bbnieks"},
+ges(){return"Dal\u012bbnieks"},
 ghL(){return"paroles v\u0101rdkopa vai atkopes atsl\u0113ga"},
 gkV(d){return"Parole"},
 geU(){return"Aizmirsta parole"},
@@ -289,7 +289,7 @@ glg(){return"Zi\u0146ot par zi\u0146u"},
 glh(){return"Istaba tika atjaunin\u0101ta"},
 gli(){return"Istabas versija"},
 gi1(){return"Saglab\u0101t datni"},
-gem(d){return"Mekl\u0113t"},
+gel(d){return"Mekl\u0113t"},
 gfC(){return"Dro\u0161\u012bba"},
 geJ(d){return"Nos\u016bt\u012bt"},
 gi3(){return"Nos\u016bt\u012bt zi\u0146u"},
@@ -310,7 +310,7 @@ gm6(){return"Iestat\u012bt k\u0101 galveno aizst\u0101jv\u0101rdu"},
 gfI(){return"Iestat\u012bt t\u0113rz\u0113\u0161anas aprakstu"},
 gfK(){return"Iestat\u012bt st\u0101vokli"},
 geY(){return"Iestat\u012bjumi"},
-gev(d){return"Kop\u012bgot"},
+geu(d){return"Kop\u012bgot"},
 ii(d){return d+" kop\u012bgoja savu atra\u0161an\u0101s vietu"},
 gih(){return"Kop\u012bgot atra\u0161an\u0101s vietu"},
 geZ(d){return"Izlaist"},
@@ -387,7 +387,7 @@ gkK(){return"Neviens nevar pievienoties"},
 gkm(){return"Pieklauv\u0113t"},
 glA(){return"Lietot\u0101ji"},
 jx(d){return""+d+" datnes"},
-gel(){return"Lietot\u0101js"},
+gek(){return"Lietot\u0101js"},
 ghg(){return"Piel\u0101gots"},
 glF(){return"K\u0101d\u0113\u013c \u0161\u012b zi\u0146a ir nelas\u0101ma?"},
 gkH(){return"T\u0101 var notikt, ja zi\u0146a tika nos\u016bt\u012bta, pirms pieteicies sav\u0101 kont\u0101 \u0161aj\u0101 ier\u012bc\u0113.\n\nIr ar\u012b iesp\u0113jams, ka s\u016bt\u012bt\u0101js noliedza Tavu ier\u012bci vai kaut kas nog\u0101ja greizi ar interneta savienojumu.\n\nVai zi\u0146as ir las\u0101mas cit\u0101 sesij\u0101? Tad Tu vari p\u0101rs\u016bt\u012bt zi\u0146u no t\u0101s. J\u0101dodas uz Iestat\u012bjumi > Ier\u012bces un j\u0101p\u0101rliecin\u0101s, ka ier\u012bces viena otru ir apliecin\u0101ju\u0161as. Kad n\u0101kamreiz atv\u0113rsi istabu un abas sesijas b\u016bs priek\u0161pl\u0101n\u0101, atsl\u0113gas tiks autom\u0101tiski p\u0101rs\u016bt\u012btas.\n\nVai nev\u0113lies zaud\u0113t atsl\u0113gas, kad atsakies vai maini ier\u012bces? J\u0101p\u0101rliecin\u0101s, ka iestat\u012bjumos ir iesp\u0113jota t\u0113rz\u0113\u0161anu rezerves kopija."},
@@ -508,7 +508,7 @@ gmM(){return"Sazin\u0101ties ar servera p\u0101rvald\u012bt\u0101ju"},
 gmN(){return"Sazin\u0101ties ar servera dro\u0161\u012bbas uztur\u0113t\u0101jiem"},
 gmc(){return"Atbalsta lapa"},
 gm5(){return"Inform\u0101cija par serveri:"},
-gc2(d){return"Nosaukums"},
+gc1(d){return"Nosaukums"},
 goM(d){return"Versija"},
 goU(){return"T\u012bmek\u013cvietne"},
 gmK(){return"Saspiest"},
@@ -651,7 +651,7 @@ grk(){return"No\u0146emt satura p\u0101rraudz\u012bt\u0101ja ties\u012bbas"},
 grj(){return"No\u0146emt p\u0101rvald\u012bt\u0101ja ties\u012bbas"},
 grg(){return"Ties\u012bbu l\u012bmenis"},
 gq5(){return"Ties\u012bbu l\u012bme\u0146i nosaka, ko dal\u012bbniekam ir \u013cauts dar\u012bt \u0161aj\u0101 istab\u0101, un parasti ir starp 0 un 100."},
-ges(){return"\u012apa\u0161nieks"},
+ger(){return"\u012apa\u0161nieks"},
 gpF(){return"Apklusin\u0101t"},
 gqz(){return"Izveidot jaunu t\u0113rz\u0113\u0161anu"},
 gpK(d){return"Atiestat\u012bt"},
@@ -753,7 +753,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N1,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N1":{"aX":[]}}'))};
-(a=>{a["NtZxs48dhELbVvmJhP1REp9X6u0="]=a.current})($__dart_deferred_initializers__);
+y(B.N2,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
+(a=>{a["ZI23dK2yG9hcmNinrxrzlFHjDAk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_359.part.js.map

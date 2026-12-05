@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIM(){return new B.Nh(A.dv("tr"))},
-Nh:function Nh(d){this.a=d}}
+dIZ(){return new B.Ni(A.dv("tr"))},
+Ni:function Ni(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[54],B)
-B.Nh.prototype={
+B.Ni.prototype={
 gpA(){return"G\xf6rseli d\xfczenle"},
 gru(){return"Sola d\xf6nd\xfcr"},
 grv(){return"Sa\u011fa d\xf6nd\xfcr"},
@@ -257,7 +257,7 @@ gh1(){return"Paket ad\u0131"},
 gkS(){return"Haritalarda a\xe7"},
 geh(){return"Ba\u011flant\u0131"},
 gkU(){return"Veya"},
-geu(){return"Kat\u0131l\u0131mc\u0131"},
+ges(){return"Kat\u0131l\u0131mc\u0131"},
 ghL(){return"parola veya kurtarma anahtar\u0131"},
 gkV(d){return"Parola"},
 geU(){return"Parola unutuldu"},
@@ -288,7 +288,7 @@ glg(){return"Mesaj\u0131 bildir"},
 glh(){return"Oda y\xfckseltildi"},
 gli(){return"Oda s\xfcr\xfcm\xfc"},
 gi1(){return"Dosyay\u0131 kaydet"},
-gem(d){return"Ara"},
+gel(d){return"Ara"},
 gfC(){return"G\xfcvenlik"},
 geJ(d){return"G\xf6nder"},
 gi3(){return"Bir mesaj g\xf6nder"},
@@ -309,7 +309,7 @@ gm6(){return"Ana takma ad olarak ayarla"},
 gfI(){return"Sohbet a\xe7\u0131klamas\u0131n\u0131 ayarla"},
 gfK(){return"Durumu ayarla"},
 geY(){return"Ayarlar"},
-gev(d){return"Payla\u015f"},
+geu(d){return"Payla\u015f"},
 ii(d){return d+" konumunu payla\u015ft\u0131"},
 gih(){return"Konumu payla\u015f"},
 geZ(d){return"Atla"},
@@ -386,7 +386,7 @@ gkK(){return"Kimse kat\u0131lamaz"},
 gkm(){return"T\u0131klat"},
 glA(){return"Kullan\u0131c\u0131lar"},
 jx(d){return""+d+" dosya"},
-gel(){return"Kullan\u0131c\u0131"},
+gek(){return"Kullan\u0131c\u0131"},
 ghg(){return"\xd6zel"},
 glF(){return"Bu mesaj neden okunam\u0131yor?"},
 gkH(){return"Bu durum, mesaj siz bu ayg\u0131tta hesab\u0131n\u0131zda oturum a\xe7madan \xf6nce g\xf6nderildiyse meydana gelebilir.\n\nG\xf6nderenin ayg\u0131t\u0131n\u0131z\u0131 engellemi\u015f olmas\u0131 veya internet ba\u011flant\u0131s\u0131nda bir sorun olmas\u0131 da m\xfcmk\xfcnd\xfcr.\n\nMesaj\u0131 ba\u015fka bir oturumda okuyabiliyor musunuz? O zaman mesaj\u0131 oradan aktarabilirsiniz! Ayarlar > Ayg\u0131tlar b\xf6l\xfcm\xfcne gidin ve ayg\u0131tlar\u0131n\u0131z\u0131n birbirini do\u011frulad\u0131\u011f\u0131ndan emin olun. Oday\u0131 bir sonraki sefer a\xe7t\u0131\u011f\u0131n\u0131zda ve her iki oturum da \xf6n planda oldu\u011funda, anahtarlar otomatik olarak iletilecektir.\n\nOturumu kapat\u0131rken veya ayg\u0131t de\u011fi\u015ftirirken anahtarlar\u0131 kaybetmek istemiyor musunuz? Ayarlarda sohbet yedeklemesini etkinle\u015ftirdi\u011finizden emin olun."},
@@ -506,7 +506,7 @@ gmM(){return"Sunucu y\xf6neticisiyle ileti\u015fime ge\xe7in"},
 gmN(){return"Sunucu g\xfcvenli\u011fiyle ileti\u015fime ge\xe7in"},
 gmc(){return"Destek sayfas\u0131"},
 gm5(){return"Sunucu bilgisi:"},
-gc2(d){return"\u0130sim"},
+gc1(d){return"\u0130sim"},
 goM(d){return"Versiyon"},
 goU(){return"Web sitesi"},
 gmK(){return"S\u0131k\u0131\u015ft\u0131rma"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,8 +749,8 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Nh,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nh":{"aX":[]}}'))
+x(B.Ni,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["ka8msKpwIQBn7cydZcGCwmICARM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["fDLOQDbDzAVmRmzJPK2DEe/nC20="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_380.part.js.map

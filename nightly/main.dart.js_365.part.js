@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIy(){return new B.N4(A.dv("pl"))},
-N4:function N4(d){this.a=d}}
+dIL(){return new B.N5(A.dv("pl"))},
+N5:function N5(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[43],B)
-B.N4.prototype={
+B.N5.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Nazwa pakietu"},
 gkS(){return"Otw\xf3rz w mapach"},
 geh(){return"Link"},
 gkU(){return"Lub"},
-geu(){return"Uczestnik"},
+ges(){return"Uczestnik"},
 ghL(){return"fraza dost\u0119pu lub klucz odzyskiwania"},
 gkV(d){return"Has\u0142o"},
 geU(){return"Nie pami\u0119tam has\u0142a"},
@@ -288,7 +288,7 @@ glg(){return"Zg\u0142o\u015b wiadomo\u015b\u0107"},
 glh(){return"Pok\xf3j zosta\u0142 zaktualizowany"},
 gli(){return"Wersja pokoju"},
 gi1(){return"Zapisz plik"},
-gem(d){return"Szukaj"},
+gel(d){return"Szukaj"},
 gfC(){return"Bezpiecze\u0144stwo"},
 geJ(d){return"Wy\u015blij"},
 gi3(){return"Wy\u015blij wiadomo\u015b\u0107"},
@@ -309,7 +309,7 @@ gm6(){return"Ustaw jako g\u0142\xf3wny alias"},
 gfI(){return"Ustaw opis czatu"},
 gfK(){return"Ustaw status"},
 geY(){return"Ustawienia"},
-gev(d){return"Udost\u0119pnij"},
+geu(d){return"Udost\u0119pnij"},
 ii(d){return d+" udost\u0119pni\u0142/-a swoj\u0105 lokalizacj\u0119"},
 gih(){return"Udost\u0119pnij lokalizacj\u0119"},
 geZ(d){return"Pomi\u0144"},
@@ -386,7 +386,7 @@ gkK(){return"Nikt nie mo\u017ce do\u0142\u0105czy\u0107"},
 gkm(){return"Zapukaj"},
 glA(){return"U\u017cytkownicy"},
 jx(d){return""+d+" plik\xf3w"},
-gel(){return"U\u017cytkownik"},
+gek(){return"U\u017cytkownik"},
 ghg(){return"W\u0142asne"},
 glF(){return"Dlaczego nie mo\u017cna odczyta\u0107 tej wiadomo\u015bci?"},
 gkH(){return"Mo\u017ce si\u0119 to zdarzy\u0107, je\u015bli wiadomo\u015b\u0107 zosta\u0142a wys\u0142ana przed zalogowaniem si\u0119 na to konto na tym urz\u0105dzeniu.\n\nMo\u017cliwe jest r\xf3wnie\u017c, \u017ce nadawca zablokowa\u0142 Twoje urz\u0105dzenie lub co\u015b posz\u0142o nie tak z po\u0142\u0105czeniem internetowym.\n\nJeste\u015b w stanie odczyta\u0107 wiadomo\u015b\u0107 na innej sesji? W takim razie mo\u017cesz przenie\u015b\u0107 z niej wiadomo\u015b\u0107! Wejd\u017a w Ustawienia > Urz\u0105dzenia i upewnij si\u0119, \u017ce Twoje urz\u0105dzenia zweryfikowa\u0142y si\u0119 wzajemnie. Gdy nast\u0119pnym razem otworzysz pok\xf3j i obie sesje b\u0119d\u0105 w\u0142\u0105czone, klucze zostan\u0105 przekazane automatycznie.\n\nNie chcesz straci\u0107 kluczy podczas wylogowania lub prze\u0142\u0105czania urz\u0105dze\u0144? Upewnij si\u0119, \u017ce w ustawieniach masz w\u0142\u0105czon\u0105 kopi\u0119 zapasow\u0105 czatu."},
@@ -506,7 +506,7 @@ gmM(){return"Skontaktuj si\u0119 z administratorem serwera"},
 gmN(){return"Skontaktuj si\u0119 z dzia\u0142em bezpiecze\u0144stwa serwera"},
 gmc(){return"Strona obs\u0142ugi u\u017cytkownika"},
 gm5(){return"Informacje o serwerze:"},
-gc2(d){return"Nazwa"},
+gc1(d){return"Nazwa"},
 goM(d){return"Wersja"},
 goU(){return"Strona internetowa"},
 gmK(){return"Skompresuj"},
@@ -649,7 +649,7 @@ grk(){return"Odbierz uprawnienia moderatora"},
 grj(){return"Odbierz uprawnienia administratora"},
 grg(){return"Poziom uprawnie\u0144"},
 gq5(){return"Poziomy uprawnie\u0144 okre\u015blaj\u0105, co cz\u0142onek mo\u017ce robi\u0107 w tym pokoju i zazwyczaj mieszcz\u0105 si\u0119 w zakresie od 0 do 100."},
-ges(){return"W\u0142a\u015bciciel"},
+ger(){return"W\u0142a\u015bciciel"},
 gpF(){return"Wycisz"},
 gqz(){return"Utw\xf3rz nowy czat"},
 gpK(d){return"Resetuj"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N4,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N4":{"aX":[]}}'))};
-(a=>{a["/omPuQIsQ3X5EB6gf6fY8W1vsJk="]=a.current})($__dart_deferred_initializers__);
+y(B.N5,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))};
+(a=>{a["Z8qTUqLT4x6cAnP3TSLxkajqoYQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_365.part.js.map

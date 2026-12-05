@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIO(){return new B.Nj(A.dv("uz"))},
-Nj:function Nj(d){this.a=d}}
+dJ0(){return new B.Nk(A.dv("uz"))},
+Nk:function Nk(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[56],B)
-B.Nj.prototype={
+B.Nk.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"To\u02bbplam nomi"},
 gkS(){return"Xaritalarda ochish"},
 geh(){return"Havola"},
 gkU(){return"Yoki"},
-geu(){return"Qatnashuvchi"},
+ges(){return"Qatnashuvchi"},
 ghL(){return"parol yoki tiklash kaliti"},
 gkV(d){return"Parol"},
 geU(){return"Parol unitilgan"},
@@ -288,7 +288,7 @@ glg(){return"Xabar berish"},
 glh(){return"Xona takomillashtirildi"},
 gli(){return"Guruh versiyasi"},
 gi1(){return"Fayl saqlash"},
-gem(d){return"Qidiruv"},
+gel(d){return"Qidiruv"},
 gfC(){return"Xavfsizlik"},
 geJ(d){return"Yuborish"},
 gi3(){return"Xabar yuborish"},
@@ -309,7 +309,7 @@ gm6(){return"Asosiy taxallus sifatida belgilash"},
 gfI(){return"Suhbat tavsifini sozlash"},
 gfK(){return"Holatni sozlash"},
 geY(){return"Sozlamalar"},
-gev(d){return"Bo\u2018lishmoq"},
+geu(d){return"Bo\u2018lishmoq"},
 ii(d){return d+" joylashuvini ulashdi"},
 gih(){return"Joylashuvni ulashish"},
 geZ(d){return"Tashlab ketish"},
@@ -386,7 +386,7 @@ gkK(){return"Hech kim qo\u02bbshila olmaydi"},
 gkm(){return"Taqillating"},
 glA(){return"Foydalanuvchilar"},
 jx(d){return""+d+" fayllar"},
-gel(){return"Foydalanuvchi"},
+gek(){return"Foydalanuvchi"},
 ghg(){return"Maxsus"},
 glF(){return"Nima uchun bu xabarni o\u02bbqib bo\u02bblmaydi?"},
 gkH(){return"Bu xabar siz ushbu qurilmada hisobingizga kirishdan oldin yuborilgan bo\u02bblsa sodir bo\u02bblishi mumkin.\n\nShuningdek, jo\u02bbnatuvchi qurilmangizni bloklagan yoki internet ulanishida biron bir muammo yuzaga kelgan bo\u02bblishi mumkin.\n\nXabarni boshqa sessiyada o\u02bbqiy olasizmi? Keyin xabarni undan uzatishingiz mumkin! Sozlamalar > Qurilmalar bo\u02bblimiga o\u02bbting va qurilmalaringiz bir-birini tasdiqlaganligiga ishonch hosil qiling. Keyingi safar xonani ochganingizda va ikkala sessiya ham oldinda bo\u02bblganda, kalitlar avtomatik ravishda uzatiladi.\n\nTizimdan chiqishda yoki qurilmalarni almashtirishda kalitlarni yo\u02bbqotishni xohlamaysizmi? Sozlamalarda suhbatning zaxira nusxasini yoqganingizga ishonch hosil qiling."},
@@ -506,7 +506,7 @@ gmM(){return"Server administratori bilan bog\u2018lanish"},
 gmN(){return"Aloqa serveri xavfsizligi"},
 gmc(){return"Yordam sahifasi"},
 gm5(){return"Server haqida ma\u2019lumot:"},
-gc2(d){return"Nomi"},
+gc1(d){return"Nomi"},
 goM(d){return"Versiya"},
 goU(){return"Sayt"},
 gmK(){return"Siqmoq"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,8 +749,8 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.Nj,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nj":{"aX":[]}}'))
+x(B.Nk,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Nk":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["8RoKXpk4o8WXsNUu4xk5yODTJ/E="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["q9ybYGVjH1TmwJffXvFNiVQzkKU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_383.part.js.map

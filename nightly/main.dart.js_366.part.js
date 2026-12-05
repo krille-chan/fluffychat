@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIC(){return new B.N7(A.dv("ro"))},
-N7:function N7(d){this.a=d}}
+dIP(){return new B.N8(A.dv("ro"))},
+N8:function N8(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[44],B)
-B.N7.prototype={
+B.N8.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Numele pachetului"},
 gkS(){return"Deschide\u021bi pe hart\u0103"},
 geh(){return"Link"},
 gkU(){return"Sau"},
-geu(){return"Participant"},
+ges(){return"Participant"},
 ghL(){return"fraz\u0103 de acces sau cheie de recuperare"},
 gkV(d){return"Parol\u0103"},
 geU(){return"Parola uitat\u0103"},
@@ -288,7 +288,7 @@ glg(){return"Raporta\u021bi mesajul"},
 glh(){return"Camera a fost actualizat\u0103"},
 gli(){return"Versiunea camerei"},
 gi1(){return"Salva\u021bi fi\u0219ierul"},
-gem(d){return"C\u0103uta\u021bi"},
+gel(d){return"C\u0103uta\u021bi"},
 gfC(){return"Securitate"},
 geJ(d){return"Trimite\u021bi"},
 gi3(){return"Trimite\u021bi un mesaj"},
@@ -309,7 +309,7 @@ gm6(){return"Stabili\u021bi ca pseudonimul primar"},
 gfI(){return"Set chat description"},
 gfK(){return"Stabili\u021bi status"},
 geY(){return"Configur\u0103ri"},
-gev(d){return"Partaja\u021bi"},
+geu(d){return"Partaja\u021bi"},
 ii(d){return d+" sa partajat loca\u021bia"},
 gih(){return"Partaja\u021bi loca\u021bia"},
 geZ(d){return"S\u0103ri\u021bi peste"},
@@ -386,7 +386,7 @@ gkK(){return"No one can join"},
 gkm(){return"Knock"},
 glA(){return"Utilizatori"},
 jx(d){return""+d+" fi\u0219iere"},
-gel(){return"Utilizator"},
+gek(){return"Utilizator"},
 ghg(){return"Personalizat"},
 glF(){return"De ce este acest mesaj ilizibil?"},
 gkH(){return"Aceast\u0103 chestie poate s\u0103 se \xeent\xe2mple c\xe2nd mesajul a fost trimis \xeenainte s\u0103 v\u0103 conecta\u021bi contul cu acest dispozitiv.\n\nO alt\u0103 explica\u021bie ar fi dac\u0103 trimi\u021b\u0103torul a blocat dispozitivul vostru sau ceva s-a \xeent\xe2mplat cu conexiunea la internet\n\nPute\u021bi s\u0103 citi\u021bi mesajul \xeen o alt\u0103 se\u0219iune? Atunci pute\u021bi s\u0103 transfera\u021bi mesajul de acolo! Merge\u021bi la Configur\u0103ri > Dispozitive \u0219i verifica\u021bi c\u0103 dispozitivele s-au verificat. C\xe2nd deschide\u021bi camera \xeen viitor \u0219i ambele se\u0219iune sunt \xeen foreground, cheile va fi transmise automat. \n\nDori\u021bi s\u0103 \xee\u021bi p\u0103stra\u021bi cheile c\xe2nd deconecta\u021bi sau schimba\u021bi dispozitive? Fi\u021bi aten\u021bi s\u0103 activa\u021bi backup de chat \xeen configur\u0103ri."},
@@ -506,7 +506,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc2(d){return"Name"},
+gc1(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N7,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N7":{"aX":[]}}'))};
-(a=>{a["l5uS9oO10vqvXQfkBlLl/D6y1uk="]=a.current})($__dart_deferred_initializers__);
+y(B.N8,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N8":{"aX":[]}}'))};
+(a=>{a["fQWvLPbBQt2z/byz32EYl7kMnDo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_366.part.js.map

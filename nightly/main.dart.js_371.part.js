@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIE(){return new B.N9(A.dv("sk"))},
-N9:function N9(d){this.a=d}}
+dIR(){return new B.Na(A.dv("sk"))},
+Na:function Na(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[46],B)
-B.N9.prototype={
+B.Na.prototype={
 gpA(){return"Upravi\u0165 obr\xe1zok"},
 gru(){return"Nato\u010di\u0165 v\u013eavo"},
 grv(){return"Nato\u010di\u0165 vpravo"},
@@ -257,7 +257,7 @@ gh1(){return"Bundle name"},
 gkS(){return"Open in maps"},
 geh(){return"Link"},
 gkU(){return"Or"},
-geu(){return"Participant"},
+ges(){return"Participant"},
 ghL(){return"pr\xedstupov\xe1 fr\xe1za alebo k\u013e\xfa\u010d na obnovenie"},
 gkV(d){return"Heslo"},
 geU(){return"Password forgotten"},
@@ -288,7 +288,7 @@ glg(){return"Nahl\xe1si\u0165 spr\xe1vu"},
 glh(){return"Miestnos\u0165 bola upgradeovan\xe1"},
 gli(){return"Verzia miestnosti"},
 gi1(){return"Save file"},
-gem(d){return"H\u013eada\u0165"},
+gel(d){return"H\u013eada\u0165"},
 gfC(){return"Bezpe\u010dnos\u0165"},
 geJ(d){return"Odosla\u0165"},
 gi3(){return"Odosla\u0165 spr\xe1vu"},
@@ -309,7 +309,7 @@ gm6(){return"Set as main alias"},
 gfI(){return"Set chat description"},
 gfK(){return"Nastavi\u0165 status"},
 geY(){return"Nastavenia"},
-gev(d){return"Zdie\u013ea\u0165"},
+geu(d){return"Zdie\u013ea\u0165"},
 ii(d){return d+" zdie\u013ea lok\xe1ciu"},
 gih(){return"Share location"},
 geZ(d){return"Presko\u010di\u0165"},
@@ -386,7 +386,7 @@ gkK(){return"No one can join"},
 gkm(){return"Knock"},
 glA(){return"Users"},
 jx(d){return""+d+" files"},
-gel(){return"User"},
+gek(){return"User"},
 ghg(){return"Custom"},
 glF(){return"Why is this message unreadable?"},
 gkH(){return"This can happen if the message was sent before you have signed in to your account at this device.\n\nIt is also possible that the sender has blocked your device or something went wrong with the internet connection.\n\nAre you able to read the message on another session? Then you can transfer the message from it! Go to Settings > Devices and make sure that your devices have verified each other. When you open the room the next time and both sessions are in the foreground, the keys will be transmitted automatically.\n\nDo you not want to lose the keys when logging out or switching devices? Make sure that you have enabled the chat backup in the settings."},
@@ -506,7 +506,7 @@ gmM(){return"Contact server admin"},
 gmN(){return"Contact server security"},
 gmc(){return"Support page"},
 gm5(){return"Server information:"},
-gc2(d){return"Name"},
+gc1(d){return"Name"},
 goM(d){return"Version"},
 goU(){return"Website"},
 gmK(){return"Compress"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N9,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
-(a=>{a["NQ0poTrTAsXGNJS+ReLgb7CQHS8="]=a.current})($__dart_deferred_initializers__);
+y(B.Na,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
+(a=>{a["b5NDc6eHOzrEdcYUkYk3wLZhIfQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_371.part.js.map

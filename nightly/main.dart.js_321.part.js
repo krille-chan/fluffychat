@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIe(){return new B.ML(A.dv("fr"))},
-ML:function ML(d){this.a=d}}
+dIr(){return new B.MM(A.dv("fr"))},
+MM:function MM(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[23],B)
-B.ML.prototype={
+B.MM.prototype={
 gpA(){return"\xc9diter l\u2019image"},
 gru(){return"Tourner vers la gauche"},
 grv(){return"Tourner vers la droite"},
@@ -258,7 +258,7 @@ gh1(){return"Nom du groupe"},
 gkS(){return"Ouvrir dans maps"},
 geh(){return"Lien"},
 gkU(){return"Ou"},
-geu(){return"Participant(e)"},
+ges(){return"Participant(e)"},
 ghL(){return"Phrase de passe ou cl\xe9 de r\xe9cup\xe9ration"},
 gkV(d){return"Mot de passe"},
 geU(){return"Mot de passe oubli\xe9"},
@@ -289,7 +289,7 @@ glg(){return"Signaler un message"},
 glh(){return"Le salon a \xe9t\xe9 mis \xe0 niveau"},
 gli(){return"Version du salon"},
 gi1(){return"Enregistrer le fichier"},
-gem(d){return"Rechercher"},
+gel(d){return"Rechercher"},
 gfC(){return"S\xe9curit\xe9"},
 geJ(d){return"Envoyer"},
 gi3(){return"Envoyer un message"},
@@ -310,7 +310,7 @@ gm6(){return"D\xe9finir comme adresse principale"},
 gfI(){return"D\xe9finir la description de la discussion"},
 gfK(){return"D\xe9finir le statut"},
 geY(){return"Param\xe8tres"},
-gev(d){return"Partager"},
+geu(d){return"Partager"},
 ii(d){return d+" a partag\xe9 sa position"},
 gih(){return"Partager la localisation"},
 geZ(d){return"Ignorer"},
@@ -387,7 +387,7 @@ gkK(){return"Personne ne peut rejoindre"},
 gkm(){return"Frapper \xe0 la porte"},
 glA(){return"Utilisateurs/trices"},
 jx(d){return""+d+" fichiers"},
-gel(){return"Utilisateur/trice"},
+gek(){return"Utilisateur/trice"},
 ghg(){return"Personnalis\xe9"},
 glF(){return"Pourquoi ce message est-il illisible ?"},
 gkH(){return"Cela peut se produire si le message a \xe9t\xe9 envoy\xe9 avant que vous ne vous soyez connect\xe9 \xe0 votre compte sur cet appareil.\n\nIl est \xe9galement possible que l'exp\xe9diteur ait bloqu\xe9 votre appareil ou qu'un probl\xe8me de connexion Internet se soit produit.\n\n\xcates-vous capable de lire le message sur une autre session ? Vous pouvez alors transf\xe9rer le message \xe0 partir de celle-ci ! Allez dans Param\xe8tres > Appareils et assurez-vous que vos appareils se sont v\xe9rifi\xe9s mutuellement. Lorsque vous ouvrirez le salon la fois suivante et que les deux sessions seront au premier plan, les cl\xe9s seront transmises automatiquement.\n\nVous ne voulez pas perdre les cl\xe9s en vous d\xe9connectant ou en changeant d'appareil ? Assurez-vous que vous avez activ\xe9 la sauvegarde de la discussion dans les param\xe8tres."},
@@ -507,7 +507,7 @@ gmM(){return"Contacter l'administrateur/trice du serveur"},
 gmN(){return"Contacter l'\xe9quipe de s\xe9curit\xe9 du serveur"},
 gmc(){return"Page de support"},
 gm5(){return"Information du serveur\xa0:"},
-gc2(d){return"Nom"},
+gc1(d){return"Nom"},
 goM(d){return"Version"},
 goU(){return"Site web"},
 gmK(){return"Compresser"},
@@ -650,7 +650,7 @@ grk(){return"R\xe9voquer les droits mod\xe9rateurs/trices"},
 grj(){return"R\xe9voquer les droits administrateurs/trices"},
 grg(){return"Niveau de droits"},
 gq5(){return"Le niveau de droit d\xe9fini ce qu'un utilisateur est capable de faire dans ce salon et se place g\xe9n\xe9ralement entre 0 et 100."},
-ges(){return"Propri\xe9taire"},
+ger(){return"Propri\xe9taire"},
 gpF(){return"Muet"},
 gqz(){return"Cr\xe9er une nouvelle discussion"},
 gpK(d){return"R\xe9initialiser"},
@@ -750,7 +750,7 @@ q1(d,e){return d+" vous a invit\xe9 dans l'espace '"+e+"'."},
 fG(d,e){return d+"\xa0: "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.ML,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"ML":{"aX":[]}}'))};
-(a=>{a["PParkPrlPQtlSmgkMVc4BoZlq+Q="]=a.current})($__dart_deferred_initializers__);
+y(B.MM,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MM":{"aX":[]}}'))};
+(a=>{a["MfvqzHyykBIbCO61a3iJLizwtMw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_321.part.js.map

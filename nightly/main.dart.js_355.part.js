@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIs(){return new B.MZ(A.dv("ko"))},
-MZ:function MZ(d){this.a=d}}
+dIF(){return new B.N_(A.dv("ko"))},
+N_:function N_(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[37],B)
-B.MZ.prototype={
+B.N_.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"\ubc88\ub4e4 \uc774\ub984"},
 gkS(){return"\uc9c0\ub3c4\uc5d0\uc11c \uc5f4\uae30"},
 geh(){return"\ub9c1\ud06c"},
 gkU(){return"\uc774\ub098"},
-geu(){return"\ucc38\uc5ec\uc790"},
+ges(){return"\ucc38\uc5ec\uc790"},
 ghL(){return"\ube44\ubc00\ubc88\ud638\ub098 \ubcf5\uad6c \ud0a4"},
 gkV(d){return"\ube44\ubc00\ubc88\ud638"},
 geU(){return"\ube44\ubc00\ubc88\ud638 \uae4c\uba39\uc74c"},
@@ -288,7 +288,7 @@ glg(){return"\uba54\uc2dc\uc9c0 \uc2e0\uace0"},
 glh(){return"\ubc29\uc774 \uc5c5\uadf8\ub808\uc774\ub4dc\ub418\uc5c8\uc2b5\ub2c8\ub2e4"},
 gli(){return"\ubc29 \ubc84\uc804"},
 gi1(){return"\ud30c\uc77c \uc800\uc7a5"},
-gem(d){return"\uac80\uc0c9"},
+gel(d){return"\uac80\uc0c9"},
 gfC(){return"\ubcf4\uc548"},
 geJ(d){return"\ubcf4\ub0b4\uae30"},
 gi3(){return"\uba54\uc2dc\uc9c0 \ubcf4\ub0b4\uae30"},
@@ -309,7 +309,7 @@ gm6(){return"\uc8fc \ubcc4\uba85\uc73c\ub85c \uc124\uc815"},
 gfI(){return"\ucc44\ud305 \uc124\uba85 \uc124\uc815"},
 gfK(){return"\uc0c1\ud0dc \uc124\uc815"},
 geY(){return"\uc124\uc815"},
-gev(d){return"\uacf5\uc720"},
+geu(d){return"\uacf5\uc720"},
 ii(d){return d+"\ub2d8\uc774 \uc704\uce58\ub97c \uacf5\uc720\ud568"},
 gih(){return"\uc704\uce58 \ubcf4\ub0b4\uae30"},
 geZ(d){return"\uc2a4\ud0b5"},
@@ -386,7 +386,7 @@ gkK(){return"\uc544\ubb34\ub3c4 \ucc38\uac00\ud560 \uc218 \uc5c6\uc74c"},
 gkm(){return"\ucc38\uac00 \uc694\uccad"},
 glA(){return"\uc720\uc800"},
 jx(d){return""+d+"\uac1c\uc758 \ud30c\uc77c"},
-gel(){return"\uc720\uc800"},
+gek(){return"\uc720\uc800"},
 ghg(){return"\ucee4\uc2a4\ud140"},
 glF(){return"\uc65c \uc774 \uba54\uc2dc\uc9c0\ub97c \uc77d\uc744 \uc218 \uc5c6\ub098\uc694?"},
 gkH(){return"\uc774\uac83\uc740 \uc774 \uba54\uc2dc\uc9c0\uac00 \ub2f9\uc2e0\uc774 \uc774 \uae30\uae30\ub97c \uc11c\uba85\ud558\uae30 \uc804\uc5d0 \ubc1c\uc1a1\ub418\uc5c8\uae30 \ub54c\ubb38\uc5d0 \uc77c\uc5b4\ub0ac\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\n\uc774\uac83\uc740 \ub610\ud55c \ubc1c\uc1a1\uc790\uac00 \ub2f9\uc2e0\uc758 \uae30\uae30\ub97c \ucc28\ub2e8\ud558\uc600\uac70\ub098 \ud639\uc740 \uc778\ud130\ub137 \uc5f0\uacb0\uc774 \uc798\ubabb\ub418\uc5c8\uc744 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\n\ub2e4\ub978 \uc138\uc158\uc5d0\uc11c \uc774 \uba54\uc2dc\uc9c0\ub97c \uc77d\uc744 \uc218 \uc788\ub098\uc694? \uadf8\ub807\ub2e4\uba74 \uadf8 \uba54\uc2dc\uc9c0\ub97c \uc62e\uae38 \uc218 \uc788\uc2b5\ub2c8\ub2e4! \uc124\uc815 > \uae30\uae30\ub85c \uac00\uc11c \uae30\uae30\ub97c \uc11c\ub85c \uc99d\uba85\ud558\uc138\uc694. \ub2e4\uc74c\ubc88\uc5d0 \ubc29\uc744 \uc5f4\uc5c8\uc744 \ub54c \ub450 \uc138\uc158\uc774 \ubaa8\ub450 \uc791\ub3d9\uc911\uc774\ub77c\uba74, \ud0a4\uac00 \uc790\ub3d9\uc73c\ub85c \uc62e\uaca8\uc9c8\uac83\uc785\ub2c8\ub2e4.\n\n\ub85c\uadf8\uc544\uc6c3\ud558\uac70\ub098 \uae30\uae30\ub97c \ubc14\uafc0 \ub54c \ud0a4\ub97c \uc783\uace0\uc2f6\uc9c0 \uc54a\uc73c\uc2e0\uac00\uc694? \uc124\uc815\uc5d0\uc11c \ucc44\ud305 \ubc31\uc5c5\uc744 \uc0ac\uc6a9\uc911\uc778\uc9c0 \ud655\uc778\ud558\uc138\uc694."},
@@ -506,7 +506,7 @@ gmM(){return"\uc11c\ubc84 \uad00\ub9ac\uc790\uc5d0\uac8c \uc5f0\ub77d\ud558\uae3
 gmN(){return"\uc11c\ubc84 \ubcf4\uc548 \uad00\ub9ac\uc790\uc5d0\uac8c \uc5f0\ub77d\ud558\uae30"},
 gmc(){return"\uc9c0\uc6d0 \ud398\uc774\uc9c0"},
 gm5(){return"\uc11c\ubc84 \uc815\ubcf4:"},
-gc2(d){return"\uc774\ub984"},
+gc1(d){return"\uc774\ub984"},
 goM(d){return"\ubc84\uc804"},
 goU(){return"\uc6f9\uc0ac\uc774\ud2b8"},
 gmK(){return"\uc555\ucd95"},
@@ -649,7 +649,7 @@ grk(){return"Remove moderator rights"},
 grj(){return"Remove admin rights"},
 grg(){return"Power level"},
 gq5(){return"Power levels define what a member is allowed to do in this room and usually range between 0 and 100."},
-ges(){return"Owner"},
+ger(){return"Owner"},
 gpF(){return"Mute"},
 gqz(){return"Create new chat"},
 gpK(d){return"Reset"},
@@ -749,7 +749,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MZ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
-(a=>{a["90ZVJRiLiyZNndioUuJIUzJMIMk="]=a.current})($__dart_deferred_initializers__);
+y(B.N_,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
+(a=>{a["M5VeEkhm7n4ijR/bvUcggI6uS1M="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

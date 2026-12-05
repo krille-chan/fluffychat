@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIa(){return new B.MH(A.dv("eu"))},
-MH:function MH(d){this.a=d}}
+dIn(){return new B.MI(A.dv("eu"))},
+MI:function MI(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[19],B)
-B.MH.prototype={
+B.MI.prototype={
 gpA(){return"Edit image"},
 gru(){return"Rotate left"},
 grv(){return"Rotate right"},
@@ -257,7 +257,7 @@ gh1(){return"Sortaren izena"},
 gkS(){return"Ireki mapen aplikazioan"},
 geh(){return"Esteka"},
 gkU(){return"Edo"},
-geu(){return"Partaide"},
+ges(){return"Partaide"},
 ghL(){return"pasaesaldia edo berreskuratze-gakoa"},
 gkV(d){return"Pasahitza"},
 geU(){return"Pasahitza ahaztu dut"},
@@ -288,7 +288,7 @@ glg(){return"Salatu mezua"},
 glh(){return"Gela bertsio-berritu da"},
 gli(){return"Gelaren bertsioa"},
 gi1(){return"Gorde fitxategia"},
-gem(d){return"Bilatu"},
+gel(d){return"Bilatu"},
 gfC(){return"Segurtasuna"},
 geJ(d){return"Bidali"},
 gi3(){return"Bidali mezua"},
@@ -309,7 +309,7 @@ gm6(){return"Ezarri alias nagusi bezala"},
 gfI(){return"Ezarri txataren deskribapena"},
 gfK(){return"Ezarri egoera"},
 geY(){return"Ezarpenak"},
-gev(d){return"Partekatu"},
+geu(d){return"Partekatu"},
 ii(d){return d+"(e)k kokapena partekatu du"},
 gih(){return"Partekatu kokapena"},
 geZ(d){return"Saltatu"},
@@ -386,7 +386,7 @@ gkK(){return"Ezin da inor batu"},
 gkm(){return"Eskatu baimena"},
 glA(){return"Erabiltzaileak"},
 jx(d){return""+d+" fitxategi"},
-gel(){return"Erabiltzailea"},
+gek(){return"Erabiltzailea"},
 ghg(){return"Neurrira egindakoa"},
 glF(){return"Zergatik ezin da mezu hau irakurri?"},
 gkH(){return"Mezua gailu honetan saioa hasi baino lehen bidali bazen gertatu daiteke.\n\nBeste aukera bat igorleak zure gailua blokeatu izana da, edo zerbaitek huts egin izana interneteko konexioan.\n\nMezua beste saio batean irakur dezakezu? Hala bada, mezua transferitu dezakezu! Zoaz Ezrpenetara > Gailuak eta baieztatu zure gailuek bata bestea egiaztatu dutela. Gela irekiko duzun hurrengo aldian eta bi saioak aurreko planoan irekita daudenean, gakoak automatikoki partekatuko dira.\n\nEz duzu gakorik galdu nahi saioa amaitu edo gailuak aldatzen dituzunean? Baieztatu ezarpenetan txaten babeskopiak gaituta dituzula."},
@@ -506,7 +506,7 @@ gmM(){return"Jarri harremanetan zerbitzariaren administratzailearekin"},
 gmN(){return"Jakinarazi segurtasun arazo bat"},
 gmc(){return"Laguntza orria"},
 gm5(){return"Zerbitzariaren informazioa:"},
-gc2(d){return"Izena"},
+gc1(d){return"Izena"},
 goM(d){return"Bertsioa"},
 goU(){return"Webgunea"},
 gmK(){return"Konprimatu"},
@@ -649,7 +649,7 @@ grk(){return"Kendu moderatzaile eskubideak"},
 grj(){return"Kendu administratzaile eskubideak"},
 grg(){return"Botere-maila"},
 gq5(){return"Botere-mailek zehazten dute kide batek zer egin dezakeen gela honetan, eta tartea 0tik 100era artekoa izan ohi da."},
-ges(){return"Jabea"},
+ger(){return"Jabea"},
 gpF(){return"Mututu"},
 gqz(){return"Sortu txat berria"},
 gpK(d){return"Berrezarri"},
@@ -749,8 +749,8 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MH,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))
+x(B.MI,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MI":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["UEa57WAlwqhxUP6B+aqlowmQ2Iw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["sQBGwBVbatwHdLPq0h6gWVmZ9MU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_314.part.js.map

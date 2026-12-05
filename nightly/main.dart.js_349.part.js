@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIo(){return new B.MV(A.dv("it"))},
-MV:function MV(d){this.a=d}}
+dIB(){return new B.MW(A.dv("it"))},
+MW:function MW(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[33],B)
-B.MV.prototype={
+B.MW.prototype={
 gpA(){return"Modifica immagine"},
 gru(){return"Ruota a sinistra"},
 grv(){return"Ruota a destra"},
@@ -258,7 +258,7 @@ gh1(){return"Nome del bundle"},
 gkS(){return"Apri in maps"},
 geh(){return"Link"},
 gkU(){return"O"},
-geu(){return"Partecipante"},
+ges(){return"Partecipante"},
 ghL(){return"frase segreta o chiave di recupero"},
 gkV(d){return"Password"},
 geU(){return"Password dimenticata"},
@@ -289,7 +289,7 @@ glg(){return"Segnala il messaggio"},
 glh(){return"La stanza \xe8 stata aggiornata"},
 gli(){return"Versione della stanza"},
 gi1(){return"Salva file"},
-gem(d){return"Cerca"},
+gel(d){return"Cerca"},
 gfC(){return"Sicurezza"},
 geJ(d){return"Invia"},
 gi3(){return"Invia un messaggio"},
@@ -310,7 +310,7 @@ gm6(){return"Imposta come alias principale"},
 gfI(){return"Imposta la descrizione della chat"},
 gfK(){return"Imposta lo stato"},
 geY(){return"Impostazioni"},
-gev(d){return"Condividi"},
+geu(d){return"Condividi"},
 ii(d){return d+" ha condiviso la sua posizione"},
 gih(){return"Condividi posizione"},
 geZ(d){return"Ignora"},
@@ -387,7 +387,7 @@ gkK(){return"Nessuno pu\xf2 unirsi"},
 gkm(){return"Bussa"},
 glA(){return"Utenti"},
 jx(d){return""+d+" file"},
-gel(){return"Utente"},
+gek(){return"Utente"},
 ghg(){return"Personalizzato"},
 glF(){return"Perch\xe9 questo messaggio \xe8 illeggibile?"},
 gkH(){return"Questo pu\xf2 accadere se il messaggio \xe8 stato inviato prima che hai fatto l'accesso in questo dispositivo.\n\n\xc8 anche possibile che il mittente abbia bloccato il tuo dispositivo o che qualcosa sia andato storto con la tua connessione ad internet.\n\nSei in grado di leggere il messaggio su altre sessioni? Allora puoi trasferire il messaggio da l\xec! Vai su Impostazioni > Dispositivi e verifica che i tuoi dispositivi siano verificati l'un l'altro. Quando aprirai la stanza la prossima volta ed entrambe le sessioni sono in primo piano, le chiavi saranno trasmesse automaticamente.\n\nNon vuoi perdere le chiavi quando ti disconnetti o cambi dispositivo? Assicurati di aver attivato il backup delle chat nelle impostazioni."},
@@ -507,7 +507,7 @@ gmM(){return"Contatta l'amministratore del server"},
 gmN(){return"Contatta la sicurezza del server"},
 gmc(){return"Pagina di supporto"},
 gm5(){return"Informazioni sul server:"},
-gc2(d){return"Nome"},
+gc1(d){return"Nome"},
 goM(d){return"Versione"},
 goU(){return"Sito web"},
 gmK(){return"Comprimere"},
@@ -651,7 +651,7 @@ grk(){return"Rimuovi i diritti di moderatore"},
 grj(){return"Rimuovi i diritti di amministratore"},
 grg(){return"Livello di permesso"},
 gq5(){return"I livelli di permesso definiscono cosa un membro pu\xf2 fare in questa stanza e di solito variano tra 0 e 100."},
-ges(){return"Proprietario"},
+ger(){return"Proprietario"},
 gpF(){return"Silenzia"},
 gqz(){return"Crea una nuova chat"},
 gpK(d){return"Reset"},
@@ -751,7 +751,7 @@ q1(d,e){return d+" has invited you to the space '"+e+"'."},
 fG(d,e){return d+": "+e},
 C(d,e){return this.gbE(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MV,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
-(a=>{a["+Z57waxrEmUDjnYFKQxh0OLweuU="]=a.current})($__dart_deferred_initializers__);
+y(B.MW,C.aX)})()
+A.ee(b.typeUniverse,JSON.parse('{"MW":{"aX":[]}}'))};
+(a=>{a["3CfJmKhQKRmOsWbQmZ3x2oC1Yq0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map
