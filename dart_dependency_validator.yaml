@@ -4,6 +4,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 ignore:
+  - flutter_localizations
   - handy_window
   - media_kit_libs_linux
   - media_kit_libs_windows_audio
