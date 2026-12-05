@@ -91,8 +91,9 @@ class _SpaceViewState extends State<SpaceView> {
     if (room == null) return;
 
     final cacheKey = 'spaces_history_cache${room.id}';
+    List<String>? cachedChildren;
     if (_discoveredChildren.isEmpty) {
-      final cachedChildren = matrix.store.getStringList(cacheKey);
+      cachedChildren = matrix.store.getStringList(cacheKey);
       if (cachedChildren != null) {
         try {
           _discoveredChildren.addAll(
@@ -132,7 +133,7 @@ class _SpaceViewState extends State<SpaceView> {
         _isLoading = false;
       });
 
-      if (_nextBatch == null) {
+      if (_nextBatch == null || cachedChildren == null) {
         matrix.store.setStringList(
           cacheKey,
           _discoveredChildren
