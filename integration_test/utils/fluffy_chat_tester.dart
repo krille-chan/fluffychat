@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/main.dart' as app;
+import 'package:fluffychat/widgets/fluffy_chat_app.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -78,6 +79,11 @@ extension type FluffyChatTester(WidgetTester tester) {
         );
       }
       finder = finder.at(index);
+    }
+
+    // Page transitions and dialog barriers swallow gestures until they are gone:
+    if (finder.hitTestable().evaluate().isEmpty) {
+      await waitFor(finder.hitTestable());
     }
     return finder;
   }
@@ -160,7 +166,13 @@ extension StartTest on WidgetTester {
     final liveBinding = binding as LiveTestWidgetsFlutterBinding;
     liveBinding.shouldPropagateDevicePointerEvents = true;
     addTearDown(() => liveBinding.shouldPropagateDevicePointerEvents = false);
+    // The router is static and would start where the previous test stopped:
+    FluffyChatApp.router.go('/');
+    final flutterTestOnError = FlutterError.onError;
     app.main(['integration_test']);
+    // The app forwards Flutter errors to its zone, which makes flutter_test
+    // hang after a failed test instead of reporting it:
+    FlutterError.onError = flutterTestOnError;
 
     return FluffyChatTester(this);
   }

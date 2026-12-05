@@ -71,6 +71,32 @@ extension on FluffyChatTester {
     await tapOn('Remove');
     await waitFor(find.textContaining('Redacted by $user1Name'));
 
+    // Send an emoji with the emoji picker:
+    await tapOn(find.byTooltip('Emojis'));
+    await tapOn(Icons.tag_faces);
+    await tapOn('😀');
+    await tapOn(find.byTooltip('Emojis'));
+    await tapOn(Key('send_button'));
+    await waitUntilGone(Key('send_button'));
+    await waitFor('😀');
+
+    // Poll:
+    await tapOn(Icons.add_circle_outline);
+    await tapOn('Start poll');
+    // Index 0 is the chat input field behind the sheet:
+    await enterText(TextField, 'Pizza or pasta?', index: 1);
+    await enterText(TextField, 'Pizza', index: 2);
+    await enterText(TextField, 'Pasta', index: 3);
+    await tapOn('Add answer option');
+    await tapOn(Icons.cancel_outlined, index: 2);
+    await tapOn(find.widgetWithText(ElevatedButton, 'Start poll'));
+    await waitUntilGone('Start poll');
+    await waitFor('Pizza or pasta?');
+    await tapOn('Pizza');
+    await waitFor('One vote');
+    await tapOn('End poll');
+    await waitFor('Poll has been ended');
+
     await goBack();
   }
 }

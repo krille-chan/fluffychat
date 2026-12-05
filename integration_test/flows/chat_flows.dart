@@ -51,6 +51,9 @@ extension ChatFlows on FluffyChatTester {
     await tapOn(Key('accounts_and_settings_buttons'));
     await tapOn('Archive');
     await waitFor(groupChatName);
+    await tapOn('Clear archive');
+    await tapOn('Yes');
+    await waitUntilGone(groupChatName);
     await goBack();
   }
 }

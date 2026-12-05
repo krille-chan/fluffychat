@@ -14,6 +14,7 @@ import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/widgets/app_lock.dart';
 import 'package:fluffychat/widgets/layouts/call_overlay.dart';
 import 'package:fluffychat/widgets/theme_builder.dart';
+import 'package:flutter_localizations/flutter_localizations.dart' as legacy;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
@@ -101,6 +102,9 @@ class FluffyChatApp extends StatelessWidget {
         localizationsDelegates: [
           ...L10n.localizationsDelegates,
           ...GlobalMaterialLocalizations.delegates,
+          // Packages like emoji_picker_flutter still use package:flutter/material.dart:
+          // ignore: deprecated_member_use
+          legacy.GlobalMaterialLocalizations.delegate,
           ...GlobalCupertinoLocalizations.delegates,
         ],
         supportedLocales: L10n.supportedLocales,

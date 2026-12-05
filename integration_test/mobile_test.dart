@@ -16,6 +16,7 @@ import 'flows/login_and_chat_backup.dart';
 import 'flows/message_actions.dart';
 import 'flows/multi_account.dart';
 import 'flows/settings_flows.dart';
+import 'flows/spaces.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -27,6 +28,7 @@ void main() {
     testWidgets('Chat list actions', chatListActions);
     testWidgets('Chat details', chatDetails);
     testWidgets('Settings', settings);
+    testWidgets('Spaces', spaces);
     testWidgets('Multi-Account', multiAccount);
     testWidgets('Direct chat', directChat);
     testWidgets('Archive chats', archiveChats);

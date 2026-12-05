@@ -46,3 +46,10 @@ updates:
     commit-message:
       prefix: "build: "
       include: "scope"
+  - package-ecosystem: "docker"
+    directory: "/integration_test/synapse"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "build: "
+      include: "scope"
