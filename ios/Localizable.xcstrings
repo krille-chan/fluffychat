@@ -431,6 +431,12 @@
             "value" : "மறைகுறியாக்கப்பட்ட செய்தி"
           }
         },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şifreli ileti"
+          }
+        },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
