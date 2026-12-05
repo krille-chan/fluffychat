@@ -41,6 +41,9 @@ extension on FluffyChatTester {
     await enterText(DialogTextField, 'A group for integration tests');
     await tapOn('Ok');
     await waitFor('A group for integration tests');
+    // The snack bar would block taps in the timeline even after it faded out:
+    await waitFor('Chat description changed');
+    await waitUntilGone('Chat description changed');
 
     // Invite Bob:
     await scrollUntilVisible('Invite');
@@ -51,8 +54,78 @@ extension on FluffyChatTester {
     await goBack();
     await waitFor(find.textContaining('You invited $user2Name'));
 
-    // Withdraw the invitation again:
+    // Upgrade the room, which makes Alice the owner and invites Bob again:
     await tapOn(name);
+    await scrollUntilVisible('Access and visibility');
+    await tapOn('Access and visibility');
+    await scrollUntilVisible(Icons.upgrade_outlined);
+    await tapOn(Icons.upgrade_outlined);
+    await tapOn('12 (stable)');
+    await tapOn('Yes');
+    await tapOn('Enter new chat');
+    await waitUntilGone('Enter new chat');
+    await waitFor(find.textContaining('You invited $user2Name'));
+
+    // Moderator rights:
+    await tapOn(name);
+    await scrollUntilVisible(user2Name);
+    await tapOn(user2Name);
+    await tapOn('Make moderator');
+    await waitFor('Moderator');
+    await tapOn(user2Name);
+    await tapOn('Remove moderator rights');
+    await waitUntilGone('Moderator');
+
+    // Custom power level:
+    await tapOn(user2Name);
+    await tapOn('Set power level');
+    await enterText(DialogTextField, '30');
+    await tapOn('Set power level');
+    await tapOn(user2Name);
+    await waitFor(' (30)');
+    await tapOn('Set power level');
+    await enterText(DialogTextField, '0');
+    await tapOn('Set power level');
+
+    // Admin rights:
+    await tapOn(user2Name);
+    await tapOn('Make admin');
+    await waitFor('Admin');
+    await tapOn(user2Name);
+    await tapOn('Remove admin rights');
+    await waitUntilGone('Admin');
+
+    // Permissions for actions:
+    final sendMessages = find.widgetWithText(ListTile, 'Send messages');
+    await scrollUntilVisible('Chat permissions');
+    await tapOn('Chat permissions');
+    await tapOn(
+      find.descendant(of: sendMessages, matching: find.text('0 - User')),
+    );
+    await tapOn(find.text('50 - Moderator').last);
+    await waitFor(
+      find.descendant(of: sendMessages, matching: find.text('50 - Moderator')),
+    );
+    await tapOn(
+      find.descendant(of: sendMessages, matching: find.text('50 - Moderator')),
+    );
+    await tapOn(find.text('0 - User').last);
+    await waitFor(
+      find.descendant(of: sendMessages, matching: find.text('0 - User')),
+    );
+    await goBack();
+
+    // Access and visibility:
+    await tapOn('Access and visibility');
+    await tapOn('Anyone can join');
+    await waitFor('Are guest users allowed to join?');
+    await tapOn('Invited users only');
+    await waitUntilGone('Are guest users allowed to join?');
+    await tapOn('Visible for everyone');
+    await tapOn('Visible for all participants');
+    await goBack();
+
+    // Withdraw the invitation again:
     await scrollUntilVisible(user2Name);
     await tapOn(user2Name);
     await tapOn('Kick from chat');
