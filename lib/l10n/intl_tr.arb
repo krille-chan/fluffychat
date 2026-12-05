@@ -79,7 +79,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "areGuestsAllowedToJoin": "Misafir kullanıcıların katılmasına izin veriliyor mu",
+    "areGuestsAllowedToJoin": "Misafir kullanıcıların katılmasına izin veriliyor mu?",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
@@ -490,7 +490,7 @@
             }
         }
     },
-    "countParticipants": "{count} katılımcı",
+    "countParticipants": "{count, plural, =1{1 katılımcı} other{{count} katılımcı}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -827,7 +827,7 @@
             }
         }
     },
-    "isTyping": "yazıyor…",
+    "isTyping": "yazıyor",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
@@ -1959,7 +1959,7 @@
         }
     },
     "learnMore": "Daha fazla bilgi",
-    "roomUpgradeDescription": "Sohbet daha sonra yeni oda sürümüyle yeniden oluşturulacaktır. Tüm katılımcılara yeni sohbete geçmeleri gerektiği bildirilecektir. Oda sürümleri hakkında daha fazla bilgiyi https://spec.matrix.org/latest/rooms/ adresinde bulabilirsiniz.",
+    "roomUpgradeDescription": "Sohbet daha sonra yeni oda sürümüyle yeniden oluşturulacak. Tüm katılımcılara yeni sohbete geçmeleri gerektiği bildirilecek. Oda sürümleri hakkında daha fazla bilgiyi https://spec.matrix.org/latest/rooms/ adresinde bulabilirsiniz",
     "pleaseEnterANumber": "Lütfen 0'dan büyük bir sayı girin",
     "kickUserDescription": "Kullanıcı sohbetten atılır ancak yasaklanmaz. Herkese açık sohbetlerde kullanıcı istediği zaman yeniden katılabilir.",
     "createGroupAndInviteUsers": "Bir grup oluşturun ve kullanıcıları davet edin",
@@ -1975,7 +1975,7 @@
     },
     "yourGlobalUserIdIs": "Genel kullanıcı kimliğiniz: ",
     "groupName": "Grup ismi",
-    "searchChatsRooms": "#sohbetler, @kullanıcılar... için arama yapın",
+    "searchChatsRooms": "#sohbetler, @kullanıcılar arayın...",
     "blockListDescription": "Sizi rahatsız eden kullanıcıları engelleyebilirsiniz. Kişisel engelleme listenizdeki kullanıcılardan herhangi bir mesaj veya oda daveti alamazsınız.",
     "blockedUsers": "Engellenen kullanıcılar",
     "block": "Engelle",
@@ -2207,7 +2207,7 @@
     "calculatingFileSize": "Dosya boyutu hesaplanıyor...",
     "oneOfYourDevicesIsNotVerified": "Aygıtlarınızdan biri doğrulanmadı",
     "noticeChatBackupDeviceVerification": "Not: Tüm aygıtlarınızı sohbet yedeklemesine bağladığınızda, otomatik olarak doğrulanırlar.",
-    "blur": "Blur:",
+    "blur": "Bulanıklık:",
     "opacity": "Şeffaflık:",
     "setWallpaper": "Duvar kağıdı seç",
     "manageAccount": "Hesabı yönet",
@@ -2301,7 +2301,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "clear": "Sil",
+    "clear": "Temizle",
     "@clear": {
         "type": "String",
         "placeholders": {}
@@ -2320,5 +2320,559 @@
     "@accountsAndSettings": {
         "type": "String",
         "placeholders": {}
+    },
+    "videoCallsBetaWarning": "Görüntülü aramalar beta aşamasında bir özelliktir. Hatalar veya beklenmedik davranışlar olabilir. Geri bildiriminizi duymaktan memnuniyet duyarız.",
+    "previous": "Önceki",
+    "otherPartyNotLoggedIn": "Karşı taraf şu anda oturum açmamış, bu yüzden ileti alamıyor!",
+    "appWantsToUseForLogin": "Oturum açmak için '{server}' kullan",
+    "@appWantsToUseForLogin": {
+        "type": "String",
+        "placeholders": {
+            "server": {
+                "type": "String"
+            }
+        }
+    },
+    "appWantsToUseForLoginDescription": "Bu işlemle uygulamanın ve web sitesinin sizinle ilgili bilgileri paylaşmasına izin vermiş olursunuz.",
+    "open": "Aç",
+    "waitingForServer": "Sunucu bekleniyor...",
+    "newChatRequest": "📩 Yeni sohbet isteği",
+    "contentNotificationSettings": "İçerik bildirim ayarları",
+    "generalNotificationSettings": "Genel bildirim ayarları",
+    "roomNotificationSettings": "Oda bildirim ayarları",
+    "userSpecificNotificationSettings": "Kullanıcıya özel bildirim ayarları",
+    "otherNotificationSettings": "Diğer bildirim ayarları",
+    "notificationRuleContainsUserName": "Kullanıcı Adını İçerir",
+    "notificationRuleContainsUserNameDescription": "Bir ileti kullanıcı adınızı içerdiğinde sizi bilgilendirir.",
+    "notificationRuleMaster": "Tüm bildirimleri sessize al",
+    "notificationRuleMasterDescription": "Diğer tüm kuralları geçersiz kılar ve tüm bildirimleri kapatır.",
+    "notificationRuleSuppressNotices": "Otomatik İletileri Bastır",
+    "notificationRuleSuppressNoticesDescription": "Botlar gibi otomatik istemcilerden gelen bildirimleri bastırır.",
+    "notificationRuleInviteForMe": "Bana Gelen Davet",
+    "notificationRuleInviteForMeDescription": "Bir odaya davet edildiğinizde sizi bilgilendirir.",
+    "notificationRuleMemberEvent": "Üyelik Olayı",
+    "notificationRuleMemberEventDescription": "Üyelik olaylarına ilişkin bildirimleri bastırır.",
+    "notificationRuleIsUserMention": "Kullanıcıdan Bahsedilmesi",
+    "notificationRuleIsUserMentionDescription": "Bir iletide sizden doğrudan bahsedildiğinde sizi bilgilendirir.",
+    "notificationRuleContainsDisplayName": "Görünen Adı İçerir",
+    "notificationRuleContainsDisplayNameDescription": "Bir ileti görünen adınızı içerdiğinde sizi bilgilendirir.",
+    "notificationRuleIsRoomMention": "Odadan Bahsedilmesi",
+    "notificationRuleIsRoomMentionDescription": "Bir odadan bahsedildiğinde sizi bilgilendirir.",
+    "notificationRuleRoomnotif": "Oda Bildirimi",
+    "notificationRuleRoomnotifDescription": "Bir ileti '@room' içerdiğinde sizi bilgilendirir.",
+    "notificationRuleTombstone": "Kapatılan Oda",
+    "notificationRuleTombstoneDescription": "Oda kapatma iletileri hakkında sizi bilgilendirir.",
+    "notificationRuleReaction": "Tepki",
+    "notificationRuleReactionDescription": "Tepkilere ilişkin bildirimleri bastırır.",
+    "notificationRuleRoomServerAcl": "Oda Sunucusu ACL",
+    "notificationRuleRoomServerAclDescription": "Oda sunucusu erişim denetim listelerine (ACL) ilişkin bildirimleri bastırır.",
+    "notificationRuleSuppressEdits": "Düzenlemeleri Bastır",
+    "notificationRuleSuppressEditsDescription": "Düzenlenen iletilere ilişkin bildirimleri bastırır.",
+    "notificationRuleCall": "Arama",
+    "notificationRuleCallDescription": "Aramalar hakkında sizi bilgilendirir.",
+    "notificationRuleEncryptedRoomOneToOne": "Şifreli Bire Bir Oda",
+    "notificationRuleEncryptedRoomOneToOneDescription": "Şifreli bire bir odalardaki iletiler hakkında sizi bilgilendirir.",
+    "notificationRuleRoomOneToOne": "Bire Bir Oda",
+    "notificationRuleRoomOneToOneDescription": "Bire bir odalardaki iletiler hakkında sizi bilgilendirir.",
+    "notificationRuleMessage": "İleti",
+    "notificationRuleMessageDescription": "Genel iletiler hakkında sizi bilgilendirir.",
+    "notificationRuleEncrypted": "Şifreli",
+    "notificationRuleEncryptedDescription": "Şifreli odalardaki iletiler hakkında sizi bilgilendirir.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "Jitsi araç olayları hakkında sizi bilgilendirir.",
+    "notificationRuleServerAcl": "Sunucu ACL Olaylarını Bastır",
+    "notificationRuleServerAclDescription": "Sunucu ACL olaylarına ilişkin bildirimleri bastırır.",
+    "unknownPushRule": "Bilinmeyen anlık bildirim kuralı '{rule}'",
+    "@unknownPushRule": {
+        "type": "String",
+        "placeholders": {
+            "rule": {
+                "type": "String"
+            }
+        }
+    },
+    "deletePushRuleCanNotBeUndone": "Bu bildirim ayarını silerseniz bu işlem geri alınamaz.",
+    "more": "Daha fazla",
+    "shareKeysWith": "Anahtarları şununla paylaş...",
+    "shareKeysWithDescription": "Şifreli sohbetlerde iletilerinizi okuyabilmeleri için hangi cihazlara güvenilsin?",
+    "allDevices": "Tüm cihazlar",
+    "crossVerifiedDevicesIfEnabled": "Etkinse çapraz doğrulanmış cihazlar",
+    "crossVerifiedDevices": "Çapraz doğrulanmış cihazlar",
+    "verifiedDevicesOnly": "Yalnızca doğrulanmış cihazlar",
+    "takeAPhoto": "Fotoğraf çek",
+    "recordAVideo": "Video kaydet",
+    "optionalMessage": "(İsteğe bağlı) ileti...",
+    "notSupportedOnThisDevice": "Bu cihazda desteklenmiyor",
+    "enterNewChat": "Yeni sohbete gir",
+    "approve": "Onayla",
+    "youHaveKnocked": "Kapıyı çaldınız",
+    "pleaseWaitUntilInvited": "Lütfen odadan biri sizi davet edene kadar bekleyin.",
+    "sentVoiceMessage": "🎙️ {duration} - {sender} kişisinden sesli ileti",
+    "@sentVoiceMessage": {
+        "type": "String",
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "commandHint_logout": "Geçerli cihazınızda oturumu kapatın",
+    "commandHint_logoutall": "Tüm etkin cihazlarda oturumu kapatın",
+    "displayNavigationRail": "Mobilde gezinme çubuğunu göster",
+    "customReaction": "Özel tepki",
+    "moreEvents": "Daha fazla olay",
+    "declineInvitation": "Daveti reddet",
+    "noMessagesYet": "Henüz ileti yok",
+    "longPressToRecordVoiceMessage": "Sesli ileti kaydetmek için basılı tutun.",
+    "pause": "Duraklat",
+    "resume": "Sürdür",
+    "removeFromSpaceDescription": "Sohbet alandan kaldırılacak ancak sohbet listenizde görünmeye devam edecek.",
+    "countChats": "{chats} sohbet",
+    "@countChats": {
+        "type": "String",
+        "placeholders": {
+            "chats": {
+                "type": "int"
+            }
+        }
+    },
+    "spaceMemberOf": "{spaces} alanının üyesi",
+    "@spaceMemberOf": {
+        "type": "String",
+        "placeholders": {
+            "spaces": {
+                "type": "String"
+            }
+        }
+    },
+    "spaceMemberOfCanKnock": "{spaces} alanının üyeleri kapıyı çalabilir",
+    "@spaceMemberOfCanKnock": {
+        "type": "String",
+        "placeholders": {
+            "spaces": {
+                "type": "String"
+            }
+        }
+    },
+    "startPoll": "Anket başlat",
+    "endPoll": "Anketi bitir",
+    "answersVisible": "Yanıtlar görünür",
+    "pollQuestion": "Anket sorusu",
+    "answerOption": "Yanıt seçeneği",
+    "addAnswerOption": "Yanıt seçeneği ekle",
+    "allowMultipleAnswers": "Birden çok yanıta izin ver",
+    "pollHasBeenEnded": "Anket sona erdi",
+    "countVotes": "{count, plural, =1{Bir oy} other{{count} oy}}",
+    "@countVotes": {
+        "type": "int",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "answersWillBeVisibleWhenPollHasEnded": "Yanıtlar anket sona erdiğinde görünür olacak",
+    "replyInThread": "Konu dizisinde yanıtla",
+    "countReplies": "{count, plural, =1{Bir yanıt} other{{count} yanıt}}",
+    "@countReplies": {
+        "type": "int",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "thread": "Konu dizisi",
+    "backToMainChat": "Ana sohbete dön",
+    "saveChanges": "Değişiklikleri kaydet",
+    "createSticker": "Çıkartma veya emoji oluştur",
+    "useAsSticker": "Çıkartma olarak kullan",
+    "useAsEmoji": "Emoji olarak kullan",
+    "stickerPackNameAlreadyExists": "Bu çıkartma paketi adı zaten var",
+    "newStickerPack": "Yeni çıkartma paketi",
+    "stickerPackName": "Çıkartma paketi adı",
+    "attribution": "Atıf",
+    "skipChatBackup": "Sohbet yedeklemesini atla",
+    "skipChatBackupWarning": "Emin misiniz? Sohbet yedeklemesini etkinleştirmezseniz cihazınızı değiştirdiğinizde iletilerinize erişimi kaybedebilirsiniz.",
+    "changedTheChatDescription": "{username} sohbet açıklamasını değiştirdi",
+    "changedTheChatName": "{username} sohbet adını değiştirdi",
+    "noMoreResultsFound": "Başka sonuç bulunamadı",
+    "chatSearchedUntil": "Sohbet {time} tarihine kadar arandı",
+    "@chatSearchedUntil": {
+        "type": "String",
+        "placeholders": {
+            "time": {
+                "type": "String"
+            }
+        }
+    },
+    "federationBaseUrl": "Federasyon Temel Adresi",
+    "clientWellKnownInformation": "Client-Well-Known Bilgileri:",
+    "baseUrl": "Temel Adres",
+    "identityServer": "Kimlik Sunucusu:",
+    "versionWithNumber": "Sürüm: {version}",
+    "@versionWithNumber": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "logs": "Günlükler",
+    "advancedConfigs": "Gelişmiş Yapılandırmalar",
+    "advancedConfigurations": "Gelişmiş yapılandırmalar",
+    "signIn": "Oturum aç",
+    "createNewAccount": "Yeni hesap oluştur",
+    "signUpGreeting": "FluffyChat merkeziyetsizdir! Hesabınızı oluşturmak istediğiniz bir sunucu seçin ve başlayalım!",
+    "signInGreeting": "Matrix'te zaten bir hesabınız var mı? Tekrar hoş geldiniz! Ana sunucunuzu seçin ve oturum açın.",
+    "theProcessWasCanceled": "İşlem iptal edildi.",
+    "join": "Katıl",
+    "searchOrEnterHomeserverAddress": "Ana sunucu adresini arayın veya girin",
+    "matrixId": "Matrix kimliği",
+    "setPowerLevel": "Yetki düzeyini ayarla",
+    "makeModerator": "Moderatör yap",
+    "makeAdmin": "Yönetici yap",
+    "removeModeratorRights": "Moderatör yetkilerini kaldır",
+    "removeAdminRights": "Yönetici yetkilerini kaldır",
+    "powerLevel": "Yetki düzeyi",
+    "setPowerLevelDescription": "Yetki düzeyleri bir üyenin bu odada neler yapabileceğini belirler ve genellikle 0 ile 100 arasında değişir.",
+    "owner": "Sahip",
+    "mute": "Sessize al",
+    "@mute": {
+        "description": "This should be a very short string because there is not much space in the button!"
+    },
+    "createNewChat": "Yeni sohbet oluştur",
+    "reset": "Sıfırla",
+    "supportFluffyChat": "FluffyChat'i destekle",
+    "support": "Destek",
+    "setLowPriority": "Düşük öncelikli yap",
+    "unsetLowPriority": "Düşük önceliği kaldır",
+    "playSoundOnNotification": "Bildirimde ses çal",
+    "addTag": "Etiket ekle",
+    "removeTag": "Etiketi kaldır",
+    "tagName": "Etiket adı",
+    "createNewTag": "Yeni etiket oluştur",
+    "discardEdits": "Kaydedilmemiş değişiklikleriniz var. Düzenlemeleriniz atılsın mı?",
+    "@discardEdits": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "hideRoomsInSpaces": "Bir alanda bulunan odaları gizle",
+    "possibleByYou": "Bu sürüm yalnızca sizin desteğinizle mümkün oldu. FluffyChat ücretsiz, açık kaynaklı ve tamamen topluluk odaklı olmaya devam ediyor.",
+    "showThumbnailsInTimeline": "Görsellerin ve videoların küçük resimlerini göster",
+    "appSubtitle": "Güvenli [matrix] İletişimi",
+    "appDescription": "Merkeziyetsiz [matrix] ağı üzerinden, herkes için kolay ve erişilebilir biçimde şifreli iletişim kurun.",
+    "interactiveVerification": "Etkileşimli doğrulama",
+    "interactiveVerificationDescription": "Yan yanaysanız veya güvenli bir kanal üzerinden iletişim kuruyorsanız, bir güvenlik numarasını veya emojileri karşılaştırarak tüm cihazları tek seferde doğrulayabilirsiniz.",
+    "countUnverifiedDevices": "Sohbette {count} doğrulanmamış cihaz var.",
+    "@countUnverifiedDevices": {
+        "type": "int",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "encryptedMessage": "Şifreli ileti",
+    "unencryptedMessage": "Şifrelenmemiş ileti",
+    "publicKey": "Açık anahtar: {key}",
+    "@publicKey": {
+        "type": "String",
+        "placeholders": {
+            "key": {
+                "type": "String"
+            }
+        }
+    },
+    "deviceIdentityKey": "Cihaz kimlik anahtarı",
+    "showMore": "Daha fazla göster",
+    "showLess": "Daha az göster",
+    "restoreBootstrapEmptyDevicesDescription": "Bu cihazı doğrulamak ve şifreli ileti yedeğinize erişmek için lütfen parolanızı veya kurtarma anahtarınızı girin.",
+    "@restoreBootstrapEmptyDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "restoreBootstrapDevicesDescription": "Bu oturumu doğrulamak için lütfen diğer cihazlarınızdan birini seçin:",
+    "@restoreBootstrapDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetAccount": "Hesabı sıfırla",
+    "@resetAccount": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "restoreCryptoIdentity": "Kripto Kimliğini Geri Yükle",
+    "@restoreCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetCryptoIdentity": "Kripto Kimliğini Sıfırla",
+    "@resetCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "setUpCryptoIdentity": "Kripto Kimliğini Kur",
+    "@setUpCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "waitingForKeys": "Anahtarlar bekleniyor... Lütfen diğer cihazı etkin tutun.",
+    "@waitingForKeys": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "noKeysTransmitted": "Hiçbir anahtar aktarılmadı. Lütfen yeniden deneyin.",
+    "@noKeysTransmitted": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "unlock": "Kilidi aç",
+    "@unlock": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "openFile": "Dosyayı aç",
+    "@openFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetAccountWarning": "Hesabınızı sıfırladığınızda eski iletilerinize erişiminizi kalıcı olarak kaybedersiniz. Mevcut tüm cihazlarınızın yeniden doğrulanması gerekir. Bu işlemi yalnızca oturumunuzu doğrulayacak başka cihazınız kalmadıysa ve kurtarma anahtarınızı ile parolanızı kaybettiyseniz yapın!",
+    "@resetAccountWarning": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "newPassphraseDescription": "FluffyChat uçtan uca şifreleme kullanır. İletilerinizi kaybetmemek için lütfen kripto kimliğinizi ve şifreli ileti yedeğinizi korumak üzere güçlü bir parola seçin.",
+    "@newPassphraseDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "newPassphrase": "Yeni parola",
+    "@newPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "repeatPassphrase": "Parolayı yinele",
+    "@repeatPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphrasesMatch": "Parolalar eşleşiyor",
+    "@passphrasesMatch": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseLengthRequirement": "En az 12 karakter uzunluğunda.",
+    "@passphraseLengthRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseUpperAndLowerCaseRequirement": "Büyük ve küçük harf içeriyor.",
+    "@passphraseUpperAndLowerCaseRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseSpecialCharactersRequirement": "Özel karakter içeriyor.",
+    "@passphraseSpecialCharactersRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseNumberRequirement": "Bir rakam içeriyor.",
+    "@passphraseNumberRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "storeRecoveryKeyDescription": "Şifreli iletilerinizi ve kripto kimliğinizi geri yükleyebilmek için lütfen kurtarma anahtarınızı not edin.",
+    "@storeRecoveryKeyDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "saveAsFile": "Dosya olarak kaydet",
+    "@saveAsFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "youAreReadyToStart": "Başlamaya hazırsınız!",
+    "noUserKeyFound": "Kullanıcı anahtarı bulunamadı",
+    "@noUserKeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "knownSince": "Şu tarihten beri biliniyor: {date}",
+    "@knownSince": {
+        "type": "String",
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "unsignedDevice": "İmzalanmamış cihaz",
+    "@unsignedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "signedDevice": "İmzalanmış cihaz",
+    "@signedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "noCurve25519KeyFound": "curve25519 anahtarı bulunamadı",
+    "@noCurve25519KeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "messageNotDecryptable": "İletinin şifresi çözülemiyor",
+    "messageCanOnlyBeReadByUser": "İletiniz uçtan uca şifrelidir ve yalnızca şu kullanıcı tarafından okunabilir:",
+    "messageCanOnlyBeReadByUsers": "İletiniz uçtan uca şifrelidir ve yalnızca şu kullanıcılar tarafından okunabilir:",
+    "today": "Bugün",
+    "sending": "Gönderiliyor",
+    "generatingThumbnail": "Küçük resim oluşturuluyor",
+    "encrypting": "Şifreleniyor",
+    "uploading": "Yükleniyor",
+    "edited": "(düzenlendi)",
+    "couldNotBeSent": "Gönderilemedi",
+    "yesterday": "Dün",
+    "resetRecoveryKey": "Kurtarma anahtarını sıfırla",
+    "pleaseEnter6Digits": "Uygulama kilidini etkinleştirmek için lütfen 6 haneli bir sayı girin.",
+    "disableAppLock": "Uygulama kilidini devre dışı bırak",
+    "disableAppLockAreYouSure": "Uygulama kilidini devre dışı bırakmak istediğinizden emin misiniz?",
+    "enableBiometrics": "Biyometrik kimlik doğrulamayı etkinleştir",
+    "disableBiometrics": "Biyometrik kimlik doğrulamayı devre dışı bırak",
+    "biometricsDescription": "Biyometrik kimlik doğrulamayla uygulamanın kilidini yüzünüz veya parmak izinizle açabilirsiniz. Olanaklar cihazınıza bağlıdır.",
+    "useAppLock": "Uygulama kilidini kullan",
+    "unlockWithBiometrics": "Biyometrik kimlik doğrulamayla kilidi aç",
+    "resetPin": "PIN'i sıfırla",
+    "forwardCountMessages": "{count, plural, =1{Bir ileti} other{{count} ileti}} iletilsin mi?",
+    "@forwardCountMessages": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "loadingMessages": "İletiler yükleniyor...",
+    "buildDoesNotSupportFirebase": "Bu derleme Firebase Cloud Messaging'i desteklemiyor.",
+    "unableToRegisterDeviceForFirebase": "Cihaz Firebase Cloud Messaging için kaydedilemiyor.",
+    "unifiedPushDistributors": "Unified Push dağıtıcıları:",
+    "doubleTapToReact": "Tepki vermek için iki kez dokun",
+    "doubleTapToReactDescription": "Metin seçmek yerine tepki vermek için bir iletiye iki kez dokunun",
+    "doubleTapReaction": "İki kez dokunma tepkisi",
+    "sendingFilesDoNotExit": "{count} dosya gönderiliyor... Lütfen çıkmayın!",
+    "@sendingFilesDoNotExit": {
+        "type": "String",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "compressingVideo": "Video sıkıştırılıyor...",
+    "shareCrashReports": "Çökme raporlarını paylaş",
+    "shareCrashReportsDescription": "Çökme raporları geliştiricilerle otomatik olarak paylaşılsın mı?",
+    "countActiveCallMembers": "{count} etkin arama katılımcısı",
+    "@countActiveCallMembers": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "enterCall": "Aramaya katıl",
+    "noDevicesFound": "Cihaz bulunamadı",
+    "incomingCall": "Gelen arama",
+    "waitingForParticipant": "Katılımcı bekleniyor...",
+    "decline": "Reddet",
+    "videoCall": "Görüntülü arama",
+    "voiceCall": "Sesli arama",
+    "missedCall": "Cevapsız arama",
+    "callBack": "Geri ara",
+    "hangUp": "Aramayı sonlandır",
+    "startCall": "Arama başlat",
+    "selectCamera": "Kamera seç",
+    "selectMicrophone": "Mikrofon seç",
+    "selectSpeaker": "Hoparlör seç",
+    "toggleMicrophone": "Mikrofonu aç/kapat",
+    "toggleCamera": "Kamerayı aç/kapat",
+    "startScreensharing": "Ekran paylaşımını başlat",
+    "stopScreensharing": "Ekran paylaşımını durdur",
+    "raiseHand": "El kaldır",
+    "stopRaiseHand": "Eli indir",
+    "preferSpeaker": "Hoparlörü tercih et",
+    "unexpectedErrorOccurded": "Ne yazık ki beklenmeyen bir hata oluştu: {msg}",
+    "@unexpectedErrorOccurded": {
+        "placeholders": {
+            "msg": {
+                "type": "String"
+            }
+        }
+    },
+    "incomingCallFrom": "{user} kişisinden gelen arama",
+    "@incomingCallFrom": {
+        "placeholders": {
+            "user": {
+                "type": "String"
+            }
+        }
+    },
+    "serverRespondedWithError": "Sunucu bir hata iletisiyle yanıt verdi: {error}",
+    "@serverRespondedWithError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "updateAvailable": "{version} güncellemesi kullanılabilir",
+    "@updateAvailable": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "download": "İndir",
+    "sharedLocation": "Paylaşılan konum",
+    "pasteImage": "Görsel yapıştır",
+    "noImageInClipboard": "Panoda görsel yok",
+    "doYouAlsoWantToBlock": "Bu kullanıcıyı da engellemek istiyor musunuz?",
+    "declineAndBlock": "Reddet ve engelle",
+    "senderHasInvitedYouToTheChat": "{sender} sizi '{nameOrAlias}' sohbetine davet etti.",
+    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderHasInvitedYouToTheSpace": "{sender} sizi '{nameOrAlias}' alanına davet etti.",
+    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
+                "type": "String"
+            }
+        }
     }
 }

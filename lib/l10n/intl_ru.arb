@@ -1034,7 +1034,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "numUsersTyping": "{count} пользователей печатают…",
+    "numUsersTyping": "{count, plural, one{{count} пользователь печатает} few{{count} пользователя печатают} other{{count} пользователей печатают}}…",
     "@numUsersTyping": {
         "type": "String",
         "placeholders": {
@@ -1503,7 +1503,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "userAndOthersAreTyping": "{username} и еще {count} печатают…",
+    "userAndOthersAreTyping": "{username} и ещё {count, plural, one{# участник} few{# участника} other{# участников} =1{один участник} =2{двое}} печатают…",
     "@userAndOthersAreTyping": {
         "type": "String",
         "placeholders": {
@@ -2202,7 +2202,7 @@
     "name": "Имя",
     "version": "Версия",
     "website": "Сайт",
-    "sendImages": "Отправить {count} изображение",
+    "sendImages": "Отправить {count, plural, one{# изображение} few{# изображения} other{# изображений} =1{изображение}}",
     "@sendImages": {
         "type": "String",
         "placeholders": {
@@ -2383,7 +2383,7 @@
     "skipChatBackup": "Пропустить резервную копию чата",
     "skipChatBackupWarning": "Вы уверены? Без включения резервного копирования чата вы можете потерять доступ к своим сообщениям, если переключите устройство.",
     "createNewAccount": "Создать новый аккаунт",
-    "theProcessWasCanceled": "Процесс был отменен.",
+    "theProcessWasCanceled": "Процесс отменён.",
     "noMoreResultsFound": "Ничего не найдено",
     "countInvited": "{count} приглашенных",
     "@countInvited": {
@@ -2412,11 +2412,11 @@
             }
         }
     },
-    "logs": "Архивные записи",
-    "advancedConfigs": "Расширенные Настройки",
-    "advancedConfigurations": "Расширенные конфигурации",
+    "logs": "Логи",
+    "advancedConfigs": "Расширенные настройки",
+    "advancedConfigurations": "Расширенные настройки",
     "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер, где вы хотите сделать свой аккаунт и заходите!",
-    "signInGreeting": "У вас есть уже аккаунт в Matrix? Добро пожаловать! Выберите свой сервер и войдите.",
+    "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",
     "join": "Присоединиться",
     "countFiles": "{count} файлов",
     "@countFiles": {
@@ -2443,7 +2443,7 @@
         "type": "String",
         "count": {}
     },
-    "countVotes": "{count, plural, =1{Один голос} other{{count} голоса(-ов)}}",
+    "countVotes": "{count, plural, one{# голос} few{# голоса} other{# голосов}}",
     "@countVotes": {
         "type": "int",
         "placeholders": {
@@ -2452,7 +2452,7 @@
             }
         }
     },
-    "countReplies": "{count, plural, =1{Один ответ} other{{count} ответа(-ов)}}",
+    "countReplies": "{count, plural, one{# ответ} few{# ответа} other{# ответов}}",
     "@countReplies": {
         "type": "int",
         "placeholders": {

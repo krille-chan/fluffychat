@@ -55,7 +55,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "answeredTheCall": "{senderName} a répondu à l'appel",
+    "answeredTheCall": "{senderName} a répondu à l’appel",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -94,7 +94,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "askSSSSSign": "Pour pouvoir faire signer l'autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",
+    "askSSSSSign": "Pour pouvoir faire signer l’autre personne, veuillez entrer la phrase de passe de votre trousseau sécurisé ou votre clé de récupération.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
@@ -108,12 +108,12 @@
             }
         }
     },
-    "autoplayImages": "Lire automatiquement les autocollants et les émojis animés",
+    "autoplayImages": "Lire automatiquement les autocollants et les émoticônes animés",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
     },
-    "badServerLoginTypesException": "Le serveur d'accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",
+    "badServerLoginTypesException": "Le serveur d’accueil prend en charge les types de connexion :\n{serverVersions}\nMais cette application ne prend en charge que :\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -147,7 +147,7 @@
             }
         }
     },
-    "blockDevice": "Bloquer l'appareil",
+    "blockDevice": "Bloquer l’appareil",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
@@ -162,7 +162,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "cantOpenUri": "Impossible d'ouvrir l'URI {uri}",
+    "cantOpenUri": "Impossible d'ouvrir l’URI {uri}",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -171,12 +171,12 @@
             }
         }
     },
-    "changeDeviceName": "Modifier le nom de l'appareil",
+    "changeDeviceName": "Modifier le nom de l’appareil",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} a changé l'image de la discussion",
+    "changedTheChatAvatar": "{username} a changé l’image de la discussion",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -194,7 +194,7 @@
             }
         }
     },
-    "changedTheDisplaynameTo": "{username} a changé son nom en : '{displayname}'",
+    "changedTheDisplaynameTo": "{username} a changé son nom d'affichage en : '{displayname}'",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -206,7 +206,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "{username} a changé les règles d'accès à la discussion pour les invités",
+    "changedTheGuestAccessRules": "{username} a changé les règles d’accès à la discussion pour les invités",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -227,7 +227,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "{username} a changé la visibilité de l'historique de la discussion",
+    "changedTheHistoryVisibility": "{username} a changé la visibilité de l’historique de la discussion",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -236,7 +236,7 @@
             }
         }
     },
-    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l'historique de la discussion en : {rules}",
+    "changedTheHistoryVisibilityTo": "{username} a changé la visibilité de l’historique de la discussion en : {rules}",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -248,7 +248,7 @@
             }
         }
     },
-    "changedTheJoinRules": "{username} a changé les règles d'accès à la discussion",
+    "changedTheJoinRules": "{username} a changé les règles d’accès à la discussion",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -257,7 +257,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "{username} a changé les règles d'accès à la discussion en : {joinRules}",
+    "changedTheJoinRulesTo": "{username} a changé les règles d’accès à la discussion en : {joinRules}",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -287,7 +287,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "{username} a changé le lien d'invitation",
+    "changedTheRoomInvitationLink": "{username} a changé le lien d’invitation",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -301,7 +301,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "changeTheHomeserver": "Changer le serveur d'accueil",
+    "changeTheHomeserver": "Changer le serveur d’accueil",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
@@ -441,7 +441,7 @@
         },
         "description": "State that {command} is not a valid /command."
     },
-    "compareEmojiMatch": "Veuillez comparer les émojis",
+    "compareEmojiMatch": "Veuillez comparer les émoticônes",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
@@ -490,7 +490,7 @@
             }
         }
     },
-    "countParticipants": "{count, plural, =1{1 participant} other{{count} participants}}",
+    "countParticipants": "{count, plural, =1{1 participant} other{{count} participant·e·s}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -640,7 +640,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr(e) ?",
+    "enableEncryptionWarning": "Vous ne pourrez plus désactiver le chiffrement. Êtes-vous sûr·e ?",
     "@enableEncryptionWarning": {
         "type": "String",
         "placeholders": {}
@@ -1034,7 +1034,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "noRoomsFound": "Aucun salon trouvé…",
+    "noRoomsFound": "Aucun salons trouvé…",
     "@noRoomsFound": {
         "type": "String",
         "placeholders": {}
@@ -1168,7 +1168,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "publicRooms": "Salons publics",
+    "publicRooms": "Salons Publics",
     "@publicRooms": {
         "type": "String",
         "placeholders": {}
@@ -1447,12 +1447,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "theyDontMatch": "Elles ne correspondent pas",
+    "theyDontMatch": "Elles Ne Correspondent Pas",
     "@theyDontMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "theyMatch": "Elles correspondent",
+    "theyMatch": "Elles Correspondent",
     "@theyMatch": {
         "type": "String",
         "placeholders": {}
@@ -1479,7 +1479,7 @@
             }
         }
     },
-    "unblockDevice": "Retirer le blocage sur l'appareil",
+    "unblockDevice": "Débloquer l'Appareil",
     "@unblockDevice": {
         "type": "String",
         "placeholders": {}
@@ -1572,7 +1572,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "verifyStart": "Commencer la vérification",
+    "verifyStart": "Commencer la Vérification",
     "@verifyStart": {
         "type": "String",
         "placeholders": {}
@@ -1612,7 +1612,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoji par le partenaire…",
+    "waitingPartnerEmoji": "En attente de l'acceptation de l'émoticône par le partenaire…",
     "@waitingPartnerEmoji": {
         "type": "String",
         "placeholders": {}
@@ -1727,14 +1727,14 @@
             }
         }
     },
-    "emojis": "Émojis",
+    "emojis": "Émoticônes",
     "unsupportedAndroidVersion": "Version d'Android non prise en charge",
     "unsupportedAndroidVersionLong": "Cette fonctionnalité nécessite une nouvelle version d'Android. Veuillez vérifier les mises à jour ou la prise en charge de Lineage OS.",
     "pinMessage": "Épingler au salon",
     "confirmEventUnpin": "Voulez-vous vraiment désépingler définitivement l'événement ?",
     "youRejectedTheInvitation": "Vous avez rejeté l'invitation",
     "youJoinedTheChat": "Vous avez rejoint la discussion",
-    "youHaveWithdrawnTheInvitationFor": "Vous avez retiré l'invitation pour {user}",
+    "youHaveWithdrawnTheInvitationFor": "Vous avez invalidé l'invitation pour {user}",
     "@youHaveWithdrawnTheInvitationFor": {
         "placeholders": {
             "user": {
@@ -1767,7 +1767,7 @@
             }
         }
     },
-    "youKicked": "👞 Vous avez dégagé {user}",
+    "youKicked": "👞 Vous avez expulsé {user}",
     "@youKicked": {
         "placeholders": {
             "user": {
@@ -1775,7 +1775,7 @@
             }
         }
     },
-    "youKickedAndBanned": "🙅 Vous avez dégagé et banni {user}",
+    "youKickedAndBanned": "🙅 Vous avez expulsé et banni {user}",
     "@youKickedAndBanned": {
         "placeholders": {
             "user": {
@@ -1881,7 +1881,7 @@
     },
     "fileIsTooBigForServer": "Impossible d'envoyer ! Le serveur accepte uniquement les pièces jointes jusqu'à {max}.",
     "jumpToLastReadMessage": "Aller au dernier message lu",
-    "readUpToHere": "Lisez jusqu’ici",
+    "readUpToHere": "Lu jusqu’ici",
     "chatPermissions": "Permissions du salon",
     "importFromZipFile": "Importer depuis un fichier .zip",
     "importEmojis": "Importer des Émoticônes",
@@ -2778,7 +2778,7 @@
         }
     },
     "enterCall": "Entrer dans l'appel",
-    "videoCallsBetaWarning": "Les appels vidéos sont une fonctionnalité en beta. Il peut y avoir des bugs ou des comportements inattendus. Nous serons heureux d'entendre vos retours.",
+    "videoCallsBetaWarning": "Veuillez noter que les appels vidéo sont actuellement en version bêta. Ils peuvent ne pas fonctionner comme prévu ou ne pas fonctionner du tout sur toutes les plateformes.",
     "noDevicesFound": "Aucun appareil trouvé",
     "incomingCall": "Appel entrant",
     "videoCall": "Appel vidéo",
