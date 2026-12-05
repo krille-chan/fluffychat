@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dDE(){return new B.N_(A.dA("sq"))},
-N_:function N_(d){this.a=d}}
+dDI(){return new B.N3(A.dA("te"))},
+N3:function N3(d){this.a=d}}
 A=c[0]
 C=c[59]
-B=a.updateHolder(c[48],B)
-B.N_.prototype={
+B=a.updateHolder(c[52],B)
+B.N3.prototype={
 gpv(){return"Edit image"},
 grt(){return"Rotate left"},
 gru(){return"Rotate right"},
@@ -16,9 +16,9 @@ gln(){return"Undo"},
 geL(d){return"Clear"},
 gqH(){return"Eraser"},
 gjy(){return"Crop"},
-gl9(){return"Repeat password"},
-gkJ(){return"Not an image file."},
-gbt(d){return"Remove"},
+gl9(){return"\u0c2a\u0c3e\u0c38\u0c4d\u200c\u0c35\u0c30\u0c4d\u0c21\u0c4d\u200c\u0c28\u0c41 \u0c2a\u0c41\u0c28\u0c30\u0c3e\u0c35\u0c43\u0c24\u0c02 \u0c1a\u0c47\u0c2f\u0c02\u0c21\u0c3f"},
+gkJ(){return"\u0c07\u0c2e\u0c47\u0c1c\u0c4d \u0c2b\u0c48\u0c32\u0c4d \u0c15\u0c3e\u0c26\u0c41."},
+gbt(d){return"\u0c24\u0c4a\u0c32\u0c17\u0c3f\u0c02\u0c1a\u0c41"},
 gk8(){return"Import now"},
 gk6(){return"Import Emojis"},
 gk7(){return"Import from .zip file"},
@@ -130,7 +130,7 @@ gjs(){return"Copy to clipboard"},
 jt(d){return"Could not decrypt message: "+d},
 gmA(){return"Check list"},
 eD(d){var y=null
-return A.aG(d,y,this.a,y,"1 participant",""+d+" participants",y,y)},
+return A.aF(d,y,this.a,y,"1 participant",""+d+" participants",y,y)},
 jv(d){return""+d+" invited"},
 gjw(d){return"Create"},
 jx(d){return"\ud83d\udcac "+d+" created the chat"},
@@ -608,11 +608,11 @@ gp9(){return"Add answer option"},
 gpb(){return"Allow multiple answers"},
 gob(){return"Poll has been ended"},
 pm(d){var y=null
-return A.aG(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aF(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpe(){return"Answers will be visible when poll has ended"},
 goj(){return"Reply in thread"},
 pl(d){var y=null
-return A.aG(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aF(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpL(){return"Thread"},
 gph(){return"Back to main chat"},
 goX(){return"Save changes"},
@@ -715,7 +715,7 @@ gqu(){return"Could not be sent"},
 grH(){return"Yesterday"},
 gro(){return"Reset recovery key"},
 qJ(d){var y=null
-return"Forward "+A.aG(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aF(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqr(){return"This build does not support firebase cloud messaging."},
 gqC(){return"Double-tap to react"},
 gqD(){return"Double-tap a message to react instead of selecting text"},
@@ -750,7 +750,7 @@ q_(d,e){return d+" has invited you to the space '"+e+"'."},
 fE(d,e){return d+": "+e},
 C(d,e){return this.gbt(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N_,C.aX)})()
-A.eb(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
-(a=>{a["dFRv7N1IZ+65UL7OGEkG7JktVag="]=a.current})($__dart_deferred_initializers__);
+y(B.N3,C.aX)})()
+A.eb(b.typeUniverse,JSON.parse('{"N3":{"aX":[]}}'))};
+(a=>{a["pcELwC4pB1FTnzWM41SbkUBwNDw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_373.part.js.map
