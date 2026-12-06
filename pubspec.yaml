@@ -36,7 +36,7 @@ dependencies:
   flutter_local_notifications: ^23.0.0
   flutter_localizations:
     sdk: flutter
-  flutter_map: ^8.3.2
+  flutter_map: ^8.4.0
   flutter_new_badger: ^2.0.0
   flutter_secure_storage: ^11.2.0
   flutter_shortcuts_new: ^2.1.0
