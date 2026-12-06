@@ -85,7 +85,7 @@ dependencies:
   shared_preferences: ^2.5.6
   slugify: ^2.0.0
   sqflite_common_ffi: ^2.4.7
-  synchronized: ^3.5.0
+  synchronized: ^3.6.1+1
   unifiedpush: ^6.2.0
   unifiedpush_ui: ^0.2.0
   universal_html: ^2.3.0
