@@ -32,3 +32,17 @@ updates:
       # Only update to Ubuntu LTS releases
       - dependency-name: "ubuntu"
         versions: ["24.10", "25.04", "25.10", "26.10", "27.04", "27.10"]
+  - package-ecosystem: "gradle"
+    directory: "/android"
+    schedule:
+      interval: "weekly"
+    groups:
+      android-build:
+        patterns: ["*"]
+    ignore:
+      # Major updates (AGP, Kotlin, Gradle) must match what Flutter supports
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    commit-message:
+      prefix: "build: "
+      include: "scope"
