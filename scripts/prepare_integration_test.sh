@@ -8,11 +8,12 @@
 source integration_test/data/integration_users.env
 
 docker rm -f synapse 2>/dev/null || true
+docker build -t fluffychat-synapse integration_test/synapse
 
 docker run -d --name synapse --tmpfs /data \
     --volume="$(pwd)/integration_test/synapse/data/homeserver.yaml":/data/homeserver.yaml:rw \
     --volume="$(pwd)/integration_test/synapse/data/localhost.log.config":/data/localhost.log.config:rw \
-    -p 80:80 matrixdotorg/synapse:latest
+    -p 80:80 fluffychat-synapse
 
 while ! curl -XGET "http://$HOMESERVER/_matrix/client/v3/login" >/dev/null 2>/dev/null; do
 echo "Waiting for homeserver to be available... (GET http://$HOMESERVER/_matrix/client/v3/login)"

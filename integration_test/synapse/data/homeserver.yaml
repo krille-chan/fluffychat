@@ -138,6 +138,8 @@ presence:
 # to "1".
 #
 #default_room_version: "9"
+# The integration tests upgrade rooms to the next version:
+default_room_version: "11"
 
 # The GC threshold parameters to pass to `gc.set_threshold`, if defined
 #
@@ -886,6 +888,29 @@ log_config: "/data/localhost.log.config"
 #    per_second: 0.17
 #    burst_count: 3
 #
+# Integration tests act much faster than humans:
+rc_login:
+  address:
+    per_second: 1000
+    burst_count: 1000
+  account:
+    per_second: 1000
+    burst_count: 1000
+rc_message:
+  per_second: 1000
+  burst_count: 1000
+rc_joins:
+  local:
+    per_second: 1000
+    burst_count: 1000
+rc_invites:
+  per_room:
+    per_second: 1000
+    burst_count: 1000
+  per_user:
+    per_second: 1000
+    burst_count: 1000
+
 #rc_admin_redaction:
 #  per_second: 1
 #  burst_count: 50
@@ -1242,6 +1267,9 @@ enable_registration_without_verification: true
 # By default, this is 5 minutes.
 #
 #refreshable_access_token_lifetime: 5m
+# Every integration test restarts the app while the clients of earlier tests
+# keep running. A token refresh by one of them would log out all the others:
+refreshable_access_token_lifetime: 24h
 
 # Time that a refresh token remains valid for (provided that it is not
 # exchanged for another one first).

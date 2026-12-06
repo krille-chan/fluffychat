@@ -3,6 +3,8 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'package:fluffychat/pages/chat_list/chat_list.dart';
+import 'package:fluffychat/pages/intro/intro_page.dart';
 import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -47,12 +49,31 @@ extension AuthFlows on FluffyChatTester {
 
   Future<void> logout() async {
     await ensureLoggedIn();
+    await logoutActiveAccount();
+    await waitFor('Sign in');
+  }
+
+  Future<void> logoutActiveAccount() async {
     await tapOn(Key('accounts_and_settings_buttons'));
     await tapOn('Settings');
     await scrollUntilVisible('Logout');
     await tapOn('Logout');
     await tapOn(Key('ok_cancel_alert_dialog_ok_button'));
-    await waitFor('Sign in');
+  }
+
+  Future<void> addAccount({
+    required String username,
+    required String password,
+  }) async {
+    await tapOn(Key('accounts_and_settings_buttons'));
+    await tapOn('Add account');
+    await login(username: username, password: password);
+    await initCryptoIdentity(username: username);
+  }
+
+  Future<void> switchAccount(String username) async {
+    await tapOn(Key('accounts_and_settings_buttons'));
+    await tapOn(Key('switch_account_$username'));
   }
 
   Future<void> skipNoNotificationsDialog() async {
@@ -64,7 +85,10 @@ extension AuthFlows on FluffyChatTester {
   static final Map<String, String> userPassphrases = {};
 
   Future<bool> ensureLoggedIn() async {
-    if (await isVisible('Sign in') == false) return false;
+    await waitFor(
+      find.byWidgetPredicate((w) => w is ChatList || w is IntroPage),
+    );
+    if (find.byType(IntroPage).evaluate().isEmpty) return false;
 
     await login();
     await initCryptoIdentity();
