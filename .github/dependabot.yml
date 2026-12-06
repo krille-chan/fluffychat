@@ -11,7 +11,7 @@ updates:
       include: "scope"
     assignees:
       - "krille-chan"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
