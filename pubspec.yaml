@@ -95,7 +95,7 @@ dependencies:
   wakelock_plus: ^1.8.0
 
 dev_dependencies:
-  dart_code_linter: ^4.4.4
+  dart_code_linter: ^4.4.5
   # flutter_launcher_icons 0.14.4 pins cli_util ^0.4.1 but pana (via license_checker) needs ^0.5.0 on Flutter 3.50.
   # https://github.com/fluttercommunity/flutter_launcher_icons/issues/675 (fix: PR #671)
   # Re-add once flutter_launcher_icons releases a version allowing cli_util ^0.5.0.
