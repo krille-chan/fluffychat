@@ -1464,10 +1464,10 @@ packages:
     dependency: "direct main"
     description:
       name: particles_network
-      sha256: "93ccc38327763d13b3a8b93ff9ab8f2fa2518c22efe45ba99ed09eae61f9c3bd"
+      sha256: "75b72e9ea393a4fa20d8c14677fbb145957f3b2e47513352def0d9afb59ebcfe"
       url: "https://pub.dev"
     source: hosted
-    version: "1.9.6"
+    version: "1.9.7"
   pasteboard:
     dependency: "direct main"
     description:
@@ -2515,4 +2515,4 @@ packages:
     version: "2.2.4"
 sdks:
   dart: ">=3.13.0 <4.0.0"
-  flutter: ">=3.47.0"
+  flutter: ">=3.50.0"
