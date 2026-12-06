@@ -168,9 +168,11 @@ class HtmlMessage extends StatelessWidget {
 
     // This is a text node or not permitted node, so we render it as text:
     if (node is! dom.Element || !allowedHtmlTags.contains(node.localName)) {
-      var text = node.text ?? '';
-      // Single linebreak nodes between Elements are ignored:
-      if (text == '\n') text = '';
+      final raw = node.text ?? '';
+      // Collapse whitespace like HTML and ignore linebreak nodes between Elements:
+      final text = raw.trim().isEmpty && raw.contains('\n')
+          ? ''
+          : raw.replaceAll(RegExp(r'\s+'), ' ');
 
       return LinkifySpan(
         text: text,
