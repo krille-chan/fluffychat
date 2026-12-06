@@ -2553,5 +2553,15 @@
     "@openFile": {
         "type": "String",
         "placeholders": {}
-    }
+    },
+    "updateAvailable": "Aggiornamento {version} disponibile",
+    "@updateAvailable": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "download": "Scarica"
 }
