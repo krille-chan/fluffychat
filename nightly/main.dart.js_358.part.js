@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dID(){return new B.Nb(A.dy("nl"))},
+dIZ(){return new B.Nb(A.dy("nl"))},
 Nb:function Nb(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" heeft de oproep beantwoord"},
 gfZ(){return"Iedereen kan toetreden"},
 gh_(){return"Archief"},
 giH(){return"Mogen gasten deelnemen?"},
-gdW(){return"Weet je het zeker?"},
+gdV(){return"Weet je het zeker?"},
 gpx(){return"Je hebt wijzigingen die nog niet zijn opgeslagen. Wil je de wijzigingen ongedaan maken?"},
 giI(){return"Weet je zeker dat je wilt uitloggen?"},
 giJ(){return"Voer je beveiligde opslag wachtwoordzin of herstelsleutel in om de andere persoon te kunnen ondertekenen."},
@@ -96,7 +96,7 @@ ghc(){return"Chatdetails"},
 ghd(){return"Chats"},
 gj1(){return"Kies een sterk wachtwoord"},
 ghe(){return"Archief wissen"},
-gd6(d){return"Sluiten"},
+gd7(d){return"Sluiten"},
 gjf(){return"Markeer als priv\xe9-chat voor de Matrix-ID"},
 gjg(){return"Markeer als groep"},
 gj2(){return"Persoon uit deze chat verbannen"},
@@ -130,7 +130,7 @@ gjy(){return"Kopieer naar klembord"},
 jz(d){return"Kan het bericht niet ontsleutelen: "+d},
 gmH(){return"Checklist"},
 eL(d){var y=null
-return A.aI(d,y,this.a,y,"1 persoon",""+d+" personen",y,y)},
+return A.aH(d,y,this.a,y,"1 persoon",""+d+" personen",y,y)},
 jB(d){return""+d+" uitgenodigd"},
 gjC(d){return"Aanmaken"},
 jD(d){return"\ud83d\udcac "+d+" heeft de chat gemaakt"},
@@ -245,7 +245,7 @@ gfe(){return"Geen toestemming"},
 ghL(){return"Geen chats gevonden \u2026"},
 gfw(){return"Meldingen"},
 gkR(){return"Locatie ophalen\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online sleutelback-up is ingeschakeld"},
 gem(){return"Oeps, er ging iets mis\u2026"},
 ghM(){return"Camera openen"},
@@ -341,7 +341,7 @@ lB(d){return d+" is aan het typen \u2026"},
 lC(d){return"\ud83d\udeaa "+d+" is vertrokken uit de chat"},
 hW(d,e){return d+" heeft een "+e+" -gebeurtenis gestuurd"},
 ghV(){return"Niet geverifieerd"},
-gdj(){return"Geverifieerd"},
+gdl(){return"Geverifieerd"},
 glF(){return"Verificatie starten"},
 goM(){return"Je bent succesvol geverifieerd!"},
 goN(){return"Ander account verifi\xebren"},
@@ -608,11 +608,11 @@ gpg(){return"Antwoord optie toevoegen"},
 gpi(){return"Meerdere antwoorden toestaan"},
 goj(){return"Peiling is ge\xebindigd"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"\xc9\xe9n stem",""+d+" stemmen",y,y)},
+return A.aH(d,y,this.a,y,"\xc9\xe9n stem",""+d+" stemmen",y,y)},
 gpl(){return"Antwoorden zullen zichtbaar zijn wanneer de peiling is ge\xebindigd"},
 gos(){return"Antwoord in gesprek"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"\xc9\xe9n antwoord",""+d+" antwoorden",y,y)},
+return A.aH(d,y,this.a,y,"\xc9\xe9n antwoord",""+d+" antwoorden",y,y)},
 gpQ(){return"Gesprek"},
 gpn(){return"Terug naar hoofdchat"},
 gp7(){return"Wijzigingen opslaan"},
@@ -714,7 +714,7 @@ gqC(){return"Kan niet worden gestuurd"},
 grP(){return"Gisteren"},
 grw(){return"Herstelsleutel resetten"},
 qS(d){var y=null
-return A.aI(d,y,this.a,y,"Een bericht",""+d+" berichten",y,y)+" doorsturen?"},
+return A.aH(d,y,this.a,y,"Een bericht",""+d+" berichten",y,y)+" doorsturen?"},
 gqz(){return"Deze versie ondersteunt geen firebase cloud messaging."},
 gqK(){return"Dubbele tik om te reageren"},
 gqL(){return"Dubbele tik op een bericht om te reageren of tekst te selecteren"},
@@ -750,6 +750,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nb,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nb":{"aX":[]}}'))};
-(a=>{a["HIyKcXEmmg9AYIMigHKHVIOALpI="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"Nb":{"aX":[]}}'))};
+(a=>{a["vnuKeIJcTYeCxnZ6Y8yN/QWn5xw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_358.part.js.map

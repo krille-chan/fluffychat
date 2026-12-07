@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIu(){return new B.N2(A.dy("it"))},
+dIQ(){return new B.N2(A.dy("it"))},
 N2:function N2(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" ha risposto alla chiamata"},
 gfZ(){return"Tutti possono partecipare"},
 gh_(){return"Archivia"},
 giH(){return"Gli utenti ospiti possono partecipare?"},
-gdW(){return"Sei sicuro/a?"},
+gdV(){return"Sei sicuro/a?"},
 gpx(){return"Hai dei cambiamenti non salvati. Elimina le tue modifiche?"},
 giI(){return"Sei sicuro/a di voler uscire?"},
 giJ(){return"Per far accedere l'altra persona, per favore inserisci la tua frase segreta o chiave di recupero."},
@@ -96,7 +96,7 @@ ghc(){return"Dettagli chat"},
 ghd(){return"Discussioni"},
 gj1(){return"Scegli una password complessa"},
 ghe(){return"Cancella archivio"},
-gd6(d){return"Chiudi"},
+gd7(d){return"Chiudi"},
 gjf(){return"Contrassegna questo Matrix ID come stanza di messaggi diretti"},
 gjg(){return"Segna come gruppo"},
 gj2(){return"Banna l'utente specificato da questa stanza"},
@@ -130,7 +130,7 @@ gjy(){return"Copia negli appunti"},
 jz(d){return"Impossibile decriptare messaggio: "+d},
 gmH(){return"Checklist"},
 eL(d){var y=null
-return A.aI(d,y,this.a,y,"1 partecipante",""+d+" partecipanti",y,y)},
+return A.aH(d,y,this.a,y,"1 partecipante",""+d+" partecipanti",y,y)},
 jB(d){return""+d+" invitati"},
 gjC(d){return"Crea"},
 jD(d){return"\ud83d\udcac "+d+" ha creato la chat"},
@@ -245,7 +245,7 @@ gfe(){return"Nessuna autorizzazione"},
 ghL(){return"Nessuna stanza trovata\u2026"},
 gfw(){return"Notifiche"},
 gkR(){return"Ottengo la posizione\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Il backup delle chiavi in linea \xe8 abilitato"},
 gem(){return"Ops, qualcosa \xe8 andato storto\u2026"},
 ghM(){return"Apri fotocamera"},
@@ -341,7 +341,7 @@ lB(d){return d+" sta scrivendo\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" ha abbandonato la chat"},
 hW(d,e){return d+" ha inviato un evento "+e},
 ghV(){return"Non verificato"},
-gdj(){return"Verificato"},
+gdl(){return"Verificato"},
 glF(){return"Avvia la verifica"},
 goM(){return"Hai verificato con successo!"},
 goN(){return"Verifica dell'altro account"},
@@ -597,7 +597,7 @@ gpw(){return"Rifiuta invito"},
 gpJ(){return"Ancora nessun messaggio"},
 gpM(){return"La chat verr\xe0 rimossa dallo spazio ma apparir\xe0 ancora nella tua lista delle chat."},
 pq(d){var y=null
-return A.aI(d,y,this.a,y,"1 chat",""+d+" chats",y,y)},
+return A.aH(d,y,this.a,y,"1 chat",""+d+" chats",y,y)},
 pc(d){return"Membro dello spazio "+d},
 pd(d){return"Membro dello spazio "+d+" pu\xf2 bussare"},
 gip(){return"Avvia il sondaggio"},
@@ -609,11 +609,11 @@ gpg(){return"Aggiungi opzione di risposta"},
 gpi(){return"Consenti risposte multiple"},
 goj(){return"Il sondaggio \xe8 stato concluso"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"Un voto",""+d+" voti",y,y)},
+return A.aH(d,y,this.a,y,"Un voto",""+d+" voti",y,y)},
 gpl(){return"Le risposte saranno visibili quando il sondaggio sar\xe0 terminato"},
 gos(){return"Rispondi in thread"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Una risposta",""+d+" risposte",y,y)},
+return A.aH(d,y,this.a,y,"Una risposta",""+d+" risposte",y,y)},
 gpQ(){return"Thread"},
 gpn(){return"Torna alla chat principale"},
 gp7(){return"Salva modifiche"},
@@ -715,7 +715,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -751,6 +751,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N2,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
-(a=>{a["DFo9XSpi0Dk3a3YKd2agyPhQP4E="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
+(a=>{a["XmalrIs+DdZMna7Jd32CAKBiKN0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_344.part.js.map

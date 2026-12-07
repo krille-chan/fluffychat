@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI7(){return new B.MG(A.dy("ca"))},
+dIt(){return new B.MG(A.dy("ca"))},
 MG:function MG(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" ha respost a la trucada"},
 gfZ(){return"Qualsevol pot unir-se"},
 gh_(){return"Arxiu"},
 giH(){return"Es pot entrar al xat com a convidadi?"},
-gdW(){return"N\u2019esteu seguri?"},
+gdV(){return"N\u2019esteu seguri?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Segur que voleu finalitzar la sessi\xf3?"},
 giJ(){return"Per a poder donar acc\xe9s a l\u2019altra persona, introdu\xefu la frase de seguretat o clau de recuperaci\xf3."},
@@ -96,7 +96,7 @@ ghc(){return"Detalls del xat"},
 ghd(){return"Xats"},
 gj1(){return"Trieu una contrasenya forta"},
 ghe(){return"Neteja l\u2019arxiu"},
-gd6(d){return"Tanca"},
+gd7(d){return"Tanca"},
 gjf(){return"Marca com a conversa directa la sala amb aquesta ID de Matrix"},
 gjg(){return"Marca com un grup"},
 gj2(){return"Veta uni usu\xe0ri\xef d'aquesta sala"},
@@ -244,7 +244,7 @@ gfe(){return"Sense perm\xeds"},
 ghL(){return"No s\u2019ha trobat cap sala\u2026"},
 gfw(){return"Notificacions"},
 gkR(){return"S\u2019est\xe0 obtenint la ubicaci\xf3\u2026"},
-gdF(){return"D'acord"},
+gdG(){return"D'acord"},
 gkT(){return"La c\xf2pia de seguretat de claus en l\xednia est\xe0 activada"},
 gem(){return"Alguna cosa ha anat malament\u2026"},
 ghM(){return"Obre la c\xe0mera"},
@@ -340,7 +340,7 @@ lB(d){return d+" est\xe0 escrivint\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" ha marxat del xat"},
 hW(d,e){return d+" ha enviat un esdeveniment "+e},
 ghV(){return"No verificat"},
-gdj(){return"Verificat"},
+gdl(){return"Verificat"},
 glF(){return"Inicia la verificaci\xf3"},
 goM(){return"T'has verificat correctament!"},
 goN(){return"Verificant un altre compte"},
@@ -607,11 +607,11 @@ gpg(){return"Afegeix una opci\xf3"},
 gpi(){return"Permet m\xfaltiples respostes"},
 goj(){return"Ha acabat l'enquesta"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"Un vot",""+d+" vots",y,y)},
+return A.aH(d,y,this.a,y,"Un vot",""+d+" vots",y,y)},
 gpl(){return"Les respostes seran visibles quan s'acabi l'enquesta"},
 gos(){return"Respon en un fil"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Una resposta",""+d+" respostes",y,y)},
+return A.aH(d,y,this.a,y,"Una resposta",""+d+" respostes",y,y)},
 gpQ(){return"Fil"},
 gpn(){return"Torna al xat principal"},
 gp7(){return"Desa els canvis"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MG,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))};
-(a=>{a["PZVYY2Hf+oGiwEEDWBAhnPSVLAg="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MG":{"aX":[]}}'))};
+(a=>{a["pyD6hG0YbfdYzl2YzvrwM0WtD+A="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_268.part.js.map

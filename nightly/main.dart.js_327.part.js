@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIp(){return new B.MY(A.dy("hr"))},
+dIL(){return new B.MY(A.dy("hr"))},
 MY:function MY(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" je odgovorio/la na poziv"},
 gfZ(){return"Svatko se mo\u017ee pridru\u017eiti"},
 gh_(){return"Arhiv"},
 giH(){return"Smiju li se gosti pridru\u017eiti?"},
-gdW(){return"Stvarno to \u017eeli\u0161?"},
+gdV(){return"Stvarno to \u017eeli\u0161?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Stvarno se \u017eeli\u0161 odjaviti?"},
 giJ(){return"Za potpisivanje druge osobe, upi\u0161i svoju sigurnosnu lozinku ili klju\u010d za oporavak."},
@@ -96,7 +96,7 @@ ghc(){return"Detalji chata"},
 ghd(){return"Chatovi"},
 gj1(){return"Odaberi sna\u017enu lozinku"},
 ghe(){return"Isprazni arhiv"},
-gd6(d){return"Zatvori"},
+gd7(d){return"Zatvori"},
 gjf(){return"Ozna\u010di kao sobu za izravnu razmjenu poruka za zadani Matrix ID"},
 gjg(){return"Ozna\u010di kao grupu"},
 gj2(){return"Isklju\u010di navedenog korisnika iz ove sobe"},
@@ -130,7 +130,7 @@ gjy(){return"Kopiraj u me\u0111uspremnik"},
 jz(d){return"Neuspjelo de\u0161ifriranje poruke: "+d},
 gmH(){return"Kontrolni popis"},
 eL(d){var y=""+d+" sudionika"
-return A.aI(d,y,this.a,null,"1 sudionik",y,null,null)},
+return A.aH(d,y,this.a,null,"1 sudionik",y,null,null)},
 jB(d){return"Broj pozvanih: "+d},
 gjC(d){return"Stvori"},
 jD(d){return"\ud83d\udcac "+d+" je stvorio/la chat"},
@@ -245,7 +245,7 @@ gfe(){return"Bez dozvole"},
 ghL(){return"Nema soba \u2026"},
 gfw(){return"Obavijesti"},
 gkR(){return"Dohva\u0107anje lokacije \u2026"},
-gdF(){return"U redu"},
+gdG(){return"U redu"},
 gkT(){return"Internetski klju\u010d sigurnosnih kopija je aktiviran"},
 gem(){return"Ups, dogodila se gre\u0161ka \u2026"},
 ghM(){return"Otvori kameru"},
@@ -341,7 +341,7 @@ lB(d){return d+" tipka \u2026"},
 lC(d){return"\ud83d\udeaa "+d+" je napustio/la chat"},
 hW(d,e){return d+" ja poslao/la "+e+" doga\u0111aj"},
 ghV(){return"Nepotvr\u0111eno"},
-gdj(){return"Potvr\u0111eno"},
+gdl(){return"Potvr\u0111eno"},
 glF(){return"Pokreni potvr\u0111ivanje"},
 goM(){return"Uspje\u0161no si potvrdio/la!"},
 goN(){return"Potvr\u0111ivanje drugog ra\u010duna"},
@@ -608,11 +608,11 @@ gpg(){return"Dodaj opciju za odgovor"},
 gpi(){return"Dopusti vi\u0161e odgovora"},
 goj(){return"Anketa je zavr\u0161ena"},
 ps(d){var y=""+d
-return A.aI(d,y+" glasa",this.a,null,"Jedan glas",y+" glasova",null,null)},
+return A.aH(d,y+" glasa",this.a,null,"Jedan glas",y+" glasova",null,null)},
 gpl(){return"Odgovori \u0107e biti vidljivi nakon zavr\u0161etka ankete"},
 gos(){return"Odgovori u temi"},
 pr(d){var y=""+d+" odgovora"
-return A.aI(d,y,this.a,null,"Jedan odgovor",y,null,null)},
+return A.aH(d,y,this.a,null,"Jedan odgovor",y,null,null)},
 gpQ(){return"Tema"},
 gpn(){return"Natrag na glavni chat"},
 gp7(){return"Spremi promjene"},
@@ -714,7 +714,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -750,6 +750,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MY,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
-(a=>{a["I4N3k42CqNaY+7erTLhjrtdhvcY="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MY":{"aX":[]}}'))};
+(a=>{a["HGODJhRbNLE2ZVkwRQMTayR2LFc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_327.part.js.map

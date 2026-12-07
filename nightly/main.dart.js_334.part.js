@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIq(){return new B.MZ(A.dy("hu"))},
+dIM(){return new B.MZ(A.dy("hu"))},
 MZ:function MZ(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" v\xe1laszolt a h\xedv\xe1sra"},
 gfZ(){return"B\xe1rki csatlakozhat"},
 gh_(){return"Arch\xedvum"},
 giH(){return"Csatlakozhatnak-e vend\xe9gek"},
-gdW(){return"Biztos benne?"},
+gdV(){return"Biztos benne?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Biztosan kijelentkezik?"},
 giJ(){return"A m\xe1sik f\xe9l igazol\xe1s\xe1hoz meg kell adnia a biztons\xe1gos t\xe1rol\xf3 jelmondat\xe1t vagy a vissza\xe1ll\xedt\xe1si kulcsot\xe1t."},
@@ -96,7 +96,7 @@ ghc(){return"Cseveg\xe9s r\xe9szletei"},
 ghd(){return"Cseveg\xe9sek"},
 gj1(){return"V\xe1lasszon egy er\u0151s jelsz\xf3t"},
 ghe(){return"Arch\xedvum \xfcr\xedt\xe9se"},
-gd6(d){return"Bez\xe1r"},
+gd7(d){return"Bez\xe1r"},
 gjf(){return"Szoba megjel\xf6l\xe9se mint k\xf6zvetlen cseveg\u0151 szoba az adott Matrix ID-n\xe9l"},
 gjg(){return"Jel\xf6l\xe9s csoportnak"},
 gj2(){return"Adott felhaszn\xe1l\xf3 kitilt\xe1sa a szob\xe1b\xf3l"},
@@ -244,7 +244,7 @@ gfe(){return"Nincs enged\xe9ly"},
 ghL(){return"Nem tal\xe1lhat\xf3ak szob\xe1k\u2026"},
 gfw(){return"\xc9rtes\xedt\xe9sek"},
 gkR(){return"Tart\xf3zkod\xe1si hely lek\xe9r\xe9se\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online kulcsment\xe9s enged\xe9lyezve"},
 gem(){return"Hopp\xe1, valami hiba l\xe9pett fel\u2026"},
 ghM(){return"Kamera megnyit\xe1sa"},
@@ -340,7 +340,7 @@ lB(d){return d+" g\xe9pel\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" elhagyta a cseveg\xe9st"},
 hW(d,e){return d+" felhaszn\xe1l\xf3 "+e+" esem\xe9nyt k\xfcld\xf6tt"},
 ghV(){return"Hiteles\xedtetlen"},
-gdj(){return"Hiteles\xedtett"},
+gdl(){return"Hiteles\xedtett"},
 glF(){return"Hiteles\xedt\xe9s megkezd\xe9se"},
 goM(){return"Sikeres hiteles\xedt\xe9s!"},
 goN(){return"M\xe1sik fi\xf3k hiteles\xedt\xe9se"},
@@ -607,11 +607,11 @@ gpg(){return"Add answer option"},
 gpi(){return"Allow multiple answers"},
 goj(){return"Poll has been ended"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpl(){return"Answers will be visible when poll has ended"},
 gos(){return"Reply in thread"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpQ(){return"Thread"},
 gpn(){return"Back to main chat"},
 gp7(){return"Save changes"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MZ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
-(a=>{a["/nQAiLfOSW+ZN9NTMT9Udrv8AdU="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
+(a=>{a["9Cnl3OYB5NB3Tvc6YE+b4EBA7iM="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_334.part.js.map

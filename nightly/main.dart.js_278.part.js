@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI8(){return new B.MH(A.dy("cs"))},
+dIu(){return new B.MH(A.dy("cs"))},
 MH:function MH(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" odpov\u011bd\u011bl na hovor"},
 gfZ(){return"Kdokoliv se m\u016f\u017ee p\u0159ipojit"},
 gh_(){return"Archivovat"},
 giH(){return"Mohou se p\u0159ipojit host\xe9?"},
-gdW(){return"Jste si jist\xfd?"},
+gdV(){return"Jste si jist\xfd?"},
 gpx(){return"M\xe1te neulo\u017een\xe9 zm\u011bny. Opravdu je chcete zahodit?"},
 giI(){return"Opravdu se chcete odhl\xe1sit?"},
 giJ(){return"Pro ov\u011b\u0159en\xed t\xe9to osoby zadejte pros\xedm p\u0159\xedstupovou fr\xe1zi k \u201ebezpe\u010dn\xe9mu \xfalo\u017ei\u0161ti\u201c anebo \u201ekl\xed\u010d pro obnovu\u201c."},
@@ -96,7 +96,7 @@ ghc(){return"Bli\u017e\u0161\xed \xfadaje o chatu"},
 ghd(){return"Chaty"},
 gj1(){return"Vyberte siln\xe9 heslo"},
 ghe(){return"Vymazat archiv"},
-gd6(d){return"Zav\u0159\xedt"},
+gd7(d){return"Zav\u0159\xedt"},
 gjf(){return"Ozna\u010dit jako m\xedstnost p\u0159\xedm\xe9 konverzace s dan\xfdm Matrix ID"},
 gjg(){return"Ozna\u010dit jako skupinu"},
 gj2(){return"Zak\xe1zat dan\xe9mu u\u017eivateli p\u0159\xedstup do t\xe9to m\xedstnosti"},
@@ -244,7 +244,7 @@ gfe(){return"Chyb\xed opr\xe1vn\u011bn\xed"},
 ghL(){return"Nebyly nalezeny \u017e\xe1dn\xe9 m\xedstnosti\u2026"},
 gfw(){return"Ozn\xe1men\xed"},
 gkR(){return"Z\xedsk\xe1v\xe1n\xed polohy\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online z\xe1loha k\xed\u010d\u016f je zapnuta"},
 gem(){return"Jejda, n\u011bco se pokazilo\u2026"},
 ghM(){return"Otev\u0159\xedt fotoapar\xe1t"},
@@ -340,7 +340,7 @@ lB(d){return d+" p\xed\u0161e\u2026"},
 lC(d){return d+" opustili chat"},
 hW(d,e){return d+" poslali ud\xe1lost "+e},
 ghV(){return"Neov\u011b\u0159eno"},
-gdj(){return"Ov\u011b\u0159eno"},
+gdl(){return"Ov\u011b\u0159eno"},
 glF(){return"Zah\xe1jit ov\u011b\u0159en\xed"},
 goM(){return"Ov\u011b\u0159en\xed prob\u011bhlo \xfasp\u011b\u0161n\u011b!"},
 goN(){return"Ov\u011b\u0159uji druh\xfd \xfa\u010det"},
@@ -607,11 +607,11 @@ gpg(){return"P\u0159idat mo\u017enost"},
 gpi(){return"Povolit v\xedce odpov\u011bd\xed"},
 goj(){return"Hlasov\xe1n\xed skon\u010dilo"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpl(){return"Odpov\u011bdi budou viditeln\xe9 jakmile hlasov\xe1n\xed skon\u010d\xed"},
 gos(){return"Odpov\u011bd\u011bt ve vl\xe1kn\u011b"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpQ(){return"Vl\xe1kno"},
 gpn(){return"Zp\xe1tky do hlavn\xedho chatu"},
 gp7(){return"Ulo\u017eit zm\u011bny"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MH,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))};
-(a=>{a["RlEBzvJaYKy+6KpnNql5CpQDuQw="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MH":{"aX":[]}}'))};
+(a=>{a["sqDcGFdo6HIfEsRdJDfabMrEeg0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_278.part.js.map

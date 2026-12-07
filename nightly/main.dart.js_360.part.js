@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIE(){return new B.Nc(A.dy("pl"))},
+dJ_(){return new B.Nc(A.dy("pl"))},
 Nc:function Nc(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" odebra\u0142/-a po\u0142\u0105czenie"},
 gfZ(){return"Ka\u017cdy mo\u017ce do\u0142\u0105czy\u0107"},
 gh_(){return"Archiwum"},
 giH(){return"Czy go\u015bcie mog\u0105 do\u0142\u0105czy\u0107?"},
-gdW(){return"Czy na pewno?"},
+gdV(){return"Czy na pewno?"},
 gpx(){return"Masz niezapisane zmiany. Porzuci\u0107 je?"},
 giI(){return"Czy na pewno chcesz si\u0119 wylogowa\u0107?"},
 giJ(){return"Aby zalogowa\u0107 inn\u0105 osob\u0119, prosz\u0119 wpisa\u0107 has\u0142o przechowywania lub klucz odzyskiwania."},
@@ -96,7 +96,7 @@ ghc(){return"Szczeg\xf3\u0142y czatu"},
 ghd(){return"Czaty"},
 gj1(){return"Wybierz silne has\u0142o"},
 ghe(){return"Wyczy\u015b\u0107 archiwum"},
-gd6(d){return"Zamknij"},
+gd7(d){return"Zamknij"},
 gjf(){return"Oznacz jako pok\xf3j wiadomo\u015bci bezpo\u015brednich dla podanego Matrix ID"},
 gjg(){return"Oznacz jako grup\u0119"},
 gj2(){return"Zbanuj u\u017cytkownika w tym pokoju"},
@@ -244,7 +244,7 @@ gfe(){return"Brak uprawnie\u0144"},
 ghL(){return"Nie znaleziono pokoj\xf3w\u2026"},
 gfw(){return"Powiadomienia"},
 gkR(){return"Uzyskiwanie lokalizacji\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Kopia zapasowa kluczy online jest w\u0142\u0105czona"},
 gem(){return"Ojej! Co\u015b posz\u0142o nie tak\u2026"},
 ghM(){return"Otw\xf3rz aparat"},
@@ -340,7 +340,7 @@ lB(d){return d+" pisze\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" opu\u015bci\u0142/-a czat"},
 hW(d,e){return d+" wys\u0142a\u0142/-a zdarzenie "+e},
 ghV(){return"Niezweryfikowane"},
-gdj(){return"Zweryfikowane"},
+gdl(){return"Zweryfikowane"},
 glF(){return"Rozpocznij weryfikacj\u0119"},
 goM(){return"Pomy\u015blnie zweryfikowano!"},
 goN(){return"Weryfikowanie innego konta"},
@@ -607,11 +607,11 @@ gpg(){return"Dodaj opcj\u0119 odpowiedzi"},
 gpi(){return"Zezwalaj na wiele odpowiedzi"},
 goj(){return"Ankieta zosta\u0142a zako\u0144czona"},
 ps(d){var y=""+d
-return A.aI(d,y+" g\u0142osy",this.a,y+" g\u0142os\xf3w",y+" g\u0142os",y+" g\u0142osu",null,null)},
+return A.aH(d,y+" g\u0142osy",this.a,y+" g\u0142os\xf3w",y+" g\u0142os",y+" g\u0142osu",null,null)},
 gpl(){return"Wyniki b\u0119d\u0105 widoczne po zako\u0144czeniu ankiety"},
 gos(){return"Odpowiedz w w\u0105tku"},
 pr(d){var y=""+d,x=y+" odpowiedzi"
-return A.aI(d,x,this.a,x,y+" odpowied\u017a",x,null,null)},
+return A.aH(d,x,this.a,x,y+" odpowied\u017a",x,null,null)},
 gpQ(){return"W\u0105tek"},
 gpn(){return"Wr\xf3\u0107 do czatu g\u0142\xf3wnego"},
 gp7(){return"Zapisz zmiany"},
@@ -713,7 +713,7 @@ gqC(){return"Nie uda\u0142o si\u0119 wys\u0142a\u0107"},
 grP(){return"Wczoraj"},
 grw(){return"Zresetuj klucz odzyskiwania"},
 qS(d){var y=null
-return"Przekaza\u0107 "+A.aI(d,y,this.a,y,"jedn\u0105 wiadomo\u015b\u0107",""+d+" wiadomo\u015bci",y,y)+"?"},
+return"Przekaza\u0107 "+A.aH(d,y,this.a,y,"jedn\u0105 wiadomo\u015b\u0107",""+d+" wiadomo\u015bci",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Podw\xf3jne dotkni\u0119cie, aby zareagowa\u0107"},
 gqL(){return"Podw\xf3jne dotkni\u0119cie wiadomo\u015bci reaguje zamiast zaznaczania tekstu"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nc,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
-(a=>{a["EfrVoNDemcjANgk82kW5cQTD+hw="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))};
+(a=>{a["noC7wzC/fLnbmfO4OILLc+67e5U="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_360.part.js.map

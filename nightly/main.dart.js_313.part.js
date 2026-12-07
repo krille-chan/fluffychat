@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIi(){return new B.MR(A.dy("fi"))},
+dIE(){return new B.MR(A.dy("fi"))},
 MR:function MR(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" vastasi puheluun"},
 gfZ(){return"Kuka tahansa voi liitty\xe4"},
 gh_(){return"Arkisto"},
 giH(){return"Sallitaanko vieraiden liittyminen"},
-gdW(){return"Oletko varma?"},
+gdV(){return"Oletko varma?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Haluatko varmasti kirjautua ulos?"},
 giJ(){return"Voidaksesi allekirjoittaa toisen henkil\xf6n, sy\xf6t\xe4 turvavaraston salalause tai palautusavain."},
@@ -96,7 +96,7 @@ ghc(){return"Keskustelun tiedot"},
 ghd(){return"Keskustelut"},
 gj1(){return"Valitse vahva salasana"},
 ghe(){return"Tyhjenn\xe4 arkisto"},
-gd6(d){return"Sulje"},
+gd7(d){return"Sulje"},
 gjf(){return"Merkitse yksityiskeskusteluksi sy\xf6tetyn Matrix IDn kanssa"},
 gjg(){return"Merkitse ryhm\xe4ksi"},
 gj2(){return"Anna sy\xf6tetylle k\xe4ytt\xe4j\xe4lle porttikielto t\xe4h\xe4n huoneeseen"},
@@ -244,7 +244,7 @@ gfe(){return"Ei lupaa"},
 ghL(){return"Huoneita ei l\xf6ytynyt\u2026"},
 gfw(){return"Ilmoitukset"},
 gkR(){return"Paikannetaan sijantia\u2026"},
-gdF(){return"ok"},
+gdG(){return"ok"},
 gkT(){return"Verkkkoavainvarmuuskopio on k\xe4yt\xf6ss\xe4"},
 gem(){return"Hups, jotakin meni pieleen\u2026"},
 ghM(){return"Avaa kamera"},
@@ -340,7 +340,7 @@ lB(d){return d+" kirjoittaa\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" poistui keskustelusta"},
 hW(d,e){return d+" l\xe4hetti "+e+"-tapahtuman"},
 ghV(){return"Varmistamaton"},
-gdj(){return"Varmistettu"},
+gdl(){return"Varmistettu"},
 glF(){return"Aloita varmennus"},
 goM(){return"Varmensit onnistuneesti!"},
 goN(){return"Varmistetaan toista tunnusta"},
@@ -607,11 +607,11 @@ gpg(){return"Lis\xe4\xe4 vastausvaihtoehto"},
 gpi(){return"Salli useita vastauksia"},
 goj(){return"Kysely on p\xe4\xe4ttynyt"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" \xe4\xe4nt\xe4",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" \xe4\xe4nt\xe4",y,y)},
 gpl(){return"Vastaukset n\xe4kyv\xe4t, kun kysely on p\xe4\xe4ttynyt"},
 gos(){return"Vastaa ketjussa"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" vastausta",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" vastausta",y,y)},
 gpQ(){return"Ketju"},
 gpn(){return"Takaisin p\xe4\xe4pikakeskusteluun"},
 gp7(){return"Save changes"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MR,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MR":{"aX":[]}}'))};
-(a=>{a["hwcnjbx5OORfDHB13QWDLyT8d9I="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MR":{"aX":[]}}'))};
+(a=>{a["GEebR7hgJeQ87Wx+prpUdF54yno="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_313.part.js.map

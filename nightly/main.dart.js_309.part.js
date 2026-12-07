@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIg(){return new B.MP(A.dy("eu"))},
+dIC(){return new B.MP(A.dy("eu"))},
 MP:function MP(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+"(e)k deia erantzun du"},
 gfZ(){return"Edonor batu daiteke"},
 gh_(){return"Fitxategia"},
 giH(){return"Batu al daitezke bisitan dauden erabiltzaileak?"},
-gdW(){return"Ziur zaude?"},
+gdV(){return"Ziur zaude?"},
 gpx(){return"Gorde gabeko aldaketak daude. Baztertu nahi dituzu?"},
 giI(){return"Ziur zaude saioa amaitu nahi duzula?"},
 giJ(){return"Beste pertsona egiaztatzeko, sartu zure biltegiratze segururako pasaesaldia edo berreskuratze-gakoa."},
@@ -96,7 +96,7 @@ ghc(){return"Txataren xehetasunak"},
 ghd(){return"Txatak"},
 gj1(){return"Aukeratu pasahitz sendo bat"},
 ghe(){return"Ezabatu artxiboa"},
-gd6(d){return"Itxi"},
+gd7(d){return"Itxi"},
 gjf(){return"Markatu mezu-zuzen gela bezala Matrix ID jakin honentzat"},
 gjg(){return"Markatu talde bezala"},
 gj2(){return"Debekatu erabiltzailea gela honetan"},
@@ -244,7 +244,7 @@ gfe(){return"Baimenik gabe"},
 ghL(){return"Ez da gelarik aurkitu\u2026"},
 gfw(){return"Jakinarazpenak"},
 gkR(){return"Kokapena atzitzen\u2026"},
-gdF(){return"Ados"},
+gdG(){return"Ados"},
 gkT(){return"Gakoen online babeskopia gaituta dago"},
 gem(){return"Hara, zerbaitek huts egin du\u2026"},
 ghM(){return"Ireki kamera"},
@@ -340,7 +340,7 @@ lB(d){return d+" idazten ari da\u2026"},
 lC(d){return"\ud83d\udeaa "+d+"(e)k txata utzi du"},
 hW(d,e){return d+"(e)k "+e+" gertaera bat bidali du"},
 ghV(){return"Egiaztatu gabe(a)"},
-gdj(){return"Egiaztatuta"},
+gdl(){return"Egiaztatuta"},
 glF(){return"Abiarazi egiaztaketa"},
 goM(){return"Ondo egiaztatu duzu!"},
 goN(){return"Beste kontua egiaztatzen"},
@@ -607,11 +607,11 @@ gpg(){return"Gehitu erantzun-aukera"},
 gpi(){return"Baimendu erantzun bat baino gehiago"},
 goj(){return"Bozketa amaitu da"},
 ps(d){var x=null
-return A.aI(d,x,this.a,x,"Bozka bat",""+d+" bozka",x,x)},
+return A.aH(d,x,this.a,x,"Bozka bat",""+d+" bozka",x,x)},
 gpl(){return"Emaitzak bozketak amaitu duenean egongo dira ikusgai"},
 gos(){return"Erantzun harian"},
 pr(d){var x=null
-return A.aI(d,x,this.a,x,"Erantzun bat",""+d+" erantzun",x,x)},
+return A.aH(d,x,this.a,x,"Erantzun bat",""+d+" erantzun",x,x)},
 gpQ(){return"Haria"},
 gpn(){return"Joan txat nagusira"},
 gp7(){return"Gorde aldaketak"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var x=null
-return"Forward "+A.aI(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
+return"Forward "+A.aH(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,7 +749,7 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MP,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MP":{"aX":[]}}'))
+A.ed(b.typeUniverse,JSON.parse('{"MP":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["fH8mXv152tyevbKH5hPKsaLxaHs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["1yDTH3CgI8NpSx+vFR8PeJgq3H8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_309.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIf(){return new B.MO(A.dy("et"))},
+dIB(){return new B.MO(A.dy("et"))},
 MO:function MO(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" vastas k\xf5nele"},
 gfZ(){return"K\xf5ik v\xf5ivad liituda"},
 gh_(){return"Arhiiv"},
 giH(){return"Kas k\xfclalised v\xf5ivad liituda?"},
-gdW(){return"Kas sa oled kindel?"},
+gdV(){return"Kas sa oled kindel?"},
 gpx(){return"Sul on salvestamata muudatusi. Kas loobud neist?"},
 giI(){return"Kas sa oled kindel, et soovid v\xe4lja logida?"},
 giJ(){return"Selleks, et teist osapoolt identifitseerivat allkirja anda, palun sisesta oma turvahoidla salafraas v\xf5i taastev\xf5ti."},
@@ -96,7 +96,7 @@ ghc(){return"Vestluse teave"},
 ghd(){return"Vestlused"},
 gj1(){return"Vali korralik salas\xf5na"},
 ghe(){return"Kustuta arhiiv"},
-gd6(d){return"Sulge"},
+gd7(d){return"Sulge"},
 gjf(){return"M\xe4rgi otsevestluseks antud Matrixi ID jaoks"},
 gjg(){return"M\xe4rgi jututoaks"},
 gj2(){return"Sea sellele kasutajale antud jututoas suhtluskeeld"},
@@ -130,7 +130,7 @@ gjy(){return"Kopeeri l\xf5ikelauale"},
 jz(d){return"S\xf5numi dekr\xfcptimine ei \xf5nnestunud: "+d},
 gmH(){return"Kontrollnimekiri"},
 eL(d){var y=null
-return A.aI(d,y,this.a,y,"1 oaleja",""+d+" osalejat",y,y)},
+return A.aH(d,y,this.a,y,"1 oaleja",""+d+" osalejat",y,y)},
 jB(d){return""+d+" kutsutut"},
 gjC(d){return"Loo"},
 jD(d){return"\ud83d\udcac "+d+" algatas vestluse"},
@@ -245,7 +245,7 @@ gfe(){return"\xd5igused puuduvad"},
 ghL(){return"Jututube ei leidu\u2026"},
 gfw(){return"Teavitused"},
 gkR(){return"Tuvastan asukohta\u2026"},
-gdF(){return"Sobib"},
+gdG(){return"Sobib"},
 gkT(){return"Kr\xfcptov\xf5tmete veebip\xf5hine varundus on kasutusel"},
 gem(){return"Vaat kus lops! Midagi l\xe4ks n\xfc\xfcd viltu\u2026"},
 ghM(){return"Ava kaamera"},
@@ -341,7 +341,7 @@ lB(d){return d+" kirjutab\u2026"},
 lC(d){return"\ud83d\udeaa"+d+" lahkus vestlusest"},
 hW(d,e){return d+" saatis \u201e"+e+"\u201c t\xfc\xfcpi s\xfcndmuse"},
 ghV(){return"Verifitseerimata"},
-gdj(){return"Verifitseeritud"},
+gdl(){return"Verifitseeritud"},
 glF(){return"Alusta verifitseerimist"},
 goM(){return"Sinu verifitseerimine \xf5nnestus!"},
 goN(){return"Verifitseerin teist kasutajakontot"},
@@ -608,11 +608,11 @@ gpg(){return"Lisa valikvastus"},
 gpi(){return"Luba mitu vastusevalikut"},
 goj(){return"K\xfcsitlus on l\xf5ppenud"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"\xdcks h\xe4\xe4l",""+d+" h\xe4\xe4lt",y,y)},
+return A.aH(d,y,this.a,y,"\xdcks h\xe4\xe4l",""+d+" h\xe4\xe4lt",y,y)},
 gpl(){return"Vastused on n\xe4ha k\xfcsitluse l\xf5ppedes"},
 gos(){return"Vasta jutul\xf5ngas"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"\xdcks vastus",""+d+" vastust",y,y)},
+return A.aH(d,y,this.a,y,"\xdcks vastus",""+d+" vastust",y,y)},
 gpQ(){return"Jutul\xf5ng"},
 gpn(){return"Tagasi p\xf5hivestlusesse"},
 gp7(){return"Salvesta muudatused"},
@@ -714,7 +714,7 @@ gqC(){return"Saatmine ei \xf5nnestunud"},
 grP(){return"Eile"},
 grw(){return"L\xe4htesta taastev\xf5ti"},
 qS(d){var y=null
-return"Kas edastad "+A.aI(d,y,this.a,y,"\xfche s\xf5numi",""+d+" s\xf5numit",y,y)+"?"},
+return"Kas edastad "+A.aH(d,y,this.a,y,"\xfche s\xf5numi",""+d+" s\xf5numit",y,y)+"?"},
 gqz(){return"See kompileeritud variant ei toeta Firebase Cloud Messaging teenust."},
 gqK(){return"Reageerimiseks topeltkl\xf5psa"},
 gqL(){return"Teksti valimise asemel saad reageerida s\xf5numil topeltkl\xf5psamisega"},
@@ -750,6 +750,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MO,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MO":{"aX":[]}}'))};
-(a=>{a["EcD9CcOZAK8yNNwk8LqAGI92R3E="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MO":{"aX":[]}}'))};
+(a=>{a["3zaTd8A2LN+IWf5vpp2IhVdVJ2A="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_307.part.js.map

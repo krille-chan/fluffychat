@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIm(){return new B.MV(A.dy("gl"))},
+dII(){return new B.MV(A.dy("gl"))},
 MV:function MV(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" respondeu \xe1 chamada"},
 gfZ(){return"Calquera pode unirse"},
 gh_(){return"Arquivo"},
 giH(){return"Poden entrar as usuarias convidadas?"},
-gdW(){return"Tes a certeza?"},
+gdV(){return"Tes a certeza?"},
 gpx(){return"Ten cambios sen gardar. Desbotar a edici\xf3n?"},
 giI(){return"Tes a certeza de querer sa\xedr?"},
 giJ(){return"Para poder asinar a outra persoa, escribe a t\xfaa frase de paso ou chave de recuperaci\xf3n."},
@@ -96,7 +96,7 @@ ghc(){return"Detalles da conversa"},
 ghd(){return"Conversas"},
 gj1(){return"Escolle un contrasinal forte"},
 ghe(){return"Baleirar arquivo"},
-gd6(d){return"Pechar"},
+gd7(d){return"Pechar"},
 gjf(){return"Marcar como sala de mensaxe directa para o ID Matrix indicado"},
 gjg(){return"Marcar como grupo"},
 gj2(){return"Vetar a usuaria indicada desta sala"},
@@ -244,7 +244,7 @@ gfe(){return"Sen permiso"},
 ghL(){return"Non se atoparon salas\u2026"},
 gfw(){return"Notificaci\xf3ns"},
 gkR(){return"Obtendo a localizaci\xf3n\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Copia de Apoio en li\xf1a das Chaves activada"},
 gem(){return"Ooooi, algo fallou\u2026"},
 ghM(){return"Abrir c\xe1mara"},
@@ -340,7 +340,7 @@ lB(d){return d+" est\xe1 escribindo\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" deixou a conversa"},
 hW(d,e){return d+" enviou un evento "+e},
 ghV(){return"Sen verificar"},
-gdj(){return"Verificado"},
+gdl(){return"Verificado"},
 glF(){return"Comezar verificaci\xf3n"},
 goM(){return"Verificaches correctamente!"},
 goN(){return"Verificando a outra conta"},
@@ -607,11 +607,11 @@ gpg(){return"Engadir opci\xf3n"},
 gpi(){return"Permitir varias respostas"},
 goj(){return"Rematou a enquisa"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"Un voto",""+d+" votos",y,y)},
+return A.aH(d,y,this.a,y,"Un voto",""+d+" votos",y,y)},
 gpl(){return"As respostas son visibles ao finalizar a enquisa"},
 gos(){return"Responder ao f\xedo"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Unha resposta",""+d+" respostas",y,y)},
+return A.aH(d,y,this.a,y,"Unha resposta",""+d+" respostas",y,y)},
 gpQ(){return"F\xedo"},
 gpn(){return"Volver \xe1 conversa principal"},
 gp7(){return"Gardar cambios"},
@@ -713,7 +713,7 @@ gqC(){return"Non se puido enviar"},
 grP(){return"Onte"},
 grw(){return"Restablecer clave de recuperaci\xf3n"},
 qS(d){var y=null
-return"Reenviar "+A.aI(d,y,this.a,y,"unha mensaxe",""+d+" mensaxes",y,y)+"?"},
+return"Reenviar "+A.aH(d,y,this.a,y,"unha mensaxe",""+d+" mensaxes",y,y)+"?"},
 gqz(){return"Esta versi\xf3n non \xe9 compatible con firebase cloud messaging."},
 gqK(){return"Doble toque para reaccionar"},
 gqL(){return"Fai doble toque nunha mensaxe para engadir reacci\xf3n no lugar de seleccionar o texto"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MV,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
-(a=>{a["H9Zl5eSmg5qMKz1YC2KLVekPg6Y="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))};
+(a=>{a["VmCczxiST4aOb0K+qL0xvqwbrT4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_322.part.js.map

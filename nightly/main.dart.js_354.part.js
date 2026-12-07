@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIB(){return new B.N9(A.dy("lv"))},
+dIX(){return new B.N9(A.dy("lv"))},
 N9:function N9(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" atbild\u0113ja uz zvanu"},
 gfZ(){return"Ikviens var pievienoties"},
 gh_(){return"Arh\u012bvs"},
 giH(){return"Vai vieslietot\u0101ji dr\u012bkst pievienoties?"},
-gdW(){return"Vai tie\u0161\u0101m?"},
+gdV(){return"Vai tie\u0161\u0101m?"},
 gpx(){return"Ir nesaglab\u0101tas izmai\u0146as. Atmest labojumus?"},
 giI(){return"Vai tie\u0161\u0101m atteikties?"},
 giJ(){return"Lai var\u0113tu parakst\u012bt otru cilv\u0113ku, l\u016bgums ievad\u012bt savu dro\u0161o kr\u0101tuves paroles v\u0101rdkopu vai atkopes atsl\u0113gu."},
@@ -96,7 +96,7 @@ ghc(){return"T\u0113rz\u0113\u0161anas izv\u0113rsums"},
 ghd(){return"T\u0113rz\u0113\u0161anas"},
 gj1(){return"J\u0101izv\u0113las dro\u0161a parole"},
 ghe(){return"Izt\u012br\u012bt arh\u012bvu"},
-gd6(d){return"Aizv\u0113rt"},
+gd7(d){return"Aizv\u0113rt"},
 gjf(){return"Atz\u012bm\u0113t k\u0101 tie\u0161o zi\u0146u istabu nor\u0101d\u012btajam Matrix Id"},
 gjg(){return"Atz\u012bm\u0113t k\u0101 kopu"},
 gj2(){return"Izsl\u0113gt nor\u0101d\u012bto lietot\u0101ju no \u0161\u012bs istabas"},
@@ -130,7 +130,7 @@ gjy(){return"Ievietot starpliktuv\u0113"},
 jz(d){return"Nevar\u0113ja at\u0161ifr\u0113t zi\u0146u: "+d},
 gmH(){return"P\u0101rbau\u017eu saraksts"},
 eL(d){var y=""+d
-return A.aI(d,null,this.a,null,y+" dal\u012bbnieks",y+" dal\u012bbnieki",null,y+" dal\u012bbnieku")},
+return A.aH(d,null,this.a,null,y+" dal\u012bbnieks",y+" dal\u012bbnieki",null,y+" dal\u012bbnieku")},
 jB(d){return""+d+" uzaicin\u0101ti"},
 gjC(d){return"Izveidot"},
 jD(d){return"\ud83d\udcac "+d+" izveidoja t\u0113rz\u0113\u0161anu"},
@@ -245,7 +245,7 @@ gfe(){return"Nav at\u013caujas"},
 ghL(){return"Istabas netika atrastas\u2026"},
 gfw(){return"Pazi\u0146ojumi"},
 gkR(){return"Ieg\u016bst atra\u0161an\u0101s vietu\u2026"},
-gdF(){return"Labi"},
+gdG(){return"Labi"},
 gkT(){return"Tie\u0161saistes atsl\u0113gas rezerves kop\u0113\u0161ana ir iesp\u0113jota"},
 gem(){return"Ak vai! Kaut kas nog\u0101ja greizi\u2026"},
 ghM(){return"Atv\u0113rt kameru"},
@@ -341,7 +341,7 @@ lB(d){return d+" raksta\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" pameta t\u0113rz\u0113\u0161anu"},
 hW(d,e){return d+" nos\u016bt\u012bja notikumu "+e},
 ghV(){return"Neapliecin\u0101ta"},
-gdj(){return"Apliecin\u0101ta"},
+gdl(){return"Apliecin\u0101ta"},
 glF(){return"Uzs\u0101kt apliecin\u0101\u0161anu"},
 goM(){return"Apliecin\u0101\u0161ana bija sekm\u012bga."},
 goN(){return"Apliecina citu kontu"},
@@ -476,7 +476,7 @@ gn_(){return"Atkl\u0101t"},
 gmI(){return"Ne\u0146emt v\u0113r\u0101 nor\u0101d\u012bto Matrix Id"},
 gmK(){return"Atcelt nor\u0101d\u012bt\u0101 Matrix Id ne\u0146em\u0161anu v\u0113r\u0101"},
 oy(d){var y=""+d
-return"\u0160obr\u012bd ir liegti "+A.aI(d,null,this.a,null,y+" lietot\u0101js",y+" lietot\u0101ji",null,y+" lietot\u0101ju")+"."},
+return"\u0160obr\u012bd ir liegti "+A.aH(d,null,this.a,null,y+" lietot\u0101js",y+" lietot\u0101ji",null,y+" lietot\u0101ju")+"."},
 lT(d){return"Doties uz vietu: "+d},
 gky(){return"Atz\u012bm\u0113t k\u0101 nelas\u012btu"},
 oF(d){return""+d+" - Lietot\u0101js"},
@@ -609,11 +609,11 @@ gpg(){return"Pievienot atbildes iesp\u0113ju"},
 gpi(){return"At\u013caut vair\u0101kas atbildes"},
 goj(){return"Aptauja ir nosl\u0113gusies"},
 ps(d){var y=""+d
-return A.aI(d,null,this.a,null,y+" balss",y+" balsis",null,y+" balsu")},
+return A.aH(d,null,this.a,null,y+" balss",y+" balsis",null,y+" balsu")},
 gpl(){return"Atbildes b\u016bs redzams, kad aptauja nosl\u0113gsies"},
 gos(){return"Atbild\u0113t pavedien\u0101"},
 pr(d){var y=""+d
-return A.aI(d,null,this.a,null,y+" atbilde",y+" atbildes",null,y+" atbil\u017eu")},
+return A.aH(d,null,this.a,null,y+" atbilde",y+" atbildes",null,y+" atbil\u017eu")},
 gpQ(){return"Pavediens"},
 gpn(){return"Atgriezties galvenaj\u0101 t\u0113rz\u0113\u0161an\u0101"},
 gp7(){return"Saglab\u0101t izmai\u0146as"},
@@ -671,7 +671,7 @@ gqw(){return"\u0160ifr\u0113ta sazi\u0146a decentraliz\u0113t\u0101 [matrix] t\u
 gpE(){return"Mijiedarb\u012bga apliecin\u0101\u0161ana"},
 gqY(){return"Ja esat viens otram blakus vai sazin\u0101ties dro\u0161\u0101 veid\u0101, tad varat apliecin\u0101t visas ier\u012bces uzreiz ar dro\u0161\u012bbas skait\u013ca vai emocijz\u012bmju sal\u012bdzin\u0101\u0161anu."},
 qE(d){var y=""+d
-return"T\u0113rz\u0113\u0161an\u0101 ir "+A.aI(d,null,this.a,null,y+" neapliecin\u0101ta ier\u012bce",y+" neapliecin\u0101tas ier\u012bces",null,y+" neapliecin\u0101tu ier\u012b\u010du")+"."},
+return"T\u0113rz\u0113\u0161an\u0101 ir "+A.aH(d,null,this.a,null,y+" neapliecin\u0101ta ier\u012bce",y+" neapliecin\u0101tas ier\u012bces",null,y+" neapliecin\u0101tu ier\u012b\u010du")+"."},
 gqN(){return"\u0160ifr\u0113ta zi\u0146a"},
 grH(){return"Ne\u0161ifr\u0113ta zi\u0146a"},
 gr4(){return"Zi\u0146ojums ir piln\u012bb\u0101 \u0161ifr\u0113ts, un to var izlas\u012bt tikai \u0161is lietot\u0101js:"},
@@ -716,7 +716,7 @@ gqC(){return"Nevar\u0113ja nos\u016bt\u012bt"},
 grP(){return"Vakar"},
 grw(){return"Atiestat\u012bt atkopes atsl\u0113gu"},
 qS(d){var y=""+d,x=y+" zi\u0146as"
-return"P\u0101rvirz\u012bt "+A.aI(d,null,this.a,null,y+" zi\u0146u",x,null,x)+"?"},
+return"P\u0101rvirz\u012bt "+A.aH(d,null,this.a,null,y+" zi\u0146u",x,null,x)+"?"},
 gqz(){return"\u0160is b\u016bv\u0113jums neatbalsta Firebase m\u0101ko\u0146zi\u0146apmai\u0146u."},
 gqK(){return"Divk\u0101r\u0161s piesitiens, lai atsauktos"},
 gqL(){return"Divk\u0101r\u0161s piesitiens zi\u0146ai, lai atsauktos, nevis iez\u012bm\u0113tu tekstu"},
@@ -724,7 +724,7 @@ gpz(){return"Atsauk\u0161an\u0101s ar divk\u0101r\u0161u piesi\u0161anu"},
 gqb(){return"Kop\u012bgot av\u0101riju zi\u0146ojumus"},
 gqc(){return"Autom\u0101tiski kop\u012bgot av\u0101riju zi\u0146ojumus ar izstr\u0101d\u0101t\u0101jiem?"},
 qD(d){var y=""+d,x=y+" zvan\u0101 eso\u0161i dal\u012bbnieki"
-return A.aI(d,null,this.a,null,y+" zvan\u0101 eso\u0161s dal\u012bbnieks",x,null,x)},
+return A.aH(d,null,this.a,null,y+" zvan\u0101 eso\u0161s dal\u012bbnieks",x,null,x)},
 gpD(){return"Pievienoties zvanam"},
 grM(){return"Video zvani pa\u0161reiz ir beta iesp\u0113ja. Tajos var b\u016bt nepiln\u012bbas vai neparedz\u0113ta uzved\u012bba. M\u0113s b\u016bsim priec\u012bgi par atsauksm\u0113m."},
 gra(){return"Nav atrasta neviena ier\u012bce"},
@@ -753,6 +753,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N9,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
-(a=>{a["xYQ/X/pM7/iLpmwxmH77KULxdYo="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
+(a=>{a["zprqF0W+JBt0EgFq6SLq7rnONTk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIk(){return new B.MT(A.dy("fr"))},
+dIG(){return new B.MT(A.dy("fr"))},
 MT:function MT(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" a r\xe9pondu \xe0 l\u2019appel"},
 gfZ(){return"Tout le monde peut rejoindre"},
 gh_(){return"Archiver"},
 giH(){return"Les invit\xe9s peuvent-i\xb7e\xb7ls rejoindre\u202f?"},
-gdW(){return"\xcates-vous s\xfbr\xb7e\xa0?"},
+gdV(){return"\xcates-vous s\xfbr\xb7e\xa0?"},
 gpx(){return"Vous avez des modifications non sauvegard\xe9es. Voulez-vous les supprimer\u202f?"},
 giI(){return"Voulez-vous vraiment vous d\xe9connecter ?"},
 giJ(){return"Pour pouvoir faire signer l\u2019autre personne, veuillez entrer la phrase de passe de votre trousseau s\xe9curis\xe9 ou votre cl\xe9 de r\xe9cup\xe9ration."},
@@ -96,7 +96,7 @@ ghc(){return"D\xe9tails de la discussion"},
 ghd(){return"Discussions"},
 gj1(){return"Choisissez un mot de passe fort"},
 ghe(){return"Effacer les archives"},
-gd6(d){return"Fermer"},
+gd7(d){return"Fermer"},
 gjf(){return"Marquer comme salon de messages directs pour l'identifiant Matrix indiqu\xe9"},
 gjg(){return"Marquer comme groupe"},
 gj2(){return"Bannir l'utilisateur/trice donn\xe9(e) de ce salon"},
@@ -130,7 +130,7 @@ gjy(){return"Copier dans le presse-papiers"},
 jz(d){return"Impossible de d\xe9chiffrer le message : "+d},
 gmH(){return"Check-list"},
 eL(d){var y=null
-return A.aI(d,y,this.a,y,"1 participant",""+d+" participant\xb7e\xb7s",y,y)},
+return A.aH(d,y,this.a,y,"1 participant",""+d+" participant\xb7e\xb7s",y,y)},
 jB(d){return""+d+" invit\xe9(e/s)"},
 gjC(d){return"Cr\xe9er"},
 jD(d){return"\ud83d\udcac "+d+" a cr\xe9\xe9 la discussion"},
@@ -245,7 +245,7 @@ gfe(){return"Aucune permission"},
 ghL(){return"Aucun salons trouv\xe9\u2026"},
 gfw(){return"Notifications"},
 gkR(){return"Obtention de la localisation\u2026"},
-gdF(){return"Valider"},
+gdG(){return"Valider"},
 gkT(){return"La sauvegarde en ligne des cl\xe9s est activ\xe9e"},
 gem(){return"Oups, un probl\xe8me est survenu\u2026"},
 ghM(){return"Ouvrir l'appareil photo"},
@@ -341,7 +341,7 @@ lB(d){return d+" est en train d'\xe9crire\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" a quitt\xe9 la discussion"},
 hW(d,e){return d+" a envoy\xe9 un \xe9v\xe8nement de type "+e},
 ghV(){return"Non v\xe9rifi\xe9"},
-gdj(){return"V\xe9rifi\xe9"},
+gdl(){return"V\xe9rifi\xe9"},
 glF(){return"Commencer la V\xe9rification"},
 goM(){return"La v\xe9rification a \xe9t\xe9 effectu\xe9e avec succ\xe8s !"},
 goN(){return"V\xe9rification de l'autre compte"},
@@ -608,11 +608,11 @@ gpg(){return"Ajouter une r\xe9ponse"},
 gpi(){return"Autoriser plusieurs r\xe9ponses"},
 goj(){return"Le sondage \xe0 pris fin"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"Un vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"Un vote",""+d+" votes",y,y)},
 gpl(){return"Les r\xe9ponses seront affich\xe9es quand le sondage aura pris fin"},
 gos(){return"R\xe9pondre dans un fil de discussion"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Une r\xe9ponse",""+d+" r\xe9ponses",y,y)},
+return A.aH(d,y,this.a,y,"Une r\xe9ponse",""+d+" r\xe9ponses",y,y)},
 gpQ(){return"Fil de discussion"},
 gpn(){return"Retourner \xe0 la discussion principale"},
 gp7(){return"Enregistrer les modifications"},
@@ -714,7 +714,7 @@ gqC(){return"N'a pas pu \xeatre envoy\xe9"},
 grP(){return"Hier"},
 grw(){return"R\xe9initialiser la cl\xe9 de r\xe9cup\xe9ration"},
 qS(d){var y=null
-return"Transf\xe9rer "+A.aI(d,y,this.a,y,"le message",""+d+"les messages",y,y)+"\u202f?"},
+return"Transf\xe9rer "+A.aH(d,y,this.a,y,"le message",""+d+"les messages",y,y)+"\u202f?"},
 gqz(){return"Cette version ne supporte pas firebase cloud messaging."},
 gqK(){return"Double-tappez pour r\xe9agir"},
 gqL(){return"Double-tappez sur un message pour r\xe9agir au lieu de s\xe9lectionner du texte"},
@@ -750,6 +750,6 @@ fJ(d,e){return d+"\xa0: "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MT,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))};
-(a=>{a["ca+8gmOoAh/zLNC0cGUR+STB2ZQ="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))};
+(a=>{a["CE2PegmSb8Ppe4Ns2msFXUMswM0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_316.part.js.map

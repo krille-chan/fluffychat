@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIO(){return new B.Nl(A.dy("sv"))},
+dJ9(){return new B.Nl(A.dy("sv"))},
 Nl:function Nl(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" besvarade samtalet"},
 gfZ(){return"Vem som helst kan g\xe5 med"},
 gh_(){return"Arkiv"},
 giH(){return"F\xe5r g\xe4stanv\xe4ndare g\xe5 med?"},
-gdW(){return"\xc4r du s\xe4ker?"},
+gdV(){return"\xc4r du s\xe4ker?"},
 gpx(){return"Du har \xe4ndringar som inte sparats. Kasta bort dina \xe4ndringar?"},
 giI(){return"\xc4r du s\xe4ker p\xe5 att du vill logga ut?"},
 giJ(){return"F\xf6r att kunna signera den andra personen, v\xe4nligen ange din l\xf6senfras eller \xe5terst\xe4llningsnyckel f\xf6r s\xe4ker lagring."},
@@ -96,7 +96,7 @@ ghc(){return"Chatt-detaljer"},
 ghd(){return"Chatter"},
 gj1(){return"V\xe4lj ett starkt l\xf6senord"},
 ghe(){return"Rensa arkiv"},
-gd6(d){return"St\xe4ng"},
+gd7(d){return"St\xe4ng"},
 gjf(){return"M\xe4rk som rum f\xf6r direktmeddelanden f\xf6r det givante Matrix ID"},
 gjg(){return"M\xe4rk som grupp"},
 gj2(){return"Bannlys anv\xe4ndaren fr\xe5n detta rum"},
@@ -244,7 +244,7 @@ gfe(){return"Ingen beh\xf6righet"},
 ghL(){return"Hittade inga rum\u2026"},
 gfw(){return"Aviseringar"},
 gkR(){return"Erh\xe5ller plats\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online Nyckel-backup \xe4r aktiverad"},
 gem(){return"Hoppsan, n\xe5got gick fel\u2026"},
 ghM(){return"\xd6ppna kamera"},
@@ -340,7 +340,7 @@ lB(d){return d+" skriver\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" l\xe4mnade chatten"},
 hW(d,e){return d+" skickade en "+e+" h\xe4ndelse"},
 ghV(){return"Ej verifierad"},
-gdj(){return"Verifierad"},
+gdl(){return"Verifierad"},
 glF(){return"Starta verifiering"},
 goM(){return"Du har lyckats verifiera!"},
 goN(){return"Verifiera andra konton"},
@@ -607,11 +607,11 @@ gpg(){return"L\xe4gg till svarsalternativ"},
 gpi(){return"Till\xe5t flera svar"},
 goj(){return"Omr\xf6stningen har avslutats"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"En r\xf6st",""+d+" r\xf6ster",y,y)},
+return A.aH(d,y,this.a,y,"En r\xf6st",""+d+" r\xf6ster",y,y)},
 gpl(){return"Svar kommer synas n\xe4r omr\xf6stningen har avslutats"},
 gos(){return"Svara i tr\xe5d"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Ett svar",""+d+" svar",y,y)},
+return A.aH(d,y,this.a,y,"Ett svar",""+d+" svar",y,y)},
 gpQ(){return"Tr\xe5d"},
 gpn(){return"Tillbaka till huvudchatt"},
 gp7(){return"Spara \xe4ndringar"},
@@ -713,7 +713,7 @@ gqC(){return"Kunde inte skickas"},
 grP(){return"Ig\xe5r"},
 grw(){return"\xc5terst\xe4ll \xe5terst\xe4llningsnyckel"},
 qS(d){var y=null
-return"Hoppa fram "+A.aI(d,y,this.a,y,"ett meddelande",""+d+" meddelanden",y,y)+"?"},
+return"Hoppa fram "+A.aH(d,y,this.a,y,"ett meddelande",""+d+" meddelanden",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nl,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nl":{"aX":[]}}'))};
-(a=>{a["iui1Jmpsyeyk2TTHAmvaXeDxT/s="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"Nl":{"aX":[]}}'))};
+(a=>{a["ZUmt6c2Em1ly/xz6T4yjqGw0l4M="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_371.part.js.map

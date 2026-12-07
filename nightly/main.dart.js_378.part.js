@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIU(){return new B.Nr(A.dy("uz"))},
+dJf(){return new B.Nr(A.dy("uz"))},
 Nr:function Nr(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" chaqiruvga javob berdi"},
 gfZ(){return"Har kim qo\u2018shilishi mumkin"},
 gh_(){return"Arxiv"},
 giH(){return"Mehmon foydalanuvchilarga qo\u2018shilishga ruxsat berilganmi"},
-gdW(){return"Ishonchingiz komilmi?"},
+gdV(){return"Ishonchingiz komilmi?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Haqiqatan ham hisobingizdan chiqamoqchimisiz?"},
 giJ(){return"Narigi foydalanuvchini imzolash uchun xavfsiz do\u2018kon parol iborasi yoki tiklash kalitini kiriting."},
@@ -96,7 +96,7 @@ ghc(){return"Suhbat tafsilotlari"},
 ghd(){return"Suhbatlar"},
 gj1(){return"Kuchli parol tanlang"},
 ghe(){return"Arxivni tozalash"},
-gd6(d){return"Yopish"},
+gd7(d){return"Yopish"},
 gjf(){return"Matrix identifikatorini berish uchun shaxsiy xabar guruhi sifatida belgilang"},
 gjg(){return"Guruh sifatida belgilash"},
 gj2(){return"Bu guruhdan berilgan foydalanuvchini bloklash"},
@@ -244,7 +244,7 @@ gfe(){return"Ruxsat yo\u02bbq"},
 ghL(){return"Hech qanday guruhlar topilmadi\u2026"},
 gfw(){return"Bildirishnomalar"},
 gkR(){return"Joylashuv aniqlanmoqda\u2026"},
-gdF(){return"Hop"},
+gdG(){return"Hop"},
 gkT(){return"Onlayn kalit zaxira nusxasi yoqilgan"},
 gem(){return"Voy, nimadir noto\u02bbg\u02bbri ketdi\u2026"},
 ghM(){return"Kamerani ochish"},
@@ -340,7 +340,7 @@ lB(d){return d+" yozmoqda\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" suhbatni tark etdi"},
 hW(d,e){return d+" "+e+" tadbirini yubordi"},
 ghV(){return"Tasdiqlanmagan"},
-gdj(){return"Tasdiqlangan"},
+gdl(){return"Tasdiqlangan"},
 glF(){return"Tasdiqlashni boshlash"},
 goM(){return"Siz tasdiqladingiz!"},
 goN(){return"Boshqa hisob tasdiqlanmoqda"},
@@ -607,11 +607,11 @@ gpg(){return"Javob variantini kiritish"},
 gpi(){return"Bir nechta javobga ruxsat berish"},
 goj(){return"So\u2018rovnoma yakunlandi"},
 ps(d){var x=null
-return A.aI(d,x,this.a,x,"Bir ovoz",""+d+" ta ovoz",x,x)},
+return A.aH(d,x,this.a,x,"Bir ovoz",""+d+" ta ovoz",x,x)},
 gpl(){return"So\u2018rovnoma tugaganida javoblar chiqadi"},
 gos(){return"Sahifada javob berish"},
 pr(d){var x=null
-return A.aI(d,x,this.a,x,"Bitta javob",""+d+" ta javob",x,x)},
+return A.aH(d,x,this.a,x,"Bitta javob",""+d+" ta javob",x,x)},
 gpQ(){return"Sahifa"},
 gpn(){return"Asosiy suhbatga qaytish"},
 gp7(){return"O\u2018zgarishlarni saqlash"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var x=null
-return"Forward "+A.aI(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
+return"Forward "+A.aH(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,7 +749,7 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.Nr,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nr":{"aX":[]}}'))
+A.ed(b.typeUniverse,JSON.parse('{"Nr":{"aX":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["buKd+KCaRdBuMIhWWxV3BFh4MVI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dDdTfPdk9vkZ1utoa3dMukrv/h8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_378.part.js.map

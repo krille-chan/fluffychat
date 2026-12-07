@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIj(){return new B.MS(A.dy("fil"))},
+dIF(){return new B.MS(A.dy("fil"))},
 MS:function MS(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return"Sinagot ni "+d+" ang tawag"},
 gfZ(){return"Pwede sumali ang anumang tao"},
 gh_(){return"Archive"},
 giH(){return"Pwede ba sumali ang mga bisita"},
-gdW(){return"Sigurado ka?"},
+gdV(){return"Sigurado ka?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Sigurado kang gusto mong mag-log out?"},
 giJ(){return"Para i-sign ang isa pang tao, pakilagay ang iyong secure store passphrase o recovery key."},
@@ -96,7 +96,7 @@ ghc(){return"Mga detalye ng chat"},
 ghd(){return"Mga Chat"},
 gj1(){return"Pumili ng malakas na password"},
 ghe(){return"I-clear ang archive"},
-gd6(d){return"Isara"},
+gd7(d){return"Isara"},
 gjf(){return"Markahan bilang direktang mensahe na room para sa ibinigay na Matrix ID"},
 gjg(){return"Markahan bilang grupo"},
 gj2(){return"Pagbawalan ang ibinigay na user sa room na ito"},
@@ -244,7 +244,7 @@ gfe(){return"No permission"},
 ghL(){return"No rooms found\u2026"},
 gfw(){return"Notifications"},
 gkR(){return"Obtaining location\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online Key Backup is enabled"},
 gem(){return"Oops, something went wrong\u2026"},
 ghM(){return"Open camera"},
@@ -340,7 +340,7 @@ lB(d){return d+" is typing\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" left the chat"},
 hW(d,e){return d+" sent a "+e+" event"},
 ghV(){return"Unverified"},
-gdj(){return"Verified"},
+gdl(){return"Verified"},
 glF(){return"Start Verification"},
 goM(){return"You successfully verified!"},
 goN(){return"Verifying other account"},
@@ -607,11 +607,11 @@ gpg(){return"Add answer option"},
 gpi(){return"Allow multiple answers"},
 goj(){return"Poll has been ended"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpl(){return"Answers will be visible when poll has ended"},
 gos(){return"Reply in thread"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpQ(){return"Thread"},
 gpn(){return"Back to main chat"},
 gp7(){return"Save changes"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MS,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MS":{"aX":[]}}'))};
-(a=>{a["x3OKY8tjZzss1ERZYcjkvMATrHY="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"MS":{"aX":[]}}'))};
+(a=>{a["eiF9RUe5uqye45+1fJ/oiIgwGmI="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_315.part.js.map

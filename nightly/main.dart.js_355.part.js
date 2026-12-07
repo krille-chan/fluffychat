@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIC(){return new B.Na(A.dy("nb"))},
+dIY(){return new B.Na(A.dy("nb"))},
 Na:function Na(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" besvarte anropet"},
 gfZ(){return"Hvem som helst kan delta"},
 gh_(){return"Arkiv"},
 giH(){return"Kan gjester bli med?"},
-gdW(){return"Er du sikker?"},
+gdV(){return"Er du sikker?"},
 gpx(){return"Du har endringer som ikke er lagret. Vil du forkaste endringene?"},
 giI(){return"Er du sikker p\xe5 at du vil logge ut?"},
 giJ(){return"For \xe5 kunne signere den andre personen, skriv inn ditt sikre lagerpassord eller gjenopprettingsn\xf8kkel."},
@@ -96,7 +96,7 @@ ghc(){return"Sludringsdetaljer"},
 ghd(){return"Chatter"},
 gj1(){return"Velg et sterkt passord"},
 ghe(){return"T\xf8m arkivet"},
-gd6(d){return"Lukk"},
+gd7(d){return"Lukk"},
 gjf(){return"Marker som rom for direktemeldinger for den angitte Matrix-IDen"},
 gjg(){return"Merk som gruppe"},
 gj2(){return"Utesteng den gitte brukeren fra dette rommet"},
@@ -130,7 +130,7 @@ gjy(){return"Kopier til utklippstavle"},
 jz(d){return"Kunne ikke dekryptere melding: "+d},
 gmH(){return"Sjekkliste"},
 eL(d){var y=null
-return A.aI(d,y,this.a,y,"1 deltaker",""+d+" deltakere",y,y)},
+return A.aH(d,y,this.a,y,"1 deltaker",""+d+" deltakere",y,y)},
 jB(d){return""+d+" inviterte"},
 gjC(d){return"Opprett"},
 jD(d){return d+" opprettet sludringen"},
@@ -245,7 +245,7 @@ gfe(){return"Ingen tilgang"},
 ghL(){return"Fant ingen rom \u2026"},
 gfw(){return"Merknader"},
 gkR(){return"Henter lokasjon\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Nettbasert sikkerhetskopiering av n\xf8kler p\xe5"},
 gem(){return"Oida, noe gikk galt \u2026"},
 ghM(){return"\xc5pne kamera"},
@@ -341,7 +341,7 @@ lB(d){return d+" skriver\u2026"},
 lC(d){return d+" har forlatt sludringen"},
 hW(d,e){return d+" sendte en "+e+"-hendelse"},
 ghV(){return"Ikke verifisert"},
-gdj(){return"Verifisert"},
+gdl(){return"Verifisert"},
 glF(){return"Start bekreftelse"},
 goM(){return"Du har bekreftet!"},
 goN(){return"Bekrefter annen konto"},
@@ -608,11 +608,11 @@ gpg(){return"Legg til svaralternativ"},
 gpi(){return"Tillat flere svar"},
 goj(){return"Avstemningen er avsluttet"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"En stemme",""+d+" stemmer",y,y)},
+return A.aH(d,y,this.a,y,"En stemme",""+d+" stemmer",y,y)},
 gpl(){return"Svarene vil v\xe6re synlige n\xe5r avstemningen er avsluttet"},
 gos(){return"Svar i tr\xe5den"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"Et svar",""+d+" svar",y,y)},
+return A.aH(d,y,this.a,y,"Et svar",""+d+" svar",y,y)},
 gpQ(){return"Tr\xe5d"},
 gpn(){return"Tilbake til hovedchatten"},
 gp7(){return"Lagre endringer"},
@@ -714,7 +714,7 @@ gqC(){return"Kunne ikke sendes"},
 grP(){return"I g\xe5r"},
 grw(){return"Tilbakestill gjenopprettingsn\xf8kkel"},
 qS(d){var y=null
-return"Videresend "+A.aI(d,y,this.a,y,"en melding",""+d+" meldinger",y,y)+"?"},
+return"Videresend "+A.aH(d,y,this.a,y,"en melding",""+d+" meldinger",y,y)+"?"},
 gqz(){return"Denne versjonen st\xf8tter ikke Firebase Cloud Messaging."},
 gqK(){return"Dubbelttrykk for \xe5 reagere"},
 gqL(){return"Dobbelt-trykk p\xe5 en melding for \xe5 reagere i stedet for \xe5 merke tekst"},
@@ -750,6 +750,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Na,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
-(a=>{a["5ZKypsCcGsnkm1MmhG/Av14lCW0="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
+(a=>{a["5keFzy20chsUvPJNaLRZs2P3cFs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

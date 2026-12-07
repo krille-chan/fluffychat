@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIa(){return new B.MJ(A.dy("de"))},
+dIw(){return new B.MJ(A.dy("de"))},
 MJ:function MJ(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" hat den Anruf angenommen"},
 gfZ(){return"Jeder darf beitreten"},
 gh_(){return"Archiv"},
 giH(){return"D\xfcrfen G\xe4ste teilnehmen?"},
-gdW(){return"Bist du sicher?"},
+gdV(){return"Bist du sicher?"},
 gpx(){return"Du hast ungespeicherte \xc4nderungen. M\xf6chtest du deine \xc4nderungen verwerfen?"},
 giI(){return"Willst du dich wirklich abmelden?"},
 giJ(){return"Bitte gib, um die andere Person signieren zu k\xf6nnen, dein Sicherheitsschl\xfcssel oder Wiederherstellungsschl\xfcssel ein."},
@@ -96,7 +96,7 @@ ghc(){return"Chatdetails"},
 ghd(){return"Chats"},
 gj1(){return"W\xe4hle ein sicheres Passwort"},
 ghe(){return"Archiv leeren"},
-gd6(d){return"Schlie\xdfen"},
+gd7(d){return"Schlie\xdfen"},
 gjf(){return"Als Direktnachrichtenraum f\xfcr die angegebene Matrix-ID markieren"},
 gjg(){return"Als Gruppe markieren"},
 gj2(){return"Banne ausgew\xe4hlten Benutzer aus diesen Raum"},
@@ -130,7 +130,7 @@ gjy(){return"In Zwischenablage kopieren"},
 jz(d){return"Nachricht konnte nicht entschl\xfcsselt werden: "+d},
 gmH(){return"Checkliste"},
 eL(d){var x=null
-return A.aI(d,x,this.a,x,"1 Teilnehmer",""+d+" Teilnehmer",x,x)},
+return A.aH(d,x,this.a,x,"1 Teilnehmer",""+d+" Teilnehmer",x,x)},
 jB(d){return""+d+" invited"},
 gjC(d){return"Erstellen"},
 jD(d){return"\ud83d\udcac "+d+" hat den Chat erstellt"},
@@ -245,7 +245,7 @@ gfe(){return"Keine Berechtigung"},
 ghL(){return"Keine R\xe4ume gefunden \u2026"},
 gfw(){return"Benachrichtigungen"},
 gkR(){return"Standort wird ermittelt \u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Online-Schl\xfcsselsicherung ist aktiviert"},
 gem(){return"Hoppla, da ist etwas schiefgelaufen\u2026"},
 ghM(){return"Kamera \xf6ffnen"},
@@ -341,7 +341,7 @@ lB(d){return d+" schreibt\xa0\u2026"},
 lC(d){return"\ud83d\udeaa "+d+" hat den Chat verlassen"},
 hW(d,e){return d+" hat ein "+e+"-Ereignis gesendet"},
 ghV(){return"Unverifiziert"},
-gdj(){return"Verifiziert"},
+gdl(){return"Verifiziert"},
 glF(){return"Starte Verifikation"},
 goM(){return"Erfolgreich verifiziert!"},
 goN(){return"Anderes Konto wird verifiziert"},
@@ -608,11 +608,11 @@ gpg(){return"Antwortoption hinzuf\xfcgen"},
 gpi(){return"Mehrere Antworten zulassen"},
 goj(){return"Umfrage ist beendet"},
 ps(d){var x=null
-return A.aI(d,x,this.a,x,"Eine Stimme",""+d+" Stimmen",x,x)},
+return A.aH(d,x,this.a,x,"Eine Stimme",""+d+" Stimmen",x,x)},
 gpl(){return"Die Antworten werden nach Ende der Umfrage sichtbar sein"},
 gos(){return"Im Thread antworten"},
 pr(d){var x=null
-return A.aI(d,x,this.a,x,"Eine Antwort",""+d+" Antworten",x,x)},
+return A.aH(d,x,this.a,x,"Eine Antwort",""+d+" Antworten",x,x)},
 gpQ(){return"Thread"},
 gpn(){return"Zur\xfcck zum Hauptchat"},
 gp7(){return"\xc4nderungen speichern"},
@@ -714,7 +714,7 @@ gqC(){return"Konnte nicht gesendet werden"},
 grP(){return"Gestern"},
 grw(){return"Wiederherstellungsschl\xfcssel zur\xfccksetzen"},
 qS(d){var x=null
-return A.aI(d,x,this.a,x,"Eine Nachricht",""+d+" Nachrichten",x,x)+" weiterleiten?"},
+return A.aH(d,x,this.a,x,"Eine Nachricht",""+d+" Nachrichten",x,x)+" weiterleiten?"},
 gqz(){return"Dieser Build unterst\xfctzt kein Firebase Cloud Messaging."},
 gqK(){return"Doppeltippen, um zu reagieren"},
 gqL(){return"Doppeltippen auf eine Nachricht, um zu reagieren, statt um Text auszuw\xe4hlen"},
@@ -750,7 +750,7 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MJ,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))
+A.ed(b.typeUniverse,JSON.parse('{"MJ":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["/ttrgubcNXD7YyW8SbmZgm0mJLY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["+HTFJU/LnILzKMl52UDn18JSxkE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_292.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIx(){return new B.N5(A.dy("kab"))},
+dIT(){return new B.N5(A.dy("kab"))},
 N5:function N5(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" yerra-d i usiwel"},
 gfZ(){return"Yal yiwen yezmer ad yettekki"},
 gh_(){return"A\u0263ba\u1e5b"},
 giH(){return"Iseqdacen inebgiwen ttusirgen ad ttekkin"},
-gdW(){return"Tet\u1e25eqqe\u1e0d?"},
+gdV(){return"Tet\u1e25eqqe\u1e0d?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"D tidet teb\u0263i\u1e0d ad teff\u0263e\u1e0d?"},
 giJ(){return"Iwakken ad teszmele\u1e0d amdan-nni\u1e0den, ttxil-k\xb7m sekcem tafyirt-ik\xb7im n u\u1e25raz s wudem a\u0263elsan ne\u0263 tasarut n tririt."},
@@ -96,7 +96,7 @@ ghc(){return"Ifatusen n udiwenni"},
 ghd(){return"Idiwenniyen"},
 gj1(){return"Fren awal n u\u025beddi i\u01e7ehden"},
 ghe(){return"Sfe\u1e0d a\u0263ba\u1e5b"},
-gd6(d){return"Mdel"},
+gd7(d){return"Mdel"},
 gjf(){return"Cre\u1e0d d akken taxxamt n yizen usrid i Usulay Matriks i d-yettunefken"},
 gjg(){return"Cre\u1e0d am ugraw"},
 gj2(){return"Gdel aseqdac i d-ittunefken seg texxamt-agi"},
@@ -244,7 +244,7 @@ gfe(){return"Ulac tasiregt"},
 ghL(){return"Ulac taxxamt i yettwafen\u2026"},
 gfw(){return"Il\u0263a"},
 gkR(){return"Aguccel n wadig\u2026"},
-gdF(){return"iH"},
+gdG(){return"iH"},
 gkT(){return"A\u1e25raz n tsarut deg u\u1e93e\u1e6d\u1e6da yermed"},
 gem(){return"Ihuh, yella wayen ur neddi ara\u2026"},
 ghM(){return"Ldi takami\u1e5bat"},
@@ -340,7 +340,7 @@ lB(d){return d+" la yettaru\u2026"},
 lC(d){return"\ud83d\udeaa"+d+" yeffe\u0263 seg udiwenni"},
 hW(d,e){return d+" yuzen-d tadyant "+e},
 ghV(){return"Ur yettwaselken ara"},
-gdj(){return"Yettwaselken"},
+gdl(){return"Yettwaselken"},
 glF(){return"Bdu Aselken"},
 goM(){return"Yedda uselken-ik\xb7im akken iwata!"},
 goN(){return"Aselken n imi\u1e0danen nni\u1e0den"},
@@ -607,11 +607,11 @@ gpg(){return"Rnu tanefrunt n tririt"},
 gpi(){return"Sireg aget n tiririyin"},
 goj(){return"Tafrent tfukk"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpl(){return"Tiririyin ad banent ticki tafrent tfukk"},
 gos(){return"Err deg udras udiwenni"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpQ(){return"Adras udiwenni"},
 gpn(){return"U\u0263al \u0263er udiwenni agejdan"},
 gp7(){return"Sekles ibeddilen"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N5,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))};
-(a=>{a["EDxhd6nCvNZgwPwx8VTcWTtirTE="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))};
+(a=>{a["FaoAPY9s+pKcnotJn8nmOba/kzE="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map

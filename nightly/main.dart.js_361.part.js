@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dII(){return new B.Nf(A.dy("ro"))},
+dJ3(){return new B.Nf(A.dy("ro"))},
 Nf:function Nf(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -49,7 +49,7 @@ iG(d){return d+" a acceptat apelul"},
 gfZ(){return"Oricine se poate al\u0103tura"},
 gh_(){return"Arhiv\u0103"},
 giH(){return'Vizitatorii "guest" se pot al\u0103tura'},
-gdW(){return"E\u0219ti sigur?"},
+gdV(){return"E\u0219ti sigur?"},
 gpx(){return"You have unsaved changes. Discard your edits?"},
 giI(){return"Sunte\u021bi sigur c\u0103 dori\u021bi s\u0103 v\u0103 deconecta\u021bi?"},
 giJ(){return"Pentru a putea conecta cealalt\u0103 persoan\u0103, te rog introdu parola sau cheia ta de recuperare."},
@@ -96,7 +96,7 @@ ghc(){return"Detalii de chat"},
 ghd(){return"Chaturi"},
 gj1(){return"Alege\u021bi o parol\u0103 robust\u0103"},
 ghe(){return"\u0218terge\u021bi arhiva"},
-gd6(d){return"\xcenchide\u021bi"},
+gd7(d){return"\xcenchide\u021bi"},
 gjf(){return"Marca\u021bi ca camer\u0103 de mesaje directe"},
 gjg(){return"Marca\u021bi ca grup"},
 gj2(){return"Interzice\u021bi acesul utilizatorului ales din aceast\u0103 camer\u0103"},
@@ -244,7 +244,7 @@ gfe(){return"F\u0103r\u0103 permisie"},
 ghL(){return"Nici o camer\u0103 nu s-a g\u0103sit\u2026"},
 gfw(){return"Notific\u0103ri"},
 gkR(){return"Ob\u021bin\xe2nd loca\u021bie\u2026"},
-gdF(){return"Ok"},
+gdG(){return"Ok"},
 gkT(){return"Backup de cheie online este activat"},
 gem(){return"Ups, ceva a e\u0219uat\u2026"},
 ghM(){return"Deschide\u021bi camera"},
@@ -340,7 +340,7 @@ lB(d){return d+" tasteaz\u0103\u2026"},
 lC(d){return"\ud83d\udeaa"+d+" a plecat din chat"},
 hW(d,e){return d+" a trimis un eveniment "+e},
 ghV(){return"Neverificat"},
-gdj(){return"Verificat"},
+gdl(){return"Verificat"},
 glF(){return"\xcencepe\u021bi verificare"},
 goM(){return"A reu\u0219it verificarea!"},
 goN(){return"Verific\xe2nd cel\u0103lalt cont"},
@@ -607,11 +607,11 @@ gpg(){return"Add answer option"},
 gpi(){return"Allow multiple answers"},
 goj(){return"Poll has been ended"},
 ps(d){var y=null
-return A.aI(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
+return A.aH(d,y,this.a,y,"One vote",""+d+" votes",y,y)},
 gpl(){return"Answers will be visible when poll has ended"},
 gos(){return"Reply in thread"},
 pr(d){var y=null
-return A.aI(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
+return A.aH(d,y,this.a,y,"One reply",""+d+" replies",y,y)},
 gpQ(){return"Thread"},
 gpn(){return"Back to main chat"},
 gp7(){return"Save changes"},
@@ -713,7 +713,7 @@ gqC(){return"Could not be sent"},
 grP(){return"Yesterday"},
 grw(){return"Reset recovery key"},
 qS(d){var y=null
-return"Forward "+A.aI(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
+return"Forward "+A.aH(d,y,this.a,y,"one message",""+d+" messages",y,y)+"?"},
 gqz(){return"This build does not support firebase cloud messaging."},
 gqK(){return"Double-tap to react"},
 gqL(){return"Double-tap a message to react instead of selecting text"},
@@ -749,6 +749,6 @@ fJ(d,e){return d+": "+e},
 C(d,e){return this.gbF(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nf,C.aX)})()
-A.ee(b.typeUniverse,JSON.parse('{"Nf":{"aX":[]}}'))};
-(a=>{a["UVUDPOyUM2jUxTbmUqQXXtNrtwM="]=a.current})($__dart_deferred_initializers__);
+A.ed(b.typeUniverse,JSON.parse('{"Nf":{"aX":[]}}'))};
+(a=>{a["nqckEnZApzVIqV9nEAVySJFj3+k="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_361.part.js.map
