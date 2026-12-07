@@ -144,9 +144,9 @@ Future<void> notificationTap(
       Logs().v('Open room from notification tap', roomId);
       await client.roomsLoading;
       await client.accountDataLoading;
-      if (client.getRoomById(roomId) == null) {
+      if (client.getRoomById(RoomId(roomId)) == null) {
         await client
-            .waitForRoomInSync(roomId)
+            .waitForRoomInSync(RoomId(roomId))
             .timeout(const Duration(seconds: 30));
       }
       router.go('/rooms/$roomId?client=${client.clientName}');
@@ -164,7 +164,7 @@ Future<void> notificationTap(
       await client.roomsLoading;
       await client.accountDataLoading;
       await client.userDeviceKeysLoading;
-      final room = client.getRoomById(roomId);
+      final room = client.getRoomById(RoomId(roomId));
       if (room == null) {
         throw Exception(
           'Selected notification with action but unknown room $roomId',
@@ -173,7 +173,7 @@ Future<void> notificationTap(
       switch (actionType) {
         case FluffyChatNotificationActions.markAsRead:
           await room.setReadMarker(
-            payload.eventId ?? room.lastEvent!.eventId,
+            EventId(payload.eventId ?? room.lastEvent!.eventId),
             mRead: payload.eventId ?? room.lastEvent!.eventId,
             public: AppSettings.sendPublicReadReceipts.value,
           );

@@ -29,7 +29,7 @@ class ChatPermissionsSettingsController extends State<ChatPermissionsSettings> {
     int? newLevel,
     String? category,
   }) async {
-    final room = Matrix.of(context).client.getRoomById(roomId!)!;
+    final room = Matrix.of(context).client.getRoomById(RoomId(roomId!))!;
     if (!room.canSendEvent(EventTypes.RoomPowerLevels)) {
       ScaffoldMessenger.of(
         context,

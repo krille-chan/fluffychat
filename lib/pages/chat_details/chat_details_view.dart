@@ -34,7 +34,9 @@ class ChatDetailsView extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
 
-    final room = Matrix.of(context).client.getRoomById(controller.roomId!);
+    final room = Matrix.of(
+      context,
+    ).client.getRoomById(RoomId(controller.roomId!));
     if (room == null) {
       return Scaffold(
         appBar: AppBar(title: Text(L10n.of(context).oopsSomethingWentWrong)),

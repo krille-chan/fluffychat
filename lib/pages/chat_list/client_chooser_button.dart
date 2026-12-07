@@ -122,7 +122,7 @@ class ClientChooserButton extends StatelessWidget {
                   future: client.fetchOwnProfile(),
                   builder: (context, snapshot) {
                     final displayname =
-                        snapshot.data?.displayName ?? client.userID!.localpart!;
+                        snapshot.data?.displayName ?? client.userID!.localpart;
                     return Row(
                       key: ValueKey('switch_account_$displayname'),
                       children: [

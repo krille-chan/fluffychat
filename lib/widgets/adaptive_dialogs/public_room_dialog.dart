@@ -38,16 +38,17 @@ class PublicRoomDialog extends StatelessWidget {
       context: context,
       future: () async {
         if (chunk != null &&
-            client.getRoomById(chunk.roomId) != null &&
-            client.getRoomById(chunk.roomId)?.membership != Membership.leave) {
+            client.getRoomById(RoomId(chunk.roomId)) != null &&
+            client.getRoomById(RoomId(chunk.roomId))?.membership !=
+                Membership.leave) {
           return chunk.roomId;
         }
         final roomId = chunk != null && knock
             ? await client.knockRoom(chunk.roomId, via: via)
             : await client.joinRoom(roomAlias ?? chunk!.roomId, via: via);
 
-        if (!knock && client.getRoomById(roomId) == null) {
-          await client.waitForRoomInSync(roomId);
+        if (!knock && client.getRoomById(RoomId(roomId)) == null) {
+          await client.waitForRoomInSync(RoomId(roomId));
         }
         return roomId;
       },
@@ -55,7 +56,7 @@ class PublicRoomDialog extends StatelessWidget {
     final roomId = result.result;
     if (roomId == null) return;
     if (!context.mounted) return;
-    if (knock && client.getRoomById(roomId) == null) {
+    if (knock && client.getRoomById(RoomId(roomId)) == null) {
       Navigator.of(context).pop<bool>(true);
       await showOkAlertDialog(
         context: context,
@@ -69,7 +70,7 @@ class PublicRoomDialog extends StatelessWidget {
     Navigator.of(context).pop<bool>(true);
     // don't open the room if the joined room is a space
     if (chunk?.roomType != 'm.space' &&
-        !client.getRoomById(result.result!)!.isSpace) {
+        !client.getRoomById(RoomId(result.result!))!.isSpace) {
       context.go('/rooms/$roomId');
     } else {
       context.go('/rooms?spaceId=$roomId');
@@ -291,7 +292,7 @@ class PublicRoomDialog extends StatelessWidget {
                       chunk?.joinRule == 'knock' &&
                               Matrix.of(
                                     context,
-                                  ).client.getRoomById(chunk!.roomId) ==
+                                  ).client.getRoomById(RoomId(chunk!.roomId)) ==
                                   null
                           ? L10n.of(context).knock
                           : chunk?.roomType == 'm.space'

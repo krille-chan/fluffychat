@@ -130,7 +130,9 @@ class NewGroupController extends State<NewGroup> {
   Future<void> _addToSpace(String roomId) async {
     final spaceId = widget.spaceId;
     if (spaceId != null) {
-      final activeSpace = Matrix.of(context).client.getRoomById(spaceId);
+      final activeSpace = Matrix.of(
+        context,
+      ).client.getRoomById(RoomId(spaceId));
       if (activeSpace == null) {
         throw Exception('Can not add group to space: Space not found $spaceId');
       }
@@ -178,7 +180,7 @@ class NewGroupController extends State<NewGroup> {
   void initState() {
     final spaceId = widget.spaceId;
     if (spaceId != null) {
-      final space = Matrix.of(context).client.getRoomById(spaceId);
+      final space = Matrix.of(context).client.getRoomById(RoomId(spaceId));
       publicGroup = space?.joinRules == JoinRules.public;
     }
     super.initState();

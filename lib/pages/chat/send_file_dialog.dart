@@ -32,7 +32,7 @@ class SendFileDialog extends StatefulWidget {
   final Room room;
   final List<XFile> files;
   final BuildContext outerContext;
-  final String? threadLastEventId, threadRootEventId;
+  final EventId? threadLastEventId, threadRootEventId;
 
   const SendFileDialog({
     required this.room,

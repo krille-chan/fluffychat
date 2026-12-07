@@ -200,9 +200,9 @@ class SettingsStyleView extends StatelessWidget {
                                 const SizedBox(height: 16),
                                 StateMessage(
                                   Event(
-                                    eventId: 'style_dummy',
+                                    eventId: EventId('style_dummy'),
                                     room: Room(
-                                      id: '!style_dummy',
+                                      id: RoomId('!style_dummy'),
                                       client: client,
                                     ),
                                     content: {'membership': 'join'},

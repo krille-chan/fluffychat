@@ -26,7 +26,7 @@ class ChatEncryptionSettings extends StatefulWidget {
 class ChatEncryptionSettingsController extends State<ChatEncryptionSettings> {
   String? get roomId => GoRouterState.of(context).pathParameters['roomid'];
 
-  Room get room => Matrix.of(context).client.getRoomById(roomId!)!;
+  Room get room => Matrix.of(context).client.getRoomById(RoomId(roomId!))!;
 
   Future<void> unblock(DeviceKeys key) async {
     if (key.blocked) {

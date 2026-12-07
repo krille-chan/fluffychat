@@ -23,7 +23,7 @@ class ChatMembersView extends StatelessWidget {
   Widget build(BuildContext context) {
     final room = Matrix.of(
       context,
-    ).client.getRoomById(controller.widget.roomId);
+    ).client.getRoomById(RoomId(controller.widget.roomId));
     if (room == null) {
       return Scaffold(
         appBar: AppBar(title: Text(L10n.of(context).oopsSomethingWentWrong)),

@@ -67,7 +67,7 @@ class ChatMembersController extends State<ChatMembersPage> {
         error = null;
       });
       final participants = await Matrix.of(context).client
-          .getRoomById(widget.roomId)
+          .getRoomById(RoomId(widget.roomId))
           ?.requestParticipants(
             [...Membership.values]..remove(Membership.leave),
           );

@@ -28,7 +28,8 @@ class ChatAccessSettingsController extends State<ChatAccessSettings> {
   bool visibilityLoading = false;
   bool historyVisibilityLoading = false;
   bool guestAccessLoading = false;
-  Room get room => Matrix.of(context).client.getRoomById(widget.roomId)!;
+  Room get room =>
+      Matrix.of(context).client.getRoomById(RoomId(widget.roomId))!;
   Set<Room> get knownSpaceParents => {
     ...room.client.rooms.where(
       (space) =>
@@ -36,7 +37,7 @@ class ChatAccessSettingsController extends State<ChatAccessSettings> {
           space.spaceChildren.any((child) => child.roomId == room.id),
     ),
     ...room.spaceParents
-        .map((parent) => room.client.getRoomById(parent.roomId ?? ''))
+        .map((parent) => room.client.getRoomById(RoomId(parent.roomId ?? '')))
         .whereType<Room>(),
   };
 
@@ -210,10 +211,10 @@ class ChatAccessSettingsController extends State<ChatAccessSettings> {
       context: context,
       futureWithProgress: (onProgress) async {
         final newRoomId = await room.client.upgradeRoom(room.id, newVersion);
-        var newRoom = room.client.getRoomById(newRoomId);
+        var newRoom = room.client.getRoomById(RoomId(newRoomId));
         while (newRoom == null) {
           await room.client.onSync.stream.first;
-          newRoom = room.client.getRoomById(newRoomId);
+          newRoom = room.client.getRoomById(RoomId(newRoomId));
         }
 
         if ({
