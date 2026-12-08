@@ -49,42 +49,44 @@ class MessageReactions extends StatelessWidget {
     final reactionList = reactionMap.values.toList();
     reactionList.sort((a, b) => b.count - a.count > 0 ? 1 : -1);
     final ownMessage = event.senderId == event.room.client.userID;
-    return Wrap(
-      spacing: 4.0,
-      runSpacing: 4.0,
-      alignment: ownMessage ? WrapAlignment.end : WrapAlignment.start,
-      children: [
-        ...reactionList.map(
-          (r) => _Reaction(
-            reactionKey: r.key,
-            count: r.count,
-            reacted: r.reacted,
-            onTap: () {
-              if (r.reacted) {
-                final evt = allReactionEvents.firstWhereOrNull(
-                  (e) =>
-                      e.senderId == e.room.client.userID &&
-                      e.content.tryGetMap('m.relates_to')?['key'] == r.key,
-                );
-                if (evt != null) {
-                  showFutureLoadingDialog(
-                    context: context,
-                    future: evt.status.isSent
-                        ? evt.redactEvent
-                        : evt.cancelSend,
+    return SelectionContainer.disabled(
+      child: Wrap(
+        spacing: 4.0,
+        runSpacing: 4.0,
+        alignment: ownMessage ? WrapAlignment.end : WrapAlignment.start,
+        children: [
+          ...reactionList.map(
+            (r) => _Reaction(
+              reactionKey: r.key,
+              count: r.count,
+              reacted: r.reacted,
+              onTap: () {
+                if (r.reacted) {
+                  final evt = allReactionEvents.firstWhereOrNull(
+                    (e) =>
+                        e.senderId == e.room.client.userID &&
+                        e.content.tryGetMap('m.relates_to')?['key'] == r.key,
                   );
+                  if (evt != null) {
+                    showFutureLoadingDialog(
+                      context: context,
+                      future: evt.status.isSent
+                          ? evt.redactEvent
+                          : evt.cancelSend,
+                    );
+                  }
+                } else {
+                  event.room.sendReaction(event.eventId, r.key);
                 }
-              } else {
-                event.room.sendReaction(event.eventId, r.key);
-              }
-            },
-            onLongPress: () async => await _AdaptableReactorsDialog(
-              client: client,
-              reactionEntry: r,
-            ).show(context),
+              },
+              onLongPress: () async => await _AdaptableReactorsDialog(
+                client: client,
+                reactionEntry: r,
+              ).show(context),
+            ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
@@ -107,7 +109,7 @@ class _Reaction extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-
+    const textStyle = TextStyle(fontSize: 14);
     Widget content;
     if (reactionKey.startsWith('mxc://')) {
       content = MxcImage(
@@ -122,32 +124,32 @@ class _Reaction extends StatelessWidget {
       if (renderKey.length > 10) {
         renderKey = renderKey.getRange(0, 9) + Characters('…');
       }
-      content = Text(renderKey.toString(), style: TextStyle(fontSize: 14));
+      content = Text(renderKey.toString(), style: textStyle);
     }
-    return Badge(
-      isLabelVisible: count > 1,
-      label: Text(count.toString()),
-      textStyle: TextStyle(fontSize: 10),
-      textColor: theme.colorScheme.onPrimary,
-      backgroundColor: theme.colorScheme.primary.withAlpha(200),
-      child: InkWell(
-        onTap: () => onTap != null ? onTap!() : null,
-        onLongPress: () => onLongPress != null ? onLongPress!() : null,
-        borderRadius: BorderRadius.circular(AppConfig.borderRadius / 2),
-        child: Container(
-          decoration: BoxDecoration(
-            color: theme.colorScheme.secondaryContainer,
-            border: Border.all(
-              color: reacted == true
-                  ? theme.colorScheme.secondary
-                  : theme.colorScheme.secondaryContainer,
-              width: 1,
-            ),
-            borderRadius: BorderRadius.circular(AppConfig.borderRadius / 2),
+    return InkWell(
+      onTap: () => onTap != null ? onTap!() : null,
+      onLongPress: () => onLongPress != null ? onLongPress!() : null,
+      borderRadius: BorderRadius.circular(AppConfig.borderRadius / 2),
+      child: Container(
+        decoration: BoxDecoration(
+          color: theme.colorScheme.secondaryContainer,
+          border: Border.all(
+            color: reacted == true
+                ? theme.colorScheme.secondary
+                : theme.colorScheme.secondaryContainer,
+            width: 1,
           ),
-          height: 24,
-          padding: const EdgeInsets.symmetric(horizontal: 3),
-          child: content,
+          borderRadius: BorderRadius.circular(AppConfig.borderRadius / 2),
+        ),
+        height: 24,
+        padding: const EdgeInsets.symmetric(horizontal: 3),
+        child: Row(
+          mainAxisSize: .min,
+          spacing: 2,
+          children: [
+            content,
+            if (count > 1) Text(count.toString(), style: textStyle),
+          ],
         ),
       ),
     );
