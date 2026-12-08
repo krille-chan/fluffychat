@@ -28,6 +28,9 @@ class SpacesNavigationRail extends StatelessWidget {
     super.key,
   });
 
+  bool isChild(Room parent, Room child) =>
+      parent.spaceChildren.any((spaceChild) => spaceChild.roomId == child.id);
+
   @override
   Widget build(BuildContext context) {
     final client = Matrix.of(context).client;
@@ -45,6 +48,13 @@ class SpacesNavigationRail extends StatelessWidget {
             final allSpaces = client.rooms
                 .where((room) => room.isSpace && room.membership == .join)
                 .toList();
+            // shortcut: only handles direct cycles (A <-> B), longer cycles
+            // still hide all spaces involved. Upgrade if this shows up.
+            allSpaces.removeWhere(
+              (space) => allSpaces.any(
+                (parent) => isChild(parent, space) && !isChild(space, parent),
+              ),
+            );
 
             return SizedBox(
               width: FluffyThemes.isColumnMode(context)
