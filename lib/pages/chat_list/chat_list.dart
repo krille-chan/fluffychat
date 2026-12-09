@@ -233,7 +233,7 @@ class ChatListController extends State<ChatList>
                 (room) => room.canonicalAlias == searchQuery,
               ) ==
               false) {
-        final response = await client.getRoomIdByAlias(searchQuery);
+        final response = await client.getRoomIdByAlias(RoomAlias(searchQuery));
         final roomId = response.roomId;
         if (roomId != null) {
           roomSearchResult.chunk.add(
@@ -243,7 +243,7 @@ class ChatListController extends State<ChatList>
               numJoinedMembers: 0,
               roomId: roomId,
               worldReadable: false,
-              canonicalAlias: searchQuery,
+              canonicalAlias: RoomAlias(searchQuery),
             ),
           );
         }

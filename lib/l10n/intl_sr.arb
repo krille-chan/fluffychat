@@ -1374,11 +1374,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Непознат уређај",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Непознат алгоритам шифровања",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

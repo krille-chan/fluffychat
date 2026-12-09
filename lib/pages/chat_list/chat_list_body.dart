@@ -114,11 +114,7 @@ class ChatListViewBody extends StatelessWidget {
                             itemBuilder: (context, i) => _SearchItem(
                               title:
                                   userSearchResult.results[i].displayName ??
-                                  userSearchResult
-                                      .results[i]
-                                      .userId
-                                      .localpart ??
-                                  L10n.of(context).unknownDevice,
+                                  userSearchResult.results[i].userId.localpart,
                               avatar: userSearchResult.results[i].avatarUrl,
                               onPressed: () => UserDialog.show(
                                 context: context,

@@ -14,7 +14,6 @@ import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:matrix/matrix.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 
 import '../../widgets/qr_code_viewer.dart';
@@ -264,8 +263,7 @@ class NewPrivateChatView extends StatelessWidget {
                               final contact = result[i];
                               final displayname =
                                   contact.displayName ??
-                                  contact.userId.localpart ??
-                                  contact.userId;
+                                  contact.userId.localpart;
                               return ListTile(
                                 leading: Avatar(
                                   name: displayname,

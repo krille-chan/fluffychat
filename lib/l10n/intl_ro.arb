@@ -298,11 +298,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Dispozitiv necunoscut",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "weSentYouAnEmail": "V-am trimis un email",
     "@weSentYouAnEmail": {
         "type": "String",

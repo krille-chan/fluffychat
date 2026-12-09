@@ -1157,11 +1157,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Dispositiu desconegut",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "L’algorisme de xifratge és desconegut",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

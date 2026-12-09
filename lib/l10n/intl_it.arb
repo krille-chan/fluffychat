@@ -1273,11 +1273,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Dispositivo sconosciuto",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Algoritmo di crittografia sconosciuto",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

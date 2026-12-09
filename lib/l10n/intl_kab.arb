@@ -1633,11 +1633,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Ibenk arussin",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "skip": "Zgel",
     "@skip": {
         "type": "String",

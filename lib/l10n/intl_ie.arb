@@ -240,11 +240,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Ínconosset aparate",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "voiceMessage": "Voce-missage",
     "@voiceMessage": {
         "type": "String",

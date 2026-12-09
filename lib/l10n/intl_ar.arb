@@ -994,11 +994,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "جهز مجهول",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "خوارزمية تشفير مجهولة",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

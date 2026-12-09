@@ -1142,11 +1142,6 @@
             }
         }
     },
-    "unknownDevice": "Nieznane urządzenie",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Nieznany algorytm szyfrowania",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

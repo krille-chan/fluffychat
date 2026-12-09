@@ -935,11 +935,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Невідомий пристрій",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Невідомий алгоритм шифрування",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

@@ -1138,11 +1138,6 @@
             }
         }
     },
-    "unknownDevice": "알 수 없는 기기",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unbannedUser": "{username}님이 {targetName}님에대한 영구추방을 해제함",
     "@unbannedUser": {
         "type": "String",

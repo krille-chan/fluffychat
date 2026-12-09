@@ -1263,11 +1263,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "未知裝置",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "未知的加密演算法",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

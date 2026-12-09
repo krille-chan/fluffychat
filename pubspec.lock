@@ -1304,10 +1304,10 @@ packages:
     dependency: "direct main"
     description:
       name: matrix
-      sha256: c07bf9a987d5e97179e2f964fb8dea2ff2e81d5f977d308e1d8c758efc181830
+      sha256: c63d3534b5743d3c3203c4984272e205ae46e45c6766f6d845ab1a499dba574c
       url: "https://pub.dev"
     source: hosted
-    version: "19.0.0"
+    version: "20.0.0"
   media_kit:
     dependency: transitive
     description:

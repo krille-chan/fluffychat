@@ -269,7 +269,7 @@ class ChatAccessSettingsController extends State<ChatAccessSettings> {
     if (!mounted) return;
     final aliasLocalpart = input?.trim();
     if (aliasLocalpart == null || aliasLocalpart.isEmpty) return;
-    final alias = '#$aliasLocalpart:$domain';
+    final alias = RoomAlias.fromParts(aliasLocalpart, domain);
 
     final result = await showFutureLoadingDialog(
       context: context,
@@ -320,7 +320,7 @@ class ChatAccessSettingsController extends State<ChatAccessSettings> {
   Future<void> deleteAlias(String alias) async {
     await showFutureLoadingDialog(
       context: context,
-      future: () => room.client.deleteRoomAlias(alias),
+      future: () => room.client.deleteRoomAlias(RoomAlias(alias)),
     );
     setState(() {});
   }

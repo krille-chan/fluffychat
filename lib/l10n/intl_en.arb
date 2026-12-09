@@ -1714,11 +1714,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Unknown device",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Unknown encryption algorithm",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

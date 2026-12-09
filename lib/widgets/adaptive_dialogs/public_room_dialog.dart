@@ -98,6 +98,7 @@ class PublicRoomDialog extends StatelessWidget {
   Widget build(BuildContext context) {
     final roomAlias = this.roomAlias ?? chunk?.canonicalAlias;
     final roomLink = roomAlias ?? chunk?.roomId;
+    final roomId = chunk?.roomId;
     var copied = false;
     return AlertDialog.adaptive(
       content: ConstrainedBox(
@@ -247,29 +248,29 @@ class PublicRoomDialog extends StatelessWidget {
                     mainAxisAlignment: .spaceBetween,
                     spacing: 4,
                     children: [
-                      AdaptiveIconTextButton(
-                        label: L10n.of(context).report,
-                        icon: Icons.gavel_outlined,
-                        onTap: () async {
-                          Navigator.of(context).pop();
-                          final reason = await showTextInputDialog(
-                            context: context,
-                            title: L10n.of(context).whyDoYouWantToReportThis,
-                            okLabel: L10n.of(context).report,
-                            cancelLabel: L10n.of(context).cancel,
-                            hintText: L10n.of(context).reason,
-                          );
-                          if (reason == null || reason.isEmpty) return;
-                          if (!context.mounted) return;
-                          await showFutureLoadingDialog(
-                            context: context,
-                            future: () => Matrix.of(context).client.reportRoom(
-                              chunk?.roomId ?? roomAlias!,
-                              reason,
-                            ),
-                          );
-                        },
-                      ),
+                      if (roomId != null)
+                        AdaptiveIconTextButton(
+                          label: L10n.of(context).report,
+                          icon: Icons.gavel_outlined,
+                          onTap: () async {
+                            Navigator.of(context).pop();
+                            final reason = await showTextInputDialog(
+                              context: context,
+                              title: L10n.of(context).whyDoYouWantToReportThis,
+                              okLabel: L10n.of(context).report,
+                              cancelLabel: L10n.of(context).cancel,
+                              hintText: L10n.of(context).reason,
+                            );
+                            if (reason == null || reason.isEmpty) return;
+                            if (!context.mounted) return;
+                            await showFutureLoadingDialog(
+                              context: context,
+                              future: () => Matrix.of(
+                                context,
+                              ).client.reportRoom(RoomId(roomId), reason),
+                            );
+                          },
+                        ),
                       AdaptiveIconTextButton(
                         label: L10n.of(context).copy,
                         icon: Icons.copy_outlined,

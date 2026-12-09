@@ -106,8 +106,7 @@ class InvitationSelectionView extends StatelessWidget {
                                     controller
                                         .foundProfiles[i]
                                         .userId
-                                        .localpart ??
-                                    L10n.of(context).user,
+                                        .localpart,
                               ),
                             ),
                       )
@@ -182,7 +181,7 @@ class _InviteContactListTile extends StatelessWidget {
         onTap: () => UserDialog.show(context: context, profile: profile),
       ),
       title: Text(
-        profile.displayName ?? profile.userId.localpart ?? l10n.user,
+        profile.displayName ?? profile.userId.localpart,
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
       ),

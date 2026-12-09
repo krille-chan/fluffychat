@@ -1640,11 +1640,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Notanish qurilma",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Noma’lum shifrlash algoritmi",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

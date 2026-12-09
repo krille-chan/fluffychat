@@ -1028,11 +1028,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Ismeretlen eszköz",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Ismeretlen titkosítási algoritmus",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

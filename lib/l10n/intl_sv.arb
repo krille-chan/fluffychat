@@ -1221,11 +1221,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Okänd enhet",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Okänd krypteringsalgoritm",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

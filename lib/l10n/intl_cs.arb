@@ -1483,11 +1483,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Neznámé zařízení",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Neznámý šifrovací algoritmus",
     "@unknownEncryptionAlgorithm": {
         "type": "String",
