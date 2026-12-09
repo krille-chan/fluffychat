@@ -2862,5 +2862,6 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "spoiler": "Spoiler"
 }
