@@ -113,7 +113,7 @@ class KeyVerificationPageState extends State<KeyVerificationDialog> {
           .unsafeGetUserFromMemoryOrFallback(widget.request.userId);
     }
     final displayName =
-        user?.calcDisplayname() ?? widget.request.userId.localpart!;
+        user?.calcDisplayname() ?? widget.request.userId.localpart;
     var title = Text(L10n.of(context).verifyTitle);
     Widget body;
     final buttons = <Widget>[];

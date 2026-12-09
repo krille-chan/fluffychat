@@ -42,7 +42,7 @@ class ChatDetailsController extends State<ChatDetails> {
   Future<void> setDisplaynameAction() async {
     final l10n = L10n.of(context);
     final scaffoldMessenger = ScaffoldMessenger.of(context);
-    final room = Matrix.of(context).client.getRoomById(roomId!)!;
+    final room = Matrix.of(context).client.getRoomById(RoomId(roomId!))!;
     final input = await showTextInputDialog(
       context: context,
       title: l10n.changeTheNameOfTheGroup,
@@ -67,7 +67,7 @@ class ChatDetailsController extends State<ChatDetails> {
   Future<void> setTopicAction() async {
     final l10n = L10n.of(context);
     final scaffoldMessenger = ScaffoldMessenger.of(context);
-    final room = Matrix.of(context).client.getRoomById(roomId!)!;
+    final room = Matrix.of(context).client.getRoomById(RoomId(roomId!))!;
     final input = await showTextInputDialog(
       context: context,
       title: l10n.setChatDescription,
@@ -93,7 +93,7 @@ class ChatDetailsController extends State<ChatDetails> {
   }
 
   Future<void> setAvatarAction(AvatarAction action) async {
-    final room = Matrix.of(context).client.getRoomById(roomId!);
+    final room = Matrix.of(context).client.getRoomById(RoomId(roomId!));
     if (action == AvatarAction.remove) {
       await showFutureLoadingDialog(
         context: context,

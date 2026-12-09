@@ -50,7 +50,7 @@ class EmotesSettingsController extends State<EmotesSettings> {
   void initState() {
     super.initState();
     room = widget.roomId != null
-        ? Matrix.of(context).client.getRoomById(widget.roomId!)
+        ? Matrix.of(context).client.getRoomById(RoomId(widget.roomId!))
         : null;
     setStateKey(packKeys?.firstOrNull, reset: false);
   }

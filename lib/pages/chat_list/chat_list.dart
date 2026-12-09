@@ -92,7 +92,7 @@ class ChatListController extends State<ChatList>
   String? get activeSpaceId => _activeSpaceId;
 
   Future<void> setActiveSpace(String spaceId) async {
-    await Matrix.of(context).client.getRoomById(spaceId)!.postLoad();
+    await Matrix.of(context).client.getRoomById(RoomId(spaceId))!.postLoad();
     if (!mounted) return;
     if (!FluffyThemes.isColumnMode(context) &&
         !AppSettings.displayNavigationRail.value) {
@@ -328,7 +328,7 @@ class ChatListController extends State<ChatList>
   }
 
   Future<void> editSpace(BuildContext context, String spaceId) async {
-    await Matrix.of(context).client.getRoomById(spaceId)!.postLoad();
+    await Matrix.of(context).client.getRoomById(RoomId(spaceId))!.postLoad();
     if (!context.mounted) return;
     context.push('/rooms/$spaceId/details');
   }

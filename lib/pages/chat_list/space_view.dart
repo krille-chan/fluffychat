@@ -87,7 +87,7 @@ class _SpaceViewState extends State<SpaceView> {
 
   Future<void> _loadHierarchy([_]) async {
     final matrix = Matrix.of(context);
-    final room = matrix.client.getRoomById(widget.spaceId);
+    final room = matrix.client.getRoomById(RoomId(widget.spaceId));
     if (room == null) return;
 
     final cacheKey = 'spaces_history_cache${room.id}';
@@ -155,17 +155,20 @@ class _SpaceViewState extends State<SpaceView> {
 
   Future<void> _joinChildRoom(SpaceRoomsChunk$2 item) async {
     final client = Matrix.of(context).client;
-    final space = client.getRoomById(widget.spaceId);
+    final space = client.getRoomById(RoomId(widget.spaceId));
     final via = space?.spaceChildren
         .firstWhereOrNull((child) => child.roomId == item.roomId)
         ?.via;
     final roomResult = await showFutureLoadingDialog(
       context: context,
       future: () async {
-        final waitForRoom = client.waitForRoomInSync(item.roomId, join: true);
+        final waitForRoom = client.waitForRoomInSync(
+          RoomId(item.roomId),
+          join: true,
+        );
         await client.joinRoom(item.roomId, via: via);
         await waitForRoom;
-        return client.getRoomById(item.roomId)!;
+        return client.getRoomById(RoomId(item.roomId))!;
       },
     );
     final room = roomResult.result;
@@ -173,7 +176,7 @@ class _SpaceViewState extends State<SpaceView> {
   }
 
   Future<void> _onSpaceAction(SpaceActions action) async {
-    final space = Matrix.of(context).client.getRoomById(widget.spaceId);
+    final space = Matrix.of(context).client.getRoomById(RoomId(widget.spaceId));
 
     switch (action) {
       case SpaceActions.settings:
@@ -211,8 +214,8 @@ class _SpaceViewState extends State<SpaceView> {
     String roomId,
   ) async {
     final client = Matrix.of(context).client;
-    final space = client.getRoomById(widget.spaceId);
-    final room = client.getRoomById(roomId);
+    final space = client.getRoomById(RoomId(widget.spaceId));
+    final room = client.getRoomById(RoomId(roomId));
     if (space == null) return;
     final overlay =
         Overlay.of(posContext).context.findRenderObject() as RenderBox;
@@ -332,7 +335,7 @@ class _SpaceViewState extends State<SpaceView> {
         if (!mounted) return;
         final result = await showFutureLoadingDialog(
           context: context,
-          future: () => space.removeSpaceChild(roomId),
+          future: () => space.removeSpaceChild(RoomId(roomId)),
         );
         if (result.isError) return;
         if (!mounted) return;
@@ -370,7 +373,7 @@ class _SpaceViewState extends State<SpaceView> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
 
-    final room = Matrix.of(context).client.getRoomById(widget.spaceId);
+    final room = Matrix.of(context).client.getRoomById(RoomId(widget.spaceId));
     final displayname =
         room?.getLocalizedDisplayname() ?? L10n.of(context).nothingFound;
     const avatarSize = Avatar.defaultSize / 2;
@@ -488,7 +491,9 @@ class _SpaceViewState extends State<SpaceView> {
                           );
                         }
                         final item = _discoveredChildren[i];
-                        var joinedRoom = room.client.getRoomById(item.roomId);
+                        var joinedRoom = room.client.getRoomById(
+                          RoomId(item.roomId),
+                        );
                         final displayname =
                             item.name ??
                             item.canonicalAlias ??

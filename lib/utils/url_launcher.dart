@@ -154,9 +154,9 @@ class UrlLauncher {
       final roomIdOrAlias = identityParts.primaryIdentifier;
       final event = identityParts.secondaryIdentifier;
       var room =
-          matrix.client.getRoomByAlias(roomIdOrAlias) ??
-          matrix.client.getRoomById(roomIdOrAlias);
-      var roomId = room?.id;
+          matrix.client.getRoomByAlias(RoomAlias(roomIdOrAlias)) ??
+          matrix.client.getRoomById(RoomId(roomIdOrAlias));
+      String? roomId = room?.id;
       // we make the servers a set and later on convert to a list, so that we can easily
       // deduplicate servers added via alias lookup and query parameter
       final servers = <String>{};
@@ -170,7 +170,7 @@ class UrlLauncher {
         if (result != null) {
           roomId = result.roomId;
           servers.addAll(result.servers!);
-          room = matrix.client.getRoomById(roomId!);
+          room = matrix.client.getRoomById(RoomId(roomId!));
         }
       }
       servers.addAll(identityParts.via);
@@ -242,7 +242,7 @@ class UrlLauncher {
       final profileResult = await showFutureLoadingDialog(
         context: context,
         future: () =>
-            matrix.client.getProfileFromUserId(userId).catchError((_) {
+            matrix.client.getProfileFromUserId(UserId(userId)).catchError((_) {
               noProfileWarning = true;
               return Profile(userId: userId);
             }),

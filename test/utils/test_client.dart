@@ -53,10 +53,10 @@ Future<Client> prepareTestClient({
   );
   await client.init(
     newHomeserver: Uri.parse('https://fakeServer.notExisting'),
-    newDeviceID: 'ABCD1234',
+    newDeviceID: DeviceId('ABCD1234'),
     newDeviceName: 'Screenshot Tester',
     newToken: '1234',
-    newUserID: '@test:fakeServer.notExisting',
+    newUserID: UserId('@test:fakeServer.notExisting'),
     newOlmAccount: pickledOlmAccount,
   );
   return client;

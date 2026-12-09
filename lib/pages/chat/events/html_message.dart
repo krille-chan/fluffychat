@@ -193,7 +193,9 @@ class HtmlMessage extends StatelessWidget {
             ?.primaryIdentifier;
         if (matrixId != null) {
           if (matrixId.sigil == '@') {
-            final user = room.unsafeGetUserFromMemoryOrFallback(matrixId);
+            final user = room.unsafeGetUserFromMemoryOrFallback(
+              UserId(matrixId),
+            );
             return WidgetSpan(
               child: MatrixPill(
                 key: Key('user_pill_$matrixId'),
@@ -208,8 +210,8 @@ class HtmlMessage extends StatelessWidget {
           }
           if (matrixId.sigil == '#' || matrixId.sigil == '!') {
             final room = matrixId.sigil == '!'
-                ? this.room.client.getRoomById(matrixId)
-                : this.room.client.getRoomByAlias(matrixId);
+                ? this.room.client.getRoomById(RoomId(matrixId))
+                : this.room.client.getRoomByAlias(RoomAlias(matrixId));
             return WidgetSpan(
               child: MatrixPill(
                 name: room?.getLocalizedDisplayname() ?? matrixId,

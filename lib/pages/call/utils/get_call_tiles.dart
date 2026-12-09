@@ -42,7 +42,7 @@ extension GetCallTiles on lk.Room {
         Logs().wtf('No matrix ID found for this member!');
         continue;
       }
-      final user = room.unsafeGetUserFromMemoryOrFallback(matrixId);
+      final user = room.unsafeGetUserFromMemoryOrFallback(UserId(matrixId));
       final audio = participant?.audioTrackPublications.firstOrNull;
       if (participant == null ||
           !participant.videoTrackPublications.any(
