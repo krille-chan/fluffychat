@@ -44,6 +44,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
   DateTime? startTime;
   StreamSubscription? _onCallEncryptionKeysSub, _onCallMembersChanged;
   Timer? _resendCallMemberState;
+  DelayedMatrixRtcLeave? _delayedLeave;
   bool waitForOtherSide = false;
   String? callKitId;
 
@@ -347,6 +348,15 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       if (PlatformInfos.isMobile) await _setSpeakerOn(intent == .video);
 
       timeline = await room.getTimeline(onInsert: _onNewTimelineEvent);
+      // Scheduled before joining, so a crash right after joining still leaves.
+      _delayedLeave?.restartTimer.cancel();
+      _delayedLeave = await room.scheduleDelayedMatrixRtcLeave().catchError((
+        e,
+        s,
+      ) {
+        Logs().w('Unable to schedule delayed leave event', e, s);
+        return null;
+      });
       final credentials = await room.joinMatrixRtcCall(intent: intent);
       _onCallMembersChanged = room.client.onSync.stream
           .where(
@@ -460,7 +470,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           await liveKitRoom.dispose();
           value.room = null;
           if (room.ownMatrixRtcMembership != null) {
-            await room.leaveMatrixRtcCall();
+            await room.leaveMatrixRtcCall(delayedLeave: _delayedLeave);
           }
         },
       );
@@ -475,6 +485,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     _onCallEncryptionKeysSub?.cancel();
     _onCallMembersChanged?.cancel();
     _resendCallMemberState?.cancel();
+    _delayedLeave?.restartTimer.cancel();
     timeline?.cancelSubscriptions();
     value.localVideoTrack?.dispose();
     final callKitId = this.callKitId;
@@ -489,7 +500,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       }
       liveKitRoom.dispose();
       if (room.ownMatrixRtcMembership != null) {
-        room.leaveMatrixRtcCall();
+        room.leaveMatrixRtcCall(delayedLeave: _delayedLeave);
       }
     }
     _audioPlayer.dispose();
