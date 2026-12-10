@@ -370,7 +370,7 @@ ghy(){return"Marquer comme lu"},
 gop(){return"Signaler l'utilisateur/trice"},
 oj(d,e){return d+" a r\xe9agi avec "+e},
 goc(){return"\xc9pingler au salon"},
-gmJ(){return"Voulez-vous vraiment d\xe9s\xe9pingler d\xe9finitivement l'\xe9v\xe9nement\xa0?"},
+gmJ(){return"Voulez-vous vraiment d\xe9s\xe9pingler d\xe9finitivement l'\xe9v\xe9nement\u202f?"},
 ghg(){return"\xc9motic\xf4nes"},
 glL(){return"Vous avez rejet\xe9 l'invitation"},
 ghS(){return"Vous avez rejoint la discussion"},
@@ -751,5 +751,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MI,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MI":{"aW":[]}}'))};
-(a=>{a["mlJtF/GCRhY1LD0Vb9esbYpa6I8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["q4ntqxdq1xUUaTJZ0vTKob+xuNk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_316.part.js.map
