@@ -363,15 +363,18 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           });
       await _createKeyAndShare();
 
-      final startWithVideo =
-          !(value.localVideoTrack?.muted ?? intent == .voice);
-      final startWithAudio = value.startWithAudio;
-      await value.localVideoTrack?.stop();
-      await value.localVideoTrack?.dispose();
-      value.localVideoTrack = null;
       final liveKitRoom = value.room;
       // Call was hung up while we were connecting.
       if (liveKitRoom == null) return;
+      final previewTrack = value.localVideoTrack;
+      value.localVideoTrack = null;
+      previewTrack?.removeListener(notifyListeners);
+      final startWithVideo = !(previewTrack?.muted ?? intent == .voice);
+      final startWithAudio = value.startWithAudio;
+      if (!startWithVideo) {
+        await previewTrack?.stop();
+        await previewTrack?.dispose();
+      }
       await liveKitRoom.connect(
         credentials.url,
         credentials.jwt,
@@ -380,7 +383,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
             track: startWithAudio ? await lk.LocalAudioTrack.create() : null,
           ),
           camera: lk.TrackOption(
-            track: startWithVideo ? await _tryCreateCameraTrack() : null,
+            // Reuse the unmuted preview track so the camera does not restart.
+            track: startWithVideo
+                ? previewTrack ?? await _tryCreateCameraTrack()
+                : null,
           ),
         ),
       );
@@ -483,7 +489,9 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         liveKitRoom.disconnect();
       }
       liveKitRoom.dispose();
-      room.leaveMatrixRtcCall();
+      if (room.ownMatrixRtcMembership != null) {
+        room.leaveMatrixRtcCall();
+      }
     }
     _audioPlayer.dispose();
     WakelockPlus.disable();
