@@ -19,6 +19,7 @@ import 'package:fluffychat/utils/position_from_build_context.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter_callkit_incoming/entities/entities.dart';
 import 'package:flutter_callkit_incoming/flutter_callkit_incoming.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart' as rtc;
 import 'package:just_audio/just_audio.dart';
@@ -224,6 +225,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         final callKitId = this.callKitId;
         if (callKitId != null) {
           await FlutterCallkitIncoming.setCallConnected(callKitId);
+          // The outgoing Telecom connection may not have existed on connect.
+          await _setSpeakerOn(
+            lk.AudioManager.instance.isSpeakerOutputPreferred,
+          );
         }
       }
       _playJoinSound();
@@ -339,11 +344,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       final intent =
           room.getActiveMatrixRtcMembers().firstOrNull?.callIntent ??
           (value.localVideoTrack?.muted == false ? .video : .voice);
-      if (PlatformInfos.isMobile) {
-        await lk.AudioManager.instance.setSpeakerOutputPreferred(
-          intent == .video,
-        );
-      }
+      if (PlatformInfos.isMobile) await _setSpeakerOn(intent == .video);
 
       timeline = await room.getTimeline(onInsert: _onNewTimelineEvent);
       final credentials = await room.joinMatrixRtcCall(intent: intent);
@@ -419,6 +420,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           await FlutterCallkitIncoming.startCall(params);
           callKitId = params.id;
         }
+        await _setSpeakerOn(intent == .video);
       }
       if (playWaitingSound) {
         waitForOtherSide = true;
@@ -597,6 +599,18 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     await value.room?.setAudioInputDevice(source);
   }
 
+  /// On Android, Telecom owns the route of a self-managed call and ignores
+  /// LiveKit's routing, so the route must also be set on the Telecom call.
+  Future<void> _setSpeakerOn(bool speakerOn) async {
+    await lk.AudioManager.instance.setSpeakerOutputPreferred(speakerOn);
+    final callKitId = this.callKitId;
+    if (!PlatformInfos.isAndroid || callKitId == null) return;
+    await FlutterCallkitIncoming.setAudioRoute(
+      callKitId,
+      speakerOn ? AudioRoute.speaker : AudioRoute.earpiece,
+    );
+  }
+
   Future<void> selectSpeaker(BuildContext context) async {
     final devices = await lk.Hardware.instance.audioOutputs();
     if (!context.mounted) return;
@@ -630,7 +644,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         ],
       );
       if (toggle == null) return;
-      await lk.AudioManager.instance.setSpeakerOutputPreferred(!preferSpeaker);
+      await _setSpeakerOn(!preferSpeaker);
       return;
     }
     final source = await _selectMediaDevice(
