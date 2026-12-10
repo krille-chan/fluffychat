@@ -209,9 +209,6 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         defaultScreenShareCaptureOptions: lk.ScreenShareCaptureOptions(
           useiOSBroadcastExtension: PlatformInfos.isIOS,
         ),
-        defaultAudioOutputOptions: lk.AudioOutputOptions(
-          speakerOn: PlatformInfos.isMobile,
-        ),
         encryption: lk.E2EEOptions(keyProvider: baseKeyProvider),
       ),
     );
