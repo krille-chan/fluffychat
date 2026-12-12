@@ -43,7 +43,7 @@ dependencies:
   flutter_vodozemac: ^0.10.0
   flutter_web_auth_2: ^6.1.0
   flutter_webrtc: ^1.7.0
-  geolocator: ^14.1.2
+  geolocator: ^14.2.0
   go_router: ^18.1.5
   handy_window: ^0.4.2
   highlight: ^0.7.0
