@@ -1798,7 +1798,7 @@
     "commandHint_markasgroup": "Marcáil mar ghrúpa",
     "newSpace": "Spás nua",
     "confirmMatrixId": "Deimhnigh d’ID Maitrís chun do chuntas a scriosadh.",
-    "confirmEventUnpin": "An bhfuil tú cinnte an t-imeacht a dhíphionnáil go buan?",
+    "confirmEventUnpin": "An bhfuil tú cinnte gur mian leat an imeacht a dhíphionáil go buan?",
     "hugContent": "Tugann {senderName} barróg duit",
     "@hugContent": {
         "type": "String",

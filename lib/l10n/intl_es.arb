@@ -1820,7 +1820,7 @@
             }
         }
     },
-    "confirmEventUnpin": "¿Seguro que quiere desfijar permanentemente el evento?",
+    "confirmEventUnpin": "¿Seguro que desea des fijar permanentemente el evento?",
     "youInvitedUser": "📩 Usted invitó a {user}",
     "@youInvitedUser": {
         "placeholders": {
@@ -2538,7 +2538,7 @@
             }
         }
     },
-    "editImage": "Esitar imagen",
+    "editImage": "Editar imagen",
     "@editImage": {
         "type": "String",
         "placeholders": {}
@@ -2862,6 +2862,17 @@
                 "type": "String"
             },
             "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderMessage": "{sender}:{message}",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
                 "type": "String"
             }
         }
