@@ -3,7 +3,9 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'dart:async';
 import 'dart:convert';
+import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:async/async.dart';
@@ -340,7 +342,58 @@ extension MatrixRtcRoomExtension on Room {
     );
   }
 
-  Future<void> leaveMatrixRtcCall() async {
+  /// MSC4140: Schedules our leave on the homeserver, which sends it unless the
+  /// returned timer keeps restarting it, so a crashed client leaves the call.
+  /// Returns null if the homeserver does not support delayed events.
+  Future<DelayedMatrixRtcLeave?> scheduleDelayedMatrixRtcLeave({
+    // Same timings as Element Call uses by default.
+    int delayMs = 18000,
+  }) async {
+    final versions = await client.getVersions();
+    if (versions.unstableFeatures?['org.matrix.msc4140'] != true) return null;
+    final String delayId;
+    try {
+      delayId = await client.setRoomStateWithKeyWithDelay(
+        id,
+        MatrixRtcCallMember.eventType,
+        _ownMatrixRtcMembershipStateKey,
+        delayMs,
+        {},
+      );
+    } on MatrixException catch (e) {
+      // The homeserver caps the delay and tells us its maximum.
+      final maxDelay = e.raw.tryGet<int>('org.matrix.msc4140.max_delay');
+      if (e.raw['org.matrix.msc4140.errcode'] != 'M_MAX_DELAY_EXCEEDED' ||
+          maxDelay == null ||
+          maxDelay >= delayMs) {
+        rethrow;
+      }
+      return scheduleDelayedMatrixRtcLeave(delayMs: maxDelay);
+    }
+    final restartTimer = Timer.periodic(
+      Duration(milliseconds: min(4000, delayMs ~/ 2)),
+      (timer) => client.manageDelayedEvent(delayId, .restart).catchError((e) {
+        Logs().w('Unable to restart delayed leave event', e);
+        // Already sent or cancelled, so there is nothing left to restart.
+        if (e is MatrixException && e.error == MatrixError.M_NOT_FOUND) {
+          timer.cancel();
+        }
+      }),
+    );
+    return (delayId: delayId, restartTimer: restartTimer);
+  }
+
+  Future<void> leaveMatrixRtcCall({DelayedMatrixRtcLeave? delayedLeave}) async {
+    if (delayedLeave != null) {
+      delayedLeave.restartTimer.cancel();
+      try {
+        // Sends the scheduled leave now, so it can not fire after a rejoin.
+        await client.manageDelayedEvent(delayedLeave.delayId, .send);
+        return;
+      } catch (e) {
+        Logs().w('Unable to send delayed leave event', e);
+      }
+    }
     await client.setRoomStateWithKey(
       id,
       MatrixRtcCallMember.eventType,
@@ -349,6 +402,8 @@ extension MatrixRtcRoomExtension on Room {
     );
   }
 }
+
+typedef DelayedMatrixRtcLeave = ({String delayId, Timer restartTimer});
 
 class MatrixRtcCredentials {
   final String url, jwt;

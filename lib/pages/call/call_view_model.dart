@@ -19,6 +19,7 @@ import 'package:fluffychat/utils/position_from_build_context.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter_callkit_incoming/entities/entities.dart';
 import 'package:flutter_callkit_incoming/flutter_callkit_incoming.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart' as rtc;
 import 'package:just_audio/just_audio.dart';
@@ -43,6 +44,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
   DateTime? startTime;
   StreamSubscription? _onCallEncryptionKeysSub, _onCallMembersChanged;
   Timer? _resendCallMemberState;
+  DelayedMatrixRtcLeave? _delayedLeave;
   bool waitForOtherSide = false;
   String? callKitId;
 
@@ -209,9 +211,6 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         defaultScreenShareCaptureOptions: lk.ScreenShareCaptureOptions(
           useiOSBroadcastExtension: PlatformInfos.isIOS,
         ),
-        defaultAudioOutputOptions: lk.AudioOutputOptions(
-          speakerOn: PlatformInfos.isMobile,
-        ),
         encryption: lk.E2EEOptions(keyProvider: baseKeyProvider),
       ),
     );
@@ -227,6 +226,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         final callKitId = this.callKitId;
         if (callKitId != null) {
           await FlutterCallkitIncoming.setCallConnected(callKitId);
+          // The outgoing Telecom connection may not have existed on connect.
+          await _setSpeakerOn(
+            lk.AudioManager.instance.isSpeakerOutputPreferred,
+          );
         }
       }
       _playJoinSound();
@@ -342,13 +345,18 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       final intent =
           room.getActiveMatrixRtcMembers().firstOrNull?.callIntent ??
           (value.localVideoTrack?.muted == false ? .video : .voice);
-      if (PlatformInfos.isMobile) {
-        await lk.AudioManager.instance.setSpeakerOutputPreferred(
-          intent == .video,
-        );
-      }
+      if (PlatformInfos.isMobile) await _setSpeakerOn(intent == .video);
 
       timeline = await room.getTimeline(onInsert: _onNewTimelineEvent);
+      // Scheduled before joining, so a crash right after joining still leaves.
+      _delayedLeave?.restartTimer.cancel();
+      _delayedLeave = await room.scheduleDelayedMatrixRtcLeave().catchError((
+        e,
+        s,
+      ) {
+        Logs().w('Unable to schedule delayed leave event', e, s);
+        return null;
+      });
       final credentials = await room.joinMatrixRtcCall(intent: intent);
       _onCallMembersChanged = room.client.onSync.stream
           .where(
@@ -363,15 +371,18 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           });
       await _createKeyAndShare();
 
-      final startWithVideo =
-          !(value.localVideoTrack?.muted ?? intent == .voice);
-      final startWithAudio = value.startWithAudio;
-      await value.localVideoTrack?.stop();
-      await value.localVideoTrack?.dispose();
-      value.localVideoTrack = null;
       final liveKitRoom = value.room;
       // Call was hung up while we were connecting.
       if (liveKitRoom == null) return;
+      final previewTrack = value.localVideoTrack;
+      value.localVideoTrack = null;
+      previewTrack?.removeListener(notifyListeners);
+      final startWithVideo = !(previewTrack?.muted ?? intent == .voice);
+      final startWithAudio = value.startWithAudio;
+      if (!startWithVideo) {
+        await previewTrack?.stop();
+        await previewTrack?.dispose();
+      }
       await liveKitRoom.connect(
         credentials.url,
         credentials.jwt,
@@ -380,7 +391,10 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
             track: startWithAudio ? await lk.LocalAudioTrack.create() : null,
           ),
           camera: lk.TrackOption(
-            track: startWithVideo ? await _tryCreateCameraTrack() : null,
+            // Reuse the unmuted preview track so the camera does not restart.
+            track: startWithVideo
+                ? previewTrack ?? await _tryCreateCameraTrack()
+                : null,
           ),
         ),
       );
@@ -416,6 +430,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           await FlutterCallkitIncoming.startCall(params);
           callKitId = params.id;
         }
+        await _setSpeakerOn(intent == .video);
       }
       if (playWaitingSound) {
         waitForOtherSide = true;
@@ -455,7 +470,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           await liveKitRoom.dispose();
           value.room = null;
           if (room.ownMatrixRtcMembership != null) {
-            await room.leaveMatrixRtcCall();
+            await room.leaveMatrixRtcCall(delayedLeave: _delayedLeave);
           }
         },
       );
@@ -470,6 +485,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     _onCallEncryptionKeysSub?.cancel();
     _onCallMembersChanged?.cancel();
     _resendCallMemberState?.cancel();
+    _delayedLeave?.restartTimer.cancel();
     timeline?.cancelSubscriptions();
     value.localVideoTrack?.dispose();
     final callKitId = this.callKitId;
@@ -483,7 +499,9 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         liveKitRoom.disconnect();
       }
       liveKitRoom.dispose();
-      room.leaveMatrixRtcCall();
+      if (room.ownMatrixRtcMembership != null) {
+        room.leaveMatrixRtcCall(delayedLeave: _delayedLeave);
+      }
     }
     _audioPlayer.dispose();
     WakelockPlus.disable();
@@ -592,6 +610,18 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     await value.room?.setAudioInputDevice(source);
   }
 
+  /// On Android, Telecom owns the route of a self-managed call and ignores
+  /// LiveKit's routing, so the route must also be set on the Telecom call.
+  Future<void> _setSpeakerOn(bool speakerOn) async {
+    await lk.AudioManager.instance.setSpeakerOutputPreferred(speakerOn);
+    final callKitId = this.callKitId;
+    if (!PlatformInfos.isAndroid || callKitId == null) return;
+    await FlutterCallkitIncoming.setAudioRoute(
+      callKitId,
+      speakerOn ? AudioRoute.speaker : AudioRoute.earpiece,
+    );
+  }
+
   Future<void> selectSpeaker(BuildContext context) async {
     final devices = await lk.Hardware.instance.audioOutputs();
     if (!context.mounted) return;
@@ -625,7 +655,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         ],
       );
       if (toggle == null) return;
-      await lk.AudioManager.instance.setSpeakerOutputPreferred(!preferSpeaker);
+      await _setSpeakerOn(!preferSpeaker);
       return;
     }
     final source = await _selectMediaDevice(

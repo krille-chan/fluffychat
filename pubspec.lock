@@ -569,10 +569,11 @@ packages:
   flutter_callkit_incoming:
     dependency: "direct main"
     description:
-      name: flutter_callkit_incoming
-      sha256: "2d47db2e8d32d333e0352d37b0a4e643f606a54f8a541db17af7c42f18c58318"
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: "77d5fa7b56ea33c8f2f961999a547bb9b1f7dbe4"
+      resolved-ref: "77d5fa7b56ea33c8f2f961999a547bb9b1f7dbe4"
+      url: "https://github.com/JuanCordovaLazo/flutter_callkit_incoming.git"
+    source: git
     version: "3.1.6"
   flutter_driver:
     dependency: transitive

@@ -30,7 +30,11 @@ dependencies:
   file_selector: ^1.1.0
   flutter:
     sdk: flutter
-  flutter_callkit_incoming: ^3.1.6
+  # Use pub.dev again once it has https://github.com/hiennguyen92/flutter_callkit_incoming/pull/875
+  flutter_callkit_incoming:
+    git:
+      url: https://github.com/JuanCordovaLazo/flutter_callkit_incoming.git
+      ref: 77d5fa7b56ea33c8f2f961999a547bb9b1f7dbe4
   flutter_foreground_task: ^11.0.3
   flutter_linkify: ^6.0.0
   flutter_local_notifications: ^23.0.4
