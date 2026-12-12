@@ -6,7 +6,7 @@ A=c[0]
 C=c[59]
 B=a.updateHolder(c[17],B)
 B.ML.prototype={
-gpy(){return"Esitar imagen"},
+gpy(){return"Editar imagen"},
 grD(){return"Rotar a la izquierda"},
 grE(){return"Rotar a la derecha"},
 gkw(){return"Espejo"},
@@ -368,7 +368,7 @@ ghB(){return"Marcar como le\xeddo"},
 goq(){return"Reportar usuario"},
 oj(d,e){return d+" reaccion\xf3 con "+e},
 goc(){return"Anclar a la sala"},
-gmJ(){return"\xbfSeguro que quiere desfijar permanentemente el evento?"},
+gmJ(){return"\xbfSeguro que desea des fijar permanentemente el evento?"},
 ghj(){return"Emojis"},
 glL(){return"Rechazaste la invitaci\xf3n"},
 ghV(){return"Usted se ha unido al chat"},
@@ -744,10 +744,10 @@ gqI(){return"\xbfTambi\xe9n quieres bloquear a este usuario?"},
 gqG(){return"Rechazar y bloquear"},
 q3(d,e){return d+" te ha invitado al chat '"+e+"'."},
 q4(d,e){return d+" te ha invitado al espacio '"+e+"'."},
-fF(d,e){return d+": "+e},
+fF(d,e){return d+":"+e},
 B(d,e){return this.gbx(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.ML,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"ML":{"aW":[]}}'))};
-(a=>{a["ZtQDW4eWjMGp9ZNYTver9+c1hpg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["UERaDOVyYlO3kC9fO9nkJWbLSOM="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_302.part.js.map

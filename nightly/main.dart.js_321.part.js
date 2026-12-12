@@ -368,7 +368,7 @@ ghB(){return"Marc\xe1il mar l\xe9ite"},
 goq(){return"D\xe9an tuairisc ar \xfas\xe1ideoir"},
 oj(d,e){return"D'fhreagair "+d+" le "+e},
 goc(){return"Bior\xe1in chuig an seomra"},
-gmJ(){return"An bhfuil t\xfa cinnte an t-imeacht a dh\xedphionn\xe1il go buan?"},
+gmJ(){return"An bhfuil t\xfa cinnte gur mian leat an imeacht a dh\xedphion\xe1il go buan?"},
 ghj(){return"Emojis"},
 glL(){return"Dhi\xfaltaigh t\xfa don chuireadh"},
 ghV(){return"Chuaigh t\xfa isteach sa chomhr\xe1"},
@@ -750,5 +750,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MS,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MS":{"aW":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["dl3t8R59ekKguDWf6nI+jI28xFw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["myjDz/3GueM6j8ftFMFMu2lOUh8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_321.part.js.map
