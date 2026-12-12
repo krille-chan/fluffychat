@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHO(){return new B.MT(A.dx("hr"))},
+dHW(){return new B.MT(A.dx("hr"))},
 MT:function MT(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Isklju\u010di iz chata"},
 gfY(){return"Isklju\u010den"},
 iJ(d,e){return d+" je isklju\u010dio/la "+e},
 gh_(){return"Blokiraj ure\u0111aj"},
-gcZ(){return"Blokirano"},
-gbW(d){return"Odustani"},
+gd_(){return"Blokirano"},
+gbX(d){return"Odustani"},
 h1(d){return"URI adresa "+d+" se ne mo\u017ee otvoriti"},
 gh2(){return"Promijeni ime ure\u0111aja"},
 iM(d){return d+" je promijenio/la avatar chata"},
@@ -341,7 +341,7 @@ ly(d){return d+" tipka \u2026"},
 lz(d){return"\ud83d\udeaa "+d+" je napustio/la chat"},
 hT(d,e){return d+" ja poslao/la "+e+" doga\u0111aj"},
 ghS(){return"Nepotvr\u0111eno"},
-gdi(){return"Potvr\u0111eno"},
+gdj(){return"Potvr\u0111eno"},
 glC(){return"Pokreni potvr\u0111ivanje"},
 goK(){return"Uspje\u0161no si potvrdio/la!"},
 goL(){return"Potvr\u0111ivanje drugog ra\u010duna"},
@@ -751,5 +751,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MT,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MT":{"aW":[]}}'))};
-(a=>{a["QsM01Qaz7pEwrJhMT8j+LZo25u8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["AxhjOqDccn8adUf6MDWq+jTJBaY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_327.part.js.map

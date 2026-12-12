@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHE(){return new B.MJ(A.dx("et"))},
+dHM(){return new B.MJ(A.dx("et"))},
 MJ:function MJ(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Keela ligip\xe4\xe4s vestlusele"},
 gfY(){return"Ligip\xe4\xe4s vestlusele on keelatud"},
 iJ(d,e){return d+" keelas ligip\xe4\xe4su kasutajale "+e},
 gh_(){return"Blokeeri seade"},
-gcZ(){return"Blokeeritud"},
-gbW(d){return"Katkesta"},
+gd_(){return"Blokeeritud"},
+gbX(d){return"Katkesta"},
 h1(d){return d+" aadressi avamine ei \xf5nnestu"},
 gh2(){return"Muuda seadme nime"},
 iM(d){return d+" muutis vestluse tunnuspilti"},
@@ -341,7 +341,7 @@ ly(d){return d+" kirjutab\u2026"},
 lz(d){return"\ud83d\udeaa"+d+" lahkus vestlusest"},
 hT(d,e){return d+" saatis \u201e"+e+"\u201c t\xfc\xfcpi s\xfcndmuse"},
 ghS(){return"Verifitseerimata"},
-gdi(){return"Verifitseeritud"},
+gdj(){return"Verifitseeritud"},
 glC(){return"Alusta verifitseerimist"},
 goK(){return"Sinu verifitseerimine \xf5nnestus!"},
 goL(){return"Verifitseerin teist kasutajakontot"},
@@ -751,5 +751,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MJ,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MJ":{"aW":[]}}'))};
-(a=>{a["c9rBIiDyt5pqgHD7e7Y6ZBzBdyY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9P864Al+2SU+ZF6od78XKwK2+4Y="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_307.part.js.map

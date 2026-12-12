@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI8(){return new B.Nc(A.dx("sk"))},
+dIg(){return new B.Nc(A.dx("sk"))},
 Nc:function Nc(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Zabanova\u0165 z chatu"},
 gfY(){return"Zabanovan\xfd"},
 iJ(d,e){return d+" zabanoval "+e},
 gh_(){return"Zak\xe1za\u0165 zariadenie"},
-gcZ(){return"Blocked"},
-gbW(d){return"Zru\u0161i\u0165"},
+gd_(){return"Blocked"},
+gbX(d){return"Zru\u0161i\u0165"},
 h1(d){return"Nemo\u017eno otvori\u0165 identifik\xe1tor prostriedku "+d},
 gh2(){return"Zmeni\u0165 n\xe1zov zariadenia"},
 iM(d){return d+" si zmenili sv\xf4j avatar"},
@@ -340,7 +340,7 @@ ly(d){return d+" p\xed\u0161e\u2026"},
 lz(d){return d+" opustili chat"},
 hT(d,e){return d+" poslali udalos\u0165 "+e},
 ghS(){return"Unverified"},
-gdi(){return"Verified"},
+gdj(){return"Verified"},
 glC(){return"Spusti\u0165 verifik\xe1ciu"},
 goK(){return"Verifik\xe1cia bola \xfaspe\u0161n\xe1!"},
 goL(){return"Verifikujem proti\u013eahl\xfd \xfa\u010det"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nc,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"Nc":{"aW":[]}}'))};
-(a=>{a["B3DX2R4/xN34ozQGTUp8ij5YMvo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["y3Lel/QQw4YC5Fodye+9BLgWZEc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_366.part.js.map

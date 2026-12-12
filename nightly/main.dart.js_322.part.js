@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHL(){return new B.MQ(A.dx("gl"))},
+dHT(){return new B.MQ(A.dx("gl"))},
 MQ:function MQ(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Vetar na conversa"},
 gfY(){return"Vetada"},
 iJ(d,e){return d+" vetou a "+e},
 gh_(){return"Bloquear dispositivo"},
-gcZ(){return"Bloqueado"},
-gbW(d){return"Cancelar"},
+gd_(){return"Bloqueado"},
+gbX(d){return"Cancelar"},
 h1(d){return"Non se pode abrir o URI "+d},
 gh2(){return"Cambiar nome do dispositivo"},
 iM(d){return d+" cambiou o avatar da conversa"},
@@ -340,7 +340,7 @@ ly(d){return d+" est\xe1 escribindo\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" deixou a conversa"},
 hT(d,e){return d+" enviou un evento "+e},
 ghS(){return"Sen verificar"},
-gdi(){return"Verificado"},
+gdj(){return"Verificado"},
 glC(){return"Comezar verificaci\xf3n"},
 goK(){return"Verificaches correctamente!"},
 goL(){return"Verificando a outra conta"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MQ,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MQ":{"aW":[]}}'))};
-(a=>{a["UHGCGSzaTHEOySckSw97P2vz7RQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["5meKdhGF2CgBbXbb0iQ6latTEtc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_322.part.js.map

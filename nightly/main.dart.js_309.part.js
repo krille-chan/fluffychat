@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHF(){return new B.MK(A.dx("eu"))},
+dHN(){return new B.MK(A.dx("eu"))},
 MK:function MK(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Txatera batzeko debekua ezarri"},
 gfY(){return"Kanporatuta"},
 iJ(d,e){return d+"(e)k "+e+"(r)i debekua ezarri dio"},
 gh_(){return"Blokeatu gailua"},
-gcZ(){return"Blokeatuta"},
-gbW(d){return"Utzi"},
+gd_(){return"Blokeatuta"},
+gbX(d){return"Utzi"},
 h1(d){return"Ezin da "+d+" URIa ireki"},
 gh2(){return"Aldatu gailuaren izena"},
 iM(d){return d+"(e)k txataren abatarra aldatu du"},
@@ -340,7 +340,7 @@ ly(d){return d+" idazten ari da\u2026"},
 lz(d){return"\ud83d\udeaa "+d+"(e)k txata utzi du"},
 hT(d,e){return d+"(e)k "+e+" gertaera bat bidali du"},
 ghS(){return"Egiaztatu gabe(a)"},
-gdi(){return"Egiaztatuta"},
+gdj(){return"Egiaztatuta"},
 glC(){return"Abiarazi egiaztaketa"},
 goK(){return"Ondo egiaztatu duzu!"},
 goL(){return"Beste kontua egiaztatzen"},
@@ -751,5 +751,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MK,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MK":{"aW":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["Yqg7z7E5MJGIZS7z0v4NJf4UiP8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["p6MZaM7YeL4xEyXcdiU98xbHquU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_309.part.js.map

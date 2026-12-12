@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI0(){return new B.N5(A.dx("nb"))},
+dI8(){return new B.N5(A.dx("nb"))},
 N5:function N5(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Bannlys fra sludring"},
 gfY(){return"Bannlyst"},
 iJ(d,e){return d+" bannlyste "+e},
 gh_(){return"Blokker enhet"},
-gcZ(){return"Blokkert"},
-gbW(d){return"Avbryt"},
+gd_(){return"Blokkert"},
+gbX(d){return"Avbryt"},
 h1(d){return"Kan ikke \xe5pne URI "+d},
 gh2(){return"Endre enhetsnavn"},
 iM(d){return d+" endret sludreavatar"},
@@ -341,7 +341,7 @@ ly(d){return d+" skriver\u2026"},
 lz(d){return d+" har forlatt sludringen"},
 hT(d,e){return d+" sendte en "+e+"-hendelse"},
 ghS(){return"Ikke verifisert"},
-gdi(){return"Verifisert"},
+gdj(){return"Verifisert"},
 glC(){return"Start bekreftelse"},
 goK(){return"Du har bekreftet!"},
 goL(){return"Bekrefter annen konto"},
@@ -751,5 +751,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N5,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"N5":{"aW":[]}}'))};
-(a=>{a["WrlAsaZ3FwKyrT7JIp/EdNCz+gg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WReff/2RQqtssWq58oeV/9MxRxU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

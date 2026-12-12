@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHT(){return new B.MY(A.dx("it"))},
+dI0(){return new B.MY(A.dx("it"))},
 MY:function MY(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Bandisci dalla chat"},
 gfY(){return"Bandito"},
 iJ(d,e){return d+" ha bandito "+e},
 gh_(){return"Blocca dispositivo"},
-gcZ(){return"Bloccato"},
-gbW(d){return"Annulla"},
+gd_(){return"Bloccato"},
+gbX(d){return"Annulla"},
 h1(d){return"Impossibile aprire l'URI "+d},
 gh2(){return"Cambia nome dispositivo"},
 iM(d){return d+" ha cambiato l'avatar della discussione"},
@@ -341,7 +341,7 @@ ly(d){return d+" sta scrivendo\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" ha abbandonato la chat"},
 hT(d,e){return d+" ha inviato un evento "+e},
 ghS(){return"Non verificato"},
-gdi(){return"Verificato"},
+gdj(){return"Verificato"},
 glC(){return"Avvia la verifica"},
 goK(){return"Hai verificato con successo!"},
 goL(){return"Verifica dell'altro account"},
@@ -752,5 +752,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MY,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MY":{"aW":[]}}'))};
-(a=>{a["MOwaQKZTOvXOgjajNM8uh8Y6Ocg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["7qMneWmh77zPXUlEBX6W537UaMk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_344.part.js.map

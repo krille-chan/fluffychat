@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIi(){return new B.Nm(A.dx("uz"))},
+dIq(){return new B.Nm(A.dx("uz"))},
 Nm:function Nm(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Suhbatdan taqiqlash"},
 gfY(){return"Taqiqlangan"},
 iJ(d,e){return d+" taqiqladi "+e+"(ni)"},
 gh_(){return"Qurilmani bloklash"},
-gcZ(){return"Bloklandi"},
-gbW(d){return"Bekor qilish"},
+gd_(){return"Bloklandi"},
+gbX(d){return"Bekor qilish"},
 h1(d){return d+" URIni ochib bo\u02bblmadi"},
 gh2(){return"Qurilma nomini o\u02bbzgartirish"},
 iM(d){return d+" suhbat avatarini o\u02bbzgartirdi"},
@@ -340,7 +340,7 @@ ly(d){return d+" yozmoqda\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" suhbatni tark etdi"},
 hT(d,e){return d+" "+e+" tadbirini yubordi"},
 ghS(){return"Tasdiqlanmagan"},
-gdi(){return"Tasdiqlangan"},
+gdj(){return"Tasdiqlangan"},
 glC(){return"Tasdiqlashni boshlash"},
 goK(){return"Siz tasdiqladingiz!"},
 goL(){return"Boshqa hisob tasdiqlanmoqda"},
@@ -751,5 +751,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.Nm,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"Nm":{"aW":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["hZL2rvD3jFvumNvUTuY6nnoc9Mw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["8xCIZ3FFTWcSsIS0LdUQSd/RgrY="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_378.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHH(){return new B.MM(A.dx("fi"))},
+dHP(){return new B.MM(A.dx("fi"))},
 MM:function MM(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Anna porttikielto keskusteluun"},
 gfY(){return"Porttikiellossa"},
 iJ(d,e){return d+" antoi porttikiellon k\xe4ytt\xe4j\xe4lle "+e},
 gh_(){return"Est\xe4 laite"},
-gcZ(){return"Estetty"},
-gbW(d){return"Peruuta"},
+gd_(){return"Estetty"},
+gbX(d){return"Peruuta"},
 h1(d){return"URI-osoitetta "+d+" ei voida avata"},
 gh2(){return"Vaihda laitteen nime\xe4"},
 iM(d){return d+" muutti keskustelun kuvaa"},
@@ -340,7 +340,7 @@ ly(d){return d+" kirjoittaa\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" poistui keskustelusta"},
 hT(d,e){return d+" l\xe4hetti "+e+"-tapahtuman"},
 ghS(){return"Varmistamaton"},
-gdi(){return"Varmistettu"},
+gdj(){return"Varmistettu"},
 glC(){return"Aloita varmennus"},
 goK(){return"Varmensit onnistuneesti!"},
 goL(){return"Varmistetaan toista tunnusta"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MM,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MM":{"aW":[]}}'))};
-(a=>{a["A+mZdQEISO6sSqa35fHYnz3MFgA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Z3pYZnvyX3iZQ2UM25cwKXKKq30="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_313.part.js.map

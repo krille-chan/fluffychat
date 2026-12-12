@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHW(){return new B.N0(A.dx("kab"))},
+dI3(){return new B.N0(A.dx("kab"))},
 N0:function N0(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Gdel seg adiwenni"},
 gfY(){return"Yettwagdel"},
 iJ(d,e){return d+" yegdel "+e},
 gh_(){return"Sew\u1e25el ibenk"},
-gcZ(){return"Yettusew\u1e25el"},
-gbW(d){return"Sefsex"},
+gd_(){return"Yettusew\u1e25el"},
+gbX(d){return"Sefsex"},
 h1(d){return"Ur yezmir ara ad yeldi URl "+d},
 gh2(){return"Snifel isem n yibenk"},
 iM(d){return d+" yesnifel ava\u1e6dar n udiwenni"},
@@ -340,7 +340,7 @@ ly(d){return d+" la yettaru\u2026"},
 lz(d){return"\ud83d\udeaa"+d+" yeffe\u0263 seg udiwenni"},
 hT(d,e){return d+" yuzen-d tadyant "+e},
 ghS(){return"Ur yettwaselken ara"},
-gdi(){return"Yettwaselken"},
+gdj(){return"Yettwaselken"},
 glC(){return"Bdu Aselken"},
 goK(){return"Yedda uselken-ik\xb7im akken iwata!"},
 goL(){return"Aselken n imi\u1e0danen nni\u1e0den"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N0,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"N0":{"aW":[]}}'))};
-(a=>{a["t5TWam2KM5oKXc2cYtq6xhEBy9g="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Tu/YM/DcsIdhMoeZH+NVWcCse2E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_349.part.js.map

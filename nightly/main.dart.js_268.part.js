@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHw(){return new B.MB(A.dx("ca"))},
+dHE(){return new B.MB(A.dx("ca"))},
 MB:function MB(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Veta del xat"},
 gfY(){return"Vetadi"},
 iJ(d,e){return d+" ha vetat a "+e},
 gh_(){return"Bloca el dispositiu"},
-gcZ(){return"Blocat"},
-gbW(d){return"Cancel\xb7la"},
+gd_(){return"Blocat"},
+gbX(d){return"Cancel\xb7la"},
 h1(d){return"No es pot obrir l\u2019URI "+d},
 gh2(){return"Canvia el nom del dispositiu"},
 iM(d){return d+" ha canviat la imatge del xat"},
@@ -340,7 +340,7 @@ ly(d){return d+" est\xe0 escrivint\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" ha marxat del xat"},
 hT(d,e){return d+" ha enviat un esdeveniment "+e},
 ghS(){return"No verificat"},
-gdi(){return"Verificat"},
+gdj(){return"Verificat"},
 glC(){return"Inicia la verificaci\xf3"},
 goK(){return"T'has verificat correctament!"},
 goL(){return"Verificant un altre compte"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MB,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MB":{"aW":[]}}'))};
-(a=>{a["W04zrPf5A/ba/HvKVh9s3H33xFk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["PkBXyzuLd8ebgbjQJpcwKa3uFJk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_268.part.js.map

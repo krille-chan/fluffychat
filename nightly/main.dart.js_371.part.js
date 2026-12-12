@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIc(){return new B.Ng(A.dx("sv"))},
+dIk(){return new B.Ng(A.dx("sv"))},
 Ng:function Ng(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Bannlys fr\xe5n chatt"},
 gfY(){return"Bannlyst"},
 iJ(d,e){return d+" bannl\xf6s "+e},
 gh_(){return"Blockera Enhet"},
-gcZ(){return"Blockerad"},
-gbW(d){return"Avbryt"},
+gd_(){return"Blockerad"},
+gbX(d){return"Avbryt"},
 h1(d){return"Kan inte \xf6ppna URL "+d},
 gh2(){return"\xc4ndra enhetsnamn"},
 iM(d){return d+" \xe4ndrade sin chatt-avatar"},
@@ -340,7 +340,7 @@ ly(d){return d+" skriver\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" l\xe4mnade chatten"},
 hT(d,e){return d+" skickade en "+e+" h\xe4ndelse"},
 ghS(){return"Ej verifierad"},
-gdi(){return"Verifierad"},
+gdj(){return"Verifierad"},
 glC(){return"Starta verifiering"},
 goK(){return"Du har lyckats verifiera!"},
 goL(){return"Verifiera andra konton"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Ng,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"Ng":{"aW":[]}}'))};
-(a=>{a["qB0rN3Bk9Hwa/wd+stJa4oa5Rkc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2/pdsn7E93XIuHG819G5QUJwHH4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_371.part.js.map

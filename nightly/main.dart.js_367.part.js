@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI9(){return new B.Nd(A.dx("sl"))},
+dIh(){return new B.Nd(A.dx("sl"))},
 Nd:function Nd(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Prepoved klepeta"},
 gfY(){return"Prepovedano"},
 iJ(d,e){return d+" je prepovedan v "+e},
 gh_(){return"Blokirana naprava"},
-gcZ(){return"Blokirano"},
-gbW(d){return"Prekli\u010di"},
+gd_(){return"Blokirano"},
+gbX(d){return"Prekli\u010di"},
 h1(d){return"URI-ja "+d+" ni mogo\u010de odpreti"},
 gh2(){return"Spremenite ime naprave"},
 iM(d){return d+" je spremenil avatar za klepet"},
@@ -340,7 +340,7 @@ ly(d){return d+" is typing\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" left the chat"},
 hT(d,e){return d+" sent a "+e+" event"},
 ghS(){return"Unverified"},
-gdi(){return"Verified"},
+gdj(){return"Verified"},
 glC(){return"Start Verification"},
 goK(){return"You successfully verified!"},
 goL(){return"Verifying other account"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nd,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"Nd":{"aW":[]}}'))};
-(a=>{a["l0vevsUXhSLlJp5eA3QycfI5iiI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["TOsKycVx4tK8R3KAjwpeUrB19Ks="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_367.part.js.map

@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI_(){return new B.N4(A.dx("lv"))},
+dI7(){return new B.N4(A.dx("lv"))},
 N4:function N4(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Izsl\u0113gt no t\u0113rz\u0113\u0161anas"},
 gfY(){return"Izsl\u0113gts"},
 iJ(d,e){return d+" izsl\u0113dza "+e},
 gh_(){return"Liegt ier\u012bci"},
-gcZ(){return"Liegta"},
-gbW(d){return"Atcelt"},
+gd_(){return"Liegta"},
+gbX(d){return"Atcelt"},
 h1(d){return"Nevar atv\u0113rt adresi "+d},
 gh2(){return"Main\u012bt ier\u012bces nosaukumu"},
 iM(d){return d+" nomain\u012bja t\u0113rz\u0113\u0161anas att\u0113lu"},
@@ -341,7 +341,7 @@ ly(d){return d+" raksta\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" pameta t\u0113rz\u0113\u0161anu"},
 hT(d,e){return d+" nos\u016bt\u012bja notikumu "+e},
 ghS(){return"Neapliecin\u0101ta"},
-gdi(){return"Apliecin\u0101ta"},
+gdj(){return"Apliecin\u0101ta"},
 glC(){return"Uzs\u0101kt apliecin\u0101\u0161anu"},
 goK(){return"Apliecin\u0101\u0161ana bija sekm\u012bga."},
 goL(){return"Apliecina citu kontu"},
@@ -754,5 +754,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.N4,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"N4":{"aW":[]}}'))};
-(a=>{a["msC2dOshV/PTO1dTipE3bCE9XzY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["3aniIl1CWa1RZagLgs0iO0BkVqg="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_354.part.js.map

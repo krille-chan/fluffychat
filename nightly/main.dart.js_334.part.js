@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHP(){return new B.MU(A.dx("hu"))},
+dHX(){return new B.MU(A.dx("hu"))},
 MU:function MU(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Kitilt\xe1s a cseveg\xe9sb\u0151l"},
 gfY(){return"Kitiltva"},
 iJ(d,e){return d+" kitiltva "+e+" \xe1ltal"},
 gh_(){return"Eszk\xf6z blokkol\xe1sa"},
-gcZ(){return"Blokkolva"},
-gbW(d){return"M\xe9gse"},
+gd_(){return"Blokkolva"},
+gbX(d){return"M\xe9gse"},
 h1(d){return"Nem siker\xfclt a k\xf6vetkez\u0151 URI megnyit\xe1sa: "+d},
 gh2(){return"Eszk\xf6zn\xe9v m\xf3dos\xedt\xe1sa"},
 iM(d){return d+" m\xf3dos\xedtotta a cseveg\xe9si profilk\xe9p\xe9t"},
@@ -340,7 +340,7 @@ ly(d){return d+" g\xe9pel\u2026"},
 lz(d){return"\ud83d\udeaa "+d+" elhagyta a cseveg\xe9st"},
 hT(d,e){return d+" felhaszn\xe1l\xf3 "+e+" esem\xe9nyt k\xfcld\xf6tt"},
 ghS(){return"Hiteles\xedtetlen"},
-gdi(){return"Hiteles\xedtett"},
+gdj(){return"Hiteles\xedtett"},
 glC(){return"Hiteles\xedt\xe9s megkezd\xe9se"},
 goK(){return"Sikeres hiteles\xedt\xe9s!"},
 goL(){return"M\xe1sik fi\xf3k hiteles\xedt\xe9se"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MU,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MU":{"aW":[]}}'))};
-(a=>{a["xYli4tCX6oH6iXWDW/9R6N95ymI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["VzyWwv6QPfjwO+Fi1VDSgic3qb4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_334.part.js.map

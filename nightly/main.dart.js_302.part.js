@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dHD(){return new B.MI(A.dx("es"))},
+dHL(){return new B.MI(A.dx("es"))},
 MI:function MI(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -66,8 +66,8 @@ gfX(){return"Vetar del chat"},
 gfY(){return"Vetado"},
 iJ(d,e){return d+" vet\xf3 a "+e},
 gh_(){return"Bloquear dispositivo"},
-gcZ(){return"Bloqueado"},
-gbW(d){return"Cancelar"},
+gd_(){return"Bloqueado"},
+gbX(d){return"Cancelar"},
 h1(d){return"No puedo abrir el URI "+d},
 gh2(){return"Cambiar el nombre del dispositivo"},
 iM(d){return d+" cambi\xf3 el icono del chat"},
@@ -340,7 +340,7 @@ ly(d){return d+" est\xe1 escribiendo\u2026"},
 lz(d){return d+" abandon\xf3 el chat"},
 hT(d,e){return d+" envi\xf3 un evento "+e},
 ghS(){return"No verificado"},
-gdi(){return"Verificado"},
+gdj(){return"Verificado"},
 glC(){return"Comenzar verificaci\xf3n"},
 goK(){return"\xa1Has verificado exitosamente!"},
 goL(){return"Verificando la otra cuenta"},
@@ -750,5 +750,5 @@ B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MI,C.aW)})()
 A.ec(b.typeUniverse,JSON.parse('{"MI":{"aW":[]}}'))};
-(a=>{a["1J1Qs7uPkvI7lQgsZhCr5K8W8G8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9WcbTkABf/rQlZU3kgtO76v7FAk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_302.part.js.map
