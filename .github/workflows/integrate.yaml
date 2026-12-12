@@ -184,6 +184,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
+      # Workaround for https://github.com/subosito/flutter-action/issues/408
+      - run: choco install unzip -y 
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
