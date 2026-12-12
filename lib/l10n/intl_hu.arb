@@ -1987,7 +1987,6 @@
     "leaveEmptyToClearStatus": "Hagyja üresen a státusz kitörléséhez.",
     "pleaseEnterYourCurrentPassword": "Kérem adja meg jelenlegi jelszavát",
     "newPassword": "Új jelszó",
-    "addChatOrSubSpace": "Csevegés vagy al-tér hozzáadása",
     "pleaseChooseAStrongPassword": "Kérem válasszon egy erős jelszót",
     "passwordsDoNotMatch": "A jelszavak nem egyeznek",
     "passwordIsWrong": "Hibás a beírt jelszava",
@@ -2165,11 +2164,6 @@
     "changelog": "Változásnapló",
     "sendCanceled": "Küldés visszavonva",
     "noChatsFoundHere": "Itt még nem található csevegés. Kezdjen egy új csevegést valakivel a lenti gomb segítéségvel. ⤵️",
-    "goToSpace": "Ugrás a {space} térre",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "changeTheCanonicalRoomAlias": "Csevegés fő, nyilvános címének változtatása",
     "chatPermissionsDescription": "Adja meg milyen erősségi szint kell egyes csevegési művelethez. A 0, 50 és 100-as szintek általában felhasználókat, moderátorokat és adminisztrátorokat jelölnek de bármilyen szintezés lehetséges.",
     "userLevel": "{level} - Felhasználó",

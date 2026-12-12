@@ -2138,7 +2138,6 @@
     "createNewAddress": "Стварыць новы адрас",
     "joinSpace": "Далучыцца да прасторы",
     "publicSpaces": "Публічныя прасторы",
-    "addChatOrSubSpace": "Дадаць чат ці пад-прастору",
     "thisDevice": "Гэта прылада:",
     "initAppError": "Адбылася памылка пры ініцыялізацыі праграмы",
     "searchIn": "Пошук у чаце \"{chat}\"...",
@@ -2245,11 +2244,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Перайсці да прасторы: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Адзначыць як непрачытанае",
     "userLevel": "{level} - Карыстальнік",

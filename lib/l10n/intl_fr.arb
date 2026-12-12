@@ -1916,7 +1916,6 @@
     "passwordIsWrong": "Votre mot de passe saisi est erroné",
     "joinSpace": "Rejoindre l'espace",
     "publicSpaces": "Espaces publics",
-    "addChatOrSubSpace": "Ajouter une discussion ou un sous-espace",
     "thisDevice": "Cet appareil :",
     "sendReadReceipts": "Envoyer des accusés de réception",
     "sendTypingNotificationsDescription": "Les autres participants à une discussion peuvent voir que vous êtes en train de taper un nouveau message.",
@@ -2117,11 +2116,6 @@
     "wrongRecoveryKey": "Désolé... il ne semble pas s'agir de la bonne clé de récupération.",
     "searchChatsRooms": "Rechercher des #discussions, @utilisateurs/trices...",
     "createGroupAndInviteUsers": "Créer un groupe et inviter des utilisateurs/trices",
-    "goToSpace": "Aller dans l'espace : {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "exportEmotePack": "Exporter le pack d'émoticônes au format .zip",
     "noChatDescriptionYet": "Aucune description de discussion n'a encore été créée.",
     "invite": "Inviter",

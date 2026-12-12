@@ -1991,7 +1991,6 @@
     "passwordsDoNotMatch": "Salasõnad ei klapi omavahel",
     "select": "Vali",
     "pleaseChooseAStrongPassword": "Palun sisesta korralik salasõna",
-    "addChatOrSubSpace": "Lisa vestlus või alamkogukond",
     "leaveEmptyToClearStatus": "Senise oleku eemaldamiseks jäta väärtus tühjaks.",
     "joinSpace": "Liitu kogukonnaga",
     "searchForUsers": "Otsi kasutajat @kasutajanimi ...",
@@ -2147,11 +2146,6 @@
     "noMoreChatsFound": "Rohkem vestlusi ei leidu...",
     "unread": "Lugemata",
     "space": "Kogukond",
-    "goToSpace": "Vaata kogukonda: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Märgi mitteloetuks",
     "userLevel": "{level} - kasutaja",
     "@userLevel": {

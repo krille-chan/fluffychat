@@ -1979,7 +1979,6 @@
     "passwordsDoNotMatch": "كلمات المرور لا تتطابق",
     "select": "اختر",
     "pleaseChooseAStrongPassword": "الرجاء اختيار كلمة مرور قوية",
-    "addChatOrSubSpace": "إضافة دردشة أو مساحة فرعية",
     "leaveEmptyToClearStatus": "اتركه فارغًا لمسح حالتك.",
     "joinSpace": "انضم إلى المساحة",
     "searchForUsers": "ابحث عن @users...",
@@ -2136,11 +2135,6 @@
     "unread": "غير المقروءة",
     "space": "المساحة",
     "markAsUnread": "تحديد كغير مقروء",
-    "goToSpace": "انتقل إلى المساحة: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "userLevel": "{level} - مستخدم",
     "@userLevel": {
         "type": "String",

@@ -1978,7 +1978,6 @@
     "databaseMigrationTitle": "Il database è ottimizzato",
     "searchChatsRooms": "Cerca per #chat, @utenti...",
     "databaseMigrationBody": "Attendere prego. L'operazione potrebbe richiedere un momento.",
-    "addChatOrSubSpace": "Aggiungi chat o sottospazio",
     "publicSpaces": "Spazio pubblico",
     "pleaseEnterYourCurrentPassword": "Per favore inserisci la tua password attuale",
     "passwordIsWrong": "La password inserita è sbagliata",
@@ -2195,11 +2194,6 @@
     "loginWithMatrixId": "Accedi con il Matrix ID",
     "changelog": "Registro delle modifiche",
     "doesNotSeemToBeAValidHomeserver": "Non sembra essere un homeserver compatibile. URL sbagliato?",
-    "goToSpace": "Vai allo spazio: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Contrassegna come non letto",
     "aboutHomeserver": "Informazioni su {homeserver}",
     "@aboutHomeserver": {

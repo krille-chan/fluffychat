@@ -176,12 +176,17 @@ class NewGroupController extends State<NewGroup> {
     }
   }
 
+  Room? get space {
+    final spaceId = widget.spaceId;
+    if (spaceId == null) return null;
+    return Matrix.of(context).client.getRoomById(RoomId(spaceId));
+  }
+
   @override
   void initState() {
-    final spaceId = widget.spaceId;
-    if (spaceId != null) {
-      final space = Matrix.of(context).client.getRoomById(RoomId(spaceId));
-      publicGroup = space?.joinRules == JoinRules.public;
+    final space = this.space;
+    if (space != null) {
+      publicGroup = space.joinRules == JoinRules.public;
     }
     super.initState();
   }

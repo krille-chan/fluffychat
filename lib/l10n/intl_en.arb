@@ -2119,7 +2119,6 @@
     "createNewAddress": "Create new address",
     "joinSpace": "Join space",
     "publicSpaces": "Public spaces",
-    "addChatOrSubSpace": "Add chat or sub space",
     "thisDevice": "This device:",
     "initAppError": "An error occured while init the app",
     "searchIn": "Search in chat \"{chat}\"...",
@@ -2243,11 +2242,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Go to space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Mark as unread",
     "userLevel": "{level} - User",
@@ -2854,6 +2848,15 @@
                 "type": "String"
             },
             "message": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Add",
+    "willBeCreatedInSpace": "Will be created in space {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
                 "type": "String"
             }
         }

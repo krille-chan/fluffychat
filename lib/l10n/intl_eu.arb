@@ -1987,7 +1987,6 @@
     "passwordsDoNotMatch": "Pasahitzak ez datoz bat",
     "select": "Hautatu",
     "pleaseChooseAStrongPassword": "Aukeratu pasahitz sendo bat",
-    "addChatOrSubSpace": "Gehitu txata edo azpi-gunea",
     "leaveEmptyToClearStatus": "Utzi hutsik zure egoera garbitzeko.",
     "joinSpace": "Batu gunera",
     "searchForUsers": "Bilatu @erabiltzaileak…",
@@ -2144,11 +2143,6 @@
     "noMoreChatsFound": "Ez da beste txatik aurkitu...",
     "unread": "Irakurtzeke",
     "space": "Gunea",
-    "goToSpace": "Joan {space} gunera",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Markatu irakurri gabetzat",
     "adminLevel": "{level} - Administratzailea",
     "@adminLevel": {

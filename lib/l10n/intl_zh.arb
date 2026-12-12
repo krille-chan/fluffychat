@@ -1988,7 +1988,6 @@
     "passwordsDoNotMatch": "密码不匹配",
     "select": "选择",
     "pleaseChooseAStrongPassword": "请选择一个强密码",
-    "addChatOrSubSpace": "添加聊天或子空间",
     "leaveEmptyToClearStatus": "留空以清除你的状态。",
     "joinSpace": "加入空间",
     "searchForUsers": "搜索 @用户…",
@@ -2143,11 +2142,6 @@
     "swipeRightToLeftToReply": "从右向左滑动进行回复",
     "noMoreChatsFound": "找不到更多聊天…",
     "space": "空间",
-    "goToSpace": "转到空间：{space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "标为未读",
     "unread": "未读",
     "userLevel": "{level} - 用户",

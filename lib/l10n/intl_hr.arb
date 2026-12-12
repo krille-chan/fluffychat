@@ -1978,7 +1978,6 @@
     "initAppError": "Dogodila se greška prilikom inicijaliziranja aplikacije",
     "hideRedactedMessagesBody": "Ako netko redigira poruku, ta poruka više neće biti vidljiva u chatu.",
     "kickUserDescription": "Korisnik je izbačen iz chata, ali nije isključen. U javnim chatovima se korisnik može ponovo pridružiti u bilo kojem trenutku.",
-    "addChatOrSubSpace": "Dodaj chat ili podpodručje",
     "appLockDescription": "Kada je ne koristiš, zaključaj aplikaciju s PIN kodom",
     "globalChatId": "Globalni ID chata",
     "hideRedactedMessages": "Sakrij redigirane poruke",
@@ -2184,11 +2183,6 @@
                 "type": "String"
             }
         }
-    },
-    "goToSpace": "Idi u prostor: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Označi kao nepročitano",
     "userLevel": "{level} – Korisnik",

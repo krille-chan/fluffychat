@@ -1987,7 +1987,6 @@
     "passwordsDoNotMatch": "Passwörter stimmen nicht überein",
     "select": "Auswählen",
     "pleaseChooseAStrongPassword": "Bitte wähle ein starkes Passwort",
-    "addChatOrSubSpace": "Chat oder Sub-Space hinzufügen",
     "leaveEmptyToClearStatus": "Leer lassen, um den Status zu löschen.",
     "joinSpace": "Space beitreten",
     "searchForUsers": "Suche nach @benutzer ...",
@@ -2142,11 +2141,6 @@
     "unread": "Ungelesen",
     "noMoreChatsFound": "Keine weiteren Chats gefunden ...",
     "space": "Space",
-    "goToSpace": "Geh zum Space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Als ungelesen markieren",
     "swipeRightToLeftToReply": "Wische von rechts nach links zum Antworten",
     "changeGeneralChatSettings": "Allgemeine Chat-Einstellungen ändern",

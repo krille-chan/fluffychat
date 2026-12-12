@@ -1988,7 +1988,6 @@
     "passwordsDoNotMatch": "Паролі відрізняються",
     "select": "Вибрати",
     "pleaseChooseAStrongPassword": "Виберіть надійний пароль",
-    "addChatOrSubSpace": "Додати бесіду або підпростір",
     "leaveEmptyToClearStatus": "Лишіть порожнім, щоб оновити статус.",
     "joinSpace": "Приєднатися до простору",
     "searchForUsers": "Пошук @користувачів...",
@@ -2175,11 +2174,6 @@
     "changeTheCanonicalRoomAlias": "Змінити основну адресу загальнодоступного чату",
     "sendRoomNotifications": "Надсилати сповіщення @room",
     "space": "Простір",
-    "goToSpace": "Перейти до простору: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Позначити непрочитаним",
     "changeTheDescriptionOfTheGroup": "Змінити опис чату",
     "updateInstalled": "🎉 Оновлення {version} встановлено!",

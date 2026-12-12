@@ -7,6 +7,7 @@ import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/new_group/new_group.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
+import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:material_ui/material_ui.dart';
@@ -22,6 +23,7 @@ class NewGroupView extends StatelessWidget {
 
     final avatar = controller.avatar;
     final error = controller.error;
+    final space = controller.space;
     return Scaffold(
       appBar: AppBar(
         leading: Center(
@@ -39,6 +41,25 @@ class NewGroupView extends StatelessWidget {
         child: Column(
           mainAxisSize: .min,
           children: <Widget>[
+            if (space != null)
+              Material(
+                color: theme.colorScheme.tertiaryContainer,
+                child: Center(
+                  child: Padding(
+                    padding: const EdgeInsets.all(8.0),
+                    child: Text(
+                      L10n.of(context).willBeCreatedInSpace(
+                        space.getLocalizedDisplayname(
+                          MatrixLocals(L10n.of(context)),
+                        ),
+                      ),
+                      style: TextStyle(
+                        color: theme.colorScheme.onTertiaryContainer,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: SegmentedButton<CreateGroupType>(

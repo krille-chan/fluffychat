@@ -1986,7 +1986,6 @@
     "passwordsDoNotMatch": "Os contrasinais non concordan",
     "select": "Escolle",
     "pleaseChooseAStrongPassword": "Elixe un contrasinal forte",
-    "addChatOrSubSpace": "Engadir charla ou sub espazo",
     "leaveEmptyToClearStatus": "Deixa baleiro para limpar o teu estado.",
     "joinSpace": "Únete ao espazo",
     "searchForUsers": "Buscar @persoas...",
@@ -2144,11 +2143,6 @@
     "noMoreChatsFound": "Non se atopan máis charlas…",
     "unread": "Sen ler",
     "space": "Espazo",
-    "goToSpace": "Ir ao espazo: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Marcar como non lido",
     "userLevel": "{level} - Usuaria",
     "@userLevel": {

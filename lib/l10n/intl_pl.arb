@@ -2052,11 +2052,6 @@
         "type": "String",
         "count": {}
     },
-    "goToSpace": "Przejdź do przestrzeni {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Oznacz jako nieprzeczytane",
     "moderatorLevel": "{level} - Moderator",
     "@moderatorLevel": {
@@ -2229,7 +2224,6 @@
     "pleaseEnterYourCurrentPassword": "Proszę podać swoje obecne hasło",
     "passwordIsWrong": "Podano niepoprawne hasło",
     "joinSpace": "Dołącz do przestrzeni",
-    "addChatOrSubSpace": "Dodaj czat lub podprzestrzeń",
     "initAppError": "Wystąpił błąd podczas inicjalizacji aplikacji",
     "searchIn": "Szukaj w czacie \"{chat}\"...",
     "@searchIn": {

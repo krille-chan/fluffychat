@@ -1981,7 +1981,6 @@
     "databaseMigrationBody": "Lütfen bekleyin. Bu biraz zaman alabilir.",
     "pleaseEnterYourCurrentPassword": "Lütfen geçerli parolanızı girin",
     "pleaseChooseAStrongPassword": "Lütfen güçlü bir parola seçin",
-    "addChatOrSubSpace": "Sohbet veya alt alan ekle",
     "canceledKeyVerification": "{sender} anahtar doğrulamayı iptal etti",
     "@canceledKeyVerification": {
         "type": "String",
@@ -2142,11 +2141,6 @@
     "files": "Dosyalar",
     "swipeRightToLeftToReply": "Yanıtlamak için sağdan sola kaydır",
     "noMoreChatsFound": "Başka sohbet bulunamadı...",
-    "goToSpace": "Alana git: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "unread": "Okunmadı",
     "markAsUnread": "Okunmadı olarak işaretle",
     "space": "Alan",

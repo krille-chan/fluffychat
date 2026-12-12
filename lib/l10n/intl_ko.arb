@@ -1962,7 +1962,6 @@
     "groupName": "그룹 채팅 이름",
     "commandHint_sendraw": "raw json 전송",
     "pleaseChooseAStrongPassword": "강력한 비밀번호를 사용하세요",
-    "addChatOrSubSpace": "채팅 또는 하위 스페이스 추가",
     "databaseMigrationBody": "잠시만 기다리세요. 시간이 걸릴 수 있습니다.",
     "select": "선택",
     "joinSpace": "스페이스 참가",
@@ -2142,11 +2141,6 @@
     "swipeRightToLeftToReply": "오른쪽에서 왼쪽으로 스와이프해서 답장",
     "unread": "읽지 않은",
     "space": "스페이스",
-    "goToSpace": "스페이스로: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "읽지 않음으로 표시",
     "noMoreChatsFound": "채팅을 찾을 수 없습니다...",
     "moderatorLevel": "{level} - 관리자",

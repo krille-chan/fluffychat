@@ -1999,7 +1999,6 @@
     "leaveEmptyToClearStatus": "Per esborrar el teu estat, deixa-ho en blanc.",
     "select": "Tria",
     "searchForUsers": "Cerca @usuariïs...",
-    "addChatOrSubSpace": "Afegeix un xat o un subespai",
     "sendReadReceipts": "Envia informes de tecleig",
     "sendTypingNotificationsDescription": "Lis altris participants d'un xat poden veure quan estàs teclejant un missatge nou.",
     "incomingMessages": "Missatge d'entrada",
@@ -2088,11 +2087,6 @@
     "noChatsFoundHere": "Encara no hi ha xats. Obre una conversa amb algú picant al botó de sota. ⤵️",
     "knock": "Pica",
     "knocking": "S'està picant",
-    "goToSpace": "Ves a l'espai {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "adminLevel": "{level} - Admin",
     "@adminLevel": {
         "type": "String",

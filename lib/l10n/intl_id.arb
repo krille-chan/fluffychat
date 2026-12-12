@@ -1959,7 +1959,6 @@
     "groupCanBeFoundViaSearch": "Grup dapat dicari melalui pencarian",
     "groupName": "Nama grup",
     "wrongRecoveryKey": "Maaf... ini sepertinya bukan kunci pemulihan yang benar.",
-    "addChatOrSubSpace": "Tambahkan percakapan atau subspace",
     "pleaseChooseAStrongPassword": "Silakan pilih kata sandi yang kuat",
     "joinSpace": "Bergabung ke space",
     "acceptedKeyVerification": "{sender} menerima verifikasi kunci",
@@ -2143,11 +2142,6 @@
     "sendCanceled": "Pengiriman dibatalkan",
     "noChatsFoundHere": "Belum ada chat di sini. Mulai chat baru dengan seseorang menggunakan tombol di bawah. ⤵️",
     "markAsUnread": "Tandai sebagai belum dibaca",
-    "goToSpace": "Pergi ke space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "changeTheChatPermissions": "Ubah perizinan chat",
     "changeTheCanonicalRoomAlias": "Ubah alamat chat publik utama",
     "changeTheVisibilityOfChatHistory": "Ubah keterlihatan riwayat chat",

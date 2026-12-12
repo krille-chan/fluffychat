@@ -1996,7 +1996,6 @@
     },
     "pleaseChooseAStrongPassword": "Vänligen välj ett starkt lösenord",
     "blockUsername": "Ignorera användarnamn",
-    "addChatOrSubSpace": "Lägg till chatt eller underutrymme",
     "groupName": "Gruppnamn",
     "leaveEmptyToClearStatus": "Lämna tom för att ta bort din status.",
     "joinSpace": "Gå med i utrymme",
@@ -2183,11 +2182,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Gå till utrymme:{space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Markera oläst",
     "userLevel": "{level} - Användare",

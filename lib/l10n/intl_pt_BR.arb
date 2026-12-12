@@ -1983,7 +1983,6 @@
     "select": "Selecionar",
     "pleaseChooseAStrongPassword": "Escolha uma senha forte",
     "blockUsername": "Ignorar nome de usuário",
-    "addChatOrSubSpace": "Adicionar conversa ou subespaço",
     "groupName": "Nome do grupo",
     "leaveEmptyToClearStatus": "Deixe em branco para limpar seu estado.",
     "joinSpace": "Entrar no espaço",
@@ -2276,11 +2275,6 @@
                 "type": "int"
             }
         }
-    },
-    "goToSpace": "Ir ao espaço: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "loginWithMatrixId": "Conectar com ID Matrix",
     "calculatingFileSize": "Calculando o tamanho do arquivo...",
