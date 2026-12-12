@@ -8,17 +8,16 @@ import 'dart:convert';
 
 import 'package:collection/collection.dart';
 import 'package:fluffychat/config/app_config.dart';
+import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat_list/active_call_indicator.dart';
-import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
+import 'package:fluffychat/pages/chat_list/space_list_item.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:fluffychat/utils/position_from_build_context.dart';
 import 'package:fluffychat/utils/stream_extension.dart';
-import 'package:fluffychat/utils/string_color.dart';
+import 'package:fluffychat/widgets/adaptive_dialogs/public_room_dialog.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
-import 'package:fluffychat/widgets/hover_builder.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -54,12 +53,17 @@ class SpaceView extends StatefulWidget {
   State<SpaceView> createState() => _SpaceViewState();
 }
 
+class _SpaceState {
+  List<SpaceRoomsChunk$2> children = [];
+  String? nextBatch;
+  bool noMoreRooms = false;
+  bool isLoading = false;
+  bool isExpanded = false;
+}
+
 class _SpaceViewState extends State<SpaceView> {
-  final List<SpaceRoomsChunk$2> _discoveredChildren = [];
+  final Map<String, _SpaceState> _spaceState = {};
   final TextEditingController _filterController = TextEditingController();
-  String? _nextBatch;
-  bool _noMoreRooms = false;
-  bool _isLoading = false;
 
   StreamSubscription? _childStateSub;
 
@@ -74,7 +78,7 @@ class _SpaceViewState extends State<SpaceView> {
               ) ??
               false,
         )
-        .listen(_loadHierarchy);
+        .listen((_) => _loadHierarchy());
     super.initState();
   }
 
@@ -85,18 +89,49 @@ class _SpaceViewState extends State<SpaceView> {
     super.dispose();
   }
 
-  Future<void> _loadHierarchy([_]) async {
-    final matrix = Matrix.of(context);
-    final room = matrix.client.getRoomById(RoomId(widget.spaceId));
-    if (room == null) return;
+  List<TreeSliverNode<SpaceRoomsChunk$2?>> _buildTree(
+    String spaceId, [
+    Set<String> ancestors = const {},
+  ]) {
+    final filter = _filterController.text.trim().toLowerCase();
+    // Space hierarchies may contain cycles:
+    final path = {...ancestors, spaceId};
+    return [
+      ...?_spaceState[spaceId]?.children
+          .where((child) => !path.contains(child.roomId))
+          .where(
+            (child) => (child.name ?? child.canonicalAlias ?? '')
+                .toLowerCase()
+                .contains(filter),
+          )
+          .map(
+            (child) => TreeSliverNode(
+              child,
+              expanded: _spaceState[child.roomId]?.isExpanded == true,
+              children: child.roomType == 'm.space'
+                  ? _buildTree(child.roomId, path)
+                  : null,
+            ),
+          ),
+      if (_spaceState[spaceId]?.noMoreRooms != true ||
+          _spaceState[spaceId]?.isLoading == true)
+        TreeSliverNode(null),
+    ];
+  }
 
-    final cacheKey = 'spaces_history_cache${room.id}';
+  Future<void> _loadHierarchy([RoomId? spaceId]) async {
+    spaceId ??= RoomId(widget.spaceId);
+    final matrix = Matrix.of(context);
+
+    final currentSpaceState = _spaceState[spaceId] ??= _SpaceState();
+
+    final cacheKey = 'spaces_history_cache$spaceId';
     List<String>? cachedChildren;
-    if (_discoveredChildren.isEmpty) {
+    if (currentSpaceState.children.isEmpty) {
       cachedChildren = matrix.store.getStringList(cacheKey);
       if (cachedChildren != null) {
         try {
-          _discoveredChildren.addAll(
+          currentSpaceState.children.addAll(
             cachedChildren.map(
               (jsonString) =>
                   SpaceRoomsChunk$2.fromJson(jsonDecode(jsonString)),
@@ -110,33 +145,36 @@ class _SpaceViewState extends State<SpaceView> {
     }
 
     setState(() {
-      _isLoading = true;
+      currentSpaceState.isExpanded = true;
+      currentSpaceState.isLoading = true;
     });
 
     try {
-      final hierarchy = await room.client.getSpaceHierarchy(
-        widget.spaceId,
+      final hierarchy = await matrix.client.getSpaceHierarchy(
+        spaceId,
         suggestedOnly: false,
         maxDepth: 1,
-        from: _nextBatch,
+        from: currentSpaceState.nextBatch,
       );
       if (!mounted) return;
       setState(() {
-        if (_nextBatch == null) _discoveredChildren.clear();
-        _nextBatch = hierarchy.nextBatch;
-        if (hierarchy.nextBatch == null) {
-          _noMoreRooms = true;
+        if (currentSpaceState.nextBatch == null) {
+          currentSpaceState.children.clear();
         }
-        _discoveredChildren.addAll(
-          hierarchy.rooms.where((room) => room.roomId != widget.spaceId),
+        currentSpaceState.nextBatch = hierarchy.nextBatch;
+        if (hierarchy.nextBatch == null) {
+          currentSpaceState.noMoreRooms = true;
+        }
+        currentSpaceState.children.addAll(
+          hierarchy.rooms.where((room) => room.roomId != spaceId),
         );
-        _isLoading = false;
+        currentSpaceState.isLoading = false;
       });
 
-      if (_nextBatch == null || cachedChildren == null) {
+      if (currentSpaceState.nextBatch == null || cachedChildren == null) {
         matrix.store.setStringList(
           cacheKey,
-          _discoveredChildren
+          currentSpaceState.children
               .map((child) => jsonEncode(child.toJson()))
               .toList(),
         );
@@ -148,32 +186,25 @@ class _SpaceViewState extends State<SpaceView> {
         context,
       ).showSnackBar(SnackBar(content: Text(e.toLocalizedString(context))));
       setState(() {
-        _isLoading = false;
+        currentSpaceState.isLoading = false;
       });
     }
   }
 
-  Future<void> _joinChildRoom(SpaceRoomsChunk$2 item) async {
-    final client = Matrix.of(context).client;
-    final space = client.getRoomById(RoomId(widget.spaceId));
-    final via = space?.spaceChildren
-        .firstWhereOrNull((child) => child.roomId == item.roomId)
-        ?.via;
-    final roomResult = await showFutureLoadingDialog(
-      context: context,
-      future: () async {
-        final waitForRoom = client.waitForRoomInSync(
-          RoomId(item.roomId),
-          join: true,
-        );
-        await client.joinRoom(item.roomId, via: via);
-        await waitForRoom;
-        return client.getRoomById(RoomId(item.roomId))!;
-      },
-    );
-    final room = roomResult.result;
-    if (room != null) widget.onChatTab(room);
-  }
+  void _joinChildRoom(SpaceRoomsChunk$2 item, RoomId spaceId) =>
+      showAdaptiveDialog(
+        context: context,
+        barrierDismissible: true,
+        builder: (c) => PublicRoomDialog(
+          roomAlias: item.canonicalAlias,
+          via: Matrix.of(context).client
+              .getRoomById(spaceId)
+              ?.spaceChildren
+              .firstWhereOrNull((c) => c.roomId == item.roomId)
+              ?.via,
+          chunk: PublishedRoomsChunk.fromJson(item.toJson()),
+        ),
+      );
 
   Future<void> _onSpaceAction(SpaceActions action) async {
     final space = Matrix.of(context).client.getRoomById(RoomId(widget.spaceId));
@@ -211,75 +242,62 @@ class _SpaceViewState extends State<SpaceView> {
 
   Future<void> _showSpaceChildEditMenu(
     BuildContext posContext,
-    String roomId,
+    RoomId roomId,
+    RoomId spaceId,
   ) async {
     final client = Matrix.of(context).client;
-    final space = client.getRoomById(RoomId(widget.spaceId));
-    final room = client.getRoomById(RoomId(roomId));
-    if (space == null) return;
-    final overlay =
-        Overlay.of(posContext).context.findRenderObject() as RenderBox;
-
-    final button = posContext.findRenderObject() as RenderBox;
-
-    final position = RelativeRect.fromRect(
-      Rect.fromPoints(
-        button.localToGlobal(const Offset(0, -65), ancestor: overlay),
-        button.localToGlobal(
-          button.size.bottomRight(Offset.zero) + const Offset(-50, 0),
-          ancestor: overlay,
-        ),
-      ),
-      Offset.zero & overlay.size,
-    );
+    final space = client.getRoomById(spaceId);
+    final room = client.getRoomById(roomId);
 
     final action = await showMenu<SpaceChildAction>(
       context: posContext,
-      position: position,
+      position: posContext.position,
       items: [
         if (room != null && room.membership == Membership.join) ...[
-          PopupMenuItem(
-            value: room.pushRuleState == PushRuleState.notify
-                ? SpaceChildAction.mute
-                : SpaceChildAction.unmute,
-            child: Row(
-              mainAxisSize: .min,
-              children: [
-                Icon(
-                  room.pushRuleState == PushRuleState.notify
-                      ? Icons.notifications_off_outlined
-                      : Icons.notifications_on_outlined,
-                ),
-                const SizedBox(width: 12),
-                Text(
-                  room.pushRuleState == PushRuleState.notify
-                      ? L10n.of(context).muteChat
-                      : L10n.of(context).unmuteChat,
-                ),
-              ],
+          if (!room.isSpace)
+            PopupMenuItem(
+              value: room.pushRuleState == PushRuleState.notify
+                  ? SpaceChildAction.mute
+                  : SpaceChildAction.unmute,
+              child: Row(
+                mainAxisSize: .min,
+                children: [
+                  Icon(
+                    room.pushRuleState == PushRuleState.notify
+                        ? Icons.notifications_off_outlined
+                        : Icons.notifications_on_outlined,
+                  ),
+                  const SizedBox(width: 12),
+                  Text(
+                    room.pushRuleState == PushRuleState.notify
+                        ? L10n.of(context).muteChat
+                        : L10n.of(context).unmuteChat,
+                  ),
+                ],
+              ),
             ),
-          ),
-          PopupMenuItem(
-            value: room.markedUnread
-                ? SpaceChildAction.markAsRead
-                : SpaceChildAction.markAsUnread,
-            child: Row(
-              mainAxisSize: .min,
-              children: [
-                Icon(
-                  room.markedUnread
-                      ? Icons.mark_as_unread
-                      : Icons.mark_as_unread_outlined,
-                ),
-                const SizedBox(width: 12),
-                Text(
-                  room.isUnread
-                      ? L10n.of(context).markAsRead
-                      : L10n.of(context).markAsUnread,
-                ),
-              ],
+          if (!room.isSpace)
+            PopupMenuItem(
+              value: room.markedUnread
+                  ? SpaceChildAction.markAsRead
+                  : SpaceChildAction.markAsUnread,
+              child: Row(
+                mainAxisSize: .min,
+                children: [
+                  Icon(
+                    room.markedUnread
+                        ? Icons.mark_as_unread
+                        : Icons.mark_as_unread_outlined,
+                  ),
+                  const SizedBox(width: 12),
+                  Text(
+                    room.isUnread
+                        ? L10n.of(context).markAsRead
+                        : L10n.of(context).markAsUnread,
+                  ),
+                ],
+              ),
             ),
-          ),
           PopupMenuItem(
             value: SpaceChildAction.leave,
             child: Row(
@@ -300,7 +318,7 @@ class _SpaceViewState extends State<SpaceView> {
             ),
           ),
         ],
-        if (space.canChangeStateEvent(EventTypes.SpaceChild) == true)
+        if (space?.canChangeStateEvent(EventTypes.SpaceChild) == true)
           PopupMenuItem(
             value: SpaceChildAction.removeFromSpace,
             child: Row(
@@ -326,6 +344,7 @@ class _SpaceViewState extends State<SpaceView> {
     if (!mounted) return;
     switch (action) {
       case SpaceChildAction.removeFromSpace:
+        if (space == null) return;
         final consent = await showOkCancelAlertDialog(
           context: context,
           title: L10n.of(context).removeFromSpace,
@@ -339,7 +358,10 @@ class _SpaceViewState extends State<SpaceView> {
         );
         if (result.isError) return;
         if (!mounted) return;
-        _nextBatch = null;
+        _spaceState[spaceId]
+          ?..nextBatch = null
+          ..noMoreRooms = false;
+        _loadHierarchy(spaceId);
         return;
       case SpaceChildAction.mute:
         await showFutureLoadingDialog(
@@ -386,7 +408,6 @@ class _SpaceViewState extends State<SpaceView> {
                   .where((s) => s.hasRoomUpdate)
                   .rateLimit(const Duration(seconds: 1)),
               builder: (context, snapshot) {
-                final filter = _filterController.text.trim().toLowerCase();
                 return CustomScrollView(
                   slivers: [
                     SliverAppBar(
@@ -470,169 +491,88 @@ class _SpaceViewState extends State<SpaceView> {
                         ),
                       ),
                     ),
-                    SliverList.builder(
-                      itemCount: _discoveredChildren.length + 1,
-                      itemBuilder: (context, i) {
-                        if (i == _discoveredChildren.length) {
-                          if (_noMoreRooms) {
-                            return const SizedBox.shrink();
-                          }
+                    TreeSliver<SpaceRoomsChunk$2?>(
+                      tree: _buildTree(widget.spaceId),
+                      treeNodeBuilder: (context, node, _) {
+                        final item = node.content as SpaceRoomsChunk$2?;
+                        final spaceId = RoomId(
+                          (node.parent?.content as SpaceRoomsChunk$2?)
+                                  ?.roomId ??
+                              widget.spaceId,
+                        );
+                        if (item == null) {
+                          final isLoading =
+                              _spaceState[spaceId]?.isLoading == true;
                           return Padding(
                             padding: const EdgeInsets.symmetric(
                               horizontal: 12.0,
                               vertical: 2.0,
                             ),
                             child: TextButton(
-                              onPressed: _isLoading ? null : _loadHierarchy,
-                              child: _isLoading
+                              onPressed: isLoading
+                                  ? null
+                                  : () => _loadHierarchy(spaceId),
+                              child: isLoading
                                   ? const CircularProgressIndicator.adaptive()
                                   : Text(L10n.of(context).loadMore),
                             ),
                           );
                         }
-                        final item = _discoveredChildren[i];
+
                         var joinedRoom = room.client.getRoomById(
                           RoomId(item.roomId),
                         );
-                        final displayname =
-                            item.name ??
-                            item.canonicalAlias ??
-                            joinedRoom?.getLocalizedDisplayname() ??
-                            L10n.of(context).emptyChat;
-                        final avatarUrl = item.avatarUrl ?? joinedRoom?.avatar;
-                        if (!displayname.toLowerCase().contains(filter)) {
-                          return const SizedBox.shrink();
-                        }
-                        if (joinedRoom?.membership == Membership.leave) {
-                          joinedRoom = null;
-                        }
-
+                        if (joinedRoom?.membership == .leave) joinedRoom = null;
+                        final isSpace = item.roomType == 'm.space';
                         return Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 8,
-                            vertical: 1,
+                          padding: EdgeInsets.only(
+                            left: 8.0 * (node.depth ?? 0),
                           ),
-                          child: Material(
-                            borderRadius: BorderRadius.circular(
-                              AppConfig.borderRadius,
-                            ),
-                            clipBehavior: Clip.hardEdge,
-                            color:
-                                joinedRoom != null &&
-                                    widget.activeChat == joinedRoom.id
-                                ? theme.colorScheme.secondaryContainer
-                                : Colors.transparent,
-                            child: HoverBuilder(
-                              builder: (context, hovered) => ListTile(
-                                minTileHeight: 48,
-                                contentPadding: EdgeInsets.only(
-                                  left: 8,
-                                  right: joinedRoom == null ? 0 : 8,
-                                ),
-                                onTap: joinedRoom != null
-                                    ? () => widget.onChatTab(joinedRoom!)
-                                    : () => _joinChildRoom(item),
-                                onLongPress: joinedRoom != null
-                                    ? () => _showSpaceChildEditMenu(
-                                        context,
-                                        item.roomId,
-                                      )
-                                    : null,
-                                leading:
-                                    hovered && (isAdmin || joinedRoom != null)
-                                    ? SizedBox.square(
-                                        dimension: avatarSize,
-                                        child: IconButton(
-                                          splashRadius: avatarSize,
-                                          iconSize: 14,
-                                          style: IconButton.styleFrom(
-                                            foregroundColor: theme
-                                                .colorScheme
-                                                .onTertiaryContainer,
-                                            backgroundColor: theme
-                                                .colorScheme
-                                                .tertiaryContainer,
-                                          ),
-                                          onPressed: () =>
-                                              _showSpaceChildEditMenu(
-                                                context,
-                                                item.roomId,
-                                              ),
-                                          icon: const Icon(Icons.edit_outlined),
-                                        ),
-                                      )
-                                    : Avatar(
-                                        size: avatarSize,
-                                        mxContent: avatarUrl,
-                                        name: '#',
-                                        backgroundColor:
-                                            theme.colorScheme.surfaceContainer,
-                                        textColor:
-                                            item.name?.colorScheme.primary ??
-                                            theme.colorScheme.onSurface,
-                                        shapeBorder: item.roomType == 'm.space'
-                                            ? RoundedSuperellipseBorder(
-                                                side: BorderSide(
-                                                  color: theme
-                                                      .colorScheme
-                                                      .surfaceContainerHighest,
-                                                ),
-                                                borderRadius:
-                                                    BorderRadius.circular(
-                                                      AppConfig.borderRadius /
-                                                          4,
-                                                    ),
-                                              )
-                                            : null,
-                                        borderRadius: item.roomType == 'm.space'
-                                            ? BorderRadius.circular(
-                                                AppConfig.borderRadius / 4,
-                                              )
-                                            : null,
-                                      ),
-                                title: Row(
-                                  children: [
-                                    if (joinedRoom != null &&
-                                        joinedRoom.hasActiveMatrixRtcCall ==
-                                            true)
-                                      Padding(
-                                        padding: const EdgeInsets.only(
-                                          right: 4.0,
-                                        ),
-                                        child: ActiveCallIndicator(
-                                          room: joinedRoom,
-                                        ),
-                                      ),
-                                    Expanded(
-                                      child: Opacity(
-                                        opacity: joinedRoom == null ? 0.5 : 1,
-                                        child: Text(
-                                          displayname,
-                                          maxLines: 1,
-                                          overflow: TextOverflow.ellipsis,
-                                        ),
-                                      ),
+                          child: Builder(
+                            builder: (context) => SpaceListItem(
+                              onTap: () async {
+                                if (isSpace) {
+                                  if (node.isExpanded) {
+                                    setState(() {
+                                      _spaceState[item.roomId]?.isExpanded =
+                                          false;
+                                    });
+                                  } else {
+                                    if (_spaceState[item.roomId] == null) {
+                                      await _loadHierarchy(RoomId(item.roomId));
+                                    }
+                                    setState(() {
+                                      _spaceState[item.roomId]?.isExpanded =
+                                          true;
+                                    });
+                                  }
+                                } else {
+                                  if (joinedRoom != null) {
+                                    widget.onChatTab(joinedRoom);
+                                  } else {
+                                    _joinChildRoom(item, spaceId);
+                                  }
+                                }
+                              },
+                              onLongPress: () => joinedRoom == null
+                                  ? _joinChildRoom(item, spaceId)
+                                  : _showSpaceChildEditMenu(
+                                      context,
+                                      RoomId(item.roomId),
+                                      spaceId,
                                     ),
-                                    if (joinedRoom != null &&
-                                        joinedRoom.pushRuleState !=
-                                            PushRuleState.notify)
-                                      const Padding(
-                                        padding: EdgeInsets.only(left: 4.0),
-                                        child: Icon(
-                                          Icons.notifications_off_outlined,
-                                          size: 16,
-                                        ),
-                                      ),
-                                    if (joinedRoom != null)
-                                      UnreadBubble(room: joinedRoom),
-                                    if (item.roomType == 'm.space')
-                                      Icon(
-                                        Icons.chevron_right_outlined,
-                                        size: 20,
-                                      ),
-                                  ],
-                                ),
-                              ),
+                              joinedRoom: joinedRoom,
+                              activeChat: widget.activeChat,
+                              item: item,
+                              isAdmin: isAdmin,
+                              trailing: isSpace
+                                  ? AnimatedRotation(
+                                      duration: FluffyThemes.animationDuration,
+                                      curve: FluffyThemes.animationCurve,
+                                      turns: node.isExpanded ? 0.25 : 0,
+                                      child: Icon(Icons.chevron_right),
+                                    )
+                                  : null,
                             ),
                           ),
                         );
