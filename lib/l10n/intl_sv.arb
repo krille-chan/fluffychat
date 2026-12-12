@@ -1957,7 +1957,6 @@
     "importNow": "Importera nu",
     "invite": "Bjud in",
     "blockListDescription": "Du kan blockera användare som stör dig. Du kommer inte få några meddelanden eller rum-inbjudningar från användarna på din personliga blocklista.",
-    "createGroupAndInviteUsers": "Skapa en grupp och bjud in användare",
     "initAppError": "Ett problem skedde när appen initierades",
     "thisDevice": "Denna enhet:",
     "publicSpaces": "Offentliga utrymmen",
@@ -1996,7 +1995,6 @@
     },
     "pleaseChooseAStrongPassword": "Vänligen välj ett starkt lösenord",
     "blockUsername": "Ignorera användarnamn",
-    "addChatOrSubSpace": "Lägg till chatt eller underutrymme",
     "groupName": "Gruppnamn",
     "leaveEmptyToClearStatus": "Lämna tom för att ta bort din status.",
     "joinSpace": "Gå med i utrymme",
@@ -2183,11 +2181,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Gå till utrymme:{space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Markera oläst",
     "userLevel": "{level} - Användare",

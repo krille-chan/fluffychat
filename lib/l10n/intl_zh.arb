@@ -1958,7 +1958,6 @@
     "roomUpgradeDescription": "将使用新版聊天室来重新创建当前聊天室。所有参与者都会收到通知以切换到新的聊天室。有关聊天室版本的更多信息，请访问 https://spec.matrix.org/latest/rooms/",
     "kickUserDescription": "该用户会被踢出聊天但没被封禁。在公开聊天中，该用户可以随时重新加入。",
     "blockListDescription": "你可以屏蔽打扰你的用户。你将不会收到来自屏蔽列表中用户的任何消息或聊天室邀请。",
-    "createGroupAndInviteUsers": "创建群组并邀请用户",
     "blockedUsers": "已屏蔽的用户",
     "groupCanBeFoundViaSearch": "可通过搜索找到该群组",
     "noUsersFoundWithQuery": "很遗憾，没有找到有关\"{query}\"的用户。请检查是否输入错误。",
@@ -1988,7 +1987,6 @@
     "passwordsDoNotMatch": "密码不匹配",
     "select": "选择",
     "pleaseChooseAStrongPassword": "请选择一个强密码",
-    "addChatOrSubSpace": "添加聊天或子空间",
     "leaveEmptyToClearStatus": "留空以清除你的状态。",
     "joinSpace": "加入空间",
     "searchForUsers": "搜索 @用户…",
@@ -2143,11 +2141,6 @@
     "swipeRightToLeftToReply": "从右向左滑动进行回复",
     "noMoreChatsFound": "找不到更多聊天…",
     "space": "空间",
-    "goToSpace": "转到空间：{space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "标为未读",
     "unread": "未读",
     "userLevel": "{level} - 用户",

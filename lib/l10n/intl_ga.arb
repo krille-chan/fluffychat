@@ -1701,7 +1701,6 @@
     "noOtherDevicesFound": "Níor aimsíodh aon ghléas eile",
     "inviteGroupChat": "📨 Cuireadh chuig comhrá grúpa",
     "knocking": "Cnagadh",
-    "addChatOrSubSpace": "Cuir comhrá nó fo-spás leis",
     "thisDevice": "An gléas seo:",
     "formattedMessages": "Teachtaireachtaí formáidithe",
     "verifyOtherDevice": "🔐 Fíoraigh gléas eile",
@@ -1879,7 +1878,6 @@
         }
     },
     "searchChatsRooms": "Cuardaigh #chats, @users...",
-    "createGroupAndInviteUsers": "Cruthaigh grúpa agus tabhair cuireadh d'úsáideoirí",
     "groupCanBeFoundViaSearch": "Is féidir teacht ar ghrúpa trí chuardach",
     "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",
     "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",
@@ -1942,11 +1940,6 @@
         }
     },
     "commandHint_unignore": "Unignore an ID maitrís tugtha",
-    "goToSpace": "Téigh go dtí an spás: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Marcáil mar gan léamh",
     "moderatorLevel": "{level} - Modhnóir",
     "@moderatorLevel": {

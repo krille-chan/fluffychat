@@ -29,7 +29,9 @@ class SpaceListItem extends StatelessWidget {
   final Room? joinedRoom;
   final SpaceRoomsChunk$2 item;
   final String? activeChat;
-  final VoidCallback? onTap, onLongPress;
+  final VoidCallback? onTap;
+  final void Function(BuildContext context, [Offset? globalPosition])?
+  onLongPress;
   final bool isAdmin;
   final Widget? trailing;
 
@@ -47,86 +49,97 @@ class SpaceListItem extends StatelessWidget {
     }
     final theme = Theme.of(context);
     const avatarSize = Avatar.defaultSize / 2;
+    final isSpace = item.roomType == 'm.space';
 
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 8),
+      padding: isSpace
+          ? EdgeInsets.zero
+          : const EdgeInsets.symmetric(horizontal: 8),
       child: Material(
-        borderRadius: BorderRadius.circular(AppConfig.borderRadius),
+        borderRadius: isSpace
+            ? null
+            : BorderRadius.circular(AppConfig.borderRadius / 2),
         clipBehavior: Clip.hardEdge,
         color: joinedRoom != null && activeChat == joinedRoom.id
             ? theme.colorScheme.secondaryContainer
             : Colors.transparent,
         child: HoverBuilder(
-          builder: (context, hovered) => ListTile(
-            minTileHeight: 40,
-            contentPadding: EdgeInsets.symmetric(horizontal: 8),
-            onTap: onTap,
-            onLongPress: onLongPress,
-            leading: hovered && (isAdmin || joinedRoom != null)
-                ? SizedBox.square(
-                    dimension: avatarSize,
-                    child: IconButton(
-                      splashRadius: avatarSize,
-                      iconSize: 14,
-                      style: IconButton.styleFrom(
-                        foregroundColor: theme.colorScheme.onTertiaryContainer,
-                        backgroundColor: theme.colorScheme.tertiaryContainer,
-                      ),
-                      onPressed: onLongPress,
-                      icon: const Icon(Icons.edit_outlined),
-                    ),
-                  )
-                : Opacity(
-                    opacity: joinedRoom == null ? 0.5 : 1.0,
-                    child: Avatar(
-                      size: avatarSize,
-                      mxContent: avatarUrl,
-                      name: '#',
-                      backgroundColor: theme.colorScheme.surfaceContainer,
-                      textColor:
-                          item.name?.colorScheme.primary ??
-                          theme.colorScheme.onSurface,
-                      shapeBorder: item.roomType == 'm.space'
-                          ? RoundedSuperellipseBorder(
-                              side: BorderSide(
-                                color:
-                                    theme.colorScheme.surfaceContainerHighest,
-                              ),
-                              borderRadius: BorderRadius.circular(
-                                AppConfig.borderRadius / 4,
-                              ),
-                            )
-                          : null,
-                      borderRadius: item.roomType == 'm.space'
-                          ? BorderRadius.circular(AppConfig.borderRadius / 4)
-                          : null,
-                    ),
-                  ),
-            title: Row(
-              children: [
-                if (joinedRoom != null &&
-                    joinedRoom.hasActiveMatrixRtcCall == true)
-                  Padding(
-                    padding: const EdgeInsets.only(right: 4.0),
-                    child: ActiveCallIndicator(room: joinedRoom),
-                  ),
-                Expanded(
-                  child: Text(
-                    displayname,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                  ),
+          builder: (context, hovered) => GestureDetector(
+            onLongPressStart: (details) =>
+                onLongPress?.call(context, details.globalPosition),
+            onSecondaryTapDown: (details) =>
+                onLongPress?.call(context, details.globalPosition),
+            child: ListTile(
+              minTileHeight: 40,
+              contentPadding: isSpace
+                  ? null
+                  : EdgeInsets.symmetric(horizontal: 8),
+              onTap: onTap,
+              leading: Avatar(
+                size: avatarSize,
+                mxContent: avatarUrl,
+                name: '#',
+                backgroundColor: theme.colorScheme.surfaceContainer,
+                textColor:
+                    item.name?.colorScheme.primary ??
+                    theme.colorScheme.onSurface,
+                shapeBorder: RoundedSuperellipseBorder(
+                  side: BorderSide(color: theme.colorScheme.outlineVariant),
+                  borderRadius: isSpace
+                      ? BorderRadius.circular(AppConfig.borderRadius / 4)
+                      : BorderRadius.circular(avatarSize),
                 ),
-                if (joinedRoom != null &&
-                    joinedRoom.pushRuleState != PushRuleState.notify)
-                  const Padding(
-                    padding: EdgeInsets.only(left: 4.0),
-                    child: Icon(Icons.notifications_off_outlined, size: 16),
+              ),
+              title: Row(
+                children: [
+                  if (joinedRoom != null &&
+                      joinedRoom.hasActiveMatrixRtcCall == true)
+                    Padding(
+                      padding: const EdgeInsets.only(right: 4.0),
+                      child: ActiveCallIndicator(room: joinedRoom),
+                    ),
+                  Expanded(
+                    child: Text(
+                      displayname,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        color: joinedRoom != null
+                            ? null
+                            : theme.colorScheme.outline,
+                        fontWeight: isSpace ? .w500 : null,
+                      ),
+                    ),
                   ),
-                if (joinedRoom != null) UnreadBubble(room: joinedRoom),
-              ],
+                  if (joinedRoom != null &&
+                      joinedRoom.pushRuleState != PushRuleState.notify)
+                    const Padding(
+                      padding: EdgeInsets.only(left: 4.0),
+                      child: Icon(Icons.notifications_off_outlined, size: 16),
+                    ),
+                  if (joinedRoom != null) UnreadBubble(room: joinedRoom),
+                  if (hovered &&
+                      onLongPress != null &&
+                      (isAdmin || joinedRoom != null))
+                    Builder(
+                      builder: (context) => IconButton(
+                        iconSize: 20,
+                        padding: EdgeInsets.zero,
+                        hoverColor: Colors.transparent,
+                        splashColor: Colors.transparent,
+                        mouseCursor: MouseCursor.defer,
+                        constraints: const BoxConstraints(),
+                        style: IconButton.styleFrom(
+                          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                        ),
+                        icon: Icon(Icons.adaptive.more_outlined),
+                        onPressed: () => onLongPress!(context),
+                      ),
+                    ),
+                ],
+              ),
+              trailing: trailing,
             ),
-            trailing: trailing,
           ),
         ),
       ),

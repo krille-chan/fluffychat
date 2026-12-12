@@ -1957,7 +1957,6 @@
     "roomUpgradeDescription": "Vaise recrear a charla coa nova versión da sala. Todas as participantes recibirán unha notificación para que cambien á nova charla. Podes ler máis información acerca das versións das salas en https://spec.matrix.org/latest/rooms/",
     "pleaseEnterANumber": "Escribe un número maior de cero",
     "kickUserDescription": "A usuaria foi expulsada pero non vetada. En conversas públicas a usuaria pode volver cando queira.",
-    "createGroupAndInviteUsers": "Crear un grupo e convidar usuarias",
     "groupCanBeFoundViaSearch": "O grupo pódese atopar ao buscar",
     "noUsersFoundWithQuery": "Lamentamos non atopar ningunha usuaria con \"{query}\". Comproba se está ben escrito.",
     "@noUsersFoundWithQuery": {
@@ -1986,7 +1985,6 @@
     "passwordsDoNotMatch": "Os contrasinais non concordan",
     "select": "Escolle",
     "pleaseChooseAStrongPassword": "Elixe un contrasinal forte",
-    "addChatOrSubSpace": "Engadir charla ou sub espazo",
     "leaveEmptyToClearStatus": "Deixa baleiro para limpar o teu estado.",
     "joinSpace": "Únete ao espazo",
     "searchForUsers": "Buscar @persoas...",
@@ -2144,11 +2142,6 @@
     "noMoreChatsFound": "Non se atopan máis charlas…",
     "unread": "Sen ler",
     "space": "Espazo",
-    "goToSpace": "Ir ao espazo: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Marcar como non lido",
     "userLevel": "{level} - Usuaria",
     "@userLevel": {

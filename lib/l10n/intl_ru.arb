@@ -1944,7 +1944,6 @@
     "blockedUsers": "Заглушённые пользователи",
     "block": "Заглушить",
     "blockUsername": "Игнорировать имя пользователя",
-    "createGroupAndInviteUsers": "Создать и начать приглашать",
     "groupCanBeFoundViaSearch": "Группа может быть найдена поиском",
     "noUsersFoundWithQuery": "К сожалению пользователей с именем \"{query}\" не найдено. Убедитесь, что вы не совершили опечатку.",
     "@noUsersFoundWithQuery": {
@@ -1999,7 +1998,6 @@
             }
         }
     },
-    "addChatOrSubSpace": "Добавить чат или субпространство",
     "sendReadReceipts": "Отправка квитанций о прочтении",
     "verifyOtherUser": "🔐 Подтвердить другого пользователя",
     "verifyOtherDevice": "🔐 Подтвердить другое устройство",
@@ -2142,11 +2140,6 @@
     "unread": "Непрочитанные",
     "space": "Пространство",
     "markAsUnread": "Отметить как непрочитанное",
-    "goToSpace": "Перейти к пространству: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "sendCanceled": "Отправка отменена",
     "noChatsFoundHere": "Не было найдено ни одного чата. Начать с кем-нибудь новый чат можно, нажав кнопку ниже. ⤵️",
     "updateInstalled": "🎉 Обновление {version} успешно установлено!",

@@ -1959,7 +1959,6 @@
     "pleaseEnterYourCurrentPassword": "Lūgums ievadīt savu pašreizējo paroli",
     "publicSpaces": "Publiskas vietas",
     "joinSpace": "Pievienoties vietai",
-    "createGroupAndInviteUsers": "Izveidot kopu un uzaicināt lietotājus",
     "groupCanBeFoundViaSearch": "Kopu var atrast meklēšanā",
     "commandHint_sendraw": "Nosūtīt neapstrādātu JSON",
     "newPassword": "Jauna parole",
@@ -2067,7 +2066,6 @@
             }
         }
     },
-    "addChatOrSubSpace": "Pievienot tērzēšanu vai apakškopienu",
     "formattedMessagesDescription": "Attēlot bagātinātu ziņu saturu, piemēram, ar Markdown iezīmētu treknrakstu.",
     "sessionLostBody": "Sesija ir zaudēta. Lūgums ziņot par šo kļūdu izstrādātājiem {url}. Kļūdas ziņojums ir: {error}",
     "@sessionLostBody": {
@@ -2156,11 +2154,6 @@
                 "type": "int"
             }
         }
-    },
-    "goToSpace": "Doties uz vietu: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "changeGeneralChatSettings": "Mainīt vispārējos tērzēšanas iestatījumus",
     "inviteOtherUsers": "Uzaicināt šajā tērzēšanā citus lietotājus",

@@ -1962,7 +1962,6 @@
     "blockListDescription": "Pots bloquejar usuàrïis que et molestin. No rebràs missatges seus ni invitacions de part seva a cap sala.",
     "pleaseChooseAStrongPassword": "Tria una contrasenya forta",
     "groupName": "Nom del grup",
-    "createGroupAndInviteUsers": "Crea un grup i convida-hi usuàrïis",
     "wrongRecoveryKey": "Malauradament, aquesta clau de recuperació no és la correcta.",
     "sendReadReceiptsDescription": "Lis altris participants d'un xat poden veure quan has llegit un missatge.",
     "yourGlobalUserIdIs": "La teva ID global és: ",
@@ -1999,7 +1998,6 @@
     "leaveEmptyToClearStatus": "Per esborrar el teu estat, deixa-ho en blanc.",
     "select": "Tria",
     "searchForUsers": "Cerca @usuariïs...",
-    "addChatOrSubSpace": "Afegeix un xat o un subespai",
     "sendReadReceipts": "Envia informes de tecleig",
     "sendTypingNotificationsDescription": "Lis altris participants d'un xat poden veure quan estàs teclejant un missatge nou.",
     "incomingMessages": "Missatge d'entrada",
@@ -2088,11 +2086,6 @@
     "noChatsFoundHere": "Encara no hi ha xats. Obre una conversa amb algú picant al botó de sota. ⤵️",
     "knock": "Pica",
     "knocking": "S'està picant",
-    "goToSpace": "Ves a l'espai {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "adminLevel": "{level} - Admin",
     "@adminLevel": {
         "type": "String",

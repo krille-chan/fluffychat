@@ -1948,7 +1948,6 @@
     "learnMore": "تعلم المزيد",
     "roomUpgradeDescription": "سيتم بعد ذلك إعادة إنشاء المحادثة باستخدام إصدار الغرفة الجديد. سيتم إخطار جميع المشاركين بأنهم بحاجة إلى التبديل إلى المحادثة الجديدة. يمكنك معرفة المزيد حول إصدارات الغرف على https://spec.matrix.org/latest/rooms/",
     "kickUserDescription": "يتم طرد المستخدم من المحادثة ولكن لا يتم حظره. في المحادثات العامة، يمكن للمستخدم الانضمام مرة أخرى في أي وقت.",
-    "createGroupAndInviteUsers": "إنشاء مجموعة ودعوة المستخدمين",
     "groupCanBeFoundViaSearch": "يمكن العثور على المجموعة عبر البحث",
     "noUsersFoundWithQuery": "لسوء الحظ، لا يمكن العثور على مستخدم لديه \"{query}\". يرجى التحقق مما إذا كنت قد ارتكبت خطأ كتابي.",
     "@noUsersFoundWithQuery": {
@@ -1979,7 +1978,6 @@
     "passwordsDoNotMatch": "كلمات المرور لا تتطابق",
     "select": "اختر",
     "pleaseChooseAStrongPassword": "الرجاء اختيار كلمة مرور قوية",
-    "addChatOrSubSpace": "إضافة دردشة أو مساحة فرعية",
     "leaveEmptyToClearStatus": "اتركه فارغًا لمسح حالتك.",
     "joinSpace": "انضم إلى المساحة",
     "searchForUsers": "ابحث عن @users...",
@@ -2136,11 +2134,6 @@
     "unread": "غير المقروءة",
     "space": "المساحة",
     "markAsUnread": "تحديد كغير مقروء",
-    "goToSpace": "انتقل إلى المساحة: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "userLevel": "{level} - مستخدم",
     "@userLevel": {
         "type": "String",

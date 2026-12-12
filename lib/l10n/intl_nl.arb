@@ -2090,7 +2090,6 @@
             }
         }
     },
-    "createGroupAndInviteUsers": "Maak groep en nodig personen uit",
     "chatCanBeDiscoveredViaSearchOnServer": "Chat kan worden gevonden via een zoekopdracht op {server}",
     "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",
@@ -2118,7 +2117,6 @@
     "pleaseChooseAStrongPassword": "Kies a.j.b. een sterk wachtwoord",
     "select": "Selecteer",
     "leaveEmptyToClearStatus": "Laat leeg om jouw status te herstellen.",
-    "addChatOrSubSpace": "Voeg chat of subspace toe",
     "pleaseEnterYourCurrentPassword": "Vul je huidige wachtwoord in",
     "passwordsDoNotMatch": "Wachtwoorden komen niet overeen",
     "thisDevice": "Dit apparaat:",
@@ -2212,11 +2210,6 @@
                 "type": "String"
             }
         }
-    },
-    "goToSpace": "Ga naar space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "contactServerSecurity": "Contact opnemen met serverbeveiliger",
     "newChatRequest": "📩 Nieuw chat verzoek",

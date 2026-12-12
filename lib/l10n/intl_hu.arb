@@ -1987,7 +1987,6 @@
     "leaveEmptyToClearStatus": "Hagyja üresen a státusz kitörléséhez.",
     "pleaseEnterYourCurrentPassword": "Kérem adja meg jelenlegi jelszavát",
     "newPassword": "Új jelszó",
-    "addChatOrSubSpace": "Csevegés vagy al-tér hozzáadása",
     "pleaseChooseAStrongPassword": "Kérem válasszon egy erős jelszót",
     "passwordsDoNotMatch": "A jelszavak nem egyeznek",
     "passwordIsWrong": "Hibás a beírt jelszava",
@@ -2079,7 +2078,6 @@
     "stickers": "Matricák",
     "discover": "Felfedezés",
     "groupName": "Csoport név",
-    "createGroupAndInviteUsers": "Hozzon létre egy csoportot és hívjon meg felhasználókat",
     "groupCanBeFoundViaSearch": "A csoportokat kereséssel találhatja meg",
     "verifyOtherUserDescription": "Ha megerősít egy másik felhasználót, akkor teljesen biztos lehet abban kivel cseveg. 💪\n\nA megerősítési folyamat kezdetekor megjelenik egy felugró ablak mindkettőjüknél. Ekkor egy hangulatjel vagy szám sor összehasonlítási folyamat veszi kezdetét.\n\nA legpraktikusabb módja ennek, hogy találkozzanak, vagy videó hívás során beszéljék meg. 👭",
     "verifyOtherDeviceDescription": "Amikor egy másik eszközt hitelesít, az eszközök kulcsokat cserélnek egymás között, ezáltal növelve az összbiztonságot. 💪 Amikor megkezdődik a folyamat, mind a két eszközön megjelenik egy felugró üzenet. Hangulatjelek és számok sorozata fog megjelenni, amit össze tud hasonlítani a két eszközön. Érdemes tehát mind a két eszközt a közelben tartani. 🤳",
@@ -2165,11 +2163,6 @@
     "changelog": "Változásnapló",
     "sendCanceled": "Küldés visszavonva",
     "noChatsFoundHere": "Itt még nem található csevegés. Kezdjen egy új csevegést valakivel a lenti gomb segítéségvel. ⤵️",
-    "goToSpace": "Ugrás a {space} térre",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "changeTheCanonicalRoomAlias": "Csevegés fő, nyilvános címének változtatása",
     "chatPermissionsDescription": "Adja meg milyen erősségi szint kell egyes csevegési művelethez. A 0, 50 és 100-as szintek általában felhasználókat, moderátorokat és adminisztrátorokat jelölnek de bármilyen szintezés lehetséges.",
     "userLevel": "{level} - Felhasználó",

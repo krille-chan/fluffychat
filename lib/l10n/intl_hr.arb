@@ -1945,7 +1945,6 @@
     "pleaseEnterANumber": "Upiši broj veći od 0",
     "pushNotificationsNotAvailable": "Automatsko slanje obavijesti nije dostupno",
     "learnMore": "Saznaj više",
-    "createGroupAndInviteUsers": "Stvori grupu i pozovi korisnike",
     "blockedUsers": "Blokirani korisnici",
     "groupCanBeFoundViaSearch": "Grupa se može pronaći putem pretrage",
     "block": "Blokiraj",
@@ -1978,7 +1977,6 @@
     "initAppError": "Dogodila se greška prilikom inicijaliziranja aplikacije",
     "hideRedactedMessagesBody": "Ako netko redigira poruku, ta poruka više neće biti vidljiva u chatu.",
     "kickUserDescription": "Korisnik je izbačen iz chata, ali nije isključen. U javnim chatovima se korisnik može ponovo pridružiti u bilo kojem trenutku.",
-    "addChatOrSubSpace": "Dodaj chat ili podpodručje",
     "appLockDescription": "Kada je ne koristiš, zaključaj aplikaciju s PIN kodom",
     "globalChatId": "Globalni ID chata",
     "hideRedactedMessages": "Sakrij redigirane poruke",
@@ -2184,11 +2182,6 @@
                 "type": "String"
             }
         }
-    },
-    "goToSpace": "Idi u prostor: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Označi kao nepročitano",
     "userLevel": "{level} – Korisnik",

@@ -2101,7 +2101,6 @@
     "searchChatsRooms": "Search for #chats, @users...",
     "nothingFound": "Nothing found...",
     "groupName": "Group name",
-    "createGroupAndInviteUsers": "Create a group and invite users",
     "groupCanBeFoundViaSearch": "Group can be found via search",
     "wrongRecoveryKey": "Sorry... this does not seem to be the correct recovery key.",
     "commandHint_sendraw": "Send raw json",
@@ -2119,7 +2118,6 @@
     "createNewAddress": "Create new address",
     "joinSpace": "Join space",
     "publicSpaces": "Public spaces",
-    "addChatOrSubSpace": "Add chat or sub space",
     "thisDevice": "This device:",
     "initAppError": "An error occured while init the app",
     "searchIn": "Search in chat \"{chat}\"...",
@@ -2243,11 +2241,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Go to space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Mark as unread",
     "userLevel": "{level} - User",
@@ -2855,6 +2848,24 @@
             },
             "message": {
                 "type": "String"
+            }
+        }
+    },
+    "add": "Add",
+    "willBeCreatedInSpace": "Will be created in space {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "New group",
+    "countUsersSelected": "{count} users selected.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
             }
         }
     }

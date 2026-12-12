@@ -2039,7 +2039,6 @@
     "searchChatsRooms": "جستجو برای #چت ها، @کاربران...",
     "nothingFound": "چیزی پیدا نشد...",
     "groupName": "نام گروه",
-    "createGroupAndInviteUsers": "ساختن گروه و دعوت کاربران",
     "groupCanBeFoundViaSearch": "گروه با جستجو قابل یافتن است",
     "wrongRecoveryKey": "متأسفیم... به نظر میرسد این کلید بازیابی درست نباشد.",
     "commandHint_sendraw": "فرستادن json خام",
@@ -2057,7 +2056,6 @@
     "createNewAddress": "ساختن نشانی جدید",
     "joinSpace": "پیوستن به فضا",
     "publicSpaces": "فضاهای عمومی",
-    "addChatOrSubSpace": "افزودن چت یا زیرفضا",
     "thisDevice": "این دستگاه:",
     "searchIn": "جستجو در چت «{chat}»...",
     "@searchIn": {
@@ -2180,11 +2178,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "رفتن به فضا: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "علامت‌گذاری به‌عنوان خوانده‌نشده",
     "userLevel": "{level} - کاربر",

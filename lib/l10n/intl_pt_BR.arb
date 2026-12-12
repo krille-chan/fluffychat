@@ -1957,7 +1957,6 @@
     "kickUserDescription": "O usuário foi expulso da conversa, mas não banido. Em conversas públicas, o usuário pode entrar novamente a qualquer momento.",
     "invite": "Convidar",
     "blockListDescription": "Você pode bloquear usuários que estejam te perturbando. Você não receberá mensagens ou convites de usuários na sua lista pessoal de bloqueios.",
-    "createGroupAndInviteUsers": "Criar um grupo e convidar pessoas",
     "thisDevice": "Este dispositivo:",
     "publicSpaces": "Espaços públicos",
     "blockedUsers": "Usuários bloqueados",
@@ -1983,7 +1982,6 @@
     "select": "Selecionar",
     "pleaseChooseAStrongPassword": "Escolha uma senha forte",
     "blockUsername": "Ignorar nome de usuário",
-    "addChatOrSubSpace": "Adicionar conversa ou subespaço",
     "groupName": "Nome do grupo",
     "leaveEmptyToClearStatus": "Deixe em branco para limpar seu estado.",
     "joinSpace": "Entrar no espaço",
@@ -2276,11 +2274,6 @@
                 "type": "int"
             }
         }
-    },
-    "goToSpace": "Ir ao espaço: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "loginWithMatrixId": "Conectar com ID Matrix",
     "calculatingFileSize": "Calculando o tamanho do arquivo...",

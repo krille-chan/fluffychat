@@ -1959,7 +1959,6 @@
     "blockListDescription": "Puoi bloccare gli utenti che ti disturbano. Non sarai più in grado di ricevere messaggi o inviti alle stanze dalle persone che hai bloccato.",
     "blockedUsers": "Utenti bloccati",
     "blockUsername": "Nome utente da ignorare",
-    "createGroupAndInviteUsers": "Crea un gruppo e invita gli utenti",
     "groupCanBeFoundViaSearch": "Il gruppo può essere cercato",
     "noUsersFoundWithQuery": "Sfortunatamente non è stato trovato nessun utente con \"{query}\". Per favore controlla se hai fatto un errore di battitura.",
     "@noUsersFoundWithQuery": {
@@ -1978,7 +1977,6 @@
     "databaseMigrationTitle": "Il database è ottimizzato",
     "searchChatsRooms": "Cerca per #chat, @utenti...",
     "databaseMigrationBody": "Attendere prego. L'operazione potrebbe richiedere un momento.",
-    "addChatOrSubSpace": "Aggiungi chat o sottospazio",
     "publicSpaces": "Spazio pubblico",
     "pleaseEnterYourCurrentPassword": "Per favore inserisci la tua password attuale",
     "passwordIsWrong": "La password inserita è sbagliata",
@@ -2195,11 +2193,6 @@
     "loginWithMatrixId": "Accedi con il Matrix ID",
     "changelog": "Registro delle modifiche",
     "doesNotSeemToBeAValidHomeserver": "Non sembra essere un homeserver compatibile. URL sbagliato?",
-    "goToSpace": "Vai allo spazio: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Contrassegna come non letto",
     "aboutHomeserver": "Informazioni su {homeserver}",
     "@aboutHomeserver": {

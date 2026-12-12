@@ -1957,7 +1957,6 @@
     "roomUpgradeDescription": "Der Chat wird dann mit der neuen Raumversion neu erstellt. Alle Teilnehmer werden benachrichtigt, dass sie zum neuen Chat wechseln müssen. Mehr über Raumversionen erfährst du unter https://spec.matrix.org/latest/rooms/",
     "kickUserDescription": "Der Benutzer wird aus dem Chat geworfen, aber nicht gebannt. In öffentlichen Chats kann der Benutzer jederzeit wieder beitreten.",
     "blockListDescription": "Du kannst Benutzer blockieren, die dich stören. Von Benutzern auf deiner persönlichen Blocklierliste kannst du keine Nachrichten oder Raumeinladungen mehr erhalten.",
-    "createGroupAndInviteUsers": "Gruppe erstellen und Nutzer einladen",
     "blockedUsers": "Blockierte Benutzer",
     "groupCanBeFoundViaSearch": "Gruppe kann über die Suche gefunden werden",
     "noUsersFoundWithQuery": "Leider konnte mit \"{query}\" kein Benutzer gefunden werden. Bitte schau nach, ob dir ein Tippfehler unterlaufen ist.",
@@ -1987,7 +1986,6 @@
     "passwordsDoNotMatch": "Passwörter stimmen nicht überein",
     "select": "Auswählen",
     "pleaseChooseAStrongPassword": "Bitte wähle ein starkes Passwort",
-    "addChatOrSubSpace": "Chat oder Sub-Space hinzufügen",
     "leaveEmptyToClearStatus": "Leer lassen, um den Status zu löschen.",
     "joinSpace": "Space beitreten",
     "searchForUsers": "Suche nach @benutzer ...",
@@ -2142,11 +2140,6 @@
     "unread": "Ungelesen",
     "noMoreChatsFound": "Keine weiteren Chats gefunden ...",
     "space": "Space",
-    "goToSpace": "Geh zum Space: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Als ungelesen markieren",
     "swipeRightToLeftToReply": "Wische von rechts nach links zum Antworten",
     "changeGeneralChatSettings": "Allgemeine Chat-Einstellungen ändern",

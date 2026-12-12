@@ -17,12 +17,12 @@ import 'package:fluffychat/utils/error_reporter.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:fluffychat/utils/position_from_build_context.dart';
 import 'package:fluffychat/utils/show_scaffold_dialog.dart';
 import 'package:fluffychat/utils/show_update_snackbar.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_modal_action_popup.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/share_scaffold_dialog.dart';
 import 'package:flutter/services.dart';
@@ -510,22 +510,26 @@ class ChatListController extends State<ChatList>
     Room room,
     BuildContext posContext, [
     Room? space,
+    Offset? globalPosition,
   ]) async {
-    final overlay =
-        Overlay.of(posContext).context.findRenderObject() as RenderBox;
-
-    final button = posContext.findRenderObject() as RenderBox;
-
-    final position = RelativeRect.fromRect(
-      Rect.fromPoints(
-        button.localToGlobal(const Offset(0, -65), ancestor: overlay),
-        button.localToGlobal(
-          button.size.bottomRight(Offset.zero) + const Offset(-50, 0),
-          ancestor: overlay,
+    final RelativeRect position;
+    if (globalPosition != null) {
+      position = posContext.positionAt(globalPosition);
+    } else {
+      final overlay =
+          Overlay.of(posContext).context.findRenderObject() as RenderBox;
+      final button = posContext.findRenderObject() as RenderBox;
+      position = RelativeRect.fromRect(
+        Rect.fromPoints(
+          button.localToGlobal(const Offset(0, -65), ancestor: overlay),
+          button.localToGlobal(
+            button.size.bottomRight(Offset.zero) + const Offset(-50, 0),
+            ancestor: overlay,
+          ),
         ),
-      ),
-      Offset.zero & overlay.size,
-    );
+        Offset.zero & overlay.size,
+      );
+    }
 
     final spacesWithPowerLevels = room.client.rooms
         .where(
@@ -537,28 +541,10 @@ class ChatListController extends State<ChatList>
         )
         .toList();
 
-    var action = await showMenu<ChatContextAction>(
+    final action = await showMenu<ChatContextAction>(
       context: posContext,
       position: position,
       items: [
-        if (space != null)
-          PopupMenuItem(
-            value: ChatContextAction.goToSpace,
-            child: Row(
-              mainAxisSize: .min,
-              children: [
-                Avatar(
-                  mxContent: space.avatar,
-                  size: Avatar.defaultSize / 2,
-                  name: space.getLocalizedDisplayname(),
-                ),
-                const SizedBox(width: 12),
-                Text(
-                  L10n.of(context).goToSpace(space.getLocalizedDisplayname()),
-                ),
-              ],
-            ),
-          ),
         if (room.membership == Membership.join) ...[
           PopupMenuItem(
             value: ChatContextAction.mute,
@@ -617,6 +603,64 @@ class ChatListController extends State<ChatList>
               ),
             ),
         ],
+
+        if (!room.isFavourite)
+          PopupMenuItem(
+            value: ChatContextAction.lowPriority,
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                Icon(
+                  room.isLowPriority
+                      ? Icons.low_priority
+                      : Icons.low_priority_outlined,
+                ),
+                const SizedBox(width: 12),
+                Text(
+                  room.isLowPriority
+                      ? L10n.of(context).unsetLowPriority
+                      : L10n.of(context).setLowPriority,
+                ),
+              ],
+            ),
+          ),
+        if (activeTag == null)
+          PopupMenuItem(
+            value: ChatContextAction.addTag,
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                Icon(Icons.bookmark_add_outlined),
+                const SizedBox(width: 12),
+                Text(L10n.of(context).addTag),
+              ],
+            ),
+          )
+        else
+          PopupMenuItem(
+            value: ChatContextAction.removeTag,
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                Icon(Icons.bookmark_remove_outlined),
+                const SizedBox(width: 12),
+                Text(L10n.of(context).removeTag),
+              ],
+            ),
+          ),
+        if (spacesWithPowerLevels.isNotEmpty)
+          PopupMenuItem(
+            value: ChatContextAction.addToSpace,
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                const Icon(Icons.group_work_outlined),
+                const SizedBox(width: 12),
+                Text(L10n.of(context).addToSpace),
+              ],
+            ),
+          ),
+        PopupMenuDivider(),
         PopupMenuItem(
           value: ChatContextAction.leave,
           child: Row(
@@ -658,93 +702,13 @@ class ChatListController extends State<ChatList>
               ],
             ),
           ),
-        if (room.membership == Membership.join)
-          PopupMenuItem(
-            value: ChatContextAction.showMore,
-            child: Row(
-              mainAxisSize: .min,
-              children: [
-                Icon(Icons.adaptive.more_outlined),
-                const SizedBox(width: 12),
-                Text(L10n.of(context).more),
-              ],
-            ),
-          ),
       ],
     );
-    if (!posContext.mounted || !mounted) return;
-    if (action == ChatContextAction.showMore) {
-      action = await showMenu<ChatContextAction>(
-        context: posContext,
-        position: position,
-        items: [
-          if (!room.isFavourite)
-            PopupMenuItem(
-              value: ChatContextAction.lowPriority,
-              child: Row(
-                mainAxisSize: .min,
-                children: [
-                  Icon(
-                    room.isLowPriority
-                        ? Icons.low_priority
-                        : Icons.low_priority_outlined,
-                  ),
-                  const SizedBox(width: 12),
-                  Text(
-                    room.isLowPriority
-                        ? L10n.of(context).unsetLowPriority
-                        : L10n.of(context).setLowPriority,
-                  ),
-                ],
-              ),
-            ),
-          if (activeTag == null)
-            PopupMenuItem(
-              value: ChatContextAction.addTag,
-              child: Row(
-                mainAxisSize: .min,
-                children: [
-                  Icon(Icons.bookmark_add_outlined),
-                  const SizedBox(width: 12),
-                  Text(L10n.of(context).addTag),
-                ],
-              ),
-            )
-          else
-            PopupMenuItem(
-              value: ChatContextAction.removeTag,
-              child: Row(
-                mainAxisSize: .min,
-                children: [
-                  Icon(Icons.bookmark_remove_outlined),
-                  const SizedBox(width: 12),
-                  Text(L10n.of(context).removeTag),
-                ],
-              ),
-            ),
-          if (spacesWithPowerLevels.isNotEmpty)
-            PopupMenuItem(
-              value: ChatContextAction.addToSpace,
-              child: Row(
-                mainAxisSize: .min,
-                children: [
-                  const Icon(Icons.group_work_outlined),
-                  const SizedBox(width: 12),
-                  Text(L10n.of(context).addToSpace),
-                ],
-              ),
-            ),
-        ],
-      );
-    }
 
     if (action == null) return;
     if (!mounted) return;
 
     switch (action) {
-      case ChatContextAction.goToSpace:
-        setActiveSpace(space!.id);
-        return;
       case ChatContextAction.favorite:
         await showFutureLoadingDialog(
           context: context,
@@ -859,8 +823,6 @@ class ChatListController extends State<ChatList>
           future: () => room.removeTag(activeTag!),
         );
         return;
-      case ChatContextAction.showMore:
-        throw ('Should not be handled!');
     }
   }
 
@@ -1081,7 +1043,6 @@ class ChatListController extends State<ChatList>
 enum EditBundleAction { addToBundle, removeFromBundle }
 
 enum ChatContextAction {
-  goToSpace,
   favorite,
   lowPriority,
   addTag,
@@ -1091,5 +1052,4 @@ enum ChatContextAction {
   leave,
   addToSpace,
   block,
-  showMore,
 }

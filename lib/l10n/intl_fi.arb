@@ -2060,7 +2060,6 @@
     "searchChatsRooms": "Hae #pikakeskustelut, @käyttäjät...",
     "nothingFound": "Mitään ei löytynyt...",
     "groupName": "Ryhmän nimi",
-    "createGroupAndInviteUsers": "Luo ryhmä ja kutsu käyttäjiä",
     "groupCanBeFoundViaSearch": "Ryhmä löytyy haun kautta",
     "wrongRecoveryKey": "Pahoittelut... tämä ei vaikuta olevan oikea palautusavain.",
     "commandHint_sendraw": "Lähetä raaka JSON",
@@ -2071,7 +2070,6 @@
     "createNewAddress": "Luo uusi osoite",
     "joinSpace": "Liity tilaan",
     "publicSpaces": "Julkiset tilat",
-    "addChatOrSubSpace": "Lisää pikakeskustelu tai alitila",
     "initAppError": "Sovelluksen alustamisessa tapahtui virhe",
     "searchIn": "Hae keskustelusta \"{chat}\"...",
     "@searchIn": {
@@ -2192,11 +2190,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Siirry tilaan: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Merkitse lukemattomaksi",
     "userLevel": "{level} - Käyttäjä",

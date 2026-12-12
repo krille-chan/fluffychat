@@ -2121,7 +2121,6 @@
     "searchChatsRooms": "Пошук #чатаў, @карыстальнікаў...",
     "nothingFound": "Нічога не знойдзена...",
     "groupName": "Назва групы",
-    "createGroupAndInviteUsers": "Стварыць групу і запрасіць карыстальнікаў",
     "groupCanBeFoundViaSearch": "Група можа быць знойдзена праз пошук",
     "commandHint_sendraw": "Даслаць толькі json",
     "databaseMigrationTitle": "База даных аптымізавана",
@@ -2138,7 +2137,6 @@
     "createNewAddress": "Стварыць новы адрас",
     "joinSpace": "Далучыцца да прасторы",
     "publicSpaces": "Публічныя прасторы",
-    "addChatOrSubSpace": "Дадаць чат ці пад-прастору",
     "thisDevice": "Гэта прылада:",
     "initAppError": "Адбылася памылка пры ініцыялізацыі праграмы",
     "searchIn": "Пошук у чаце \"{chat}\"...",
@@ -2245,11 +2243,6 @@
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
-    },
-    "goToSpace": "Перайсці да прасторы: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "markAsUnread": "Адзначыць як непрачытанае",
     "userLevel": "{level} - Карыстальнік",

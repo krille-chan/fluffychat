@@ -21,11 +21,9 @@ extension ChatFlows on FluffyChatTester {
     if (await isVisible(groupChatName)) return;
     await tapOn(FloatingActionButton);
     await tapOn('Create group');
-    await enterText(TextField, groupChatName);
-    await scrollUntilVisible('Create a group and invite users');
-    await tapOn('Create a group and invite users');
-    await waitFor('Invite contact');
-    await goBack();
+    await enterText(TextField, groupChatName, index: 0);
+    await tapOn('Create');
+    await waitFor(Key('chat_input_field'));
     await goBack();
   }
 

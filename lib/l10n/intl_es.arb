@@ -2041,7 +2041,6 @@
     "deletePushRuleCanNotBeUndone": "Si eliminas este ajuste de notificación, esto no se puede deshacer.",
     "more": "Más",
     "groupCanBeFoundViaSearch": "Los grupos se pueden encontrar buscando",
-    "addChatOrSubSpace": "Añadir chat o sub espacio",
     "sendRoomNotifications": "Mandar notificación @sala",
     "changeTheChatPermissions": "Cambiar los permisos de chat",
     "setWallpaper": "Poner fondo",
@@ -2108,7 +2107,6 @@
     },
     "searchChatsRooms": "Buscar #chats, @usuarios...",
     "groupName": "Nombre de grupo",
-    "createGroupAndInviteUsers": "Crear un grupo e invitar usuarios",
     "databaseMigrationTitle": "La base de datos está optimizada",
     "searchForUsers": "Buscar @usuarios...",
     "gallery": "Galería",
@@ -2271,11 +2269,6 @@
                 "type": "String"
             }
         }
-    },
-    "goToSpace": "Ir al espacio: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "oneOfYourDevicesIsNotVerified": "Uno de tus dispositivos no está verificado",
     "noticeChatBackupDeviceVerification": "Nota: Cuando conectas todos tus dispositivos a la copia de seguridad del chat, son verificados automáticamente.",

@@ -1602,11 +1602,6 @@
         }
     },
     "approve": "Godkjenn",
-    "goToSpace": "Gå til romgruppe: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "userLevel": "{level} - Bruker",
     "@userLevel": {
         "type": "String",
@@ -1734,7 +1729,6 @@
     "yourGlobalUserIdIs": "Din globale bruker-ID er: ",
     "searchChatsRooms": "Søk etter #chatter, @brukere...",
     "groupName": "Gruppenavn",
-    "createGroupAndInviteUsers": "Opprett en gruppe og inviter brukere",
     "invite": "Inviter",
     "wrongPinEntered": "Feil PIN-kode oppgitt! Prøv igjen om {seconds} sekunder...",
     "@wrongPinEntered": {

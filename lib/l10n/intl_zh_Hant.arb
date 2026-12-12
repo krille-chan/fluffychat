@@ -1618,7 +1618,6 @@
     "sender": "傳送者",
     "blockUsername": "無視使用者名稱",
     "noBackupWarning": "警告！如果不啟用聊天室備份，您將失去對加密訊息的訪問。強烈建議在登出前先啟用聊天室備份。",
-    "addChatOrSubSpace": "新增聊天室或子空間",
     "thisDevice": "這個裝置：",
     "commandHint_markasdm": "將給定的 Matrix ID 標示為直接訊息房間",
     "commandHint_html": "傳送 HTML 格式的文字",
@@ -1758,7 +1757,6 @@
     "custom": "自訂",
     "setColorTheme": "設定主題顏色：",
     "makeAdminDescription": "一旦您讓這個使用者成為管理員，您可能無法撤銷此操作，因為他們將擁有與您相同的權限。",
-    "createGroupAndInviteUsers": "建立群組並邀請使用者",
     "groupCanBeFoundViaSearch": "可以透過搜尋找到群組",
     "pleaseEnterYourCurrentPassword": "請輸入您當前的密碼",
     "createGroup": "建立群組",
@@ -2106,11 +2104,6 @@
     "gallery": "畫廊",
     "sendReadReceiptsDescription": "聊天室中的其他參與者可以看到您已讀取一條訊息。",
     "formattedMessages": "格式化訊息",
-    "goToSpace": "前往空間：{space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "標示為未讀",
     "noDatabaseEncryption": "此平台不支援資料庫加密",
     "openGallery": "開啟畫廊",

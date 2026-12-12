@@ -2013,7 +2013,6 @@
     "searchChatsRooms": "#チャット，@ユーザーで検索…",
     "nothingFound": "何も見つかりませんでした…",
     "groupName": "グループ名",
-    "createGroupAndInviteUsers": "グループを作成してユーザーを招待する",
     "groupCanBeFoundViaSearch": "グループは検索で見つけることができます",
     "commandHint_sendraw": "生のJSONを送信する",
     "databaseMigrationTitle": "データベースは最適化されています",
