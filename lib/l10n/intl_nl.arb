@@ -1483,11 +1483,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Onbekend apparaat",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Onbekend versleutelingsalgoritme",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

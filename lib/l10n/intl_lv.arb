@@ -40,11 +40,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Nezināma ierīce",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "emoteShortcode": "Emocijas īskods",
     "@emoteShortcode": {
         "type": "String",

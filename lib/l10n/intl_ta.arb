@@ -622,11 +622,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "தெரியாத சாதனம்",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "storeSecurlyOnThisDevice": "இந்த சாதனத்தில் பாதுகாப்பாக சேமிக்கவும்",
     "noOtherDevicesFound": "வேறு சாதனங்கள் எதுவும் கிடைக்கவில்லை",
     "sendRoomNotifications": "ஒரு @room அறிவிப்புகளை அனுப்பவும்",

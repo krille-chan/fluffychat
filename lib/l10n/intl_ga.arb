@@ -783,11 +783,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Gléas anaithnid",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "theyMatch": "Tá siad céanna",
     "@theyMatch": {
         "type": "String",

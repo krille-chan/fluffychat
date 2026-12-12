@@ -45,13 +45,8 @@ class UserDialog extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final client = Matrix.of(context).client;
-    final directChatRoomId = client.getDirectChatFromUserId(
-      UserId(profile.userId),
-    );
-    final displayname =
-        profile.displayName ??
-        profile.userId.localpart ??
-        L10n.of(context).user;
+    final directChatRoomId = client.getDirectChatFromUserId(profile.userId);
+    final displayname = profile.displayName ?? profile.userId.localpart;
     var copied = false;
     final theme = Theme.of(context);
     final avatar = profile.avatarUrl;

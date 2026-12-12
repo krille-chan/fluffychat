@@ -1483,11 +1483,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Tundmatu seade",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Tundmatu krüptoalgoritm",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

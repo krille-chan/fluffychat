@@ -1408,11 +1408,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "未知设备",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "未知加密算法",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

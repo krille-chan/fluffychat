@@ -1484,11 +1484,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Bilinmeyen aygıt",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Bilinmeyen şifreleme algoritması",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

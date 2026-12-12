@@ -1338,11 +1338,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Tuntematon laite",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Tuntematon salausalgoritmi",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

@@ -1441,11 +1441,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Nekonata aparato",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Nekonata ĉifra algoritmo",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

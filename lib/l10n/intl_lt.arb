@@ -1000,11 +1000,6 @@
         "placeholders": {}
     },
     "openGallery": "Atverti galeriją",
-    "unknownDevice": "Nežinomas įrenginys",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "voiceMessage": "Balso žinutė",
     "@voiceMessage": {
         "type": "String",

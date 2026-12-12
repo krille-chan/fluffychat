@@ -978,11 +978,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Gailu ezezaguna",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Zifratze-algoritmo ezezaguna",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

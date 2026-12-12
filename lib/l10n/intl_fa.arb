@@ -1838,11 +1838,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "دستگاه ناشناس",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "markAsRead": "علامت‌گذاشتن به عنوان خوانده شده",
     "reportUser": "گزارش دادن کاربر",
     "pinMessage": "سنجاق کردن به اتاق",

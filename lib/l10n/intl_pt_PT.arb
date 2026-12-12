@@ -1387,11 +1387,6 @@
     },
     "jumpToLastReadMessage": "Saltar para a última mensagem lida",
     "commandHint_cuddle": "Mandar um carinho",
-    "unknownDevice": "Dispositivo desconhecido",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "@completedKeyVerification": {
         "type": "String",
         "placeholders": {

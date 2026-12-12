@@ -1936,11 +1936,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Невядомая прылада",
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Невядомы алгарытм шыфравання",
     "@unknownEncryptionAlgorithm": {
         "type": "String",

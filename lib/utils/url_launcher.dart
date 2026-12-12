@@ -164,7 +164,8 @@ class UrlLauncher {
         // we were unable to find the room locally...so resolve it
         final response = await showFutureLoadingDialog(
           context: context,
-          future: () => matrix.client.getRoomIdByAlias(roomIdOrAlias),
+          future: () =>
+              matrix.client.getRoomIdByAlias(RoomAlias(roomIdOrAlias)),
         );
         final result = response.result;
         if (result != null) {
@@ -244,7 +245,7 @@ class UrlLauncher {
         future: () =>
             matrix.client.getProfileFromUserId(UserId(userId)).catchError((_) {
               noProfileWarning = true;
-              return Profile(userId: userId);
+              return Profile(userId: UserId(userId));
             }),
       );
       if (!context.mounted) return;
