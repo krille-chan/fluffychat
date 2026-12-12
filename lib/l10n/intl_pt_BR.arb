@@ -1957,7 +1957,6 @@
     "kickUserDescription": "O usuário foi expulso da conversa, mas não banido. Em conversas públicas, o usuário pode entrar novamente a qualquer momento.",
     "invite": "Convidar",
     "blockListDescription": "Você pode bloquear usuários que estejam te perturbando. Você não receberá mensagens ou convites de usuários na sua lista pessoal de bloqueios.",
-    "createGroupAndInviteUsers": "Criar um grupo e convidar pessoas",
     "thisDevice": "Este dispositivo:",
     "publicSpaces": "Espaços públicos",
     "blockedUsers": "Usuários bloqueados",

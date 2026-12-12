@@ -2217,7 +2217,6 @@
     "removeDevicesDescription": "Nastąpi wylogowanie z tego urządzenia. Nie będziesz w stanie odbierać na nim wiadomości.",
     "makeAdminDescription": "Kiedy użytkownik zostanie adminem, nie będziesz móc tego cofnąć, bo nabierze takich samych uprawnień, jak Ty.",
     "searchChatsRooms": "Szukaj #czatów, @użytkowników...",
-    "createGroupAndInviteUsers": "Utwórz grupę i zaproś użytkowników",
     "groupCanBeFoundViaSearch": "Grupa może być znaleziona poprzez wyszukiwanie",
     "wrongRecoveryKey": "Niestety to nie wygląda na poprawny klucz odzyskiwania.",
     "searchForUsers": "Szukaj @użytkowników...",

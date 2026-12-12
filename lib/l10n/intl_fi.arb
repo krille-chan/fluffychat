@@ -2060,7 +2060,6 @@
     "searchChatsRooms": "Hae #pikakeskustelut, @käyttäjät...",
     "nothingFound": "Mitään ei löytynyt...",
     "groupName": "Ryhmän nimi",
-    "createGroupAndInviteUsers": "Luo ryhmä ja kutsu käyttäjiä",
     "groupCanBeFoundViaSearch": "Ryhmä löytyy haun kautta",
     "wrongRecoveryKey": "Pahoittelut... tämä ei vaikuta olevan oikea palautusavain.",
     "commandHint_sendraw": "Lähetä raaka JSON",

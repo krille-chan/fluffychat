@@ -2090,7 +2090,6 @@
             }
         }
     },
-    "createGroupAndInviteUsers": "Maak groep en nodig personen uit",
     "chatCanBeDiscoveredViaSearchOnServer": "Chat kan worden gevonden via een zoekopdracht op {server}",
     "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",

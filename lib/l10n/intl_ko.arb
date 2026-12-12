@@ -1984,7 +1984,6 @@
             }
         }
     },
-    "createGroupAndInviteUsers": "그룹 채팅을 생성하고 유저를 초대",
     "passwordsDoNotMatch": "비밀번호가 일치하지 않습니다",
     "passwordIsWrong": "비밀번호가 틀립니다",
     "thisDevice": "이 기기:",

@@ -1962,7 +1962,6 @@
     "blockListDescription": "Pots bloquejar usuàrïis que et molestin. No rebràs missatges seus ni invitacions de part seva a cap sala.",
     "pleaseChooseAStrongPassword": "Tria una contrasenya forta",
     "groupName": "Nom del grup",
-    "createGroupAndInviteUsers": "Crea un grup i convida-hi usuàrïis",
     "wrongRecoveryKey": "Malauradament, aquesta clau de recuperació no és la correcta.",
     "sendReadReceiptsDescription": "Lis altris participants d'un xat poden veure quan has llegit un missatge.",
     "yourGlobalUserIdIs": "La teva ID global és: ",

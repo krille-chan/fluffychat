@@ -2101,7 +2101,6 @@
     "searchChatsRooms": "Search for #chats, @users...",
     "nothingFound": "Nothing found...",
     "groupName": "Group name",
-    "createGroupAndInviteUsers": "Create a group and invite users",
     "groupCanBeFoundViaSearch": "Group can be found via search",
     "wrongRecoveryKey": "Sorry... this does not seem to be the correct recovery key.",
     "commandHint_sendraw": "Send raw json",
@@ -2858,6 +2857,15 @@
         "placeholders": {
             "space": {
                 "type": "String"
+            }
+        }
+    },
+    "newGroup": "New group",
+    "countUsersSelected": "{count} users selected.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
             }
         }
     }

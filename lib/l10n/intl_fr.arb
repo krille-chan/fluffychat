@@ -2115,7 +2115,6 @@
     "markAsUnread": "Marquer comme non lu",
     "wrongRecoveryKey": "Désolé... il ne semble pas s'agir de la bonne clé de récupération.",
     "searchChatsRooms": "Rechercher des #discussions, @utilisateurs/trices...",
-    "createGroupAndInviteUsers": "Créer un groupe et inviter des utilisateurs/trices",
     "exportEmotePack": "Exporter le pack d'émoticônes au format .zip",
     "noChatDescriptionYet": "Aucune description de discussion n'a encore été créée.",
     "invite": "Inviter",

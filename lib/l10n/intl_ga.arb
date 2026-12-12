@@ -1878,7 +1878,6 @@
         }
     },
     "searchChatsRooms": "Cuardaigh #chats, @users...",
-    "createGroupAndInviteUsers": "Cruthaigh grúpa agus tabhair cuireadh d'úsáideoirí",
     "groupCanBeFoundViaSearch": "Is féidir teacht ar ghrúpa trí chuardach",
     "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",
     "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",

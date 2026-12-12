@@ -2039,7 +2039,6 @@
     "searchChatsRooms": "جستجو برای #چت ها، @کاربران...",
     "nothingFound": "چیزی پیدا نشد...",
     "groupName": "نام گروه",
-    "createGroupAndInviteUsers": "ساختن گروه و دعوت کاربران",
     "groupCanBeFoundViaSearch": "گروه با جستجو قابل یافتن است",
     "wrongRecoveryKey": "متأسفیم... به نظر میرسد این کلید بازیابی درست نباشد.",
     "commandHint_sendraw": "فرستادن json خام",

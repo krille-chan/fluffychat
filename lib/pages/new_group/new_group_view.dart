@@ -3,10 +3,11 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'package:fluffychat/config/app_config.dart';
+import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/new_group/new_group.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
@@ -22,8 +23,8 @@ class NewGroupView extends StatelessWidget {
     final theme = Theme.of(context);
 
     final avatar = controller.avatar;
-    final error = controller.error;
     final space = controller.space;
+    final filter = controller.searchController.text.trim().toLowerCase();
     return Scaffold(
       appBar: AppBar(
         leading: Center(
@@ -34,12 +35,32 @@ class NewGroupView extends StatelessWidget {
         title: Text(
           controller.createGroupType == CreateGroupType.space
               ? L10n.of(context).newSpace
-              : L10n.of(context).createGroup,
+              : L10n.of(context).newGroup,
         ),
+        actionsPadding: EdgeInsets.symmetric(horizontal: 12),
+        actions: [
+          ElevatedButton.icon(
+            style: ElevatedButton.styleFrom(
+              padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              backgroundColor: controller.loading
+                  ? theme.colorScheme.primary.withAlpha(128)
+                  : theme.colorScheme.primary,
+              foregroundColor: theme.colorScheme.onPrimary,
+              disabledBackgroundColor: theme.colorScheme.primaryContainer,
+            ),
+            onPressed: controller.loading ? null : controller.submitAction,
+            label: Text(L10n.of(context).create),
+            icon: controller.loading
+                ? SizedBox.square(
+                    dimension: 16,
+                    child: CircularProgressIndicator.adaptive(strokeWidth: 2),
+                  )
+                : null,
+          ),
+        ],
       ),
       body: MaxWidthBody(
         child: Column(
-          mainAxisSize: .min,
           children: <Widget>[
             if (space != null)
               Material(
@@ -64,7 +85,9 @@ class NewGroupView extends StatelessWidget {
               padding: const EdgeInsets.all(16.0),
               child: SegmentedButton<CreateGroupType>(
                 selected: {controller.createGroupType},
-                onSelectionChanged: controller.setCreateGroupType,
+                onSelectionChanged: controller.loading
+                    ? null
+                    : controller.setCreateGroupType,
                 segments: [
                   ButtonSegment(
                     value: CreateGroupType.group,
@@ -77,45 +100,48 @@ class NewGroupView extends StatelessWidget {
                 ],
               ),
             ),
-            const SizedBox(height: 16),
-            InkWell(
-              borderRadius: BorderRadius.circular(90),
-              onTap: controller.loading ? null : controller.selectPhoto,
-              child: CircleAvatar(
-                radius: Avatar.defaultSize,
-                child: avatar == null
-                    ? const Icon(Icons.add_a_photo_outlined)
-                    : ClipRRect(
-                        borderRadius: BorderRadius.circular(90),
-                        child: Image.memory(
-                          avatar,
-                          width: Avatar.defaultSize * 2,
-                          height: Avatar.defaultSize * 2,
-                          fit: BoxFit.cover,
-                        ),
-                      ),
-              ),
-            ),
-            const SizedBox(height: 32),
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 24.0),
-              child: TextField(
-                autofocus: true,
-                controller: controller.nameController,
-                autocorrect: false,
-                readOnly: controller.loading,
-                decoration: InputDecoration(
-                  prefixIcon: const Icon(Icons.people_outlined),
-                  labelText: controller.createGroupType == CreateGroupType.space
-                      ? L10n.of(context).spaceName
-                      : L10n.of(context).groupName,
-                ),
+              padding: const EdgeInsets.symmetric(horizontal: 16.0),
+              child: Row(
+                spacing: 16,
+                children: [
+                  InkWell(
+                    borderRadius: BorderRadius.circular(Avatar.defaultSize / 2),
+                    onTap: controller.loading ? null : controller.selectPhoto,
+                    child: CircleAvatar(
+                      radius: Avatar.defaultSize / 2,
+                      child: avatar == null
+                          ? const Icon(Icons.add_a_photo_outlined)
+                          : ClipRRect(
+                              borderRadius: BorderRadius.circular(90),
+                              child: Image.memory(
+                                avatar,
+                                width: Avatar.defaultSize,
+                                height: Avatar.defaultSize,
+                                fit: BoxFit.cover,
+                              ),
+                            ),
+                    ),
+                  ),
+                  Expanded(
+                    child: TextField(
+                      autofocus: true,
+                      controller: controller.nameController,
+                      autocorrect: false,
+                      readOnly: controller.loading,
+                      decoration: InputDecoration(
+                        hintText:
+                            controller.createGroupType == CreateGroupType.space
+                            ? L10n.of(context).spaceName
+                            : L10n.of(context).groupName,
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
             const SizedBox(height: 16),
             SwitchListTile.adaptive(
-              contentPadding: const EdgeInsets.symmetric(horizontal: 32),
-              secondary: const Icon(Icons.public_outlined),
               title: Text(
                 controller.createGroupType == CreateGroupType.space
                     ? L10n.of(context).spaceIsPublic
@@ -129,10 +155,6 @@ class NewGroupView extends StatelessWidget {
               curve: FluffyThemes.animationCurve,
               child: controller.publicGroup
                   ? SwitchListTile.adaptive(
-                      contentPadding: const EdgeInsets.symmetric(
-                        horizontal: 32,
-                      ),
-                      secondary: const Icon(Icons.search_outlined),
                       title: Text(L10n.of(context).groupCanBeFoundViaSearch),
                       value: controller.groupCanBeFound,
                       onChanged: controller.loading
@@ -147,13 +169,6 @@ class NewGroupView extends StatelessWidget {
               child: controller.createGroupType == CreateGroupType.space
                   ? const SizedBox.shrink()
                   : SwitchListTile.adaptive(
-                      contentPadding: const EdgeInsets.symmetric(
-                        horizontal: 32,
-                      ),
-                      secondary: Icon(
-                        Icons.lock_outlined,
-                        color: theme.colorScheme.onSurface,
-                      ),
                       title: Text(
                         L10n.of(context).enableEncryption,
                         style: TextStyle(color: theme.colorScheme.onSurface),
@@ -178,39 +193,74 @@ class NewGroupView extends StatelessWidget {
                     )
                   : const SizedBox.shrink(),
             ),
+            Divider(height: 1),
             Padding(
-              padding: const EdgeInsets.all(16.0),
-              child: SizedBox(
-                width: double.infinity,
-                child: ElevatedButton(
-                  onPressed: controller.loading
-                      ? null
-                      : controller.submitAction,
-                  child: controller.loading
-                      ? const LinearProgressIndicator()
-                      : Text(
-                          controller.createGroupType == CreateGroupType.space
-                              ? L10n.of(context).createNewSpace
-                              : L10n.of(context).createGroupAndInviteUsers,
-                        ),
+              padding: EdgeInsets.all(16),
+              child: TextField(
+                controller: controller.searchController,
+                readOnly: controller.loading,
+                onChanged: controller.onSearchTextChanged,
+                decoration: InputDecoration(
+                  filled: true,
+                  fillColor: theme.colorScheme.secondaryContainer,
+                  border: OutlineInputBorder(
+                    borderSide: BorderSide.none,
+                    borderRadius: BorderRadius.circular(99),
+                  ),
+                  hintText: L10n.of(context).search,
+                  prefixIcon: Icon(Icons.search_outlined),
+                  helperText: L10n.of(
+                    context,
+                  ).countUsersSelected(controller.selectedUsers.length),
                 ),
               ),
             ),
-            AnimatedSize(
-              duration: FluffyThemes.animationDuration,
-              curve: FluffyThemes.animationCurve,
-              child: error == null
-                  ? const SizedBox.shrink()
-                  : ListTile(
-                      leading: Icon(
-                        Icons.warning_outlined,
-                        color: theme.colorScheme.error,
-                      ),
-                      title: Text(
-                        error.toLocalizedString(context),
-                        style: TextStyle(color: theme.colorScheme.error),
-                      ),
-                    ),
+            ListView.builder(
+              shrinkWrap: true,
+              physics: NeverScrollableScrollPhysics(),
+              itemCount: controller.foundUsers.length,
+              itemBuilder: (context, i) {
+                final profile = controller.foundUsers[i];
+                final isSelected = controller.selectedUsers.contains(profile);
+                if (!'${profile.displayName ?? ''}${profile.userId}'
+                    .trim()
+                    .toLowerCase()
+                    .contains(filter)) {
+                  return const SizedBox.shrink();
+                }
+
+                return CheckboxListTile.adaptive(
+                  checkboxShape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(90),
+                  ),
+                  controlAffinity: ListTileControlAffinity.trailing,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(AppConfig.borderRadius),
+                  ),
+                  secondary: Avatar(
+                    name: profile.displayName ?? profile.userId.localpart,
+                    mxContent: profile.avatarUrl,
+                  ),
+                  title: Text(
+                    profile.displayName ?? profile.userId.localpart,
+                    maxLines: 1,
+                    overflow: .ellipsis,
+                  ),
+                  subtitle: Text(
+                    profile.userId,
+                    maxLines: 1,
+                    overflow: .ellipsis,
+                  ),
+                  value: isSelected,
+                  onChanged:
+                      controller.loading ||
+                          (!isSelected &&
+                              controller.selectedUsers.length >=
+                                  AppSettings.roomCreationMaxInvite.value)
+                      ? null
+                      : (_) => controller.toggleUser(profile),
+                );
+              },
             ),
           ],
         ),

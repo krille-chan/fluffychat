@@ -2121,7 +2121,6 @@
     "searchChatsRooms": "Пошук #чатаў, @карыстальнікаў...",
     "nothingFound": "Нічога не знойдзена...",
     "groupName": "Назва групы",
-    "createGroupAndInviteUsers": "Стварыць групу і запрасіць карыстальнікаў",
     "groupCanBeFoundViaSearch": "Група можа быць знойдзена праз пошук",
     "commandHint_sendraw": "Даслаць толькі json",
     "databaseMigrationTitle": "База даных аптымізавана",

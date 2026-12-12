@@ -1957,7 +1957,6 @@
     "roomUpgradeDescription": "Gela bertsio berri gisa birsortuko da txata. Partaide guztiei jakinaraziko zaie txat berrira aldatu behar direla. Gehiago irakur dezakezu gela bertsioei buruz ondorengo estekan: https://spec.matrix.org/latest/rooms/",
     "pleaseEnterANumber": "Sartu 0 baino zenbaki handiago bat",
     "kickUserDescription": "Erabiltzailea txatetik kanporatu da baina ez zaio debekua ezarri. Txat publikoen kasuan, edozein momentutan batu daiteke berriro.",
-    "createGroupAndInviteUsers": "Sortu talde bat eta gonbidatu partaideak",
     "groupCanBeFoundViaSearch": "Bilaketa erabiliz aurkitu daiteke taldea",
     "noUsersFoundWithQuery": "Zoritxarrez ez da \"{query}\" duen erabiltzailerik aurkitu. Egiaztatu zuzen idatzi duzula.",
     "@noUsersFoundWithQuery": {
