@@ -1,1 +1,1 @@
-Bugfixes and stability improvements.
+Message content for push notification, tree view for spaces and a lot of bug fixes and performance improvements.
