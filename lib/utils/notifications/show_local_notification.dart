@@ -163,6 +163,25 @@ Future<void> showLocalNotification(
               )
             : null,
         timestamp: event.originServerTs,
+        actions: switch (event.type) {
+          EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.markAsRead.name,
+              title: l10n.markAsRead,
+            ),
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.mute.name,
+              title: l10n.mute,
+            ),
+          ],
+          RtcNotificationContent.eventType => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.enterCall.name,
+              title: l10n.enterCall,
+            ),
+          ],
+          _ => [],
+        },
       ),
     ),
     payload: FluffyChatPushPayload(
