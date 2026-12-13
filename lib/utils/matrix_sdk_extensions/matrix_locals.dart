@@ -368,7 +368,7 @@ class MatrixLocals extends MatrixLocalizations {
   String get refreshingLastEvent => l10n.loadingPleaseWait;
 
   @override
-  String startedAPoll(String senderName) => '$senderName started a poll';
+  String startedAPoll(String senderName) => l10n.startedAPoll(senderName);
 
   @override
   String get pollHasBeenEnded => l10n.pollHasBeenEnded;

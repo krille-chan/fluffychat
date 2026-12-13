@@ -98,6 +98,7 @@ class _SpaceViewState extends State<SpaceView> {
     Set<String> ancestors = const {},
   ]) {
     final filter = _filterController.text.trim().toLowerCase();
+
     // Space hierarchies may contain cycles:
     final path = {...ancestors, spaceId};
     return [
@@ -158,6 +159,7 @@ class _SpaceViewState extends State<SpaceView> {
     });
 
     try {
+      await matrix.client.getRoomById(spaceId)?.postLoad();
       final hierarchy = await matrix.client.getSpaceHierarchy(
         spaceId,
         suggestedOnly: false,

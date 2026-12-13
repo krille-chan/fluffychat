@@ -8,6 +8,10 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 ## v2.12.0
 Message content for iOS push notification, tree view for spaces and a lot of bug fixes and performance improvements.
 
+- feat: better room creation UX with invite list (Christian Kußowski)
+- feat: enable iOS notification actions (Christian Kußowski)
+- feat: Decrypted notification content on iOS (Christian Kußowski)
+- feat: use room state with delay for calls (Christian Kußowski)
 - build: (deps): bump archive from 4.6.0 to 4.7.1 (dependabot[bot])
 - build: (deps): bump chewie from 1.17.4 to 1.18.1 (dependabot[bot])
 - build: (deps): bump cupertino_ui from 1.1.6 to 1.1.7 (dependabot[bot])
@@ -69,6 +73,7 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - chore(translations): Translated using Weblate (Spanish) (Kimby)
 - chore(translations): Translated using Weblate (Spanish) (zlatnatakokoshka)
 - chore(translations): Translated using Weblate (Turkish) (Hakan YILMAZ)
+- chore: improve chat list item context menu UX (Christian Kußowski)
 - chore: add animated icons for voice messages (Christian Kußowski)
 - chore: add lock for refresh token in NSE (Christian Kußowski)
 - chore: add more integration tests (Christian Kußowski)
@@ -81,8 +86,6 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - chore: sync to iOS localizations (Christian Kußowski)
 - chore: update gitignore (Christian Kußowski)
 - ci: workaround unzip missing in windows (Christian Kußowski)
-- feat: Decrypted notification content on iOS (Christian Kußowski)
-- feat: use room state with delay for calls (Christian Kußowski)
 - fix: add cancel option to add to space popup (Christian Kußowski)
 - fix: add file type to exported stickers (Christian Kußowski)
 - fix: check mounted before animating message in (Christian Kußowski)
@@ -131,6 +134,7 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - fix: stretched spinner on lock screen (Christian Kußowski)
 - fix: typo in unpin confirmation (Christian Kußowski)
 - fix: wrong GB file size in sizeString (lingyicute)
+- fix: also clear invite notifications (Christian Kußowski)
 - refactor: make Space State per space ID (Christian Kußowski)
 - refactor: make SpaceListItem it's own child (Christian Kußowski)
 - refactor: make timeline use slivers for smoother requestFuture UX (Christian Kußowski)

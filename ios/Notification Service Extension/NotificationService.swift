@@ -82,6 +82,18 @@ class NotificationService: UNNotificationServiceExtension {
 
         bestAttemptContent.threadIdentifier = "\(clientName)_\(roomId)"
 
+        // Same keys flutter_local_notifications sets, so Dart can find and cancel this notification.
+        // The identifier is the apns-collapse-id FluffyGate sets to the Dart notification id.
+        bestAttemptContent.userInfo["NotificationId"] = Int(request.identifier)
+        bestAttemptContent.userInfo["payload"] = "\(clientName)|\(roomId)|\(eventId)"
+        // flutter_local_notifications forwards taps and actions only with these keys. All false
+        // because in foreground the Dart push helper shows the notification itself.
+        for key in ["presentAlert", "presentSound", "presentBadge"] {
+            bestAttemptContent.userInfo[key] = false
+        }
+        // shortcut: call events get the message actions too, set it per event type if that bothers.
+        bestAttemptContent.categoryIdentifier = "message"
+
         // Create database path:
         guard let containerPath = FileManager.default.containerURL(
                 forSecurityApplicationGroupIdentifier: "group.im.fluffychat.app"
@@ -193,6 +205,19 @@ class NotificationService: UNNotificationServiceExtension {
             return String(localized: "encryptedMessage", defaultValue: "Encrypted message")
         case "m.sticker":
             return String(localized: "sentASticker", defaultValue: "😊 \(senderName) sent a sticker")
+        case "m.reaction":
+            let reaction = event.content.relates_to?.key ?? event.content.body ?? ""
+            return String(localized: "reactedWith", defaultValue: "\(senderName) reacted with \(reaction)")
+        case "m.rtc.notification", "org.matrix.msc4075.rtc.notification", "m.call.notify":
+            return String(localized: "incomingCallFrom", defaultValue: "Incoming call from \(senderName)")
+        case "m.room.tombstone":
+            return String(localized: "roomHasBeenUpgraded", defaultValue: "Room has been upgraded")
+        case "m.poll.start", "org.matrix.msc3381.poll.start":
+            return String(localized: "startedAPoll", defaultValue: "\(senderName) started a poll")
+        case "m.poll.response", "org.matrix.msc3381.poll.response":
+            return String(localized: "votedInAPoll", defaultValue: "\(senderName) voted in a poll")
+        case "m.poll.end", "org.matrix.msc3381.poll.end":
+            return String(localized: "pollHasBeenEnded", defaultValue: "Poll has been ended")
         case "m.room.message":
             switch event.content.msgtype {
             case "m.image": return String(localized: "sentAPicture", defaultValue: "🖼️ \(senderName) sent a picture")
@@ -258,7 +283,12 @@ class NotificationService: UNNotificationServiceExtension {
         guard decrypted["room_id"] as? String == roomId else { throw DecryptError.roomMismatch }
         // Plaintext has no sender, event_id etc., so only replace type and content.
         json["type"] = decrypted["type"]
-        json["content"] = decrypted["content"]
+        var content = decrypted["content"] as? [String: Any] ?? [:]
+        // Relations are sent unencrypted, like the Dart SDK does we take them from the outer content:
+        if let relatesTo = (json["content"] as? [String: Any])?["m.relates_to"] {
+            content["m.relates_to"] = relatesTo
+        }
+        json["content"] = content
         return try JSONSerialization.data(withJSONObject: json)
     }
 
@@ -567,14 +597,19 @@ typealias MatrixClient = (homeserver: URL, accessToken: String, userId: String)
 struct MatrixEventJson: Decodable {
     struct MatrixEventContentJson: Decodable {
         struct VoiceJson: Decodable {}
+        struct RelatesToJson: Decodable {
+            let key: String?
+        }
         let body: String?
         let msgtype: String?
         let voice: VoiceJson?
         let ciphertext: String?
         let session_id: String?
+        let relates_to: RelatesToJson?
         enum CodingKeys: String, CodingKey {
             case body, msgtype, ciphertext, session_id
             case voice = "org.matrix.msc3245.voice"
+            case relates_to = "m.relates_to"
         }
     }
     let type: String
