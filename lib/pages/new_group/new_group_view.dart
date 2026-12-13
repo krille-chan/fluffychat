@@ -32,6 +32,7 @@ class NewGroupView extends StatelessWidget {
             onPressed: controller.loading ? null : Navigator.of(context).pop,
           ),
         ),
+        centerTitle: true,
         title: SegmentedButton<CreateGroupType>(
           selected: {controller.createGroupType},
           onSelectionChanged: controller.loading

@@ -11,6 +11,7 @@ import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart
 import 'package:fluffychat/utils/string_color.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/hover_builder.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 
@@ -65,10 +66,16 @@ class SpaceListItem extends StatelessWidget {
             : Colors.transparent,
         child: HoverBuilder(
           builder: (context, hovered) => GestureDetector(
-            onLongPressStart: (details) =>
-                onLongPress?.call(context, details.globalPosition),
-            onSecondaryTapDown: (details) =>
-                onLongPress?.call(context, details.globalPosition),
+            onLongPressStart: onLongPress == null
+                ? null
+                : (details) {
+                    HapticFeedback.heavyImpact();
+                    onLongPress?.call(context, details.globalPosition);
+                  },
+            onSecondaryTapDown: onLongPress == null
+                ? null
+                : (details) =>
+                      onLongPress?.call(context, details.globalPosition),
             child: ListTile(
               minTileHeight: 40,
               contentPadding: isSpace
