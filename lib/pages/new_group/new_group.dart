@@ -3,6 +3,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
@@ -42,7 +43,9 @@ class NewGroupController extends State<NewGroup> {
 
   bool loading = false;
 
-  Set<Profile> selectedUsers = {};
+  bool isSearching = false;
+
+  List<Profile> selectedUsers = [];
 
   final TextEditingController searchController = TextEditingController();
 
@@ -110,6 +113,44 @@ class NewGroupController extends State<NewGroup> {
       context.go('/rooms?spaceId=${widget.spaceId}');
     } else {
       context.go('/rooms/$roomId');
+    }
+  }
+
+  Future<void> searchUsers() async {
+    final searchTerm = searchController.text.trim().toLowerCase();
+    if (searchTerm.isEmpty) {
+      final foundUsersMap = <String, Profile>{};
+      for (final room in Matrix.of(context).client.rooms) {
+        final userId = room.directChatMatrixID;
+        if (userId == null) continue;
+        final user = room.unsafeGetUserFromMemoryOrFallback(userId);
+        foundUsersMap[userId] = Profile(
+          userId: userId,
+          displayName: user.displayName,
+          avatarUrl: user.avatarUrl,
+        );
+      }
+      setState(() {
+        foundUsers = foundUsersMap.values.toList();
+      });
+      return;
+    }
+
+    setState(() {
+      isSearching = true;
+    });
+
+    try {
+      final result = await Matrix.of(
+        context,
+      ).client.searchUserDirectory(searchTerm);
+      setState(() {
+        foundUsers = result.results;
+      });
+    } finally {
+      setState(() {
+        isSearching = false;
+      });
     }
   }
 
@@ -218,27 +259,34 @@ class NewGroupController extends State<NewGroup> {
     if (space != null) {
       publicGroup = space.joinRules == JoinRules.public;
     }
-    final foundUsersMap = <String, Profile>{};
-    for (final room in Matrix.of(context).client.rooms) {
-      final heroes = [
-        ...?room.summary.mHeroes?.map(UserId.new),
-        ?room.directChatMatrixID,
-      ];
-      final heroUsers = heroes.map(room.unsafeGetUserFromMemoryOrFallback);
-      for (final user in heroUsers) {
-        foundUsersMap[user.id] = Profile(
-          userId: user.id,
-          displayName: user.displayName,
-          avatarUrl: user.avatarUrl,
-        );
-      }
-    }
-    foundUsers = foundUsersMap.values.toList();
+    searchUsers();
 
     super.initState();
   }
 
-  void onSearchTextChanged(_) => setState(() {});
+  Timer? _searchCoolDown;
+
+  static const Duration _coolDown = Duration(milliseconds: 500);
+
+  void onSearchTextChanged([String? input]) {
+    final searchTerm = input ?? searchController.text;
+    if (searchTerm.isEmpty) {
+      _searchCoolDown?.cancel();
+      setState(() {
+        _searchCoolDown = null;
+      });
+      searchUsers();
+      return;
+    }
+    _searchCoolDown?.cancel();
+    _searchCoolDown = Timer(_coolDown, searchUsers);
+  }
+
+  void cancelSearch() {
+    _searchCoolDown?.cancel();
+    searchController.clear();
+    searchUsers();
+  }
 
   @override
   void dispose() {

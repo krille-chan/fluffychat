@@ -3,7 +3,6 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
@@ -11,6 +10,7 @@ import 'package:fluffychat/pages/new_group/new_group.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NewGroupView extends StatelessWidget {
@@ -32,32 +32,24 @@ class NewGroupView extends StatelessWidget {
             onPressed: controller.loading ? null : Navigator.of(context).pop,
           ),
         ),
-        title: Text(
-          controller.createGroupType == CreateGroupType.space
-              ? L10n.of(context).newSpace
-              : L10n.of(context).newGroup,
-        ),
-        actionsPadding: EdgeInsets.symmetric(horizontal: 12),
-        actions: [
-          ElevatedButton.icon(
-            style: ElevatedButton.styleFrom(
-              padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              backgroundColor: controller.loading
-                  ? theme.colorScheme.primary.withAlpha(128)
-                  : theme.colorScheme.primary,
-              foregroundColor: theme.colorScheme.onPrimary,
-              disabledBackgroundColor: theme.colorScheme.primaryContainer,
+        title: SegmentedButton<CreateGroupType>(
+          selected: {controller.createGroupType},
+          onSelectionChanged: controller.loading
+              ? null
+              : controller.setCreateGroupType,
+          segments: [
+            ButtonSegment(
+              value: CreateGroupType.group,
+              label: Text(L10n.of(context).group),
             ),
-            onPressed: controller.loading ? null : controller.submitAction,
-            label: Text(L10n.of(context).create),
-            icon: controller.loading
-                ? SizedBox.square(
-                    dimension: 16,
-                    child: CircularProgressIndicator.adaptive(strokeWidth: 2),
-                  )
-                : null,
-          ),
-        ],
+            ButtonSegment(
+              value: CreateGroupType.space,
+              label: Text(L10n.of(context).space),
+            ),
+          ],
+        ),
+
+        actionsPadding: EdgeInsets.symmetric(horizontal: 12),
       ),
       body: MaxWidthBody(
         child: Column(
@@ -82,29 +74,32 @@ class NewGroupView extends StatelessWidget {
                 ),
               ),
             Padding(
-              padding: const EdgeInsets.all(16.0),
-              child: SegmentedButton<CreateGroupType>(
-                selected: {controller.createGroupType},
-                onSelectionChanged: controller.loading
-                    ? null
-                    : controller.setCreateGroupType,
-                segments: [
-                  ButtonSegment(
-                    value: CreateGroupType.group,
-                    label: Text(L10n.of(context).group),
-                  ),
-                  ButtonSegment(
-                    value: CreateGroupType.space,
-                    label: Text(L10n.of(context).space),
-                  ),
-                ],
+              padding: EdgeInsets.all(32),
+              child: Text(
+                controller.createGroupType == CreateGroupType.space
+                    ? L10n.of(context).newSpace
+                    : L10n.of(context).newGroup,
+                style: theme.textTheme.titleLarge,
               ),
             ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16.0),
               child: Row(
-                spacing: 16,
                 children: [
+                  Expanded(
+                    child: TextField(
+                      controller: controller.nameController,
+                      autocorrect: false,
+                      readOnly: controller.loading,
+                      decoration: InputDecoration(
+                        hintText:
+                            controller.createGroupType == CreateGroupType.space
+                            ? L10n.of(context).spaceName
+                            : L10n.of(context).groupName,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 16),
                   InkWell(
                     borderRadius: BorderRadius.circular(Avatar.defaultSize / 2),
                     onTap: controller.loading ? null : controller.selectPhoto,
@@ -123,20 +118,7 @@ class NewGroupView extends StatelessWidget {
                             ),
                     ),
                   ),
-                  Expanded(
-                    child: TextField(
-                      autofocus: true,
-                      controller: controller.nameController,
-                      autocorrect: false,
-                      readOnly: controller.loading,
-                      decoration: InputDecoration(
-                        hintText:
-                            controller.createGroupType == CreateGroupType.space
-                            ? L10n.of(context).spaceName
-                            : L10n.of(context).groupName,
-                      ),
-                    ),
-                  ),
+                  const SizedBox(width: 12),
                 ],
               ),
             ),
@@ -193,7 +175,35 @@ class NewGroupView extends StatelessWidget {
                     )
                   : const SizedBox.shrink(),
             ),
-            Divider(height: 1),
+            Padding(
+              padding: const EdgeInsets.all(16.0),
+              child: SizedBox(
+                width: double.infinity,
+                child: ElevatedButton.icon(
+                  style: ElevatedButton.styleFrom(
+                    padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                    backgroundColor: controller.loading
+                        ? theme.colorScheme.primary.withAlpha(128)
+                        : theme.colorScheme.primary,
+                    foregroundColor: theme.colorScheme.onPrimary,
+                    disabledBackgroundColor: theme.colorScheme.primaryContainer,
+                  ),
+                  onPressed: controller.loading
+                      ? null
+                      : controller.submitAction,
+                  label: Text(L10n.of(context).create),
+                  icon: controller.loading
+                      ? SizedBox.square(
+                          dimension: 16,
+                          child: CircularProgressIndicator.adaptive(
+                            strokeWidth: 2,
+                          ),
+                        )
+                      : null,
+                ),
+              ),
+            ),
+            Divider(height: 32),
             Padding(
               padding: EdgeInsets.all(16),
               child: TextField(
@@ -207,12 +217,43 @@ class NewGroupView extends StatelessWidget {
                     borderSide: BorderSide.none,
                     borderRadius: BorderRadius.circular(99),
                   ),
-                  hintText: L10n.of(context).search,
+                  hintText: L10n.of(context).searchForUsers,
                   prefixIcon: Icon(Icons.search_outlined),
-                  helperText: L10n.of(
-                    context,
-                  ).countUsersSelected(controller.selectedUsers.length),
+                  suffixIcon: controller.isSearching
+                      ? CircularProgressIndicator.adaptive()
+                      : controller.searchController.text.isEmpty
+                      ? null
+                      : IconButton(
+                          icon: Icon(Icons.close),
+                          onPressed: controller.cancelSearch,
+                          tooltip: L10n.of(context).cancel,
+                        ),
                 ),
+              ),
+            ),
+            AnimatedContainer(
+              duration: FluffyThemes.animationDuration,
+              curve: FluffyThemes.animationCurve,
+              height: controller.selectedUsers.isEmpty ? 0 : 52,
+              child: ListView.separated(
+                padding: EdgeInsets.symmetric(horizontal: 16),
+                scrollDirection: .horizontal,
+                itemCount: controller.selectedUsers.length,
+                separatorBuilder: (_, _) => const SizedBox(width: 8),
+                itemBuilder: (context, i) {
+                  final profile = controller.selectedUsers[i];
+                  final name = profile.displayName ?? profile.userId.localpart;
+                  return FilterChip(
+                    avatar: Avatar(
+                      name: name,
+                      mxContent: profile.avatarUrl,
+                      size: 20,
+                    ),
+                    label: Text(name),
+                    onDeleted: () => controller.toggleUser(profile),
+                    onSelected: (_) {},
+                  );
+                },
               ),
             ),
             ListView.builder(
@@ -233,10 +274,14 @@ class NewGroupView extends StatelessWidget {
                   checkboxShape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(90),
                   ),
+                  checkboxScaleFactor:
+                      {
+                        TargetPlatform.iOS,
+                        TargetPlatform.macOS,
+                      }.contains(defaultTargetPlatform)
+                      ? 1.5
+                      : 1.0,
                   controlAffinity: ListTileControlAffinity.trailing,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(AppConfig.borderRadius),
-                  ),
                   secondary: Avatar(
                     name: profile.displayName ?? profile.userId.localpart,
                     mxContent: profile.avatarUrl,
