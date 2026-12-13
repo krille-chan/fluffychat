@@ -45,6 +45,22 @@ abstract class PlatformInfos {
 
   static bool get supportsAppLock => (isMobile || isMacOS);
 
+  /// In a snap without the password-manager-service plug connected, any
+  /// libsecret call aborts the whole process with an uncaught C++ exception.
+  static final bool canUseSecureStorage = () {
+    if (!isLinux || !Platform.environment.containsKey('SNAP')) return true;
+    try {
+      // Exit code 1 means "not connected", anything else keeps the old behavior.
+      return Process.runSync('snapctl', [
+            'is-connected',
+            'password-manager-service',
+          ]).exitCode !=
+          1;
+    } catch (_) {
+      return true;
+    }
+  }();
+
   static String get appDisplayName =>
       '${AppSettings.applicationName.value} ${isWeb ? 'web' : Platform.operatingSystem}${kReleaseMode ? '' : 'Debug'}';
 
