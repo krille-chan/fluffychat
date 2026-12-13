@@ -46,7 +46,7 @@ if [ $(( build % 100 )) -ne "$n" ]; then
   echo "build number $build does not end in hairy.$n" >&2
   exit 1
 fi
-cask_url=${url//$version/\#\{version.csv.first\}-hairy.\#\{version.csv.second.to_i % 100\}}
+cask_url=${url//$version/\#\{version.csv.first\}-hairy.\#\{hairy\}}
 
 postflight=""
 if [ "$notarized" != true ]; then
@@ -64,6 +64,7 @@ cask "hairychat" do
   version "$core,$build"
   sha256 "$sum"
 
+  hairy = version.csv.second.to_i % 100
   url "$cask_url"
   name "HairyChat"
   desc "Matrix client, a FluffyChat fork"
