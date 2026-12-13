@@ -2,6 +2,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'dart:convert';
 import 'dart:ffi' show Abi;
 import 'dart:io';
 
@@ -296,13 +297,25 @@ class UpdateInstaller {
         .toList();
     if (apps.length != 1) throw const UpdateException('Unexpected archive');
     final app = apps.single.path;
-    Future<String> plist(String key) async {
-      final r = await Process.run('/usr/libexec/PlistBuddy', [
-        '-c',
-        'Print :$key',
-        p.join(app, 'Contents', 'Info.plist'),
+    final infoPlist = File(p.join(app, 'Contents', 'Info.plist'));
+    final infoBytes = await infoPlist.readAsBytes();
+    final isBinary =
+        utf8.decode(infoBytes.take(6).toList(), allowMalformed: true) ==
+        'bplist';
+    final infoXml = isBinary
+        ? null
+        : utf8.decode(infoBytes, allowMalformed: true);
+    Future<String?> plist(String key) async {
+      if (infoXml != null) return plistString(infoXml, key);
+      final r = await Process.run('/usr/bin/plutil', [
+        '-extract',
+        key,
+        'raw',
+        '-o',
+        '-',
+        infoPlist.path,
       ]);
-      return (r.stdout as String).trim();
+      return r.exitCode == 0 ? (r.stdout as String).trim() : null;
     }
 
     if (await plist('CFBundleIdentifier') != AppConfig.appId) {
@@ -344,4 +357,12 @@ fi
 xattr -dr com.apple.quarantine "$dest" 2>/dev/null
 open "$dest"
 ''';
+}
+
+@visibleForTesting
+String? plistString(String xml, String key) {
+  final match = RegExp(
+    '<key>${RegExp.escape(key)}</key>\\s*<string>([^<]*)</string>',
+  ).firstMatch(xml);
+  return match?.group(1)?.trim();
 }
