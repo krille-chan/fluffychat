@@ -550,11 +550,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "私聊",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "昵称已更改",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -569,11 +569,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Conversas Directas",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "O nome público mudou",
     "@displaynameHasBeenChanged": {
         "type": "String",

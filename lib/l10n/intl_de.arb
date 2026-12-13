@@ -564,11 +564,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Direkte Chats",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Anzeigename wurde geändert",
     "@displaynameHasBeenChanged": {
         "type": "String",

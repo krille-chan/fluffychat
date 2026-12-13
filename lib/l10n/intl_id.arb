@@ -296,11 +296,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Chat Langsung",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "devices": "Perangkat",
     "@devices": {
         "type": "String",

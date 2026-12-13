@@ -569,11 +569,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Личные чаты",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Отображаемое имя было изменено",
     "@displaynameHasBeenChanged": {
         "type": "String",

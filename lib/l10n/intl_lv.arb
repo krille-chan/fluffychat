@@ -56,11 +56,6 @@
         "placeholders": {}
     },
     "reportErrorDescription": "😭 Ak nē! Kaut kas nogāja greizi. Ja ir vēlēšanas, par šo nepilnību var ziņot izstrādātājiem.",
-    "directChats": "Tiešās tērzēšanas",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "inviteContactToGroup": "Uzaicināt kontaktpersonu {groupName}",
     "@inviteContactToGroup": {
         "type": "String",

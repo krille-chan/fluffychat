@@ -1334,11 +1334,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Chat directo",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "errorObtainingLocation": "Error al obtener la ubicación: {error}",
     "@errorObtainingLocation": {
         "type": "String",

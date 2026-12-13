@@ -1108,11 +1108,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Особисті бесіди",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "deleteAccount": "Видалити обліковий запис",
     "@deleteAccount": {
         "type": "String",

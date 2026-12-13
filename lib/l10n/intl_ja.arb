@@ -461,11 +461,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "ダイレクトチャット",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "表示名が変更されました",
     "@displaynameHasBeenChanged": {
         "type": "String",

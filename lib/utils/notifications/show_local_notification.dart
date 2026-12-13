@@ -7,6 +7,7 @@ import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/utils/client_download_content_extension.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:fluffychat/utils/notifications/notification_avatar_extension.dart';
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
 import 'package:fluffychat/utils/notifications/push_helper.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
@@ -98,6 +99,16 @@ Future<void> showLocalNotification(
 
   final unreadRooms = client.rooms.where((r) => r.isUnreadOrInvited).length;
 
+  final desktopAvatarPath = PlatformInfos.isLinux || PlatformInfos.isWindows
+      ? await client.getNotificationAvatarPath(avatarUrl)
+      : null;
+
+  final payload = FluffyChatPushPayload(
+    client.clientName,
+    event.room.id,
+    event.eventId,
+  ).toString();
+
   if (kIsWeb && AppSettings.webNotificationSound.value) _audioPlayer.play();
 
   await FlutterLocalNotificationsPlugin().show(
@@ -107,6 +118,10 @@ Future<void> showLocalNotification(
     notificationDetails: NotificationDetails(
       linux: LinuxNotificationDetails(
         sound: ThemeLinuxSound('message-new-instant'),
+        category: LinuxNotificationCategory.imReceived,
+        icon: desktopAvatarPath == null
+            ? null
+            : FilePathLinuxIcon(desktopAvatarPath),
         actions: switch (event.type) {
           EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
             LinuxNotificationAction(
@@ -127,10 +142,45 @@ Future<void> showLocalNotification(
           _ => [],
         },
       ),
-      windows: WindowsNotificationDetails(timestamp: event.originServerTs),
+      windows: WindowsNotificationDetails(
+        timestamp: event.originServerTs,
+        header: WindowsHeader(
+          id: '${client.clientName}_$roomId',
+          title: title,
+          arguments: payload,
+        ),
+        images: [
+          if (desktopAvatarPath != null)
+            WindowsImage(
+              Uri.file(desktopAvatarPath, windows: true),
+              altText: title,
+              placement: WindowsImagePlacement.appLogoOverride,
+              crop: WindowsImageCrop.circle,
+            ),
+        ],
+      ),
       macOS: DarwinNotificationDetails(
+        attachments: await client
+            .getIosNotificationAvatar(event.room.avatar)
+            .then(
+              (avatarPath) => avatarPath == null
+                  ? null
+                  : [
+                      DarwinNotificationAttachment(
+                        avatarPath,
+                        identifier: 'image',
+                      ),
+                    ],
+            ),
+
         badgeNumber: unreadRooms,
         threadIdentifier: '${client.clientName}_$roomId',
+        categoryIdentifier: switch (event.type) {
+          EventTypes.Message ||
+          EventTypes.Encrypted ||
+          EventTypes.Sticker => 'message',
+          _ => null,
+        },
       ),
       web: WebNotificationDetails(
         renotify: true,
@@ -143,12 +193,29 @@ Future<void> showLocalNotification(
               )
             : null,
         timestamp: event.originServerTs,
+        // Relative to the document base, so it also works under a subpath:
+        badgeUrl: Uri.parse('icons/notification-badge.png'),
+        actions: switch (event.type) {
+          EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.markAsRead.name,
+              title: l10n.markAsRead,
+            ),
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.mute.name,
+              title: l10n.mute,
+            ),
+          ],
+          RtcNotificationContent.eventType => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.enterCall.name,
+              title: l10n.enterCall,
+            ),
+          ],
+          _ => [],
+        },
       ),
     ),
-    payload: FluffyChatPushPayload(
-      client.clientName,
-      event.room.id,
-      event.eventId,
-    ).toString(),
+    payload: payload,
   );
 }

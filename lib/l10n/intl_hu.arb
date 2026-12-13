@@ -1226,11 +1226,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Privát Csevegések",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "repeatPassword": "Jelszó ismétlése",
     "addEmail": "E-mail-cím hozzáadása",
     "@addEmail": {

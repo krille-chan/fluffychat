@@ -459,11 +459,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Chat dirette",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Il nominativo è stato cambiato",
     "@displaynameHasBeenChanged": {
         "type": "String",

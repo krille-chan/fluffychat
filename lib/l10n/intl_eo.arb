@@ -558,11 +558,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Rektaj babiloj",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Prezenta nomo ŝanĝiĝis",
     "@displaynameHasBeenChanged": {
         "type": "String",

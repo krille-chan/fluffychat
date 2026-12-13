@@ -442,11 +442,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Suorat keskustelut",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Näyttönimi on vaihdettu",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -564,11 +564,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Izravni chatovi",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Prikazno ime je promijenjeno",
     "@displaynameHasBeenChanged": {
         "type": "String",

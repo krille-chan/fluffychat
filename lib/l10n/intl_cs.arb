@@ -569,11 +569,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Přímé chatování",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Přezdívka byla změněna",
     "@displaynameHasBeenChanged": {
         "type": "String",

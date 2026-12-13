@@ -203,3 +203,33 @@ Future<void> notificationTap(
 }
 
 enum FluffyChatNotificationActions { markAsRead, reply, mute, open, enterCall }
+
+/// iOS needs [foreground] because it suspends the app before the action ran.
+DarwinNotificationCategory messageNotificationCategory(
+  L10n l10n, {
+  bool foreground = false,
+}) {
+  final options = {if (foreground) DarwinNotificationActionOption.foreground};
+  return DarwinNotificationCategory(
+    'message',
+    actions: [
+      DarwinNotificationAction.text(
+        FluffyChatNotificationActions.reply.name,
+        l10n.reply,
+        buttonTitle: l10n.reply,
+        placeholder: l10n.writeAMessage,
+        options: options,
+      ),
+      DarwinNotificationAction.plain(
+        FluffyChatNotificationActions.markAsRead.name,
+        l10n.markAsRead,
+        options: options,
+      ),
+      DarwinNotificationAction.plain(
+        FluffyChatNotificationActions.mute.name,
+        l10n.mute,
+        options: options,
+      ),
+    ],
+  );
+}

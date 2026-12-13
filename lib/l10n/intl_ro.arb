@@ -154,11 +154,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Chaturi directe",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "endedTheCall": "{senderName} a terminat apelul",
     "@endedTheCall": {
         "type": "String",

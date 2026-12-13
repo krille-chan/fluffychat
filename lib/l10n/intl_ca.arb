@@ -424,11 +424,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Xats directes",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Ha canviat l'àlies",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -668,11 +668,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Асобныя чаты",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Адлюстроўваемае імя было зменена",
     "@displaynameHasBeenChanged": {
         "type": "String",

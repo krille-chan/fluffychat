@@ -95,10 +95,15 @@ class BackgroundPush {
           }
         });
       }
+      await loadLocale();
       await _flutterLocalNotificationsPlugin.initialize(
-        settings: const InitializationSettings(
-          android: AndroidInitializationSettings('notifications_icon'),
-          iOS: DarwinInitializationSettings(),
+        settings: InitializationSettings(
+          android: const AndroidInitializationSettings('notifications_icon'),
+          iOS: DarwinInitializationSettings(
+            notificationCategories: [
+              messageNotificationCategory(l10n!, foreground: true),
+            ],
+          ),
         ),
         onDidReceiveNotificationResponse: (response) => notificationTap(
           response,
@@ -163,11 +168,15 @@ class BackgroundPush {
       await firebase.requestPermission();
     }
     if (PlatformInfos.isAndroid && !isIntegrationTest) {
-      _flutterLocalNotificationsPlugin
+      final androidPlugin = _flutterLocalNotificationsPlugin
           .resolvePlatformSpecificImplementation<
             AndroidFlutterLocalNotificationsPlugin
-          >()
-          ?.requestNotificationsPermission();
+          >();
+      androidPlugin?.requestNotificationsPermission();
+      // Remove legacy per-room channels, which were never posted to:
+      for (final groupId in ['directChats', 'groupChats']) {
+        androidPlugin?.deleteNotificationChannelGroup(groupId: groupId);
+      }
     }
     final appDisplayName = PlatformInfos.appDisplayName;
 

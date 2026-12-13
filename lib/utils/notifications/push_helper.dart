@@ -89,6 +89,7 @@ Future<void> pushHelper(
             sound: 'notification.caf',
             threadIdentifier:
                 '${notification.clientName}_${notification.roomId}',
+            categoryIdentifier: 'message',
           ),
           android: AndroidNotificationDetails(
             AppConfig.pushNotificationsChannelId,
@@ -256,32 +257,6 @@ Future<void> _tryPushHelper(
 
   final roomName = event.room.getLocalizedDisplayname(MatrixLocals(l10n));
 
-  final notificationGroupId = event.room.isDirectChat
-      ? 'directChats'
-      : 'groupChats';
-  final groupName = event.room.isDirectChat ? l10n.directChats : l10n.groups;
-
-  final messageRooms = AndroidNotificationChannelGroup(
-    notificationGroupId,
-    groupName,
-  );
-  final roomsChannel = AndroidNotificationChannel(
-    event.room.id,
-    roomName,
-    groupId: notificationGroupId,
-  );
-
-  await flutterLocalNotificationsPlugin
-      .resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin
-      >()
-      ?.createNotificationChannelGroup(messageRooms);
-  await flutterLocalNotificationsPlugin
-      .resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin
-      >()
-      ?.createNotificationChannel(roomsChannel);
-
   final androidPlatformChannelSpecifics = AndroidNotificationDetails(
     AppConfig.pushNotificationsChannelId,
     l10n.incomingMessages,
@@ -346,6 +321,7 @@ Future<void> _tryPushHelper(
   final iOSPlatformChannelSpecifics = DarwinNotificationDetails(
     sound: 'notification.caf',
     threadIdentifier: '${notification.clientName}_${notification.roomId}',
+    categoryIdentifier: 'message',
     attachments: iOSAttachmentPath == null
         ? null
         : [
