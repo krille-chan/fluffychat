@@ -34,7 +34,19 @@ if ! [[ "$sum" =~ ^[0-9a-f]{64}$ ]]; then
   echo "release v$version has no sha256 digest for $name" >&2
   exit 1
 fi
-cask_url=${url//$version/\#\{version\}}
+if ! [[ "$version" =~ ^([0-9]+\.[0-9]+\.[0-9]+)-hairy\.([0-9]+)$ ]]; then
+  echo "version '$version' is not of the form X.Y.Z-hairy.N" >&2
+  exit 1
+fi
+core=${BASH_REMATCH[1]}
+n=${BASH_REMATCH[2]}
+base=$(sed -n 's/^version: *[^+]*+\([0-9]*\).*/\1/p' "$root/pubspec.yaml" | head -n1)
+build=${HAIRY_BUILD_NUMBER:-$(( ${base:-0} * 100 + n ))}
+if [ $(( build % 100 )) -ne "$n" ]; then
+  echo "build number $build does not end in hairy.$n" >&2
+  exit 1
+fi
+cask_url=${url//$version/\#\{version.csv.first\}-hairy.\#\{version.csv.second.to_i % 100\}}
 
 postflight=""
 if [ "$notarized" != true ]; then
@@ -49,7 +61,7 @@ fi
 mkdir -p "$tap/Casks"
 cat >"$tap/Casks/hairychat.rb" <<RUBY
 cask "hairychat" do
-  version "$version"
+  version "$core,$build"
   sha256 "$sum"
 
   url "$cask_url"
@@ -58,9 +70,7 @@ cask "hairychat" do
   homepage "https://github.com/$repo"
 
   livecheck do
-    url :url
-    regex(/^v?(\d+(?:\.\d+)+-hairy\.\d+)$/i)
-    strategy :github_latest
+    skip "Bumped by the HairyChat release workflow"
   end
 
   auto_updates true

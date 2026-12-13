@@ -32,11 +32,10 @@ cask=$work/tap/Casks/hairychat.rb
 
 CASE="adhoc cask"
 run ok v9.8.7-hairy.3 "$work/tap" >/dev/null
-check grep -q 'version "9.8.7-hairy.3"' "$cask"
+check grep -q "version \"9.8.7,$(( $(sed -n 's/^version: *[^+]*+\([0-9]*\).*/\1/p' "$root/pubspec.yaml") * 100 + 3 ))\"" "$cask"
 check grep -q "sha256 \"$zipsum\"" "$cask"
-check grep -q 'url "https://github.com/basilelt/hairychat/releases/download/v#{version}/HairyChat-#{version}-macos.zip"' "$cask"
-check grep -q 'strategy :github_latest' "$cask"
-check grep -qF 'regex(/^v?(\d+(?:\.\d+)+-hairy\.\d+)$/i)' "$cask"
+check grep -qF 'url "https://github.com/basilelt/hairychat/releases/download/v#{version.csv.first}-hairy.#{version.csv.second.to_i % 100}/HairyChat-#{version.csv.first}-hairy.#{version.csv.second.to_i % 100}-macos.zip"' "$cask"
+check grep -q 'skip "Bumped by the HairyChat release workflow"' "$cask"
 check grep -q '^  auto_updates true$' "$cask"
 check grep -q 'depends_on arch: :arm64' "$cask"
 check grep -q 'depends_on macos: :monterey$' "$cask"
@@ -49,6 +48,12 @@ HAIRY_NOTARIZED=true run ok 9.8.7-hairy.3 "$work/tap" >/dev/null
 check bash -c "! grep -q quarantine '$cask'"
 check grep -q 'app "HairyChat.app"' "$cask"
 if command -v ruby >/dev/null; then CASE="ruby syntax (notarized)"; check ruby -c "$cask" >/dev/null; fi
+
+CASE="explicit build number"
+HAIRY_BUILD_NUMBER=4200003 run ok 9.8.7-hairy.3 "$work/tap" >/dev/null
+check grep -q 'version "9.8.7,4200003"' "$cask"
+CASE="build number that does not match hairy.N is refused"
+check bash -c "! HAIRY_BUILD_NUMBER=4200004 FAKE=ok PATH='$work/bin:$PATH' '$root/scripts/hairy-update-tap.sh' 9.8.7-hairy.3 '$work/t4' 2>/dev/null"
 
 CASE="missing digest is refused"
 check bash -c "! FAKE=nodigest PATH='$work/bin:$PATH' '$root/scripts/hairy-update-tap.sh' 9.8.7-hairy.3 '$work/t2' 2>/dev/null"

@@ -441,6 +441,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HAIRY_REPO: ${{ github.repository }}
           HAIRY_NOTARIZED: ${{ needs.macos.outputs.notarized }}
+          HAIRY_BUILD_NUMBER: ${{ needs.meta.outputs.build_number }}
           VERSION: ${{ needs.meta.outputs.version }}
         run: scripts/hairy-update-tap.sh "$VERSION" tap
       - if: steps.key.outputs.present == 'true'
