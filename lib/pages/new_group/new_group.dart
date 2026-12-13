@@ -3,12 +3,14 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/new_group/new_group_view.dart';
 import 'package:fluffychat/utils/file_selector.dart';
+import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:go_router/go_router.dart';
@@ -39,9 +41,15 @@ class NewGroupController extends State<NewGroup> {
 
   Uri? avatarUrl;
 
-  Object? error;
-
   bool loading = false;
+
+  bool isSearching = false;
+
+  List<Profile> selectedUsers = [];
+
+  final TextEditingController searchController = TextEditingController();
+
+  List<Profile> foundUsers = [];
 
   CreateGroupType get createGroupType =>
       _createGroupType ?? widget.createGroupType;
@@ -81,6 +89,9 @@ class NewGroupController extends State<NewGroup> {
       preset: publicGroup
           ? sdk.CreateRoomPreset.publicChat
           : sdk.CreateRoomPreset.privateChat,
+      invite: selectedUsers.isEmpty
+          ? null
+          : selectedUsers.map((profile) => profile.userId).toList(),
       groupName: nameController.text.isNotEmpty ? nameController.text : null,
       powerLevelContentOverride: publicGroup
           ? null
@@ -98,7 +109,49 @@ class NewGroupController extends State<NewGroup> {
     await _addToSpace(roomId);
     if (!mounted) return;
 
-    context.go('/rooms/$roomId/invite');
+    if (widget.spaceId != null) {
+      context.go('/rooms?spaceId=${widget.spaceId}');
+    } else {
+      context.go('/rooms/$roomId');
+    }
+  }
+
+  Future<void> searchUsers() async {
+    final searchTerm = searchController.text.trim().toLowerCase();
+    if (searchTerm.isEmpty) {
+      final foundUsersMap = <String, Profile>{};
+      for (final room in Matrix.of(context).client.rooms) {
+        final userId = room.directChatMatrixID;
+        if (userId == null) continue;
+        final user = room.unsafeGetUserFromMemoryOrFallback(userId);
+        foundUsersMap[userId] = Profile(
+          userId: userId,
+          displayName: user.displayName,
+          avatarUrl: user.avatarUrl,
+        );
+      }
+      setState(() {
+        foundUsers = foundUsersMap.values.toList();
+      });
+      return;
+    }
+
+    setState(() {
+      isSearching = true;
+    });
+
+    try {
+      final result = await Matrix.of(
+        context,
+      ).client.searchUserDirectory(searchTerm);
+      setState(() {
+        foundUsers = result.results;
+      });
+    } finally {
+      setState(() {
+        isSearching = false;
+      });
+    }
   }
 
   Future<void> _createSpace() async {
@@ -112,6 +165,9 @@ class NewGroupController extends State<NewGroup> {
       roomAliasName: publicGroup
           ? nameController.text.trim().toLowerCase().replaceAll(' ', '_')
           : null,
+      invite: selectedUsers.isEmpty
+          ? null
+          : selectedUsers.map((profile) => profile.userId).toList(),
       name: nameController.text.trim(),
       powerLevelContentOverride: {'events_default': 100},
       initialState: [
@@ -124,7 +180,11 @@ class NewGroupController extends State<NewGroup> {
     );
     await _addToSpace(spaceId);
     if (!mounted) return;
-    context.pop<String>(spaceId);
+    if (widget.spaceId != null) {
+      context.go('/rooms?spaceId=${widget.spaceId}');
+    } else {
+      context.pop<String>(spaceId);
+    }
   }
 
   Future<void> _addToSpace(String roomId) async {
@@ -147,13 +207,14 @@ class NewGroupController extends State<NewGroup> {
     try {
       if (nameController.text.trim().isEmpty &&
           createGroupType == CreateGroupType.space) {
-        setState(() => error = L10n.of(context).pleaseFillOut);
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text(L10n.of(context).pleaseFillOut)));
         return;
       }
 
       setState(() {
         loading = true;
-        error = null;
       });
 
       final avatar = this.avatar;
@@ -170,25 +231,67 @@ class NewGroupController extends State<NewGroup> {
     } catch (e, s) {
       sdk.Logs().d('Unable to create group', e, s);
       setState(() {
-        error = e;
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text(e.toLocalizedString(context))));
         loading = false;
       });
     }
   }
 
+  Room? get space {
+    final spaceId = widget.spaceId;
+    if (spaceId == null) return null;
+    return Matrix.of(context).client.getRoomById(RoomId(spaceId));
+  }
+
+  void toggleUser(Profile user) {
+    setState(() {
+      if (!selectedUsers.remove(user)) {
+        selectedUsers.add(user);
+      }
+    });
+  }
+
   @override
   void initState() {
-    final spaceId = widget.spaceId;
-    if (spaceId != null) {
-      final space = Matrix.of(context).client.getRoomById(RoomId(spaceId));
-      publicGroup = space?.joinRules == JoinRules.public;
+    final space = this.space;
+    if (space != null) {
+      publicGroup = space.joinRules == JoinRules.public;
     }
+    searchUsers();
+
     super.initState();
+  }
+
+  Timer? _searchCoolDown;
+
+  static const Duration _coolDown = Duration(milliseconds: 500);
+
+  void onSearchTextChanged([String? input]) {
+    final searchTerm = input ?? searchController.text;
+    if (searchTerm.isEmpty) {
+      _searchCoolDown?.cancel();
+      setState(() {
+        _searchCoolDown = null;
+      });
+      searchUsers();
+      return;
+    }
+    _searchCoolDown?.cancel();
+    _searchCoolDown = Timer(_coolDown, searchUsers);
+  }
+
+  void cancelSearch() {
+    _searchCoolDown?.cancel();
+    searchController.clear();
+    searchUsers();
   }
 
   @override
   void dispose() {
     nameController.dispose();
+    searchController.dispose();
     super.dispose();
   }
 

@@ -495,11 +495,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Mga Direktang Chat",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "downloadFile": "I-download ang file",
     "@downloadFile": {
         "type": "String",

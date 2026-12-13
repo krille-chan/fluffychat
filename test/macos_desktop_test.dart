@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'macOS message category exposes reply and mark as read actions',
+    'macOS message category exposes reply, mark as read and mute actions',
     () async {
       final l10n = await L10n.delegate.load(const Locale('en'));
       final category = macosNotificationSettings(
@@ -18,6 +18,7 @@ void main() {
       expect(category.actions.map((a) => a.identifier), [
         FluffyChatNotificationActions.reply.name,
         FluffyChatNotificationActions.markAsRead.name,
+        FluffyChatNotificationActions.mute.name,
       ]);
     },
   );

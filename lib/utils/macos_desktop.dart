@@ -14,23 +14,7 @@ const macosMessageCategory = 'message';
 
 DarwinInitializationSettings macosNotificationSettings(L10n l10n) =>
     DarwinInitializationSettings(
-      notificationCategories: [
-        DarwinNotificationCategory(
-          macosMessageCategory,
-          actions: [
-            DarwinNotificationAction.text(
-              FluffyChatNotificationActions.reply.name,
-              l10n.reply,
-              buttonTitle: l10n.send,
-              placeholder: l10n.reply,
-            ),
-            DarwinNotificationAction.plain(
-              FluffyChatNotificationActions.markAsRead.name,
-              l10n.markAsRead,
-            ),
-          ],
-        ),
-      ],
+      notificationCategories: [messageNotificationCategory(l10n)],
     );
 
 abstract class MacosDesktop {

@@ -455,11 +455,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Direct conversationes",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "enableEncryption": "Activar li ciffration",
     "@enableEncryption": {
         "type": "String",

@@ -1,1 +1,1 @@
-Bugfixes and stability improvements.
+Tree view for spaces and a lot of bug fixes and performance improvements.

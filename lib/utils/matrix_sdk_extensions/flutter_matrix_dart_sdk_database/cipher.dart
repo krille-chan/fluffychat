@@ -26,6 +26,14 @@ const iosOptions = IOSOptions(
 Future<String?> getDatabaseCipher() async {
   String? password;
 
+  if (!PlatformInfos.canUseSecureStorage) {
+    Logs().w('Secure storage not available. Database encryption disabled.');
+    _sendNoEncryptionWarning(
+      'Run `snap connect fluffychat:password-manager-service` to enable it.',
+    );
+    return null;
+  }
+
   try {
     password = await readWithMacKeychainMigration(
       FlutterSecureStorage(iOptions: iosOptions, mOptions: macOsStorageOptions),

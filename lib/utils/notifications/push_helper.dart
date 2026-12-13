@@ -16,6 +16,7 @@ import 'package:fluffychat/utils/client_manager.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/utils/notifications/call_kit_params.dart';
+import 'package:fluffychat/utils/notifications/cancel_notifications_on_sync.dart';
 import 'package:fluffychat/utils/notifications/notification_avatar_extension.dart';
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
 import 'package:fluffychat/utils/notifications/push_event_loader.dart';
@@ -263,32 +264,6 @@ Future<void> _tryPushHelper(
 
   final roomName = event.room.getLocalizedDisplayname(MatrixLocals(l10n));
 
-  final notificationGroupId = event.room.isDirectChat
-      ? 'directChats'
-      : 'groupChats';
-  final groupName = event.room.isDirectChat ? l10n.directChats : l10n.groups;
-
-  final messageRooms = AndroidNotificationChannelGroup(
-    notificationGroupId,
-    groupName,
-  );
-  final roomsChannel = AndroidNotificationChannel(
-    event.room.id,
-    roomName,
-    groupId: notificationGroupId,
-  );
-
-  await flutterLocalNotificationsPlugin
-      .resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin
-      >()
-      ?.createNotificationChannelGroup(messageRooms);
-  await flutterLocalNotificationsPlugin
-      .resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin
-      >()
-      ?.createNotificationChannel(roomsChannel);
-
   final androidPlatformChannelSpecifics = AndroidNotificationDetails(
     AppConfig.pushNotificationsChannelId,
     l10n.incomingMessages,
@@ -351,7 +326,9 @@ Future<void> _tryPushHelper(
       ? await client.getIosNotificationAvatar(event.room.avatar)
       : null;
   final iOSPlatformChannelSpecifics = DarwinNotificationDetails(
+    sound: 'notification.caf',
     threadIdentifier: '${notification.clientName}_${notification.roomId}',
+    categoryIdentifier: 'message',
     attachments: iOSAttachmentPath == null
         ? null
         : [
@@ -609,64 +586,6 @@ Future<void> _showIncomingCall(Event event, L10n l10n) async {
       await FlutterCallkitIncoming.endCall(params.id);
       break;
     }
-  }
-}
-
-Future<void> cancelNotificationsOnSync(
-  SyncUpdate syncUpdate,
-  String clientName,
-  String userId,
-  L10n l10n,
-  FlutterLocalNotificationsPlugin flutterLocalNotificationsPlugin,
-) async {
-  final newReadRoomIds =
-      syncUpdate.rooms?.join?.entries
-          .where(
-            (entry) =>
-                (entry.value.ephemeral?.any(
-                      (event) =>
-                          event.type == 'm.receipt' &&
-                          event.content.values.any(
-                            (value) =>
-                                value is Map<String, Object?> &&
-                                (value
-                                            .tryGetMap<String, Object?>(
-                                              'm.read',
-                                            )
-                                            ?.keys
-                                            .contains(userId) ==
-                                        true ||
-                                    value
-                                            .tryGetMap<String, Object?>(
-                                              'm.read.private',
-                                            )
-                                            ?.keys
-                                            .contains(userId) ==
-                                        true),
-                          ),
-                    ) ??
-                    false) &&
-                entry.value.unreadNotifications?.notificationCount == 0,
-          )
-          .map((entry) => entry.key)
-          .toSet() ??
-      {};
-  if (newReadRoomIds.isEmpty) return;
-
-  for (final roomId in newReadRoomIds) {
-    await cancelRoomNotifications(
-      flutterLocalNotificationsPlugin,
-      clientName,
-      roomId,
-    );
-  }
-
-  if (PlatformInfos.isAndroid) {
-    await updateSummaryNotification(
-      clientName: clientName,
-      flutterLocalNotificationsPlugin: flutterLocalNotificationsPlugin,
-      l10n: l10n,
-    );
   }
 }
 

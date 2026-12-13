@@ -32,16 +32,19 @@ enum SpaceChildAction {
   unmute,
   markAsUnread,
   markAsRead,
+  details,
+  openSpace,
   removeFromSpace,
   leave,
 }
 
-enum SpaceActions { addChild, notifications, settings, leave }
+enum SpaceActions { members, notifications, settings, leave }
 
 class SpaceView extends StatefulWidget {
   final String spaceId;
   final void Function() onBack;
   final void Function(Room room) onChatTab;
+  final void Function(RoomId spaceId) setActiveSpace;
   final String? activeChat;
 
   const SpaceView({
@@ -49,6 +52,7 @@ class SpaceView extends StatefulWidget {
     required this.onBack,
     required this.onChatTab,
     required this.activeChat,
+    required this.setActiveSpace,
     super.key,
   });
 
@@ -97,6 +101,7 @@ class _SpaceViewState extends State<SpaceView> {
     Set<String> ancestors = const {},
   ]) {
     final filter = _filterController.text.trim().toLowerCase();
+
     // Space hierarchies may contain cycles:
     final path = {...ancestors, spaceId};
     return [
@@ -117,7 +122,11 @@ class _SpaceViewState extends State<SpaceView> {
             ),
           ),
       if (_spaceState[spaceId]?.noMoreRooms != true ||
-          _spaceState[spaceId]?.isLoading == true)
+          _spaceState[spaceId]?.isLoading == true ||
+          Matrix.of(context).client
+                  .getRoomById(RoomId(spaceId))
+                  ?.canChangeStateEvent(EventTypes.SpaceChild) ==
+              true)
         TreeSliverNode(null),
     ];
   }
@@ -153,6 +162,7 @@ class _SpaceViewState extends State<SpaceView> {
     });
 
     try {
+      await matrix.client.getRoomById(spaceId)?.postLoad();
       final hierarchy = await matrix.client.getSpaceHierarchy(
         spaceId,
         suggestedOnly: false,
@@ -221,8 +231,8 @@ class _SpaceViewState extends State<SpaceView> {
       case SpaceActions.notifications:
         if (space != null) await showSpaceNotificationDialog(context, space);
         break;
-      case SpaceActions.addChild:
-        context.go('/rooms/newgroup?space_id=${widget.spaceId}');
+      case SpaceActions.members:
+        context.push('/rooms/${widget.spaceId}/details/members');
         break;
       case SpaceActions.leave:
         final confirmed = await showOkCancelAlertDialog(
@@ -249,16 +259,42 @@ class _SpaceViewState extends State<SpaceView> {
   Future<void> _showSpaceChildEditMenu(
     BuildContext posContext,
     RoomId roomId,
-    RoomId spaceId,
-  ) async {
+    RoomId spaceId, [
+    Offset? globalPosition,
+  ]) async {
     final client = Matrix.of(context).client;
     final space = client.getRoomById(spaceId);
     final room = client.getRoomById(roomId);
 
     final action = await showMenu<SpaceChildAction>(
       context: posContext,
-      position: posContext.position,
+      position: globalPosition != null
+          ? posContext.positionAt(globalPosition)
+          : posContext.position,
       items: [
+        if (room?.isSpace == true)
+          PopupMenuItem(
+            value: SpaceChildAction.openSpace,
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                Icon(Icons.arrow_outward_outlined),
+                const SizedBox(width: 12),
+                Text(L10n.of(context).open),
+              ],
+            ),
+          ),
+        PopupMenuItem(
+          value: SpaceChildAction.details,
+          child: Row(
+            mainAxisSize: .min,
+            children: [
+              Icon(Icons.settings_outlined),
+              const SizedBox(width: 12),
+              Text(L10n.of(context).settings),
+            ],
+          ),
+        ),
         if (room != null && room.membership == Membership.join) ...[
           PopupMenuItem(
             value: room.pushRuleState == PushRuleState.notify
@@ -326,7 +362,7 @@ class _SpaceViewState extends State<SpaceView> {
               mainAxisSize: .min,
               children: [
                 Icon(
-                  Icons.remove,
+                  Icons.remove_circle_outline_outlined,
                   color: Theme.of(context).colorScheme.onErrorContainer,
                 ),
                 const SizedBox(width: 12),
@@ -344,6 +380,12 @@ class _SpaceViewState extends State<SpaceView> {
     if (action == null) return;
     if (!mounted) return;
     switch (action) {
+      case SpaceChildAction.openSpace:
+        widget.setActiveSpace(room!.id);
+        return;
+      case SpaceChildAction.details:
+        context.push('/rooms/${widget.spaceId}/details');
+        return;
       case SpaceChildAction.removeFromSpace:
         if (space == null) return;
         final consent = await showOkCancelAlertDialog(
@@ -468,16 +510,19 @@ class _SpaceViewState extends State<SpaceView> {
                             useRootNavigator: true,
                             onSelected: _onSpaceAction,
                             itemBuilder: (context) => [
-                              if (isAdmin)
-                                PopupMenuItem(
-                                  value: SpaceActions.addChild,
-                                  child: ListTile(
-                                    leading: Icon(Icons.edit_square),
-                                    title: Text(
-                                      L10n.of(context).addChatOrSubSpace,
+                              PopupMenuItem(
+                                value: SpaceActions.members,
+                                child: ListTile(
+                                  leading: Icon(Icons.group_outlined),
+                                  title: Text(
+                                    L10n.of(context).countParticipants(
+                                      (room.summary.mJoinedMemberCount ?? 1) +
+                                          (room.summary.mInvitedMemberCount ??
+                                              0),
                                     ),
                                   ),
                                 ),
+                              ),
                               PopupMenuItem(
                                 value: SpaceActions.notifications,
                                 child: ListTile(
@@ -518,18 +563,45 @@ class _SpaceViewState extends State<SpaceView> {
                         if (item == null) {
                           final isLoading =
                               _spaceState[spaceId]?.isLoading == true;
+                          if (_spaceState[spaceId]?.noMoreRooms != true) {
+                            return Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 12.0,
+                                vertical: 2.0,
+                              ),
+                              child: TextButton(
+                                onPressed: isLoading
+                                    ? null
+                                    : () => _loadHierarchy(spaceId),
+                                child: isLoading
+                                    ? const SizedBox.square(
+                                        dimension: 20,
+                                        child:
+                                            CircularProgressIndicator.adaptive(),
+                                      )
+                                    : Text(L10n.of(context).loadMore),
+                              ),
+                            );
+                          }
                           return Padding(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 12.0,
-                              vertical: 2.0,
+                            padding: EdgeInsets.only(
+                              left: 8.0 * (node.depth ?? 0),
                             ),
-                            child: TextButton(
-                              onPressed: isLoading
-                                  ? null
-                                  : () => _loadHierarchy(spaceId),
-                              child: isLoading
-                                  ? const CircularProgressIndicator.adaptive()
-                                  : Text(L10n.of(context).loadMore),
+                            child: ListTile(
+                              minTileHeight: 40,
+                              leading: Icon(Icons.add),
+                              title: Text(
+                                L10n.of(context).add,
+                                style: TextStyle(
+                                  fontSize: 14,
+                                  color: Theme.of(
+                                    context,
+                                  ).colorScheme.onSurfaceVariant,
+                                ),
+                              ),
+                              onTap: () => context.go(
+                                '/rooms/newgroup?space_id=$spaceId',
+                              ),
                             ),
                           );
                         }
@@ -543,52 +615,51 @@ class _SpaceViewState extends State<SpaceView> {
                           padding: EdgeInsets.only(
                             left: 8.0 * (node.depth ?? 0),
                           ),
-                          child: Builder(
-                            builder: (context) => SpaceListItem(
-                              onTap: () async {
-                                if (isSpace) {
-                                  if (node.isExpanded) {
-                                    setState(() {
-                                      _spaceState[item.roomId]?.isExpanded =
-                                          false;
-                                    });
-                                  } else {
-                                    if (_spaceState[item.roomId] == null) {
-                                      await _loadHierarchy(RoomId(item.roomId));
-                                    }
-                                    setState(() {
-                                      _spaceState[item.roomId]?.isExpanded =
-                                          true;
-                                    });
-                                  }
+                          child: SpaceListItem(
+                            onTap: () async {
+                              if (isSpace) {
+                                if (node.isExpanded) {
+                                  setState(() {
+                                    _spaceState[item.roomId]?.isExpanded =
+                                        false;
+                                  });
                                 } else {
-                                  if (joinedRoom != null) {
-                                    widget.onChatTab(joinedRoom);
-                                  } else {
-                                    _joinChildRoom(item, spaceId);
+                                  if (_spaceState[item.roomId] == null) {
+                                    await _loadHierarchy(RoomId(item.roomId));
                                   }
+                                  setState(() {
+                                    _spaceState[item.roomId]?.isExpanded = true;
+                                  });
                                 }
-                              },
-                              onLongPress: () => joinedRoom == null
-                                  ? _joinChildRoom(item, spaceId)
-                                  : _showSpaceChildEditMenu(
-                                      context,
-                                      RoomId(item.roomId),
-                                      spaceId,
-                                    ),
-                              joinedRoom: joinedRoom,
-                              activeChat: widget.activeChat,
-                              item: item,
-                              isAdmin: isAdmin,
-                              trailing: isSpace
-                                  ? AnimatedRotation(
-                                      duration: FluffyThemes.animationDuration,
-                                      curve: FluffyThemes.animationCurve,
-                                      turns: node.isExpanded ? 0.25 : 0,
-                                      child: Icon(Icons.chevron_right),
-                                    )
-                                  : null,
-                            ),
+                              } else {
+                                if (joinedRoom != null) {
+                                  widget.onChatTab(joinedRoom);
+                                } else {
+                                  _joinChildRoom(item, spaceId);
+                                }
+                              }
+                            },
+                            onLongPress: (context, [globalPosition]) =>
+                                joinedRoom == null
+                                ? _joinChildRoom(item, spaceId)
+                                : _showSpaceChildEditMenu(
+                                    context,
+                                    RoomId(item.roomId),
+                                    spaceId,
+                                    globalPosition,
+                                  ),
+                            joinedRoom: joinedRoom,
+                            activeChat: widget.activeChat,
+                            item: item,
+                            isAdmin: isAdmin,
+                            trailing: isSpace
+                                ? AnimatedRotation(
+                                    duration: FluffyThemes.animationDuration,
+                                    curve: FluffyThemes.animationCurve,
+                                    turns: node.isExpanded ? 0.25 : 0,
+                                    child: Icon(Icons.chevron_right),
+                                  )
+                                : null,
                           ),
                         );
                       },

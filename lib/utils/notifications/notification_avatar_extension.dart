@@ -37,6 +37,19 @@ extension NotificationAvatarExtension on Client {
   /// This loads the avatar for a room and also stores it in a temporary
   /// directory so the Notification Service Extension can access it later.
   Future<String?> getIosNotificationAvatar(Uri? roomAvatar) async {
+    final cachedPath = await getNotificationAvatarPath(roomAvatar);
+    if (cachedPath == null) return null;
+
+    // iOS moves attachment files, so hand over a copy to keep the cache:
+    final tmpDir = await getTemporaryDirectory();
+    final copy = await File(cachedPath).copy(
+      path.join(tmpDir.path, '${DateTime.now().microsecondsSinceEpoch}.png'),
+    );
+    return copy.path;
+  }
+
+  /// Path of the cached avatar file. Must not be moved by the caller.
+  Future<String?> getNotificationAvatarPath(Uri? roomAvatar) async {
     if (roomAvatar == null) return null;
 
     final directory = await getFileStorageLocation();
@@ -52,12 +65,6 @@ extension NotificationAvatarExtension on Client {
       if (bytes == null) return null;
       await cachedFile.writeAsBytes(bytes);
     }
-
-    // iOS moves attachment files, so hand over a copy to keep the cache:
-    final tmpDir = await getTemporaryDirectory();
-    final copy = await cachedFile.copy(
-      path.join(tmpDir.path, '${DateTime.now().microsecondsSinceEpoch}.png'),
-    );
-    return copy.path;
+    return cachedFile.path;
   }
 }

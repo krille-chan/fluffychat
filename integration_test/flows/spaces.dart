@@ -22,8 +22,8 @@ extension on FluffyChatTester {
 
   Future<void> createSpace(String name) async {
     await tapOn('Space');
-    await enterText(TextField, name);
-    await tapOn(find.widgetWithText(ElevatedButton, 'New space'));
+    await enterText(TextField, name, index: 0);
+    await tapOn('Create');
   }
 
   Future<void> _spaces() async {
@@ -37,19 +37,13 @@ extension on FluffyChatTester {
     await tapOn(spaceName);
 
     // Create a channel in the space:
-    await openSpaceMenu();
-    await tapOn('Add chat or sub space');
-    await enterText(TextField, 'Space Channel');
-    await tapOn('Create a group and invite users');
-    await waitFor('Invite contact');
-    await goBack();
-    await sendMessage('Hello space!');
-    await goBack();
+    await tapOn('Add');
+    await enterText(TextField, 'Space Channel', index: 0);
+    await tapOn('Create');
     await waitFor('Space Channel');
 
     // Create a sub space:
-    await openSpaceMenu();
-    await tapOn('Add chat or sub space');
+    await tapOn('Add');
     await createSpace('Sub Space');
     await waitFor('Sub Space');
 
@@ -64,7 +58,6 @@ extension on FluffyChatTester {
     // Add an existing chat to the space and remove it again:
     await tapOn(find.byTooltip('Chats'));
     await longPressOn(ChatFlows.groupChatName);
-    await tapOn('More');
     await tapOn('Add to space');
     await tapOn(find.text(spaceName).last);
     await tapOn(find.byTooltip(spaceName));

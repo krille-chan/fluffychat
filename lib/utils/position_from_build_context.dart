@@ -16,4 +16,12 @@ extension PositionFromBuildContext on BuildContext {
       Offset.zero & overlay.size,
     );
   }
+
+  RelativeRect positionAt(Offset globalPosition) {
+    final overlay = Overlay.of(this).context.findRenderObject() as RenderBox;
+    return RelativeRect.fromRect(
+      overlay.globalToLocal(globalPosition) & Size.zero,
+      Offset.zero & overlay.size,
+    );
+  }
 }

@@ -114,11 +114,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Comhráite Díreacha",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "deleteMessage": "Scrios an teachtaireacht",
     "@deleteMessage": {
         "type": "String",
@@ -1701,7 +1696,6 @@
     "noOtherDevicesFound": "Níor aimsíodh aon ghléas eile",
     "inviteGroupChat": "📨 Cuireadh chuig comhrá grúpa",
     "knocking": "Cnagadh",
-    "addChatOrSubSpace": "Cuir comhrá nó fo-spás leis",
     "thisDevice": "An gléas seo:",
     "formattedMessages": "Teachtaireachtaí formáidithe",
     "verifyOtherDevice": "🔐 Fíoraigh gléas eile",
@@ -1798,7 +1792,7 @@
     "commandHint_markasgroup": "Marcáil mar ghrúpa",
     "newSpace": "Spás nua",
     "confirmMatrixId": "Deimhnigh d’ID Maitrís chun do chuntas a scriosadh.",
-    "confirmEventUnpin": "An bhfuil tú cinnte an t-imeacht a dhíphionnáil go buan?",
+    "confirmEventUnpin": "An bhfuil tú cinnte gur mian leat an imeacht a dhíphionáil go buan?",
     "hugContent": "Tugann {senderName} barróg duit",
     "@hugContent": {
         "type": "String",
@@ -1879,7 +1873,6 @@
         }
     },
     "searchChatsRooms": "Cuardaigh #chats, @users...",
-    "createGroupAndInviteUsers": "Cruthaigh grúpa agus tabhair cuireadh d'úsáideoirí",
     "groupCanBeFoundViaSearch": "Is féidir teacht ar ghrúpa trí chuardach",
     "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",
     "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",
@@ -1942,11 +1935,6 @@
         }
     },
     "commandHint_unignore": "Unignore an ID maitrís tugtha",
-    "goToSpace": "Téigh go dtí an spás: {space}",
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
-    },
     "markAsUnread": "Marcáil mar gan léamh",
     "moderatorLevel": "{level} - Modhnóir",
     "@moderatorLevel": {

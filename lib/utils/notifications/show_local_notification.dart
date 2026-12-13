@@ -102,6 +102,16 @@ Future<void> showLocalNotification(
       ? await client.getIosNotificationAvatar(avatarUrl).catchError((_) => null)
       : null;
 
+  final desktopAvatarPath = PlatformInfos.isLinux || PlatformInfos.isWindows
+      ? await client.getNotificationAvatarPath(avatarUrl)
+      : null;
+
+  final payload = FluffyChatPushPayload(
+    client.clientName,
+    event.room.id,
+    event.eventId,
+  ).toString();
+
   if (kIsWeb && AppSettings.webNotificationSound.value) _audioPlayer.play();
 
   await FlutterLocalNotificationsPlugin().show(
@@ -111,6 +121,10 @@ Future<void> showLocalNotification(
     notificationDetails: NotificationDetails(
       linux: LinuxNotificationDetails(
         sound: ThemeLinuxSound('message-new-instant'),
+        category: LinuxNotificationCategory.imReceived,
+        icon: desktopAvatarPath == null
+            ? null
+            : FilePathLinuxIcon(desktopAvatarPath),
         actions: switch (event.type) {
           EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
             LinuxNotificationAction(
@@ -131,7 +145,23 @@ Future<void> showLocalNotification(
           _ => [],
         },
       ),
-      windows: WindowsNotificationDetails(timestamp: event.originServerTs),
+      windows: WindowsNotificationDetails(
+        timestamp: event.originServerTs,
+        header: WindowsHeader(
+          id: '${client.clientName}_$roomId',
+          title: title,
+          arguments: payload,
+        ),
+        images: [
+          if (desktopAvatarPath != null)
+            WindowsImage(
+              Uri.file(desktopAvatarPath, windows: true),
+              altText: title,
+              placement: WindowsImagePlacement.appLogoOverride,
+              crop: WindowsImageCrop.circle,
+            ),
+        ],
+      ),
       macOS: DarwinNotificationDetails(
         presentBadge: false,
         threadIdentifier: '${client.clientName}_$roomId',
@@ -156,12 +186,29 @@ Future<void> showLocalNotification(
               )
             : null,
         timestamp: event.originServerTs,
+        // Relative to the document base, so it also works under a subpath:
+        badgeUrl: Uri.parse('icons/notification-badge.png'),
+        actions: switch (event.type) {
+          EventTypes.Message || EventTypes.Encrypted || EventTypes.Sticker => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.markAsRead.name,
+              title: l10n.markAsRead,
+            ),
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.mute.name,
+              title: l10n.mute,
+            ),
+          ],
+          RtcNotificationContent.eventType => [
+            WebNotificationAction(
+              action: FluffyChatNotificationActions.enterCall.name,
+              title: l10n.enterCall,
+            ),
+          ],
+          _ => [],
+        },
       ),
     ),
-    payload: FluffyChatPushPayload(
-      client.clientName,
-      event.room.id,
-      event.eventId,
-    ).toString(),
+    payload: payload,
   );
 }

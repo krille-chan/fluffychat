@@ -36,7 +36,10 @@ jobs:
       - name: Check for unused translations
         run: |
           dart pub global activate sweeper
-          dart pub global run sweeper check
+          # sweeper only scans Dart, so keep the keys the iOS Notification Service Extension uses:
+          ios_keys=$(grep -ohE 'String\(localized: "[A-Za-z0-9]+", defaultValue:' "ios/Notification Service Extension/"*.swift |
+            sed -E 's/^String\(localized: "([A-Za-z0-9]+)".*/\1/' | sort -u | paste -sd, -)
+          dart pub global run sweeper check --keep "$ios_keys"
       - run: flutter analyze
       - name: Search unused dependencies
         run: |

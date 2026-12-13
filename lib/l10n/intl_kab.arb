@@ -379,11 +379,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Idiwenniyen Usriden",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Isem n uskan yettusnifel",
     "@displaynameHasBeenChanged": {
         "type": "String",

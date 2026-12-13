@@ -493,11 +493,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "צ'אטים ישירים",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "downloadFile": "הורד קובץ",
     "@downloadFile": {
         "type": "String",
