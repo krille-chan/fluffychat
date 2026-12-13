@@ -85,6 +85,7 @@ Future<void> pushHelper(
         body: l10n.openAppToReadMessages,
         notificationDetails: NotificationDetails(
           iOS: DarwinNotificationDetails(
+            sound: 'notification.caf',
             threadIdentifier:
                 '${notification.clientName}_${notification.roomId}',
           ),
@@ -342,6 +343,7 @@ Future<void> _tryPushHelper(
       ? await client.getIosNotificationAvatar(event.room.avatar)
       : null;
   final iOSPlatformChannelSpecifics = DarwinNotificationDetails(
+    sound: 'notification.caf',
     threadIdentifier: '${notification.clientName}_${notification.roomId}',
     attachments: iOSAttachmentPath == null
         ? null
@@ -603,7 +605,6 @@ Future<void> cancelNotificationsOnSync(
           continue;
         }
         final id = notification.id;
-        // TODO: notifications from NSE have no id. How to clean them up?
         if (id == null) continue;
         await flutterLocalNotificationsPlugin.cancel(id: id);
       }

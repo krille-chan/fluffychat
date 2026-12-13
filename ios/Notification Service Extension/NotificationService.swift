@@ -82,6 +82,11 @@ class NotificationService: UNNotificationServiceExtension {
 
         bestAttemptContent.threadIdentifier = "\(clientName)_\(roomId)"
 
+        // Same keys flutter_local_notifications sets, so Dart can find and cancel this notification.
+        // The identifier is the apns-collapse-id FluffyGate sets to the Dart notification id.
+        bestAttemptContent.userInfo["NotificationId"] = Int(request.identifier)
+        bestAttemptContent.userInfo["payload"] = "\(clientName)|\(roomId)|\(eventId)"
+
         // Create database path:
         guard let containerPath = FileManager.default.containerURL(
                 forSecurityApplicationGroupIdentifier: "group.im.fluffychat.app"
