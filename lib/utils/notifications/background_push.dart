@@ -96,34 +96,12 @@ class BackgroundPush {
         });
       }
       await loadLocale();
-      final strings = l10n!;
       await _flutterLocalNotificationsPlugin.initialize(
         settings: InitializationSettings(
           android: const AndroidInitializationSettings('notifications_icon'),
           iOS: DarwinInitializationSettings(
             notificationCategories: [
-              DarwinNotificationCategory(
-                'message',
-                actions: [
-                  DarwinNotificationAction.text(
-                    FluffyChatNotificationActions.reply.name,
-                    strings.reply,
-                    buttonTitle: strings.reply,
-                    placeholder: strings.writeAMessage,
-                    options: const {DarwinNotificationActionOption.foreground},
-                  ),
-                  DarwinNotificationAction.plain(
-                    FluffyChatNotificationActions.markAsRead.name,
-                    strings.markAsRead,
-                    options: const {DarwinNotificationActionOption.foreground},
-                  ),
-                  DarwinNotificationAction.plain(
-                    FluffyChatNotificationActions.mute.name,
-                    strings.mute,
-                    options: const {DarwinNotificationActionOption.foreground},
-                  ),
-                ],
-              ),
+              messageNotificationCategory(l10n!, foreground: true),
             ],
           ),
         ),

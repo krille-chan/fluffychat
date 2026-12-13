@@ -131,6 +131,12 @@ Future<void> showLocalNotification(
       macOS: DarwinNotificationDetails(
         badgeNumber: unreadRooms,
         threadIdentifier: '${client.clientName}_$roomId',
+        categoryIdentifier: switch (event.type) {
+          EventTypes.Message ||
+          EventTypes.Encrypted ||
+          EventTypes.Sticker => 'message',
+          _ => null,
+        },
       ),
       web: WebNotificationDetails(
         renotify: true,
