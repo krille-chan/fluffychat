@@ -13,6 +13,7 @@ import 'package:fluffychat/utils/room_status_extension.dart';
 import 'package:fluffychat/widgets/hover_builder.dart';
 import 'package:fluffychat/widgets/typing_animation.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 
@@ -79,13 +80,17 @@ class ChatListItem extends StatelessWidget {
           future: room.name.isEmpty ? room.loadHeroUsers() : null,
           builder: (context, _) => HoverBuilder(
             builder: (context, hovered) => GestureDetector(
-              onLongPressStart: (details) =>
-                  onLongPress?.call(context, details.globalPosition),
+              onLongPressStart: onLongPress == null
+                  ? null
+                  : (details) {
+                      HapticFeedback.heavyImpact();
+                      onLongPress.call(context, details.globalPosition);
+                    },
               // Web context menu conflicts with native one
-              onSecondaryTapDown: kIsWeb
+              onSecondaryTapDown: kIsWeb || onLongPress == null
                   ? null
                   : (details) =>
-                        onLongPress?.call(context, details.globalPosition),
+                        onLongPress.call(context, details.globalPosition),
               child: ListTile(
                 minVerticalPadding: 16,
                 contentPadding: const EdgeInsets.symmetric(horizontal: 8),
@@ -117,7 +122,6 @@ class ChatListItem extends StatelessWidget {
                               mxContent: space.avatar,
                               size: Avatar.defaultSize * 0.75,
                               name: space.getLocalizedDisplayname(),
-                              onTap: () => onLongPress?.call(context),
                             ),
                           ),
                         ),
