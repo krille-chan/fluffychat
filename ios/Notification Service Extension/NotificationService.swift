@@ -86,6 +86,13 @@ class NotificationService: UNNotificationServiceExtension {
         // The identifier is the apns-collapse-id FluffyGate sets to the Dart notification id.
         bestAttemptContent.userInfo["NotificationId"] = Int(request.identifier)
         bestAttemptContent.userInfo["payload"] = "\(clientName)|\(roomId)|\(eventId)"
+        // flutter_local_notifications forwards taps and actions only with these keys. All false
+        // because in foreground the Dart push helper shows the notification itself.
+        for key in ["presentAlert", "presentSound", "presentBadge"] {
+            bestAttemptContent.userInfo[key] = false
+        }
+        // shortcut: call events get the message actions too, set it per event type if that bothers.
+        bestAttemptContent.categoryIdentifier = "message"
 
         // Create database path:
         guard let containerPath = FileManager.default.containerURL(
