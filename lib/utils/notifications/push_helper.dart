@@ -89,6 +89,7 @@ Future<void> pushHelper(
             sound: 'notification.caf',
             threadIdentifier:
                 '${notification.clientName}_${notification.roomId}',
+            categoryIdentifier: 'message',
           ),
           android: AndroidNotificationDetails(
             AppConfig.pushNotificationsChannelId,
@@ -346,6 +347,7 @@ Future<void> _tryPushHelper(
   final iOSPlatformChannelSpecifics = DarwinNotificationDetails(
     sound: 'notification.caf',
     threadIdentifier: '${notification.clientName}_${notification.roomId}',
+    categoryIdentifier: 'message',
     attachments: iOSAttachmentPath == null
         ? null
         : [
