@@ -667,11 +667,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Shaxsiy suhbatlar",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "globalChatId": "Ommaviy suhbat IDʼsi",
     "accessAndVisibility": "Kirish va koʻrinish",
     "accessAndVisibilityDescription": "Bu suhbatga kim qoʻshilishi mumkin va suhbatni qanday topish mumkin.",

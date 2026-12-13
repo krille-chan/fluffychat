@@ -569,11 +569,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Otsevestlused",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Kuvatav nimi on muudetud",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -454,11 +454,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "直接傳訊",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "顯示名稱已被變更",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -114,11 +114,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Comhráite Díreacha",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "deleteMessage": "Scrios an teachtaireacht",
     "@deleteMessage": {
         "type": "String",

@@ -1441,11 +1441,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Banakako txatak",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "enableEncryption": "Gaitu zifratzea",
     "@enableEncryption": {
         "type": "String",

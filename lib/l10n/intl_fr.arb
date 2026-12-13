@@ -570,11 +570,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Discussions directes",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Renommage effectué",
     "@displaynameHasBeenChanged": {
         "type": "String",

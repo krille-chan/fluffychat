@@ -422,11 +422,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Direkt chatt",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Visningsnamn har ändrats",
     "@displaynameHasBeenChanged": {
         "type": "String",

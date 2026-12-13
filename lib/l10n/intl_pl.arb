@@ -520,11 +520,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Czaty bezpośrednie",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Nazwa wyświetlana została zmieniona",
     "@displaynameHasBeenChanged": {
         "type": "String",

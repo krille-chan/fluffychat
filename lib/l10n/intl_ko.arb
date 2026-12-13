@@ -756,11 +756,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "다이렉트 채팅",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "dateAndTimeOfDay": "{date}, {timeOfDay}",
     "@dateAndTimeOfDay": {
         "type": "String",

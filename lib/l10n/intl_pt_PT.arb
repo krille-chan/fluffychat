@@ -526,11 +526,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Conversas diretas",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Nome de exibição alterado",
     "@displaynameHasBeenChanged": {
         "type": "String",

@@ -1346,11 +1346,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "நேரடி அரட்டைகள்",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "காட்சி பெயர் மாற்றப்பட்டுள்ளது",
     "@displaynameHasBeenChanged": {
         "type": "String",

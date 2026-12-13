@@ -570,11 +570,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Doğrudan Sohbetler",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Görünen ad değiştirildi",
     "@displaynameHasBeenChanged": {
         "type": "String",

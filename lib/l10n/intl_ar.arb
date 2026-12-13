@@ -1245,11 +1245,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "محادثات مباشرة",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "createNewSpace": "مساحة جديدة",
     "@createNewSpace": {
         "type": "String",

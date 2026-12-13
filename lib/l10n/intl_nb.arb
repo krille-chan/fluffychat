@@ -432,11 +432,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Direktesludringer",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "displaynameHasBeenChanged": "Visningsnavn endret",
     "@displaynameHasBeenChanged": {
         "type": "String",

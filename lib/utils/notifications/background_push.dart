@@ -168,11 +168,15 @@ class BackgroundPush {
       await firebase.requestPermission();
     }
     if (PlatformInfos.isAndroid && !isIntegrationTest) {
-      _flutterLocalNotificationsPlugin
+      final androidPlugin = _flutterLocalNotificationsPlugin
           .resolvePlatformSpecificImplementation<
             AndroidFlutterLocalNotificationsPlugin
-          >()
-          ?.requestNotificationsPermission();
+          >();
+      androidPlugin?.requestNotificationsPermission();
+      // Remove legacy per-room channels, which were never posted to:
+      for (final groupId in ['directChats', 'groupChats']) {
+        androidPlugin?.deleteNotificationChannelGroup(groupId: groupId);
+      }
     }
     final appDisplayName = PlatformInfos.appDisplayName;
 

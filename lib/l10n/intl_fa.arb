@@ -748,11 +748,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "چت های مستقیم",
-    "@directChats": {
-        "type": "String",
-        "placeholders": {}
-    },
     "emoteShortcode": "کد کوتاه شکلک",
     "@emoteShortcode": {
         "type": "String",
