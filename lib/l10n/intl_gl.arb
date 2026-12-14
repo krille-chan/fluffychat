@@ -1497,7 +1497,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "unpin": "Desafixar",
+    "unpin": "Desprender",
     "@unpin": {
         "type": "String",
         "placeholders": {}
@@ -1717,7 +1717,7 @@
         }
     },
     "pinMessage": "Fixar na sala",
-    "confirmEventUnpin": "Tes a certeza de querer desafixar o evento?",
+    "confirmEventUnpin": "Tes a certeza de querer desprender definitivamente o evento?",
     "bundleName": "Nome do feixe",
     "editBundlesForAccount": "Editar os feixes desta conta",
     "addToBundle": "Engadir ao feixe",
