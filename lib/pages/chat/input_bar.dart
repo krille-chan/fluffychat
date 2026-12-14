@@ -15,12 +15,22 @@ import 'package:fluffychat/widgets/mxc_image.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
+import 'package:mime/mime.dart';
 import 'package:pasteboard/pasteboard.dart';
 import 'package:slugify/slugify.dart';
 
 import '../../widgets/avatar.dart';
 import '../../widgets/matrix.dart';
 import 'command_hints.dart';
+
+@visibleForTesting
+String insertedContentFileName(String uri, String mimeType) {
+  final name = uri.split('/').last;
+  if (name.contains('.')) return name;
+  final ext = extensionFromMime(mimeType);
+  final base = name.isEmpty ? 'image' : name;
+  return ext == null ? base : '$base.$ext';
+}
 
 class InputBar extends StatelessWidget {
   final Room room;
@@ -438,7 +448,7 @@ class InputBar extends StatelessWidget {
               final file = MatrixFile(
                 mimeType: content.mimeType,
                 bytes: data,
-                name: content.uri.split('/').last,
+                name: insertedContentFileName(content.uri, content.mimeType),
               );
               room.sendFileEvent(file, shrinkImageMaxDimension: 1600);
             },
