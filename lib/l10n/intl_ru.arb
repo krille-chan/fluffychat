@@ -594,7 +594,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAliases": "Редактировать псевдонимы комнаты",
+    "editRoomAliases": "Редактировать псевдонимы комнат",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
@@ -1877,7 +1877,7 @@
     "redactMessageDescription": "Сообщение будет отредактировано для всех участников. Это необратимо.",
     "messagesStyle": "Сообщения:",
     "shareInviteLink": "Поделиться приглашением",
-    "redactedBy": "{username} отредактировал это событие",
+    "redactedBy": "{username} отредактировал(а) это событие",
     "@redactedBy": {
         "type": "String",
         "placeholders": {
@@ -1886,7 +1886,7 @@
             }
         }
     },
-    "redactedByBecause": "{username} отредактировал это событие. Причина: \"{reason}\"",
+    "redactedByBecause": "{username} отредактировал(а) это событие. Причина: \"{reason}\"",
     "@redactedByBecause": {
         "type": "String",
         "placeholders": {
@@ -1903,7 +1903,7 @@
     "invite": "Пригласить",
     "inviteGroupChat": "📨 Вас пригласили в групповой чат",
     "invalidInput": "Недопустимый ввод!",
-    "wrongPinEntered": "Wrong pin entered! Try again in {seconds} seconds...",
+    "wrongPinEntered": "Введен неверный пинкод! Повторите попытку через {seconds} секунд...",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -1923,7 +1923,7 @@
     "pushNotificationsNotAvailable": "Push-уведомления недоступны",
     "makeAdminDescription": "Как только вы назначите этого пользователя администратором, вы не сможете этого отменить, так как их права доступа и ваши будут одинаковы.",
     "archiveRoomDescription": "Чат переместится в архив. Другим пользователям будет видно, что вы вышли из чата.",
-    "hasKnocked": "🚪 {user} постучался",
+    "hasKnocked": "🚪 {user} постучался(лась)",
     "@hasKnocked": {
         "placeholders": {
             "user": {
@@ -2066,7 +2066,7 @@
     "publicChatAddresses": "Адресы публичного чата",
     "accessAndVisibilityDescription": "Кому разрешено войти в этот чат и как этот чат может быть обнаружен.",
     "noDatabaseEncryption": "Шифрование базы данных не поддерживается на этой платформе",
-    "appLockDescription": "Заблокировать приложение когда не используется пин код",
+    "appLockDescription": "Заблокировать приложение когда не используется пинкод",
     "customEmojisAndStickers": "Пользовательские эмодзи и стикеры",
     "hideRedactedMessages": "Скрыть редактированные сообщения",
     "hideInvalidOrUnknownMessageFormats": "Скрыть неправильные или неизвестные форматы сообщения",
@@ -2167,12 +2167,12 @@
             }
         }
     },
-    "boldText": "Жирный шрифт",
+    "boldText": "Жирный",
     "strikeThrough": "Перечёркнутый",
     "pleaseFillOut": "Пожалуйста, заполните",
     "invalidUrl": "Неверный url-адрес",
     "addLink": "Добавить ссылку",
-    "italicText": "Italic",
+    "italicText": "Курсивный",
     "unableToJoinChat": "Невозможно присоединиться к чату. Возможно, другая сторона уже закончила разговор.",
     "continueText": "Продолжить",
     "blur": "Размытие:",
@@ -2262,7 +2262,7 @@
         }
     },
     "checkList": "Контрольный список",
-    "changedTheChatDescription": "{username} изменил описание чата",
+    "changedTheChatDescription": "{username} изменил(а) описание чата",
     "changedTheChatName": "{username} изменил(а) имя чата",
     "notificationRuleMemberEvent": "Мероприятие участника",
     "notificationRuleIsUserMentionDescription": "Уведомляет пользователя, когда он упоминается непосредственно в сообщении.",
@@ -2398,7 +2398,7 @@
     "logs": "Логи",
     "advancedConfigs": "Расширенные настройки",
     "advancedConfigurations": "Расширенные настройки",
-    "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер, где вы хотите сделать свой аккаунт и заходите!",
+    "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер для создания своего аккаунта и поехали!",
     "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",
     "countFiles": "{count} файлов",
     "@countFiles": {
@@ -2718,7 +2718,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "sendingFilesDoNotExit": "Посылает {count}файлы... Пожалуйста не выходите!",
+    "sendingFilesDoNotExit": "Передача {count, plural, one{# файл} few{# файлов} other{# файлов} =1{файл}}... Пожалуйста не выходите!",
     "@sendingFilesDoNotExit": {
         "type": "String",
         "placeholders": {
@@ -2854,6 +2854,42 @@
             },
             "message": {
                 "type": "String"
+            }
+        }
+    },
+    "startedAPoll": "Опрос начат {username}",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} проголосовал(а) в опросе",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Добавить",
+    "willBeCreatedInSpace": "Будет создано в пространстве {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Новая группа",
+    "countUsersSelected": "Пользователей выбрано: {count}.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
             }
         }
     }
