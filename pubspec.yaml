@@ -52,7 +52,7 @@ dependencies:
   handy_window: ^0.4.2
   highlight: ^0.7.0
   html: ^0.15.7
-  http: ^1.6.0
+  http: ^1.7.0
   image: ^4.13.1
   image_picker: ^1.2.4
   intl: 0.20.3
