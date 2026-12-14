@@ -51,7 +51,7 @@ dependencies:
   go_router: ^18.2.0
   handy_window: ^0.4.2
   highlight: ^0.7.0
-  html: ^0.15.7
+  html: ^0.15.8
   http: ^1.6.0
   image: ^4.13.1
   image_picker: ^1.2.4
