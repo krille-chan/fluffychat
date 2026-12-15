@@ -18,6 +18,7 @@ class StartChatFab extends StatelessWidget {
       heroTag: 'start_chat_fab',
       backgroundColor: Theme.of(context).colorScheme.primary,
       foregroundColor: Theme.of(context).colorScheme.onPrimary,
+      shape: const StadiumBorder(),
       onPressed: () => context.go('/rooms/newprivatechat'),
       extendedIconLabelSpacing: extended ? 10 : 0,
       extendedPadding: extended

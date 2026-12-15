@@ -74,10 +74,12 @@ class Avatar extends StatelessWidget {
                 : Colors.black,
             shape:
                 shapeBorder ??
-                RoundedSuperellipseBorder(
-                  borderRadius: borderRadius,
-                  side: BorderSide.none,
-                ),
+                (this.borderRadius == null
+                    ? const CircleBorder()
+                    : RoundedSuperellipseBorder(
+                        borderRadius: borderRadius,
+                        side: BorderSide.none,
+                      )),
             clipBehavior: Clip.antiAlias,
             child: MxcImage(
               client: client,
