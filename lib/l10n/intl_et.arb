@@ -2895,5 +2895,6 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "spoiler": "Spoiler"
 }
