@@ -273849,11 +273849,11 @@ if(s.length!==16)throw A.o(A.aV("The length of the Uint8list returned by the cus
 else return s}}
 A.bus.prototype={
 bzX(){var s,r,q=new Uint8Array(16)
-for(s=0;s<16;s+=4){r=$.dqw().Ij(B.d.E(Math.pow(2,32)))
+for(s=0;s<16;s+=4){r=$.dqw().Ij(4294967296)
 q[s]=r
-q[s+1]=B.b.L(r,8)
-q[s+2]=B.b.L(r,16)
-q[s+3]=B.b.L(r,24)}return q}}
+q[s+1]=r>>>8
+q[s+2]=r>>>16
+q[s+3]=r>>>24}return q}}
 A.aQk.prototype={
 QF(){return new A.coY(this.a).baC(null)}}
 A.coY.prototype={
