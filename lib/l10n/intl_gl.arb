@@ -2856,5 +2856,42 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} creou unha enquisa",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} votou nunha enquisa",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Engadir",
+    "willBeCreatedInSpace": "Vaise crear no espazo {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Novo grupo",
+    "countUsersSelected": "{count} contas seleccionadas.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "spoiler": "Espóiler"
 }
