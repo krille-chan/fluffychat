@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJF(){return new B.No(A.dz("ru"))},
+dJG(){return new B.No(A.dz("ru"))},
 No:function No(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -752,5 +752,5 @@ v(d,e){return this.gbv(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.No,C.aW)})()
 A.ed(b.typeUniverse,JSON.parse('{"No":{"aW":[]}}'))};
-(a=>{a["0ZeTXSq0BXAVSxOVqpE6McCx0p0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["hiM3a59XjT4Zd355bzFgWKYxaT4="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_361.part.js.map
