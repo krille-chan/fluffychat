@@ -2874,13 +2874,5 @@
         }
     },
     "newGroup": "New group",
-    "countUsersSelected": "{count} users selected.",
-    "@countUsersSelected": {
-        "placeholders": {
-            "count": {
-                "type": "int"
-            }
-        }
-    },
     "spoiler": "Spoiler"
 }
