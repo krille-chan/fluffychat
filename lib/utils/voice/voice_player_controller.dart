@@ -532,19 +532,26 @@ Future<VoiceSource> loadVoiceSource(
   void Function(double?) progress,
 ) async {
   final info = event.content.tryGetMap<String, Object?>('info');
-  final mime = info?.tryGet<String>('mimetype') ?? 'audio/ogg';
+  final mime = (info?.tryGet<String>('mimetype') ?? 'audio/ogg')
+      .split(';')
+      .first
+      .trim()
+      .toLowerCase();
   final mxc = event.attachmentOrThumbnailMxcUrl();
   File? cached;
   if (!kIsWeb && mxc != null) {
     final dir = await getTemporaryDirectory();
-    final ext = extensionFromMime(mime) ?? 'audio';
+    final name = event.body;
+    final ext =
+        extensionFromMime(mime) ??
+        (name.contains('.') ? name.split('.').last.toLowerCase() : 'audio');
     cached = File(
       '${dir.path}/voice_${Uri.encodeComponent(mxc.pathSegments.last)}.$ext',
     );
   }
-  final isIosOgg =
-      !kIsWeb && Platform.isIOS && mime.toLowerCase() == 'audio/ogg';
-  final playable = isIosOgg && cached != null
+  final isAppleOgg =
+      !kIsWeb && (Platform.isIOS || Platform.isMacOS) && mime == 'audio/ogg';
+  final playable = isAppleOgg && cached != null
       ? File('${cached.path}.caf')
       : cached;
   if (playable != null && await playable.exists()) {
@@ -561,7 +568,7 @@ Future<VoiceSource> loadVoiceSource(
     return VoiceSource(bytes: file.bytes, mimeType: file.mimeType);
   }
   await cached.writeAsBytes(file.bytes);
-  if (isIosOgg) {
+  if (isAppleOgg) {
     await OggCafConverter().convertOggToCaf(
       input: cached.path,
       output: playable!.path,
