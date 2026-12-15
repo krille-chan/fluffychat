@@ -212,6 +212,7 @@ DarwinNotificationCategory messageNotificationCategory(
   final options = {if (foreground) DarwinNotificationActionOption.foreground};
   return DarwinNotificationCategory(
     'message',
+    options: {DarwinNotificationCategoryOption.hiddenPreviewShowTitle},
     actions: [
       DarwinNotificationAction.text(
         FluffyChatNotificationActions.reply.name,

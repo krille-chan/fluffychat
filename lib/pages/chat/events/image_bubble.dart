@@ -7,9 +7,11 @@ import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/utils/file_description.dart';
 import 'package:fluffychat/utils/media_autoplay.dart';
+import 'package:fluffychat/utils/spoiler_extension.dart';
 import 'package:fluffychat/utils/url_launcher.dart';
 import 'package:fluffychat/widgets/autoplay_visibility.dart';
 import 'package:fluffychat/widgets/mxc_image.dart';
+import 'package:fluffychat/widgets/spoiler.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
@@ -131,6 +133,7 @@ class _ImageBubbleState extends State<ImageBubble> {
     var borderRadius =
         widget.borderRadius ?? BorderRadius.circular(AppConfig.borderRadius);
 
+    final isSpoiler = event.isMsc4193Spoiler;
     final fileDescription = event.fileDescription;
     final textColor = widget.textColor;
 
@@ -170,7 +173,8 @@ class _ImageBubbleState extends State<ImageBubble> {
                 children: [
                   Hero(
                     tag: event.eventId,
-                    child: AppSettings.showThumbnailsInTimeline.value
+                    child:
+                        AppSettings.showThumbnailsInTimeline.value && !isSpoiler
                         ? wantsFull
                               ? MxcImage(
                                   key: const ValueKey('full'),
@@ -193,6 +197,7 @@ class _ImageBubbleState extends State<ImageBubble> {
                   ),
                   if (showGifBadge)
                     const Positioned(left: 8, bottom: 8, child: _GifBadge()),
+                  if (isSpoiler) const SpoilerWidget(),
                 ],
               ),
             ),

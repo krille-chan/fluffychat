@@ -12,11 +12,13 @@ import 'package:fluffychat/utils/file_description.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/event_extension.dart';
 import 'package:fluffychat/utils/media_autoplay.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:fluffychat/utils/spoiler_extension.dart';
 import 'package:fluffychat/utils/url_launcher.dart';
 import 'package:fluffychat/utils/video_temp_file.dart';
 import 'package:fluffychat/widgets/autoplay_visibility.dart';
 import 'package:fluffychat/widgets/blur_hash.dart';
 import 'package:fluffychat/widgets/mxc_image.dart';
+import 'package:fluffychat/widgets/spoiler.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:material_ui/material_ui.dart';
@@ -93,6 +95,7 @@ class _EventVideoPlayerState extends State<EventVideoPlayer> {
 
   bool _wantsPlay(BuildContext context) {
     if (!PlatformInfos.supportsVideoPlayer || !_active) return false;
+    if (event.isMsc4193Spoiler) return false;
     if (_manualPlay) return true;
     final size = event.infoMap.tryGet<int>('size');
     if (size == null ? !_isGif : size > EventVideoPlayer.autoplayMaxBytes) {
@@ -119,6 +122,7 @@ class _EventVideoPlayerState extends State<EventVideoPlayer> {
           'xyz.amorgan.blurhash',
         ) ??
         EventVideoPlayer.fallbackBlurHash;
+    final isSpoiler = event.isMsc4193Spoiler;
     final fileDescription = event.fileDescription;
     const maxDimension = 300.0;
     final infoMap = event.content.tryGetMap<String, Object?>('info');
@@ -168,6 +172,7 @@ class _EventVideoPlayerState extends State<EventVideoPlayer> {
                   child: Stack(
                     children: [
                       if (event.hasThumbnail &&
+                          !isSpoiler &&
                           AppSettings.showThumbnailsInTimeline.value)
                         MxcImage(
                           event: event,
@@ -203,12 +208,21 @@ class _EventVideoPlayerState extends State<EventVideoPlayer> {
                         Center(
                           child: _isGif && supportsVideoPlayer
                               ? const _GifBadge()
-                              : CircleAvatar(
-                                  child: supportsVideoPlayer
-                                      ? const Icon(Icons.play_arrow_outlined)
-                                      : const Icon(
-                                          Icons.file_download_outlined,
-                                        ),
+                              : Column(
+                                  spacing: 8,
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    if (isSpoiler) const SpoilerWidget(),
+                                    CircleAvatar(
+                                      child: supportsVideoPlayer
+                                          ? const Icon(
+                                              Icons.play_arrow_outlined,
+                                            )
+                                          : const Icon(
+                                              Icons.file_download_outlined,
+                                            ),
+                                    ),
+                                  ],
                                 ),
                         ),
                       if (duration != null && !_isGif)

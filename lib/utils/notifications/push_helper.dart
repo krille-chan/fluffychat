@@ -290,6 +290,7 @@ Future<void> _tryPushHelper(
     importance: Importance.high,
     priority: Priority.max,
     groupKey: client.clientName,
+    visibility: .private,
     actions: switch (event.type) {
       EventTypes.Message ||
       EventTypes.Encrypted ||
@@ -419,6 +420,7 @@ Future<void> _showFallbackNotification(
         shortcutId: notification.roomId,
         category: AndroidNotificationCategory.message,
         groupKey: notification.clientName,
+        visibility: .private,
       ),
     ),
     payload: FluffyChatPushPayload(
@@ -475,6 +477,7 @@ Future<void> updateSummaryNotification({
         ),
         autoCancel: false,
         silent: true,
+        visibility: .private,
       ),
     ),
   );
