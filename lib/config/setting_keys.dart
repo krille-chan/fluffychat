@@ -42,6 +42,7 @@ enum AppSettings<T> {
   hideUnknownEvents<bool>('chat.fluffy.hideUnknownEvents', true),
   fitDiscordLimit<bool>('chat.hairy.fit_discord_limit', false),
   fitTargetMb<double>('chat.hairy.fit_target_mb', 20.0),
+  chatListWidth<double>('chat.hairy.chat_list_width', 380.0),
   autoplayImages<bool>('chat.fluffy.autoplay_images', true),
   autoplayGifs<String>('chat.fluffy.autoplay_gifs', 'always'),
   autoplayVideos<String>('chat.fluffy.autoplay_videos', 'never'),
