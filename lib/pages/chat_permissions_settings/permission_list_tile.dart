@@ -42,6 +42,8 @@ class PermissionsListTile extends StatelessWidget {
           return L10n.of(context).deleteMessage;
         case 'invite':
           return L10n.of(context).inviteOtherUsers;
+        case 'historical':
+          return L10n.of(context).viewHistoricalEvents;
       }
     } else if (category == 'notifications') {
       switch (permissionKey) {
@@ -69,7 +71,7 @@ class PermissionsListTile extends StatelessWidget {
         case 'm.room.server_acl':
           return L10n.of(context).editBlockedServers;
         case MatrixRtcCallMember.eventType:
-          return 'Create or join a group call';
+          return L10n.of(context).createOrJoinGroupCall;
       }
     }
     return permissionKey;

@@ -210,11 +210,17 @@ class SettingsSecurityView extends StatelessWidget {
                     ),
                   Divider(color: theme.dividerColor),
                   ListTile(
-                    iconColor: Colors.orange,
+                    iconColor: theme.brightness == Brightness.light
+                        ? Colors.orange.shade900
+                        : Colors.orange,
                     leading: const Icon(Icons.delete_sweep_outlined),
                     title: Text(
                       L10n.of(context).dehydrate,
-                      style: const TextStyle(color: Colors.orange),
+                      style: TextStyle(
+                        color: theme.brightness == Brightness.light
+                            ? Colors.orange.shade900
+                            : Colors.orange,
+                      ),
                     ),
                     onTap: controller.dehydrateAction,
                   ),

@@ -10,7 +10,6 @@ import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
 import 'package:fluffychat/pages/space_mute/space_mute_ui.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/utils/room_mute.dart';
-import 'package:fluffychat/utils/string_color.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/hover_builder.dart';
 import 'package:flutter/services.dart';
@@ -89,15 +88,21 @@ class SpaceListItem extends StatelessWidget {
                 mxContent: avatarUrl,
                 name: '#',
                 backgroundColor: theme.colorScheme.surfaceContainer,
-                textColor:
-                    item.name?.colorScheme.primary ??
-                    theme.colorScheme.onSurface,
-                shapeBorder: RoundedSuperellipseBorder(
-                  side: BorderSide(color: theme.colorScheme.outlineVariant),
-                  borderRadius: isSpace
-                      ? BorderRadius.circular(AppConfig.borderRadius / 4)
-                      : BorderRadius.circular(avatarSize),
-                ),
+                textColor: theme.colorScheme.onSurfaceVariant,
+                shapeBorder: isSpace
+                    ? RoundedSuperellipseBorder(
+                        side: BorderSide(
+                          color: theme.colorScheme.outlineVariant,
+                        ),
+                        borderRadius: BorderRadius.circular(
+                          AppConfig.borderRadius / 4,
+                        ),
+                      )
+                    : CircleBorder(
+                        side: BorderSide(
+                          color: theme.colorScheme.outlineVariant,
+                        ),
+                      ),
               ),
               title: Row(
                 children: [

@@ -289,7 +289,7 @@ class BootstrapViewModel extends ValueNotifier<BootstrapViewModelState> {
   ) async {
     final path = await saveFileRemembering(
       fileName:
-          'FluffyChat-Recovery-Key-${DateTime.now().toIso8601String()}.txt',
+          'HairyChat-Recovery-Key-${DateTime.now().toIso8601String()}.txt',
       bytes: Uint8List.fromList(value.recoveryKey!.codeUnits),
     );
     if (path == null) return;

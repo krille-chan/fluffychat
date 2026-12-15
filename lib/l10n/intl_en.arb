@@ -2799,7 +2799,7 @@
     "tagName": "Tag name",
     "createNewTag": "Create new tag",
     "hideRoomsInSpaces": "Hide rooms that are in a space",
-    "possibleByYou": "This release was only possible thanks to your support. FluffyChat remains free, open-source, and entirely community-driven.",
+    "possibleByYou": "This release was only possible thanks to your support. HairyChat remains free, open-source, and entirely community-driven.",
     "showThumbnailsInTimeline": "Show thumbnails of images and videos",
     "appSubtitle": "Secure [matrix] Communication",
     "appDescription": "Communicate encrypted over the decentralized [matrix] network in an easy and accessible way for everyone.",
@@ -2918,7 +2918,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "passphraseNumberRequirement": "Contains one numbers.",
+    "passphraseNumberRequirement": "Contains a number.",
     "@passphraseNumberRequirement": {
         "type": "String",
         "placeholders": {}
@@ -3317,5 +3317,7 @@
         }
     },
     "newGroup": "New group",
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "viewHistoricalEvents": "View historical events",
+    "createOrJoinGroupCall": "Create or join a group call"
 }
