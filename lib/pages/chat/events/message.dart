@@ -250,6 +250,10 @@ class Message extends StatelessWidget {
                     right: 0,
                     child: InkWell(
                       hoverColor: longPressSelect ? Colors.transparent : null,
+                      hoverDuration: Duration.zero,
+                      splashFactory: FluffyThemes.compact
+                          ? NoSplash.splashFactory
+                          : null,
                       enableFeedback: !selected,
                       onTap: longPressSelect ? null : () => onSelect(event),
                       borderRadius: BorderRadius.circular(
