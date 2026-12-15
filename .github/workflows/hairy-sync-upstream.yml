@@ -152,6 +152,11 @@ jobs:
             echo
             echo "This issue closes itself after the next clean sync. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           } > "$RUNNER_TEMP/body.md"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=Upstream sync conflict::Conflicts in $(tr '\n' ' ' < "$RUNNER_TEMP/conflicts.txt")"
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_issues)" != true ]; then
+            exit 1
+          fi
           existing=$(gh issue list --state open --search "$ISSUE_TITLE in:title" --json number,title --jq "[.[] | select(.title == \"$ISSUE_TITLE\")][0].number // empty")
           if [ -n "$existing" ]; then
             gh issue edit "$existing" --body-file "$RUNNER_TEMP/body.md"
@@ -159,7 +164,6 @@ jobs:
           else
             gh issue create --title "$ISSUE_TITLE" --body-file "$RUNNER_TEMP/body.md"
           fi
-          echo "::error title=Upstream sync conflict::Conflicts in $(tr '\n' ' ' < "$RUNNER_TEMP/conflicts.txt")"
           exit 1
 
       - name: Close conflict issue
@@ -168,6 +172,7 @@ jobs:
           GH_TOKEN: ${{ secrets.SYNC_TOKEN || github.token }}
         run: |
           set -euo pipefail
+          [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_issues)" = true ] || exit 0
           gh issue list --state open --search "$ISSUE_TITLE in:title" --json number,title \
             --jq ".[] | select(.title == \"$ISSUE_TITLE\") | .number" |
           while read -r n; do
