@@ -51,7 +51,7 @@ dependencies:
   go_router: ^18.2.0
   handy_window: ^0.4.2
   highlight: ^0.7.0
-  html: ^0.15.7
+  html: ^0.15.8
   http: ^1.7.0
   image: ^4.13.1
   image_picker: ^1.2.4
@@ -59,9 +59,9 @@ dependencies:
   just_audio: ^0.10.6
   just_audio_media_kit: ^2.1.0
   latlong2: ^0.10.1
-  light_compressor_v2: ^1.13.0
+  light_compressor_v2: ^1.15.0
   livekit_client: ^2.13.2
-  local_auth: ^3.0.2
+  local_auth: ^3.0.3
   lottie: ^3.8.2
   managed_configurations: ^1.2.0
   material_ui: 1.13.0
@@ -78,7 +78,7 @@ dependencies:
   path_provider: ^2.1.6
   path_provider_foundation: ^2.6.0
   pretty_qr_code: ^3.6.0
-  provider: ^6.0.2
+  provider: ^6.1.6
   punycode: ^1.0.0
   qr_code_scanner_plus: ^2.5.0
   qr_image: ^1.0.0
@@ -88,13 +88,13 @@ dependencies:
   share_plus: ^13.3.1
   shared_preferences: ^2.5.6
   slugify: ^2.0.0
-  sqflite_common_ffi: ^2.4.7
+  sqflite_common_ffi: ^2.4.8
   synchronized: ^3.6.1+1
   unifiedpush: ^6.2.1
   unifiedpush_ui: ^0.2.0
   universal_html: ^2.3.0
   url_launcher: ^6.3.3
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   video_player: ^2.14.1
   wakelock_plus: ^1.8.0
 
