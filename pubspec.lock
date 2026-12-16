@@ -413,10 +413,10 @@ packages:
     dependency: "direct main"
     description:
       name: emoji_picker_flutter
-      sha256: "50f4da413a3dc5d2f59f2b0835ab3b3cce76c0779eb275058213506e6709503b"
+      sha256: "0f1aeb3b9c60a643c848404017378e31a2344c9d06ec6b75f951f33c7e4a5f2e"
       url: "https://pub.dev"
     source: hosted
-    version: "4.5.4"
+    version: "5.0.0"
   fake_async:
     dependency: transitive
     description:

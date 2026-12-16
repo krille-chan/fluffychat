@@ -25,7 +25,7 @@ dependencies:
   desktop_drop: ^0.8.4
   device_info_plus: ^13.3.0
   dynamic_color: ^2.1.0
-  emoji_picker_flutter: ^4.5.4
+  emoji_picker_flutter: ^5.0.0
   file_picker: ^13.6.3
   file_selector: ^1.1.0
   flutter:
