@@ -136287,15 +136287,16 @@ $1(a){return new A.Y8(this.a,null)},
 $S:790}
 A.Y8.prototype={
 aeN(a){return this.bRo(a)},
-bRo(a){var s=0,r=A.m(t.H),q,p=this,o,n
+bRo(a){var s=0,r=A.m(t.H),q,p=this,o,n,m
 var $async$aeN=A.n(function(b,c){if(b===1)return A.j(c,r)
-for(;;)switch(s){case 0:n=A
+for(;;)switch(s){case 0:m=A
 s=3
 return A.f(A.c4(a,!0,new A.c2X(p),null,t.L),$async$aeN)
-case 3:o=n.mG(c)
-if(o==null){s=1
+case 3:n=m.mG(c)
+if(n==null){s=1
 break}if(a.e==null){s=1
-break}A.X2(A.Gn(null,o,null,"image/png","QR_Code_"+p.c+".png",null),a)
+break}o=A.aG("[^\\w.-]",!0,!1,!1,!1)
+A.X2(A.Gn(null,n,null,"image/png","QR_Code_"+A.cq(p.c,o,"_")+".png",null),a)
 case 1:return A.k(q,r)}})
 return A.l($async$aeN,r)},
 C(a){var s,r,q,p,o,n=null,m=A.T(a),l=this.c,k="https://matrix.to/#/"+l,j=A.av(128,B.q.gl(0)>>>16&255,B.q.gl(0)>>>8&255,B.q.gl(0)&255),i=A.kD(n,A.av(128,B.q.gl(0)>>>16&255,B.q.gl(0)>>>8&255,B.q.gl(0)&255),n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),h=A.cx(a,!1),g=t.X,f=A.A(a,B.f,g)
