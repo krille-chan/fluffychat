@@ -2873,5 +2873,26 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} startet en avstemning",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} stemte i en avstemning",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Legg til",
+    "newGroup": "Ny gruppe",
+    "spoiler": "Spoiler"
 }
