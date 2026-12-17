@@ -2856,5 +2856,42 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} koostas küsitluse",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} hääletas küsitluses",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Lisa",
+    "willBeCreatedInSpace": "Loodakse „{space}“ kogukonda.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Uus grupp",
+    "countUsersSelected": "Valitud on {count} kasutajat.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "spoiler": "Spoiler"
 }

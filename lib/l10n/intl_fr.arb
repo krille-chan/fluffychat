@@ -2916,5 +2916,42 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} a démarré un sondage",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} à voté dans un sondage",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Ajouter",
+    "willBeCreatedInSpace": "Va être créé dans l'espace {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Nouveau groupe",
+    "countUsersSelected": "{count} utilisateurs sélectionnés.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "spoiler": "Masqué"
 }

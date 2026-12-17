@@ -8,6 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 ## v2.12.0
 Message content for iOS push notification, tree view for spaces and a lot of bug fixes and performance improvements.
 
+- feat: implement spoiler marking images and videos (Colleirose)
 - feat: better room creation UX with invite list (Christian Kußowski)
 - feat: enable iOS notification actions (Christian Kußowski)
 - feat: Decrypted notification content on iOS (Christian Kußowski)
@@ -52,6 +53,13 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - build: update to flutter 3.51.1 (Christian Kußowski)
 - build: update to matrix sdk 20 (Christian Kußowski)
 - build: update to vodozemac 0.9.2 (Christian Kußowski)
+- build: (deps): bump file_picker from 13.4.1 to 13.6.3 (dependabot[bot])
+- build: (deps): bump html from 0.15.7 to 0.15.8 (dependabot[bot])
+- build: (deps): bump light_compressor_v2 from 1.13.0 to 1.15.0 (dependabot[bot])
+- build: (deps): bump local_auth from 3.0.2 to 3.0.3 (dependabot[bot])
+- build: (deps): bump provider from 6.1.5+1 to 6.1.6 (dependabot[bot])
+- build: (deps): bump sqflite_common_ffi from 2.4.7 to 2.4.8 (dependabot[bot])
+- build: (deps): bump uuid from 4.6.0 to 4.7.0 (dependabot[bot])
 - chore(translations): Translated using Weblate (Arabic) (Zorbiks)
 - chore(translations): Translated using Weblate (Chinese (Simplified Han script)) (Hosted Weblate user 54392)
 - chore(translations): Translated using Weblate (Dutch) (Jelv)
@@ -73,6 +81,7 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - chore(translations): Translated using Weblate (Spanish) (Kimby)
 - chore(translations): Translated using Weblate (Spanish) (zlatnatakokoshka)
 - chore(translations): Translated using Weblate (Turkish) (Hakan YILMAZ)
+- chore: hide notification content on lockscreen by default (Christian Kußowski)
 - chore: improve chat list item context menu UX (Christian Kußowski)
 - chore: add animated icons for voice messages (Christian Kußowski)
 - chore: add lock for refresh token in NSE (Christian Kußowski)
@@ -86,6 +95,7 @@ Message content for iOS push notification, tree view for spaces and a lot of bug
 - chore: sync to iOS localizations (Christian Kußowski)
 - chore: update gitignore (Christian Kußowski)
 - ci: workaround unzip missing in windows (Christian Kußowski)
+- fix: qr code file names prevent from downloading on web (Christian Kußowski)
 - fix: add cancel option to add to space popup (Christian Kußowski)
 - fix: add file type to exported stickers (Christian Kußowski)
 - fix: check mounted before animating message in (Christian Kußowski)
