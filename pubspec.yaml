@@ -19,8 +19,10 @@ dependencies:
   blurhash_dart: ^1.2.1
   chewie: ^1.18.1
   collection: ^1.18.0
+  cronet_http: ^1.10.3
   crop_image: ^1.0.17
   cross_file: ^0.3.5
+  cupertino_http: ^3.3.0
   cupertino_ui: ^1.1.8
   desktop_drop: ^0.8.4
   device_info_plus: ^13.3.0
