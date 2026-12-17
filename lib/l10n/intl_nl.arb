@@ -2855,5 +2855,6 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "spoiler": "Spoiler"
 }

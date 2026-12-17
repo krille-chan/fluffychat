@@ -2862,5 +2862,41 @@
                 "type": "String"
             }
         }
+    },
+    "startedAPoll": "Chuir {username} tús le pobalbhreith",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "Vótáil {username} i bpobalbhreith",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Cuir leis",
+    "willBeCreatedInSpace": "Cruthófar sa spás {space} é.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Grúpa nua",
+    "countUsersSelected": "{count} úsáideoir roghnaithe.",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
     }
 }

@@ -2856,5 +2856,42 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} 启动了投票",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} 投了票",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "添加",
+    "willBeCreatedInSpace": "将在 {space} 空间中创建。",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "新建群",
+    "countUsersSelected": "选中了 {count} 名用户。",
+    "@countUsersSelected": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "spoiler": "剧透"
 }
