@@ -2116,7 +2116,6 @@
     "searchChatsRooms": "Пошук #чатаў, @карыстальнікаў...",
     "nothingFound": "Нічога не знойдзена...",
     "groupName": "Назва групы",
-    "groupCanBeFoundViaSearch": "Група можа быць знойдзена праз пошук",
     "commandHint_sendraw": "Даслаць толькі json",
     "databaseMigrationTitle": "База даных аптымізавана",
     "databaseMigrationBody": "Калі ласка, пачакайце. Гэта можа заняць некаторы час.",

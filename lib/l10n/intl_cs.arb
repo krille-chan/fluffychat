@@ -2007,7 +2007,6 @@
     "searchChatsRooms": "Vyhledat #konverzace, @uživatele...",
     "nothingFound": "Nic nenalezeno...",
     "groupName": "Název skupiny",
-    "groupCanBeFoundViaSearch": "Skupinu naleznete vyhledávním",
     "commandHint_sendraw": "Odeslat soubor json",
     "databaseMigrationTitle": "Databáze je optimalizována",
     "databaseMigrationBody": "Vydržte prosím. Bude to chvilku trvat.",

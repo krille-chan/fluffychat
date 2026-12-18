@@ -1958,7 +1958,6 @@
     "blockedUsers": "Blockerade användare",
     "passwordIsWrong": "Det angivna lösenordet är fel",
     "pleaseEnterYourCurrentPassword": "Vänligen skriv ditt nuvarande lösenord",
-    "groupCanBeFoundViaSearch": "Gruppen kan hittas genom sökning",
     "noUsersFoundWithQuery": "Tyvärr kunde ingen användare hittas med ”{query}”. Vänligen kontrollera om du gjort ett stavfel.",
     "@noUsersFoundWithQuery": {
         "type": "String",

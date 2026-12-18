@@ -35,7 +35,6 @@ class NewGroupController extends State<NewGroup> {
   TextEditingController nameController = TextEditingController();
 
   bool publicGroup = false;
-  bool groupCanBeFound = false;
 
   Uint8List? avatar;
 
@@ -51,18 +50,9 @@ class NewGroupController extends State<NewGroup> {
 
   List<Profile> foundUsers = [];
 
-  CreateGroupType get createGroupType =>
-      _createGroupType ?? widget.createGroupType;
+  CreateGroupType get createGroupType => widget.createGroupType;
 
-  CreateGroupType? _createGroupType;
-
-  void setCreateGroupType(Set<CreateGroupType> b) =>
-      setState(() => _createGroupType = b.single);
-
-  void setPublicGroup(bool b) =>
-      setState(() => publicGroup = groupCanBeFound = b);
-
-  void setGroupCanBeFound(bool b) => setState(() => groupCanBeFound = b);
+  void setPublicGroup(bool b) => setState(() => publicGroup = b);
 
   Future<void> selectPhoto() async {
     final photo = await selectFiles(
@@ -83,9 +73,7 @@ class NewGroupController extends State<NewGroup> {
     final client = Matrix.of(context).client;
 
     final roomId = await client.createGroupChat(
-      visibility: groupCanBeFound
-          ? sdk.Visibility.public
-          : sdk.Visibility.private,
+      visibility: publicGroup ? sdk.Visibility.public : sdk.Visibility.private,
       preset: publicGroup
           ? sdk.CreateRoomPreset.publicChat
           : sdk.CreateRoomPreset.privateChat,

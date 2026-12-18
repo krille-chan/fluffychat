@@ -1981,7 +1981,6 @@
     "changeGeneralChatSettings": "Algemene chat instellingen wijzigen",
     "searchForUsers": "Zoek @personen...",
     "searchMore": "Zoek meer...",
-    "groupCanBeFoundViaSearch": "Groep kan gevonden worden via zoeken",
     "searchIn": "Zoek in chat \"{chat}\"...",
     "@searchIn": {
         "type": "String",
