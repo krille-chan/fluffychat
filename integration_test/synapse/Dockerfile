@@ -4,4 +4,4 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 # The Synapse version the integration tests run against. Updated by Dependabot.
-FROM matrixdotorg/synapse:v1.166.0
+FROM matrixdotorg/synapse:v1.167.0
