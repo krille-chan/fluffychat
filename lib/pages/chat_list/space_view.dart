@@ -572,20 +572,46 @@ class _SpaceViewState extends State<SpaceView> {
                             padding: EdgeInsets.only(
                               left: 8.0 * (node.depth ?? 0),
                             ),
-                            child: ListTile(
-                              minTileHeight: 40,
-                              leading: Icon(Icons.add),
-                              title: Text(
-                                L10n.of(context).add,
-                                style: TextStyle(
-                                  fontSize: 14,
-                                  color: Theme.of(
-                                    context,
-                                  ).colorScheme.onSurfaceVariant,
-                                ),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8.0,
                               ),
-                              onTap: () => context.go(
-                                '/rooms/newgroup?space_id=$spaceId',
+                              child: PopupMenuButton(
+                                borderRadius: BorderRadius.circular(
+                                  AppConfig.borderRadius / 2,
+                                ),
+                                itemBuilder: (context) => [
+                                  PopupMenuItem(
+                                    onTap: () => context.go(
+                                      '/rooms/newgroup?space_id=$spaceId',
+                                    ),
+                                    child: Text(L10n.of(context).newGroup),
+                                  ),
+                                  PopupMenuItem(
+                                    onTap: () => context.go(
+                                      '/rooms/newspace?space_id=$spaceId',
+                                    ),
+                                    child: Text(L10n.of(context).newSpace),
+                                  ),
+                                ],
+                                tooltip: L10n.of(context).add,
+                                onSelected: (_) {},
+                                child: ListTile(
+                                  contentPadding: const EdgeInsets.symmetric(
+                                    horizontal: 8.0,
+                                  ),
+                                  minTileHeight: 40,
+                                  leading: Icon(Icons.add),
+                                  title: Text(
+                                    L10n.of(context).add,
+                                    style: TextStyle(
+                                      fontSize: 14,
+                                      color: Theme.of(
+                                        context,
+                                      ).colorScheme.onSurfaceVariant,
+                                    ),
+                                  ),
+                                ),
                               ),
                             ),
                           );

@@ -2063,7 +2063,6 @@
         "type": "String",
         "count": {}
     },
-    "groupCanBeFoundViaSearch": "Le groupe peut être trouvé via la recherche",
     "groupName": "Nom du groupe",
     "invalidInput": "Entrée invalide !",
     "block": "Bloquer",

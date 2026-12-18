@@ -1939,7 +1939,6 @@
     "blockedUsers": "Заглушённые пользователи",
     "block": "Заглушить",
     "blockUsername": "Игнорировать имя пользователя",
-    "groupCanBeFoundViaSearch": "Группа может быть найдена поиском",
     "noUsersFoundWithQuery": "К сожалению пользователей с именем \"{query}\" не найдено. Убедитесь, что вы не совершили опечатку.",
     "@noUsersFoundWithQuery": {
         "type": "String",

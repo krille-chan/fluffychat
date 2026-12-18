@@ -1998,7 +1998,6 @@
     "knocking": "Taqillatmoqda",
     "nothingFound": "Hech nima topilmadi...",
     "groupName": "Guruh nomi",
-    "groupCanBeFoundViaSearch": "Guruh qidiruv orqali topilishi mumkin",
     "wrongRecoveryKey": "Kechirasiz... bu toʻgʻri tiklash kaliti emasga oʻxshaydi.",
     "commandHint_sendraw": "Xom jsonni yuborish",
     "databaseMigrationTitle": "Maʼlumotlar bazasi optimallashtirilgan",

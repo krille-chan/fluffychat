@@ -1951,7 +1951,6 @@
     "roomUpgradeDescription": "Percakapannya akan dibuat ulang dengan versi ruangan yang baru. Semua anggota akan diberi tahu bahwa mereka harus ganti ke percakapan yang baru. Kamu bisa mempelajari lebih lanjut tentang versi ruangan di https://spec.matrix.org/latest/rooms/",
     "pleaseEnterANumber": "Silakan masukkan angka lebih dari 0",
     "kickUserDescription": "Pengguna ini dikeluarkan dari percakapan tetapi tidak dicekal. Dalam percakapan publik, penggunanya dapat bergabung ulang kapan pun.",
-    "groupCanBeFoundViaSearch": "Grup dapat dicari melalui pencarian",
     "groupName": "Nama grup",
     "wrongRecoveryKey": "Maaf... ini sepertinya bukan kunci pemulihan yang benar.",
     "pleaseChooseAStrongPassword": "Silakan pilih kata sandi yang kuat",

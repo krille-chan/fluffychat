@@ -2035,7 +2035,6 @@
     },
     "deletePushRuleCanNotBeUndone": "Si eliminas este ajuste de notificación, esto no se puede deshacer.",
     "more": "Más",
-    "groupCanBeFoundViaSearch": "Los grupos se pueden encontrar buscando",
     "sendRoomNotifications": "Mandar notificación @sala",
     "changeTheChatPermissions": "Cambiar los permisos de chat",
     "setWallpaper": "Poner fondo",

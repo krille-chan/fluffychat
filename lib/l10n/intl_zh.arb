@@ -1954,7 +1954,6 @@
     "kickUserDescription": "该用户会被踢出聊天但没被封禁。在公开聊天中，该用户可以随时重新加入。",
     "blockListDescription": "你可以屏蔽打扰你的用户。你将不会收到来自屏蔽列表中用户的任何消息或聊天室邀请。",
     "blockedUsers": "已屏蔽的用户",
-    "groupCanBeFoundViaSearch": "可通过搜索找到该群组",
     "noUsersFoundWithQuery": "很遗憾，没有找到有关\"{query}\"的用户。请检查是否输入错误。",
     "@noUsersFoundWithQuery": {
         "type": "String",
