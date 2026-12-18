@@ -39,6 +39,7 @@ class SpacesNavigationRail extends StatelessWidget {
     return Material(
       color: coloredMode ? theme.colorScheme.surfaceContainer : null,
       child: SafeArea(
+        right: false,
         child: StreamBuilder(
           key: ValueKey(client.userID.toString()),
           stream: client.onSync.stream
