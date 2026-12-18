@@ -5,6 +5,7 @@
 
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:fluffychat/config/app_config.dart';
+import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/matrix.dart';
@@ -43,6 +44,7 @@ class MessageReactions extends StatelessWidget {
         reactionMap[key]!.count++;
         reactionMap[key]!.reactors!.add(e.senderFromMemoryOrFallback);
         reactionMap[key]!.reacted |= e.senderId == e.room.client.userID;
+        reactionMap[key]!.sending |= e.status.isSending;
       }
     }
 
@@ -60,6 +62,7 @@ class MessageReactions extends StatelessWidget {
               reactionKey: r.key,
               count: r.count,
               reacted: r.reacted,
+              sending: r.sending,
               onTap: () {
                 if (r.reacted) {
                   final evt = allReactionEvents.firstWhereOrNull(
@@ -68,6 +71,7 @@ class MessageReactions extends StatelessWidget {
                         e.content.tryGetMap('m.relates_to')?['key'] == r.key,
                   );
                   if (evt != null) {
+                    if (evt.status.isSending) return;
                     showFutureLoadingDialog(
                       context: context,
                       future: evt.status.isSent
@@ -95,6 +99,7 @@ class _Reaction extends StatelessWidget {
   final String reactionKey;
   final int count;
   final bool? reacted;
+  final bool sending;
   final void Function()? onTap;
   final void Function()? onLongPress;
 
@@ -102,6 +107,7 @@ class _Reaction extends StatelessWidget {
     required this.reactionKey,
     required this.count,
     required this.reacted,
+    required this.sending,
     required this.onTap,
     required this.onLongPress,
   });
@@ -126,7 +132,7 @@ class _Reaction extends StatelessWidget {
       }
       content = Text(renderKey.toString(), style: textStyle);
     }
-    return InkWell(
+    final reaction = InkWell(
       onTap: () => onTap != null ? onTap!() : null,
       onLongPress: () => onLongPress != null ? onLongPress!() : null,
       borderRadius: BorderRadius.circular(AppConfig.borderRadius / 2),
@@ -153,6 +159,9 @@ class _Reaction extends StatelessWidget {
         ),
       ),
     );
+    return sending
+        ? Tooltip(message: L10n.of(context).sending, child: reaction)
+        : reaction;
   }
 }
 
@@ -160,6 +169,7 @@ class _ReactionEntry {
   String key;
   int count;
   bool reacted;
+  bool sending = false;
   List<User>? reactors;
 
   _ReactionEntry({
