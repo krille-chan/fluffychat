@@ -88,7 +88,12 @@ class ChatListView extends StatelessWidget {
                     color: oneColumnSpacesMode
                         ? Theme.of(context).colorScheme.surface
                         : null,
-                    child: ChatListViewBody(controller),
+                    // The navigation rail already sits at the left edge.
+                    child: MediaQuery.removePadding(
+                      context: context,
+                      removeLeft: oneColumnSpacesMode,
+                      child: ChatListViewBody(controller),
+                    ),
                   ),
                 ),
                 floatingActionButton:

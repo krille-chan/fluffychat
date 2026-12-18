@@ -335,6 +335,7 @@ class ChatView extends StatelessWidget {
                   onDragExited: controller.onDragExited,
                   child: SafeArea(
                     top: false,
+                    bottom: !FluffyThemes.isColumnMode(context),
                     child: Stack(
                       children: <Widget>[
                         if (accountConfig.wallpaperUrl != null)
