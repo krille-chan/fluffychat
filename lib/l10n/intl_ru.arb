@@ -489,7 +489,7 @@
             }
         }
     },
-    "countParticipants": "{count, plural, one{1 участник} few{{count} участника} other{{count} участников}}",
+    "countParticipants": "{count, plural, one{{count} участник} few{{count} участника} other{{count} участников}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -2368,7 +2368,7 @@
     "createNewAccount": "Создать новый аккаунт",
     "theProcessWasCanceled": "Процесс отменён.",
     "noMoreResultsFound": "Ничего не найдено",
-    "countInvited": "{count} приглашенных",
+    "countInvited": "{count} приглашено",
     "@countInvited": {
         "type": "String",
         "placeholders": {
@@ -2400,7 +2400,7 @@
     "advancedConfigurations": "Расширенные настройки",
     "signUpGreeting": "FluffyChat децентрализорован! Выберите сервер для создания своего аккаунта и поехали!",
     "signInGreeting": "У вас есть уже аккаунт в Matrix? С возвращением! Выберите свой домашний сервер ниже.",
-    "countFiles": "{count} файлов",
+    "countFiles": "{count, plural, one{{count} файл} other{{count} файла}}",
     "@countFiles": {
         "placeholders": {
             "count": {
@@ -2420,7 +2420,7 @@
             }
         }
     },
-    "thereAreCountUsersBlocked": "Сейчас {count} пользователей заблокировано.",
+    "thereAreCountUsersBlocked": "Сейчас {count, plural, one{заблокирован {count} пользователь} few{заблокировано {count} пользователя} other{заблокировано {count} пользователей}}.",
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
@@ -2718,7 +2718,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "sendingFilesDoNotExit": "Передача {count, plural, one{# файл} few{# файлов} other{# файлов} =1{файл}}... Пожалуйста не выходите!",
+    "sendingFilesDoNotExit": "Передача {count, plural, one{# файл} few{# файла} other{# файлов}}... Пожалуйста не выходите!",
     "@sendingFilesDoNotExit": {
         "type": "String",
         "placeholders": {
@@ -2738,7 +2738,7 @@
     "useAppLock": "Использовать блокировку приложения",
     "unlockWithBiometrics": "Разблокировать с биометрической аутентификацией",
     "resetPin": "Сбросить пин-код",
-    "forwardCountMessages": "Переслать {count, plural, =1{одно сообщение} other{{count} сообщений}}?",
+    "forwardCountMessages": "Переслать {count, plural, one{одно сообщение} few{{count} сообщения} other{{count} сообщений}}?",
     "@forwardCountMessages": {
         "placeholders": {
             "count": {
@@ -2754,7 +2754,7 @@
     "doubleTapReaction": "Двойное касание реакции",
     "shareCrashReports": "Делиться отчетами о сбоях",
     "shareCrashReportsDescription": "Автоматически отправлять отчеты о сбоях разработчикам?",
-    "countActiveCallMembers": "{count} активные участники звонка",
+    "countActiveCallMembers": "{count, plural, one{# активный участник} few{# активных участника} other{# активных участников}} звонка",
     "@countActiveCallMembers": {
         "placeholders": {
             "count": {
@@ -2892,5 +2892,6 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "spoiler": "Спойлер"
 }
