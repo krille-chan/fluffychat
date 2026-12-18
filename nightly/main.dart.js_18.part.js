@@ -134,7 +134,7 @@ gjA(){return"Copy to clipboard"},
 jB(d){return"Could not decrypt message: "+d},
 gmD(){return"Check list"},
 eC(d){var x=null
-return B.aH(d,x,this.a,x,"1 participant",""+d+" participants",x,x)},
+return B.aG(d,x,this.a,x,"1 participant",""+d+" participants",x,x)},
 jD(d){return""+d+" invited"},
 ghf(d){return"Create"},
 jF(d){return"\ud83d\udcac "+d+" created the chat"},
@@ -610,11 +610,11 @@ gph(){return"Allow multiple answers"},
 goh(){return"Poll has been ended"},
 qn(d){return d+" started a poll"},
 pr(d){var x=null
-return B.aH(d,x,this.a,x,"One vote",""+d+" votes",x,x)},
+return B.aG(d,x,this.a,x,"One vote",""+d+" votes",x,x)},
 gpk(){return"Answers will be visible when poll has ended"},
 gop(){return"Reply in thread"},
 pq(d){var x=null
-return B.aH(d,x,this.a,x,"One reply",""+d+" replies",x,x)},
+return B.aG(d,x,this.a,x,"One reply",""+d+" replies",x,x)},
 gpR(){return"Thread"},
 gpm(){return"Back to main chat"},
 gp5(){return"Save changes"},
@@ -716,7 +716,7 @@ gqE(){return"Could not be sent"},
 grV(){return"Yesterday"},
 grE(){return"Reset recovery key"},
 qW(d){var x=null
-return"Forward "+B.aH(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
+return"Forward "+B.aG(d,x,this.a,x,"one message",""+d+" messages",x,x)+"?"},
 gqB(){return"This build does not support firebase cloud messaging."},
 gqM(){return"Double-tap to react"},
 gqN(){return"Double-tap a message to react instead of selecting text"},
@@ -1340,11 +1340,11 @@ gpf(){return"Adicionar op\xe7\xe3o de resposta"},
 gph(){return"Permitir v\xe1rias respostas"},
 goh(){return"A enquete terminou"},
 pr(d){var x=null
-return B.aH(d,x,this.a,x,"Um voto",""+d+" votos",x,x)},
+return B.aG(d,x,this.a,x,"Um voto",""+d+" votos",x,x)},
 gpk(){return"As respostas ficar\xe3o vis\xedveis quando a enquete terminar"},
 gop(){return"Responder no t\xf3pico"},
 pq(d){var x=null
-return B.aH(d,x,this.a,x,"Uma resposta",""+d+" respostas",x,x)},
+return B.aG(d,x,this.a,x,"Uma resposta",""+d+" respostas",x,x)},
 gpR(){return"T\xf3pico"},
 gpm(){return"Voltar \xe0 conversa principal"},
 gp5(){return"Salvar altera\xe7\xf5es"},
@@ -1705,5 +1705,5 @@ x(A.G3,C.aW)
 w(A.G3,[A.No,A.Np])})()
 B.ed(b.typeUniverse,JSON.parse('{"G3":{"aW":[]},"No":{"aW":[]},"Np":{"aW":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["LDt+R3Z54D7WItII1yEnyvEvjbA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["JU0iokQFajDBKNJIVVUDHS9s+/s="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_18.part.js.map
