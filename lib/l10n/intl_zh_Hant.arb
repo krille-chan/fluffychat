@@ -573,11 +573,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "群組是公開的",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "群組",
     "@groups": {
         "type": "String",
@@ -1966,11 +1961,6 @@
     },
     "removeYourAvatar": "移除您的頭像",
     "@removeYourAvatar": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "空間是公開的",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

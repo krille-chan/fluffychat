@@ -452,11 +452,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Taldea publikoa da",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "{displayname} duen taldea",
     "@groupWith": {
         "type": "String",
@@ -1674,11 +1669,6 @@
     },
     "shareLocation": "Partekatu kokapena",
     "@shareLocation": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Gunea publikoa da",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

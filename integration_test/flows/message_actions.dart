@@ -61,6 +61,8 @@ extension on FluffyChatTester {
     await tapOn('👍');
     await waitUntilGone('❤️');
     await waitFor('👍');
+    // Taps on a reaction which is still sending are ignored:
+    await waitUntilGone(find.byTooltip('Sending'));
     await tapOn('👍');
     await waitUntilGone('👍');
 

@@ -98,11 +98,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "그룹 채팅 공개",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "group": "그룹 채팅",
     "@group": {
         "type": "String",
@@ -1201,11 +1196,6 @@
     },
     "spaceName": "스페이스 이름",
     "@spaceName": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "스페이스 공개",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

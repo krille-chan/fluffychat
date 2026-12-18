@@ -585,11 +585,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "グループは公開されています",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "グループ",
     "@groups": {
         "type": "String",
@@ -1613,11 +1608,6 @@
     },
     "saveFile": "ファイルを保存",
     "@saveFile": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "スペースは公開されています",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

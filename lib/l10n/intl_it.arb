@@ -578,11 +578,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Il gruppo è pubblico",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Gruppi",
     "@groups": {
         "type": "String",
@@ -1641,11 +1636,6 @@
     "encryptThisChat": "Cifra questa chat",
     "reopenChat": "Riapri la chat",
     "addToBundle": "Aggiungi al bundle",
-    "spaceIsPublic": "Lo spazio è pubblico",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "countFiles": "{count} file",
     "@countFiles": {
         "placeholders": {

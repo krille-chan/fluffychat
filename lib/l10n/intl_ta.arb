@@ -475,11 +475,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "இடம் பொது",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "visibleForEveryone": "அனைவருக்கும் தெரியும்",
     "@visibleForEveryone": {
         "type": "String",
@@ -1428,11 +1423,6 @@
         "placeholders": {}
     },
     "chatDescription": "அரட்டை விளக்கம்",
-    "groupIsPublic": "குழு பொது",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "hideInvalidOrUnknownMessageFormats": "தவறான அல்லது அறியப்படாத செய்தி வடிவங்களை மறைக்கவும்",
     "block": "தொகுதி",
     "inviteContactToGroup": "{groupName} க்கு தொடர்பை அழை",

@@ -536,11 +536,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppen är publik",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupper",
     "@groups": {
         "type": "String",
@@ -1619,11 +1614,6 @@
     },
     "spaceName": "Utrymmes namn",
     "@spaceName": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Utrymme är publikt",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

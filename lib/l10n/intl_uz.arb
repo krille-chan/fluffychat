@@ -734,11 +734,6 @@
     },
     "chatDescription": "Suhbat tavsifi",
     "chatDescriptionHasBeenChanged": "Suhbat tavsifi oʻzgartirildi",
-    "groupIsPublic": "Guruh ommaviy",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Guruhlar",
     "@groups": {
         "type": "String",
@@ -1542,11 +1537,6 @@
     },
     "sourceCode": "Manba kodi",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Guruh ochiq",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

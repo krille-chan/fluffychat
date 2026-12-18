@@ -530,11 +530,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "El grupo es público",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Grupo con {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1359,11 +1354,6 @@
     },
     "or": "O",
     "@or": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "El espacio es público",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

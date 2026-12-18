@@ -489,11 +489,6 @@
             }
         }
     },
-    "groupIsPublic": "Tá an grúpa poiblí",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "fromTheInvitation": "Ón gcuireadh",
     "@fromTheInvitation": {
         "type": "String",
@@ -1629,11 +1624,6 @@
                 "type": "String"
             }
         }
-    },
-    "spaceIsPublic": "Tá an spás poiblí",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
     },
     "sentAnAudio": "🎤 sheol {username} fuaim",
     "@sentAnAudio": {
