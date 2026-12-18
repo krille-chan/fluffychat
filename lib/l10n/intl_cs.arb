@@ -702,11 +702,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Skupina je veřejná",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Skupiny",
     "@groups": {
         "type": "String",
@@ -1394,11 +1389,6 @@
     },
     "sourceCode": "Zdrojové kódy",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Prostor je veřejný",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

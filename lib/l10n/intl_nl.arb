@@ -702,11 +702,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Groep is publiek",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Groepen",
     "@groups": {
         "type": "String",
@@ -1394,11 +1389,6 @@
     },
     "sourceCode": "Broncode",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Space is publiek",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

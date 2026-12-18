@@ -453,11 +453,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "المجموعة عامة",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "في مجموعة مع {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1499,11 +1494,6 @@
                 "type": "int"
             }
         }
-    },
-    "spaceIsPublic": "عام في المساحة",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
     },
     "whyDoYouWantToReportThis": "لماذا تريد الإبلاغ عنه؟",
     "@whyDoYouWantToReportThis": {

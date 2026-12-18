@@ -12,6 +12,7 @@ import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:matrix/matrix.dart' show CreateRoomPreset;
 
 class NewGroupView extends StatelessWidget {
   final NewGroupController controller;
@@ -25,6 +26,13 @@ class NewGroupView extends StatelessWidget {
     final avatar = controller.avatar;
     final space = controller.space;
     final filter = controller.searchController.text.trim().toLowerCase();
+    final radioScaleFactor =
+        {
+          TargetPlatform.iOS,
+          TargetPlatform.macOS,
+        }.contains(defaultTargetPlatform)
+        ? 1.5
+        : 1.0;
     return Scaffold(
       appBar: AppBar(
         leading: Center(
@@ -62,7 +70,6 @@ class NewGroupView extends StatelessWidget {
       body: MaxWidthBody(
         child: Column(
           children: <Widget>[
-            const SizedBox(height: 16),
             if (space != null)
               Padding(
                 padding: const EdgeInsets.only(bottom: 16.0),
@@ -84,12 +91,15 @@ class NewGroupView extends StatelessWidget {
                     ),
                   ),
                 ),
-              ),
+              )
+            else
+              SizedBox(height: 16),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16.0),
               child: TextField(
                 controller: controller.nameController,
                 autocorrect: false,
+                autofocus: true,
                 readOnly: controller.loading,
                 decoration: InputDecoration(
                   suffixIcon: IconButton(
@@ -110,33 +120,38 @@ class NewGroupView extends StatelessWidget {
                             ),
                     ),
                   ),
+                  hintText: L10n.of(context).groupNameHint,
                   labelText: controller.createGroupType == CreateGroupType.space
                       ? L10n.of(context).spaceName
                       : L10n.of(context).groupName,
                 ),
               ),
             ),
-            const SizedBox(height: 16),
-            SwitchListTile.adaptive(
-              title: Text(
-                controller.createGroupType == CreateGroupType.space
-                    ? L10n.of(context).spaceIsPublic
-                    : L10n.of(context).groupIsPublic,
+            if (controller.createGroupType == .space)
+              ListTile(subtitle: Text(L10n.of(context).newSpaceDescription))
+            else
+              SizedBox(height: 8),
+            RadioGroup<CreateRoomPreset>(
+              groupValue: controller.createRoomPreset,
+              onChanged: controller.setCreateRoomPreset,
+              child: Column(
+                mainAxisSize: .min,
+                children: [
+                  RadioListTile.adaptive(
+                    enabled: !controller.loading,
+                    radioScaleFactor: radioScaleFactor,
+                    value: CreateRoomPreset.privateChat,
+                    title: Text(L10n.of(context).invitedUsersOnly),
+                  ),
+                  RadioListTile.adaptive(
+                    enabled: !controller.loading,
+                    radioScaleFactor: radioScaleFactor,
+                    value: CreateRoomPreset.publicChat,
+                    title: Text(L10n.of(context).anyoneCanJoin),
+                  ),
+                ],
               ),
-              contentPadding: EdgeInsets.only(right: 16, left: 32),
-              value: controller.publicGroup,
-              onChanged: controller.loading ? null : controller.setPublicGroup,
             ),
-            AnimatedSize(
-              duration: FluffyThemes.animationDuration,
-              curve: FluffyThemes.animationCurve,
-              child: controller.createGroupType == CreateGroupType.space
-                  ? ListTile(
-                      subtitle: Text(L10n.of(context).newSpaceDescription),
-                    )
-                  : const SizedBox.shrink(),
-            ),
-            Divider(height: 32),
             Padding(
               padding: EdgeInsets.all(16),
               child: TextField(

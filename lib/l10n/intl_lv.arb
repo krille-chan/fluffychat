@@ -471,11 +471,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Vieta ir publiska",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "all": "Viss",
     "@all": {
         "type": "String",
@@ -1273,11 +1268,6 @@
     },
     "compareNumbersMatch": "Lūgums salīdzināt skaitļus",
     "@compareNumbersMatch": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "groupIsPublic": "Kopa ir publiska",
-    "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
     },

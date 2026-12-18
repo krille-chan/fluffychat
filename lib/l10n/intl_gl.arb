@@ -702,11 +702,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "O grupo é público",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupos",
     "@groups": {
         "type": "String",
@@ -1394,11 +1389,6 @@
     },
     "sourceCode": "Código fonte",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "O Espazo é público",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

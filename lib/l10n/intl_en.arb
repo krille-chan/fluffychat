@@ -877,11 +877,6 @@
     },
     "chatDescription": "Chat description",
     "chatDescriptionHasBeenChanged": "Chat description changed",
-    "groupIsPublic": "Group is public",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Groups",
     "@groups": {
         "type": "String",
@@ -1616,11 +1611,6 @@
     },
     "sourceCode": "Source code",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Space is public",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
@@ -2873,5 +2863,6 @@
         }
     },
     "newGroup": "New group",
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "groupNameHint": "Cupcake fan club"
 }

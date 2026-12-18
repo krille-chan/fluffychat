@@ -697,11 +697,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Öffentliche Gruppe",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Gruppen",
     "@groups": {
         "type": "String",
@@ -1377,11 +1372,6 @@
     },
     "sourceCode": "Quellcode",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Space ist öffentlich",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
@@ -2852,5 +2842,6 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "groupNameHint": "Cupcake-Fanclub"
 }

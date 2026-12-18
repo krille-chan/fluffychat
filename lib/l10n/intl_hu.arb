@@ -477,11 +477,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "A csoport nyilvános",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Csoport {displayname}-al",
     "@groupWith": {
         "type": "String",
@@ -1702,11 +1697,6 @@
     "encryptThisChat": "A csevegés titkosítása",
     "reopenChat": "Csevegés újranyitása",
     "addToBundle": "Hozzáadás fiókcsoporthoz",
-    "spaceIsPublic": "A tér publikus",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "countFiles": "{count} fájl",
     "@countFiles": {
         "placeholders": {

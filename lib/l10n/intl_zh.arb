@@ -674,11 +674,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "群组是公开的",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "群组",
     "@groups": {
         "type": "String",
@@ -1649,11 +1644,6 @@
     },
     "spaceName": "空间名称",
     "@spaceName": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "空间是公开的",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

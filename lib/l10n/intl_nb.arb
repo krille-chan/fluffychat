@@ -551,11 +551,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppen er offentlig",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupper",
     "@groups": {
         "type": "String",
@@ -2334,11 +2329,6 @@
     "commandHint_markasdm": "Marker som rom for direktemeldinger for den angitte Matrix-IDen",
     "setAsCanonicalAlias": "Angi som hovedalias",
     "@setAsCanonicalAlias": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Romgruppen er offentlig",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },

@@ -523,11 +523,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "El grup és públic",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Grup amb {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1526,11 +1521,6 @@
     },
     "messages": "Missatges",
     "@messages": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "L’espai és públic",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
