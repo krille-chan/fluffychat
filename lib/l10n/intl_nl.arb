@@ -2845,5 +2845,33 @@
             }
         }
     },
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "startedAPoll": "{username} is een poll begonnen",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} heeft gestemd in een poll",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Toevoegen",
+    "willBeCreatedInSpace": "Zal worden gemaakt in de space {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Nieuwe groep"
 }
