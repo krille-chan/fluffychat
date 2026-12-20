@@ -489,11 +489,6 @@
             }
         }
     },
-    "groupIsPublic": "Tá an grúpa poiblí",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "fromTheInvitation": "Ón gcuireadh",
     "@fromTheInvitation": {
         "type": "String",
@@ -1630,11 +1625,6 @@
             }
         }
     },
-    "spaceIsPublic": "Tá an spás poiblí",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "sentAnAudio": "🎤 sheol {username} fuaim",
     "@sentAnAudio": {
         "type": "String",
@@ -1873,7 +1863,6 @@
         }
     },
     "searchChatsRooms": "Cuardaigh #chats, @users...",
-    "groupCanBeFoundViaSearch": "Is féidir teacht ar ghrúpa trí chuardach",
     "wrongRecoveryKey": "Tá brón orm... Ní cosúil gurb é seo an eochair aisghabhála ceart.",
     "databaseMigrationBody": "Fan, le do thoil. B'fhéidir go dtógfaidh sé seo nóiméad.",
     "select": "Roghnaigh",

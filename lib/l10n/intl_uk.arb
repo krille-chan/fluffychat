@@ -452,11 +452,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Загальнодоступна група",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Група з {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1651,11 +1646,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Простір загальнодоступний",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "status": "Статус",
     "@status": {
         "type": "String",
@@ -1954,7 +1944,6 @@
     "kickUserDescription": "Користувача вигнали з бесіди, але не заблокували. До загальнодоступних бесід користувач може приєднатися будь-коли.",
     "blockListDescription": "Ви можете заблокувати користувачів, які вас турбують. Ви не зможете отримувати жодних повідомлень або запрошень до кімнати від користувачів з вашого персонального списку блокування.",
     "blockedUsers": "Заблоковані користувачі",
-    "groupCanBeFoundViaSearch": "Групу можна знайти через пошук",
     "noUsersFoundWithQuery": "На жаль, не знайдено жодного користувача з запитом \"{query}\".Перевірте, чи не було допущено помилки.",
     "@noUsersFoundWithQuery": {
         "type": "String",

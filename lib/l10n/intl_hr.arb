@@ -688,11 +688,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Grupa je javna",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupe",
     "@groups": {
         "type": "String",
@@ -1341,11 +1336,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Prostor je javan",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Ime prostora",
     "@spaceName": {
         "type": "String",
@@ -1941,7 +1931,6 @@
     "pushNotificationsNotAvailable": "Automatsko slanje obavijesti nije dostupno",
     "learnMore": "Saznaj više",
     "blockedUsers": "Blokirani korisnici",
-    "groupCanBeFoundViaSearch": "Grupa se može pronaći putem pretrage",
     "block": "Blokiraj",
     "yourGlobalUserIdIs": "Tvoj globalni korisnički ID je: ",
     "commandHint_sendraw": "Pošalji neobrađeni json",

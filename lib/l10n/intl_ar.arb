@@ -453,11 +453,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "المجموعة عامة",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "في مجموعة مع {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1500,11 +1495,6 @@
             }
         }
     },
-    "spaceIsPublic": "عام في المساحة",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "whyDoYouWantToReportThis": "لماذا تريد الإبلاغ عنه؟",
     "@whyDoYouWantToReportThis": {
         "type": "String",
@@ -1943,7 +1933,6 @@
     "learnMore": "تعلم المزيد",
     "roomUpgradeDescription": "سيتم بعد ذلك إعادة إنشاء المحادثة باستخدام إصدار الغرفة الجديد. سيتم إخطار جميع المشاركين بأنهم بحاجة إلى التبديل إلى المحادثة الجديدة. يمكنك معرفة المزيد حول إصدارات الغرف على https://spec.matrix.org/latest/rooms/",
     "kickUserDescription": "يتم طرد المستخدم من المحادثة ولكن لا يتم حظره. في المحادثات العامة، يمكن للمستخدم الانضمام مرة أخرى في أي وقت.",
-    "groupCanBeFoundViaSearch": "يمكن العثور على المجموعة عبر البحث",
     "noUsersFoundWithQuery": "لسوء الحظ، لا يمكن العثور على مستخدم لديه \"{query}\". يرجى التحقق مما إذا كنت قد ارتكبت خطأ كتابي.",
     "@noUsersFoundWithQuery": {
         "type": "String",

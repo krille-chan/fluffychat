@@ -764,11 +764,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Le groupe est public",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Groupes",
     "@groups": {
         "type": "String",
@@ -1460,11 +1455,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "L'espace est public",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Nom de l'espace",
     "@spaceName": {
         "type": "String",
@@ -2125,7 +2115,6 @@
         "type": "String",
         "count": {}
     },
-    "groupCanBeFoundViaSearch": "Le groupe peut être trouvé via la recherche",
     "groupName": "Nom du groupe",
     "invalidInput": "Entrée invalide !",
     "block": "Bloquer",

@@ -702,11 +702,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Groep is publiek",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Groepen",
     "@groups": {
         "type": "String",
@@ -1397,11 +1392,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Space is publiek",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Spacenaam",
     "@spaceName": {
         "type": "String",
@@ -1981,7 +1971,6 @@
     "changeGeneralChatSettings": "Algemene chat instellingen wijzigen",
     "searchForUsers": "Zoek @personen...",
     "searchMore": "Zoek meer...",
-    "groupCanBeFoundViaSearch": "Groep kan gevonden worden via zoeken",
     "searchIn": "Zoek in chat \"{chat}\"...",
     "@searchIn": {
         "type": "String",

@@ -545,11 +545,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Ryhmä on julkinen",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Ryhmät",
     "@groups": {
         "type": "String",
@@ -1268,11 +1263,6 @@
     },
     "sourceCode": "Lähdekoodi",
     "@sourceCode": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Tila on julkinen",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
@@ -2055,7 +2045,6 @@
     "searchChatsRooms": "Hae #pikakeskustelut, @käyttäjät...",
     "nothingFound": "Mitään ei löytynyt...",
     "groupName": "Ryhmän nimi",
-    "groupCanBeFoundViaSearch": "Ryhmä löytyy haun kautta",
     "wrongRecoveryKey": "Pahoittelut... tämä ei vaikuta olevan oikea palautusavain.",
     "commandHint_sendraw": "Lähetä raaka JSON",
     "databaseMigrationTitle": "Tietokanta on optimoitu",

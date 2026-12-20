@@ -471,11 +471,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Vieta ir publiska",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "all": "Viss",
     "@all": {
         "type": "String",
@@ -1276,11 +1271,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Kopa ir publiska",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "verifyStart": "Uzsākt apliecināšanu",
     "@verifyStart": {
         "type": "String",
@@ -1954,7 +1944,6 @@
     "pleaseEnterYourCurrentPassword": "Lūgums ievadīt savu pašreizējo paroli",
     "publicSpaces": "Publiskas vietas",
     "joinSpace": "Pievienoties vietai",
-    "groupCanBeFoundViaSearch": "Kopu var atrast meklēšanā",
     "commandHint_sendraw": "Nosūtīt neapstrādātu JSON",
     "newPassword": "Jauna parole",
     "sendReadReceipts": "Nosūtīt lasīšanas atskaites",

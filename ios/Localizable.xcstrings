@@ -2945,6 +2945,12 @@
             "value" : "%@ creou unha enquisa"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ startet en avstemning"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3233,6 +3239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ votou nunha enquisa"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ stemte i en avstemning"
           }
         },
         "ru" : {

@@ -477,11 +477,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "A csoport nyilvános",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Csoport {displayname}-al",
     "@groupWith": {
         "type": "String",
@@ -1702,11 +1697,6 @@
     "encryptThisChat": "A csevegés titkosítása",
     "reopenChat": "Csevegés újranyitása",
     "addToBundle": "Hozzáadás fiókcsoporthoz",
-    "spaceIsPublic": "A tér publikus",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "countFiles": "{count} fájl",
     "@countFiles": {
         "placeholders": {
@@ -2073,7 +2063,6 @@
     "stickers": "Matricák",
     "discover": "Felfedezés",
     "groupName": "Csoport név",
-    "groupCanBeFoundViaSearch": "A csoportokat kereséssel találhatja meg",
     "verifyOtherUserDescription": "Ha megerősít egy másik felhasználót, akkor teljesen biztos lehet abban kivel cseveg. 💪\n\nA megerősítési folyamat kezdetekor megjelenik egy felugró ablak mindkettőjüknél. Ekkor egy hangulatjel vagy szám sor összehasonlítási folyamat veszi kezdetét.\n\nA legpraktikusabb módja ennek, hogy találkozzanak, vagy videó hívás során beszéljék meg. 👭",
     "verifyOtherDeviceDescription": "Amikor egy másik eszközt hitelesít, az eszközök kulcsokat cserélnek egymás között, ezáltal növelve az összbiztonságot. 💪 Amikor megkezdődik a folyamat, mind a két eszközön megjelenik egy felugró üzenet. Hangulatjelek és számok sorozata fog megjelenni, amit össze tud hasonlítani a két eszközön. Érdemes tehát mind a két eszközt a közelben tartani. 🤳",
     "accessAndVisibility": "Hozzáférés és láthatóság",

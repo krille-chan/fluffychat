@@ -523,11 +523,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "El grup és públic",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Grup amb {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1529,11 +1524,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "L’espai és públic",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "scanQrCode": "Escaneja un codi QR",
     "obtainingLocation": "S’està obtenint la ubicació…",
     "@obtainingLocation": {
@@ -2034,7 +2024,6 @@
     },
     "nothingFound": "No s'ha trobat res...",
     "searchChatsRooms": "Cerca #sales, @usuariïs...",
-    "groupCanBeFoundViaSearch": "El grup es pot trobar per la cerca general",
     "databaseMigrationBody": "Espereu un moment, si us plau.",
     "passwordsDoNotMatch": "Les contrasenyes no coincideixen",
     "passwordIsWrong": "La contrasenya introduïda és incorrecta",

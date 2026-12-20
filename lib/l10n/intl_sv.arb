@@ -536,11 +536,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppen är publik",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupper",
     "@groups": {
         "type": "String",
@@ -1622,11 +1617,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Utrymme är publikt",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "shareLocation": "Dela plats",
     "@shareLocation": {
         "type": "String",
@@ -1958,7 +1948,6 @@
     "blockedUsers": "Blockerade användare",
     "passwordIsWrong": "Det angivna lösenordet är fel",
     "pleaseEnterYourCurrentPassword": "Vänligen skriv ditt nuvarande lösenord",
-    "groupCanBeFoundViaSearch": "Gruppen kan hittas genom sökning",
     "noUsersFoundWithQuery": "Tyvärr kunde ingen användare hittas med ”{query}”. Vänligen kontrollera om du gjort ett stavfel.",
     "@noUsersFoundWithQuery": {
         "type": "String",

@@ -703,11 +703,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Grup herkese açık",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Gruplar",
     "@groups": {
         "type": "String",
@@ -1398,11 +1393,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Alan herkese açık",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Alan adı",
     "@spaceName": {
         "type": "String",
@@ -1952,7 +1942,6 @@
     "roomUpgradeDescription": "Sohbet daha sonra yeni oda sürümüyle yeniden oluşturulacak. Tüm katılımcılara yeni sohbete geçmeleri gerektiği bildirilecek. Oda sürümleri hakkında daha fazla bilgiyi https://spec.matrix.org/latest/rooms/ adresinde bulabilirsiniz",
     "pleaseEnterANumber": "Lütfen 0'dan büyük bir sayı girin",
     "kickUserDescription": "Kullanıcı sohbetten atılır ancak yasaklanmaz. Herkese açık sohbetlerde kullanıcı istediği zaman yeniden katılabilir.",
-    "groupCanBeFoundViaSearch": "Grup, arama ile bulunabilir",
     "noUsersFoundWithQuery": "Ne yazık ki \"{query}\" ile kullanıcı bulunamadı. Lütfen bir yazım hatası yapıp yapmadığınızı kontrol edin.",
     "@noUsersFoundWithQuery": {
         "type": "String",

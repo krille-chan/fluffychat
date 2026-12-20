@@ -734,11 +734,6 @@
     },
     "chatDescription": "Suhbat tavsifi",
     "chatDescriptionHasBeenChanged": "Suhbat tavsifi oʻzgartirildi",
-    "groupIsPublic": "Guruh ommaviy",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Guruhlar",
     "@groups": {
         "type": "String",
@@ -1545,11 +1540,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Guruh ochiq",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Guruh nomi",
     "@spaceName": {
         "type": "String",
@@ -1998,7 +1988,6 @@
     "knocking": "Taqillatmoqda",
     "nothingFound": "Hech nima topilmadi...",
     "groupName": "Guruh nomi",
-    "groupCanBeFoundViaSearch": "Guruh qidiruv orqali topilishi mumkin",
     "wrongRecoveryKey": "Kechirasiz... bu toʻgʻri tiklash kaliti emasga oʻxshaydi.",
     "commandHint_sendraw": "Xom jsonni yuborish",
     "databaseMigrationTitle": "Maʼlumotlar bazasi optimallashtirilgan",

@@ -530,11 +530,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "El grupo es público",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "Grupo con {displayname}",
     "@groupWith": {
         "type": "String",
@@ -1362,11 +1357,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "El espacio es público",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "commandInvalid": "Comando inválido",
     "@commandInvalid": {
         "type": "String"
@@ -2035,7 +2025,6 @@
     },
     "deletePushRuleCanNotBeUndone": "Si eliminas este ajuste de notificación, esto no se puede deshacer.",
     "more": "Más",
-    "groupCanBeFoundViaSearch": "Los grupos se pueden encontrar buscando",
     "sendRoomNotifications": "Mandar notificación @sala",
     "changeTheChatPermissions": "Cambiar los permisos de chat",
     "setWallpaper": "Poner fondo",

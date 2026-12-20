@@ -475,11 +475,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "இடம் பொது",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "visibleForEveryone": "அனைவருக்கும் தெரியும்",
     "@visibleForEveryone": {
         "type": "String",
@@ -1428,11 +1423,6 @@
         "placeholders": {}
     },
     "chatDescription": "அரட்டை விளக்கம்",
-    "groupIsPublic": "குழு பொது",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "hideInvalidOrUnknownMessageFormats": "தவறான அல்லது அறியப்படாத செய்தி வடிவங்களை மறைக்கவும்",
     "block": "தொகுதி",
     "inviteContactToGroup": "{groupName} க்கு தொடர்பை அழை",
@@ -1875,7 +1865,6 @@
     "searchChatsRooms": "#Chats, Us பயனர்களைத் தேடுங்கள் ...",
     "nothingFound": "எதுவும் கிடைக்கவில்லை ...",
     "groupName": "குழு பெயர்",
-    "groupCanBeFoundViaSearch": "தேடல் வழியாக குழுவை காணலாம்",
     "wrongRecoveryKey": "மன்னிக்கவும் ... இது சரியான மீட்பு விசையாகத் தெரியவில்லை.",
     "databaseMigrationBody": "தயவுசெய்து காத்திருங்கள். இது ஒரு கணம் ஆகலாம்.",
     "newPassword": "புதிய கடவுச்சொல்",

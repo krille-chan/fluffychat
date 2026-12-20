@@ -21,7 +21,7 @@ extension on FluffyChatTester {
       tapOn(find.byType(PopupMenuButton<SpaceActions>));
 
   Future<void> createSpace(String name) async {
-    await tapOn('Space');
+    await tapOn('New space');
     await enterText(TextField, name, index: 0);
     await tapOn('Create');
   }
@@ -32,12 +32,12 @@ extension on FluffyChatTester {
 
     // Create a space:
     await tapOn(FloatingActionButton);
-    await tapOn('Create group');
     await createSpace(spaceName);
     await tapOn(spaceName);
 
     // Create a channel in the space:
     await tapOn('Add');
+    await tapOn('New group');
     await enterText(TextField, 'Space Channel', index: 0);
     await tapOn('Create');
     await waitFor('Space Channel');

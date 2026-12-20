@@ -551,11 +551,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppen er offentlig",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupper",
     "@groups": {
         "type": "String",
@@ -2296,7 +2291,6 @@
     "allowMultipleAnswers": "Tillat flere svar",
     "pollHasBeenEnded": "Avstemningen er avsluttet",
     "roomUpgradeDescription": "Chatten vil deretter bli gjenskapt med den nye romversjonen. Alle deltakere vil bli varslet om at de må bytte til den nye chatten. Du kan finne ut mer om romversjoner på https://spec.matrix.org/latest/rooms/",
-    "groupCanBeFoundViaSearch": "Gruppen kan finnes via søk",
     "commandHint_sendraw": "Send raw json",
     "replyInThread": "Svar i tråden",
     "sessionLostBody": "Sesjonen din er tapt. Vennligst rapporter denne feilen til utviklerne på {url}. Feilmeldingen er: {error}",
@@ -2335,11 +2329,6 @@
     "commandHint_markasdm": "Marker som rom for direktemeldinger for den angitte Matrix-IDen",
     "setAsCanonicalAlias": "Angi som hovedalias",
     "@setAsCanonicalAlias": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "spaceIsPublic": "Romgruppen er offentlig",
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
@@ -2870,5 +2859,26 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} startet en avstemning",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} stemte i en avstemning",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Legg til",
+    "newGroup": "Ny gruppe",
+    "spoiler": "Spoiler"
 }

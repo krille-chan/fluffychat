@@ -76,7 +76,6 @@ platform :ios do
     )
     upload_to_testflight(
       distribute_external: true,
-      reject_build_waiting_for_review: true,
       groups: "Beta",
       changelog: "Please search for regressions and report them on: https://github.com/krille-chan/fluffychat/issues"
     )

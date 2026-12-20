@@ -452,11 +452,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Taldea publikoa da",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groupWith": "{displayname} duen taldea",
     "@groupWith": {
         "type": "String",
@@ -1677,11 +1672,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Gunea publikoa da",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Gunearen izena",
     "@spaceName": {
         "type": "String",
@@ -1952,7 +1942,6 @@
     "roomUpgradeDescription": "Gela bertsio berri gisa birsortuko da txata. Partaide guztiei jakinaraziko zaie txat berrira aldatu behar direla. Gehiago irakur dezakezu gela bertsioei buruz ondorengo estekan: https://spec.matrix.org/latest/rooms/",
     "pleaseEnterANumber": "Sartu 0 baino zenbaki handiago bat",
     "kickUserDescription": "Erabiltzailea txatetik kanporatu da baina ez zaio debekua ezarri. Txat publikoen kasuan, edozein momentutan batu daiteke berriro.",
-    "groupCanBeFoundViaSearch": "Bilaketa erabiliz aurkitu daiteke taldea",
     "noUsersFoundWithQuery": "Zoritxarrez ez da \"{query}\" duen erabiltzailerik aurkitu. Egiaztatu zuzen idatzi duzula.",
     "@noUsersFoundWithQuery": {
         "type": "String",

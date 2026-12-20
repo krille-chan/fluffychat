@@ -34,8 +34,7 @@ class NewGroup extends StatefulWidget {
 class NewGroupController extends State<NewGroup> {
   TextEditingController nameController = TextEditingController();
 
-  bool publicGroup = false;
-  bool groupCanBeFound = false;
+  sdk.CreateRoomPreset createRoomPreset = sdk.CreateRoomPreset.privateChat;
 
   Uint8List? avatar;
 
@@ -51,18 +50,7 @@ class NewGroupController extends State<NewGroup> {
 
   List<Profile> foundUsers = [];
 
-  CreateGroupType get createGroupType =>
-      _createGroupType ?? widget.createGroupType;
-
-  CreateGroupType? _createGroupType;
-
-  void setCreateGroupType(Set<CreateGroupType> b) =>
-      setState(() => _createGroupType = b.single);
-
-  void setPublicGroup(bool b) =>
-      setState(() => publicGroup = groupCanBeFound = b);
-
-  void setGroupCanBeFound(bool b) => setState(() => groupCanBeFound = b);
+  CreateGroupType get createGroupType => widget.createGroupType;
 
   Future<void> selectPhoto() async {
     final photo = await selectFiles(
@@ -83,17 +71,16 @@ class NewGroupController extends State<NewGroup> {
     final client = Matrix.of(context).client;
 
     final roomId = await client.createGroupChat(
-      visibility: groupCanBeFound
+      visibility: createRoomPreset == sdk.CreateRoomPreset.publicChat
           ? sdk.Visibility.public
           : sdk.Visibility.private,
-      preset: publicGroup
-          ? sdk.CreateRoomPreset.publicChat
-          : sdk.CreateRoomPreset.privateChat,
+      preset: createRoomPreset,
       invite: selectedUsers.isEmpty
           ? null
           : selectedUsers.map((profile) => profile.userId).toList(),
       groupName: nameController.text.isNotEmpty ? nameController.text : null,
-      powerLevelContentOverride: publicGroup
+      powerLevelContentOverride:
+          createRoomPreset == sdk.CreateRoomPreset.publicChat
           ? null
           : {
               'events': {MatrixRtcCallMember.eventType: 0},
@@ -157,13 +144,10 @@ class NewGroupController extends State<NewGroup> {
   Future<void> _createSpace() async {
     if (!mounted) return;
     final spaceId = await Matrix.of(context).client.createRoom(
-      preset: publicGroup
-          ? sdk.CreateRoomPreset.publicChat
-          : sdk.CreateRoomPreset.privateChat,
+      preset: createRoomPreset,
       creationContent: {'type': RoomCreationTypes.mSpace},
-      visibility: publicGroup ? sdk.Visibility.public : null,
-      roomAliasName: publicGroup
-          ? nameController.text.trim().toLowerCase().replaceAll(' ', '_')
+      visibility: createRoomPreset == sdk.CreateRoomPreset.publicChat
+          ? sdk.Visibility.public
           : null,
       invite: selectedUsers.isEmpty
           ? null
@@ -257,7 +241,9 @@ class NewGroupController extends State<NewGroup> {
   void initState() {
     final space = this.space;
     if (space != null) {
-      publicGroup = space.joinRules == JoinRules.public;
+      createRoomPreset = space.joinRules == JoinRules.public
+          ? sdk.CreateRoomPreset.publicChat
+          : sdk.CreateRoomPreset.privateChat;
     }
     searchUsers();
 
@@ -297,6 +283,13 @@ class NewGroupController extends State<NewGroup> {
 
   @override
   Widget build(BuildContext context) => NewGroupView(this);
+
+  void setCreateRoomPreset(sdk.CreateRoomPreset? value) {
+    if (value == null) return;
+    setState(() {
+      createRoomPreset = value;
+    });
+  }
 }
 
 enum CreateGroupType { group, space }

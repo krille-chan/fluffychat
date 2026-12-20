@@ -702,11 +702,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Skupina je veřejná",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Skupiny",
     "@groups": {
         "type": "String",
@@ -1397,11 +1392,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Prostor je veřejný",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Název prostoru",
     "@spaceName": {
         "type": "String",
@@ -2007,7 +1997,6 @@
     "searchChatsRooms": "Vyhledat #konverzace, @uživatele...",
     "nothingFound": "Nic nenalezeno...",
     "groupName": "Název skupiny",
-    "groupCanBeFoundViaSearch": "Skupinu naleznete vyhledávním",
     "commandHint_sendraw": "Odeslat soubor json",
     "databaseMigrationTitle": "Databáze je optimalizována",
     "databaseMigrationBody": "Vydržte prosím. Bude to chvilku trvat.",

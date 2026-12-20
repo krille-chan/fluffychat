@@ -701,11 +701,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "O grupo é público",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "groups": "Grupos",
     "@groups": {
         "type": "String",
@@ -1396,11 +1391,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "O espaço é público",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Nome do espaço",
     "@spaceName": {
         "type": "String",
@@ -1957,7 +1947,6 @@
     "blockedUsers": "Usuários bloqueados",
     "passwordIsWrong": "A senha digitada está incorreta",
     "pleaseEnterYourCurrentPassword": "Digite sua senha atual",
-    "groupCanBeFoundViaSearch": "Grupos podem ser encontrados por pesquisa",
     "noUsersFoundWithQuery": "Infelizmente, não foi encontrado usuário com \"{query}\". Verifique se digitou corretamente.",
     "@noUsersFoundWithQuery": {
         "type": "String",

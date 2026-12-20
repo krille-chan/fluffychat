@@ -278,11 +278,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "spaceIsPublic": "Spațiul este public",
-    "@spaceIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "spaceName": "Numele spațiului",
     "@spaceName": {
         "type": "String",
@@ -1020,11 +1015,6 @@
     },
     "group": "Grup",
     "@group": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "groupIsPublic": "Grupul este public",
-    "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
     },

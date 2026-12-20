@@ -146,13 +146,24 @@ class NewPrivateChatView extends StatelessWidget {
                             title: Text(L10n.of(context).createGroup),
                             onTap: () => context.go('/rooms/newgroup'),
                           ),
+                          ListTile(
+                            leading: CircleAvatar(
+                              backgroundColor:
+                                  theme.colorScheme.primaryContainer,
+                              foregroundColor:
+                                  theme.colorScheme.onPrimaryContainer,
+                              child: const Icon(Icons.workspaces_outlined),
+                            ),
+                            title: Text(L10n.of(context).createNewSpace),
+                            onTap: () => context.go('/rooms/newspace'),
+                          ),
                           if (PlatformInfos.isMobile)
                             ListTile(
                               leading: CircleAvatar(
                                 backgroundColor:
-                                    theme.colorScheme.primaryContainer,
+                                    theme.colorScheme.primaryFixedDim,
                                 foregroundColor:
-                                    theme.colorScheme.onPrimaryContainer,
+                                    theme.colorScheme.onPrimaryFixed,
                                 child: const Icon(
                                   Icons.qr_code_scanner_outlined,
                                 ),

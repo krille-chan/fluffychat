@@ -90,11 +90,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppe es public",
-    "@groupIsPublic": {
-        "type": "String",
-        "placeholders": {}
-    },
     "help": "Auxilie",
     "@help": {
         "type": "String",
@@ -1090,10 +1085,6 @@
         }
     },
     "@incorrectPassphraseOrKey": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@spaceIsPublic": {
         "type": "String",
         "placeholders": {}
     },
