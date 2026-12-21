@@ -256,7 +256,10 @@ class BootstrapViewModel extends ValueNotifier<BootstrapViewModelState> {
     notifyListeners();
   }
 
-  String get _secureStorageKey => 'ssss_recovery_key_${client.userID}';
+  static String recoveryKeyStorageKey(String userId) =>
+      'ssss_recovery_key_$userId';
+
+  String get _secureStorageKey => recoveryKeyStorageKey('${client.userID}');
 
   Future<void> openRecoveryKeyFile(BuildContext context) async {
     final result = await FilePicker.pickFile(
