@@ -40,7 +40,9 @@ class CallViewModelState {
 class CallViewModel extends ValueNotifier<CallViewModelState> {
   final Room room;
   Timeline? timeline;
-  final AudioPlayer _audioPlayer = AudioPlayer();
+  final AudioPlayer _audioPlayer = AudioPlayer(
+    handleAudioSessionActivation: false,
+  );
   DateTime? startTime;
   StreamSubscription? _onCallEncryptionKeysSub, _onCallMembersChanged;
   Timer? _resendCallMemberState;
