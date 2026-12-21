@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dKt(){return new B.NC(A.dA("uz"))},
+dKw(){return new B.NC(A.dA("uz"))},
 NC:function NC(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.NC,C.aW)})()
 A.ed(b.typeUniverse,JSON.parse('{"NC":{"aW":[]}}'))
 var y={b:" manzilidagi dasturchilarga xabar bering. Xato xabari: "}};
-(a=>{a["jYV+7B5VJMnJ/FXwBymPexDMGPs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["xNNsLW0YOMCV4MtRMwJ/3xaIm94="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_379.part.js.map

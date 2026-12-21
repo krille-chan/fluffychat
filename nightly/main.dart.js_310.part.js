@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJQ(){return new B.N_(A.dA("eu"))},
+dJT(){return new B.N_(A.dA("eu"))},
 N_:function N_(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -752,5 +752,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.N_,C.aW)})()
 A.ed(b.typeUniverse,JSON.parse('{"N_":{"aW":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["YZKJDkwnd5VKZs6U07m3TQ2Me74="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["lClIcI6I962NFau5gYAXRtSPwxQ="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_310.part.js.map
