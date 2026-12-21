@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dK3(){return new B.Na(A.dA("ia"))},
-Na:function Na(d){this.a=d}}
+dK3(){return new B.Nb(A.dA("ia"))},
+Nb:function Nb(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[30],B)
-B.Na.prototype={
+B.Nb.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -750,7 +750,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Na,C.aW)})()
-A.ed(b.typeUniverse,JSON.parse('{"Na":{"aW":[]}}'))};
-(a=>{a["/oRQsTOdVh/hfBYsGQEv0VS7wU4="]=a.current})($__dart_deferred_initializers__);
+y(B.Nb,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Nb":{"aX":[]}}'))};
+(a=>{a["JfgpAJ+537Qj7T9Bo01l1qkqWco="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_336.part.js.map

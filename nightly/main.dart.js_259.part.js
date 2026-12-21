@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJH(){return new B.MO(A.dA("be"))},
-MO:function MO(d){this.a=d}}
+dJH(){return new B.MP(A.dA("be"))},
+MP:function MP(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[7],B)
-B.MO.prototype={
+B.MP.prototype={
 gpy(){return"\u0417\u043c\u044f\u043d\u0456\u0446\u044c \u0432\u044b\u044f\u0432\u0443"},
 grG(){return"\u041f\u0430\u0432\u044f\u0440\u043d\u0443\u0446\u044c \u0443\u043b\u0435\u0432\u0430"},
 grH(){return"\u041f\u0430\u0432\u044f\u0440\u043d\u0443\u0446\u044c \u0443\u043f\u0440\u0430\u0432\u0430"},
@@ -750,7 +750,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MO,C.aW)})()
-A.ed(b.typeUniverse,JSON.parse('{"MO":{"aW":[]}}'))};
-(a=>{a["KwOCBtD2UwXIo2lKP42vjsbfxpQ="]=a.current})($__dart_deferred_initializers__);
+y(B.MP,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"MP":{"aX":[]}}'))};
+(a=>{a["8nmRVE67KB/Po5b3WV4SEiKVi5U="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_259.part.js.map

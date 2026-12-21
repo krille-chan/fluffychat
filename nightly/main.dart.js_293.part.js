@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJN(){return new B.MU(A.dA("de"))},
-MU:function MU(d){this.a=d}}
+dJN(){return new B.MV(A.dA("de"))},
+MV:function MV(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[13],B)
-B.MU.prototype={
+B.MV.prototype={
 gpy(){return"Bild bearbeiten"},
 grG(){return"Nach links drehen"},
 grH(){return"Nach rechts drehen"},
@@ -750,8 +750,8 @@ gpY(){return"Cupcake-Fanclub"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.MU,C.aW)})()
-A.ed(b.typeUniverse,JSON.parse('{"MU":{"aW":[]}}'))
+x(B.MV,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"MV":{"aX":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["q6EfbeUywf1pHdLq14ekjyGsg88="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["u6upMhdw7kPUHuFZU1UtbOZfLs8="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_293.part.js.map

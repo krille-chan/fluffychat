@@ -1,13 +1,13 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dKz(d){return new A.G4(B.dA(d))},
-dKA(){return new A.NF(B.dA("zh_Hant"))},
-G4:function G4(d){this.a=d},
-NF:function NF(d){this.a=d}},C
+dKz(d){return new A.G5(B.dA(d))},
+dKA(){return new A.NG(B.dA("zh_Hant"))},
+G5:function G5(d){this.a=d},
+NG:function NG(d){this.a=d}},C
 B=c[0]
 A=a.updateHolder(c[3],A)
 C=c[59]
-A.G4.prototype={
+A.G5.prototype={
 gpy(){return"\u7f16\u8f91\u56fe\u7247"},
 grG(){return"\u5de6\u8f6c"},
 grH(){return"\u53f3\u8f6c"},
@@ -750,7 +750,7 @@ gpa(){return"\u5267\u900f"},
 gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
-A.NF.prototype={
+A.NG.prototype={
 glf(){return"\u518d\u6b21\u8f38\u5165\u5bc6\u78bc"},
 gkP(){return"\u4e0d\u662f\u5716\u7247\u6a94\u6848\u3002"},
 gby(d){return"\u79fb\u9664"},
@@ -1310,8 +1310,8 @@ goW(){return"\u60a8\u5df2\u8acb\u6c42\u52a0\u5165"},
 god(){return"\u76f4\u5230\u804a\u5929\u5ba4\u88e1\u6709\u4eba\u9080\u8acb\u60a8\u524d\uff0c\u8acb\u7b49\u5019\u3002"},
 B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(A.G4,C.aW)
-y(A.NF,A.G4)})()
-B.ed(b.typeUniverse,JSON.parse('{"G4":{"aW":[]},"NF":{"aW":[]}}'))};
-(a=>{a["G+h/Nf4pGiU/gzwTXhw0sfdo+94="]=a.current})($__dart_deferred_initializers__);
+y(A.G5,C.aX)
+y(A.NG,A.G5)})()
+B.ed(b.typeUniverse,JSON.parse('{"G5":{"aX":[]},"NG":{"aX":[]}}'))};
+(a=>{a["JjZP01X0TIu2caoN6qCJSj6ag2A="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_1.part.js.map

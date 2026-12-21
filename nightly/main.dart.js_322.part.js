@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJY(){return new B.N4(A.dA("ga"))},
-N4:function N4(d){this.a=d}}
+dJY(){return new B.N5(A.dA("ga"))},
+N5:function N5(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[24],B)
-B.N4.prototype={
+B.N5.prototype={
 gpy(){return"Cuir \xedomh\xe1 in eagar"},
 grG(){return"Rothlaigh ar chl\xe9"},
 grH(){return"Rothlaigh ar dheis"},
@@ -749,8 +749,8 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.N4,C.aW)})()
-A.ed(b.typeUniverse,JSON.parse('{"N4":{"aW":[]}}'))
+x(B.N5,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["OH2+NlZQZqeVUvha4wnp76dlDnA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["HF30IumP8qp9ZEwD5szL0Lpsh04="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_322.part.js.map

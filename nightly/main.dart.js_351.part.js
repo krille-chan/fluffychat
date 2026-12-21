@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dKa(){return new B.Nh(A.dA("ko"))},
-Nh:function Nh(d){this.a=d}}
+dKa(){return new B.Ni(A.dA("ko"))},
+Ni:function Ni(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[37],B)
-B.Nh.prototype={
+B.Ni.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -749,7 +749,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nh,C.aW)})()
-A.ed(b.typeUniverse,JSON.parse('{"Nh":{"aW":[]}}'))};
-(a=>{a["pUjQXEl7511X0NxK+nl/EBIDBMI="]=a.current})($__dart_deferred_initializers__);
+y(B.Ni,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Ni":{"aX":[]}}'))};
+(a=>{a["TePrpvvoDjmZ+UgdAIdkVJ8F7Yk="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_351.part.js.map

@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dKh(d){return new A.G3(B.dA(d))},
-dKi(){return new A.No(B.dA("pt_BR"))},
-dKj(){return new A.Np(B.dA("pt_PT"))},
-G3:function G3(d){this.a=d},
-No:function No(d){this.a=d},
-Np:function Np(d){this.a=d}},C
+dKh(d){return new A.G4(B.dA(d))},
+dKi(){return new A.Np(B.dA("pt_BR"))},
+dKj(){return new A.Nq(B.dA("pt_PT"))},
+G4:function G4(d){this.a=d},
+Np:function Np(d){this.a=d},
+Nq:function Nq(d){this.a=d}},C
 B=c[0]
 A=a.updateHolder(c[4],A)
 C=c[59]
-A.G3.prototype={
+A.G4.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -753,7 +753,7 @@ gpa(){return"Spoiler"},
 gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
-A.No.prototype={
+A.Np.prototype={
 glf(){return"Repita a senha"},
 gkP(){return"N\xe3o \xe9 um arquivo de imagem."},
 gby(d){return"Remover"},
@@ -1354,7 +1354,7 @@ gp6(){return"Pular backup de conversas"},
 gp7(){return"Tem certeza? Se n\xe3o ativar o backup de conversas, voc\xea pode perder o acesso \xe0s suas mensagens se trocar de dispositivo."},
 pW(d){return"Vers\xe3o: "+d},
 B(d,e){return this.gby(this).$1(e)}}
-A.Np.prototype={
+A.Nq.prototype={
 glf(){return"Repete a palavra-passe"},
 gkP(){return"N\xe3o \xe9 um ficheiro de imagem."},
 gby(d){return"Remover"},
@@ -1694,9 +1694,9 @@ gkZ(){return"Por favor introduza um n\xfamero maior que 0"},
 gfj(){return"O chat ser\xe1 movido para o arquivo. Outros utilizadores poder\xe3o ver deixou o chat."},
 B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.G3,C.aW)
-w(A.G3,[A.No,A.Np])})()
-B.ed(b.typeUniverse,JSON.parse('{"G3":{"aW":[]},"No":{"aW":[]},"Np":{"aW":[]}}'))
+x(A.G4,C.aX)
+w(A.G4,[A.Np,A.Nq])})()
+B.ed(b.typeUniverse,JSON.parse('{"G4":{"aX":[]},"Np":{"aX":[]},"Nq":{"aX":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["r3NHwwwW3PScPSIvXXsiZnLJm14="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["aGtQcNubi1V1uwkEKvmbCXpU69U="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_19.part.js.map
