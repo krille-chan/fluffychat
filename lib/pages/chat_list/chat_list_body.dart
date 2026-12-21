@@ -232,6 +232,8 @@ class ChatListViewBody extends StatelessWidget {
             if (client.prevBatch != null)
               SliverSafeArea(
                 top: false,
+                right: false,
+                left: false,
                 sliver: SliverList.builder(
                   itemCount: rooms.length,
                   itemBuilder: (BuildContext context, int i) {
