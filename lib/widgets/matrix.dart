@@ -453,6 +453,13 @@ class MatrixState extends State<Matrix> {
 
     voiceMessageEventId.dispose();
 
+    // Otherwise the clients keep syncing and hold their http connections
+    // (e.g. integration tests restart the app in the same process):
+    for (final client in widget.clients) {
+      client.dispose(closeDatabase: false);
+      client.httpClient.close();
+    }
+
     super.dispose();
   }
 
