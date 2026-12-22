@@ -63,7 +63,7 @@ dependencies:
   latlong2: ^0.10.1
   light_compressor_v2: ^1.15.0
   livekit_client: ^2.13.2
-  local_auth: ^3.0.3
+  local_auth: ^3.0.4
   lottie: ^3.8.2
   managed_configurations: ^1.2.0
   material_ui: 1.14.0
@@ -78,7 +78,7 @@ dependencies:
   pasteboard: ^0.6.2
   path: ^1.9.0
   path_provider: ^2.1.7
-  path_provider_foundation: ^2.6.0
+  path_provider_foundation: ^2.6.1
   pretty_qr_code: ^3.6.0
   provider: ^6.1.6
   punycode: ^1.0.0
