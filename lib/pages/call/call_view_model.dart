@@ -40,7 +40,9 @@ class CallViewModelState {
 class CallViewModel extends ValueNotifier<CallViewModelState> {
   final Room room;
   Timeline? timeline;
-  final AudioPlayer _audioPlayer = AudioPlayer();
+  final AudioPlayer _audioPlayer = AudioPlayer(
+    handleAudioSessionActivation: false,
+  );
   DateTime? startTime;
   StreamSubscription? _onCallEncryptionKeysSub, _onCallMembersChanged;
   Timer? _resendCallMemberState;
@@ -229,6 +231,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
           // The outgoing Telecom connection may not have existed on connect.
           await _setSpeakerOn(
             lk.AudioManager.instance.isSpeakerOutputPreferred,
+            force: true,
           );
         }
       }
@@ -612,7 +615,19 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
 
   /// On Android, Telecom owns the route of a self-managed call and ignores
   /// LiveKit's routing, so the route must also be set on the Telecom call.
-  Future<void> _setSpeakerOn(bool speakerOn) async {
+  /// A connected headset wins over the speaker unless [force] is set.
+  Future<void> _setSpeakerOn(bool speakerOn, {bool force = false}) async {
+    if (speakerOn && !force) {
+      // Android lists Bluetooth inputs without BLUETOOTH_CONNECT, unlike the
+      // AudioSwitch outputs. Ids are flutter_webrtc's device type names.
+      final devices = [
+        ...await lk.Hardware.instance.audioInputs(),
+        ...await lk.Hardware.instance.audioOutputs(),
+      ];
+      speakerOn = !devices.any(
+        (d) => d.deviceId == 'bluetooth' || d.deviceId == 'wired-headset',
+      );
+    }
     await lk.AudioManager.instance.setSpeakerOutputPreferred(speakerOn);
     final callKitId = this.callKitId;
     if (!PlatformInfos.isAndroid || callKitId == null) return;
@@ -655,7 +670,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
         ],
       );
       if (toggle == null) return;
-      await _setSpeakerOn(!preferSpeaker);
+      await _setSpeakerOn(!preferSpeaker, force: true);
       return;
     }
     final source = await _selectMediaDevice(

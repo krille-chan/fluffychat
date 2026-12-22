@@ -210,3 +210,6 @@ test/vodozemac
 
 # Copied in by scripts/add-firebase-messaging.sh
 android/app/src/main/kotlin/chat/fluffy/fluffychat/FcmPushService.kt
+
+# Golden test failure output
+test/**/failures/

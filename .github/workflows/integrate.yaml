@@ -78,6 +78,15 @@ jobs:
       - run: flutter pub get
       - run: dart run golden_screenshot:download_apple_fonts
       - run: flutter test
+      - name: Update goldens
+        if: failure()
+        run: flutter test test/screenshots --update-goldens
+      - name: Upload updated goldens
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: goldens
+          path: test/metadata/
 
   build_debug_apk:
     needs: [ code_tests ]

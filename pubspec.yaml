@@ -19,8 +19,10 @@ dependencies:
   blurhash_dart: ^1.2.1
   chewie: ^1.18.1
   collection: ^1.18.0
+  cronet_http: ^1.10.3
   crop_image: ^1.0.17
   cross_file: ^0.3.5
+  cupertino_http: ^3.3.0
   cupertino_ui: ^1.1.8
   desktop_drop: ^0.8.4
   device_info_plus: ^13.3.0
@@ -37,7 +39,7 @@ dependencies:
       ref: 77d5fa7b56ea33c8f2f961999a547bb9b1f7dbe4
   flutter_foreground_task: ^11.0.3
   flutter_linkify: ^6.0.0
-  flutter_local_notifications: ^23.0.4
+  flutter_local_notifications: ^23.2.0
   flutter_localizations:
     sdk: flutter
   flutter_map: ^8.4.0
