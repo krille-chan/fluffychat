@@ -22,7 +22,7 @@ extension MatrixRtcClientExtension on Client {
     final rtcTransportsResult = await Result.capture(
       request(
         .GET,
-        '/_matrix/client/unstable/org.matrix.msc4143/rtc/transports',
+        '/client/unstable/org.matrix.msc4143/rtc/transports',
       ),
     );
     final rtcTransports =
