@@ -63,7 +63,7 @@ dependencies:
   latlong2: ^0.10.1
   light_compressor_v2: ^1.15.0
   livekit_client: ^2.13.2
-  local_auth: ^3.0.3
+  local_auth: ^3.0.4
   lottie: ^3.8.2
   managed_configurations: ^1.2.0
   material_ui: 1.14.0
