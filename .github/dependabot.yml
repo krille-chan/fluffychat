@@ -36,9 +36,6 @@ updates:
     directory: "/android"
     schedule:
       interval: "weekly"
-    groups:
-      android-build:
-        patterns: ["*"]
     ignore:
       # Major updates (AGP, Kotlin, Gradle) must match what Flutter supports
       - dependency-name: "*"
