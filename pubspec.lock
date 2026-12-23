@@ -807,10 +807,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_webrtc
-      sha256: be21e23bface65e18ed01ee912c6f2d5619f3fcee630755a2d76a2c22509d1af
+      sha256: "3f5df50b5dffdd6c307068c5a3bb53700711a97ec1e2be3e4d941d640269d87f"
       url: "https://pub.dev"
     source: hosted
-    version: "1.7.0"
+    version: "1.8.0"
   frontend_server_client:
     dependency: transitive
     description:
@@ -1225,18 +1225,18 @@ packages:
     dependency: "direct main"
     description:
       name: livekit_client
-      sha256: "5b3c3063417bc2bf31dc6f019276a75bc30b9a9b5235bcd5e6b262de4ccdef45"
+      sha256: eef96349230074c6f9f91126bc5cad77a829fb5d6118104197dc666678786b94
       url: "https://pub.dev"
     source: hosted
-    version: "2.15.0"
+    version: "2.16.0"
   livekit_ffi:
     dependency: transitive
     description:
       name: livekit_ffi
-      sha256: "7493220fa57b5bbee86084db666b0d90c0f1881b419368d6d5dfbdf4c899a1ec"
+      sha256: "10049e99f7bc5007a4e2c23473aba1baf0b60e88d60fee7ac7e1b19ff9dbab58"
       url: "https://pub.dev"
     source: hosted
-    version: "0.16.0"
+    version: "0.19.0"
   local_auth:
     dependency: "direct main"
     description:
