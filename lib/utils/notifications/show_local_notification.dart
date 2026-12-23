@@ -97,8 +97,6 @@ Future<void> showLocalNotification(
       ? '${client.clientName}_${roomId}_${event.eventId}'.hashCode
       : '${client.clientName}_$roomId'.hashCode;
 
-  final unreadRooms = client.rooms.where((r) => r.isUnreadOrInvited).length;
-
   final desktopAvatarPath = PlatformInfos.isLinux || PlatformInfos.isWindows
       ? await client.getNotificationAvatarPath(avatarUrl)
       : null;
@@ -173,7 +171,6 @@ Future<void> showLocalNotification(
                     ],
             ),
 
-        badgeNumber: unreadRooms,
         threadIdentifier: '${client.clientName}_$roomId',
         categoryIdentifier: switch (event.type) {
           EventTypes.Message ||
@@ -218,4 +215,5 @@ Future<void> showLocalNotification(
     ),
     payload: payload,
   );
+  await updateAppBadge(FlutterLocalNotificationsPlugin());
 }
