@@ -3,6 +3,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'package:fluffychat/utils/fluffy_share.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
@@ -28,6 +29,16 @@ class LogViewerState extends State<LogViewer> {
         title: Text(logLevel.toString()),
         leading: BackButton(onPressed: () => context.go('/')),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.copy_outlined),
+            onPressed: () => FluffyShare.share(
+              outputEvents.fold(
+                '',
+                (string, event) => '$string\n${event.toDisplayString()}',
+              ),
+              context,
+            ),
+          ),
           IconButton(
             icon: const Icon(Icons.zoom_in_outlined),
             onPressed: () => setState(() => fontSize++),
@@ -58,6 +69,7 @@ class LogViewerState extends State<LogViewer> {
             child: Text(
               outputEvents[i].toDisplayString(),
               style: TextStyle(color: outputEvents[i].color),
+              selectionColor: Colors.grey.shade700,
             ),
           ),
         ),
