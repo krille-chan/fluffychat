@@ -72,7 +72,7 @@ class ChatEmojiPicker extends StatelessWidget {
                           ),
                           StickerPickerDialog(
                             room: controller.room,
-                            onSelected: (sticker) async {
+                            onSelected: (sticker, _) async {
                               final proceed = await showTrustUserInRoomDialog(
                                 context,
                                 controller.room,

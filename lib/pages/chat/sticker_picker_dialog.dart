@@ -15,7 +15,8 @@ import '../../widgets/avatar.dart';
 class StickerPickerDialog extends StatefulWidget {
   final Room room;
   final ImagePackUsage usage;
-  final void Function(ImagePackImageContent) onSelected;
+  final void Function(ImagePackImageContent sticker, String shortcode)
+  onSelected;
 
   const StickerPickerDialog({
     required this.onSelected,
@@ -158,7 +159,10 @@ class StickerPickerDialogState extends State<StickerPickerDialog> {
                                     );
                                 // set the body, if it doesn't exist, to the key
                                 imageCopy.body ??= imageKeys[imageIndex];
-                                widget.onSelected(imageCopy);
+                                widget.onSelected(
+                                  imageCopy,
+                                  imageKeys[imageIndex],
+                                );
                               },
                               child: AbsorbPointer(
                                 absorbing: true,
