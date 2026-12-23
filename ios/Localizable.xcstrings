@@ -2951,6 +2951,12 @@
             "value" : "%@ startet en avstemning"
           }
         },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ is een poll begonnen"
+          }
+        },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3245,6 +3251,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ stemte i en avstemning"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ heeft gestemd in een poll"
           }
         },
         "ru" : {
