@@ -601,7 +601,7 @@ gpg(){return"Antwoord optie"},
 gpd(){return"Antwoord optie toevoegen"},
 gpf(){return"Meerdere antwoorden toestaan"},
 goe(){return"Peiling is ge\xebindigd"},
-qm(d){return d+" started a poll"},
+qm(d){return d+" is een poll begonnen"},
 pp(d){var y=null
 return A.aG(d,y,this.a,y,"\xc9\xe9n stem",""+d+" stemmen",y,y)},
 gpi(){return"Antwoorden zullen zichtbaar zijn wanneer de peiling is ge\xebindigd"},
@@ -742,9 +742,9 @@ gqI(){return"Afwijzen en blokkeren"},
 q5(d,e){return d+" heeft je uitgenodigd voor de chat '"+e+"'."},
 q6(d,e){return d+" heeft je uitgenodigd voor de space '"+e+"'."},
 fK(d,e){return d+": "+e},
-gbu(d){return"Add"},
-rS(d){return"Will be created in space "+d+"."},
-gpF(){return"New group"},
+gbu(d){return"Toevoegen"},
+rS(d){return"Zal worden gemaakt in de space "+d+"."},
+gpF(){return"Nieuwe groep"},
 gpa(){return"Spoiler"},
 gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
@@ -752,5 +752,5 @@ v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.Nu,C.aX)})()
 A.ed(b.typeUniverse,JSON.parse('{"Nu":{"aX":[]}}'))};
-(a=>{a["roj8M0wObRAaMkM9ES7Cd/OnNso="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zMqTL73EIjF2k3SUCM79yCSgRCU="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_359.part.js.map
