@@ -19340,7 +19340,7 @@ return A.f(a.a0s(),$async$ab1)
 case 3:m=c
 l=t.f
 s=4
-return A.f(A.YL(a.V8(0,B.ahM,"/_matrix/client/unstable/org.matrix.msc4143/rtc/transports"),l),$async$ab1)
+return A.f(A.YL(a.V8(0,B.ahM,"/client/unstable/org.matrix.msc4143/rtc/transports"),l),$async$ab1)
 case 4:k=c.gC7()
 j=null
 if(k==null)p=j
