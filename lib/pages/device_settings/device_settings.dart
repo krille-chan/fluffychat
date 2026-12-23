@@ -14,7 +14,7 @@ import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/encryption.dart';
 import 'package:matrix/matrix.dart' hide Result;
-import 'package:url_launcher/url_launcher_string.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../widgets/matrix.dart';
 
@@ -57,12 +57,24 @@ class DevicesSettingsController extends State<DevicesSettings> {
     final matrix = Matrix.of(context);
     final client = Matrix.of(context).client;
 
-    final wellKnown = await Result.capture(client.getWellknown());
-    final accountManageUrl = wellKnown.asValue?.value.additionalProperties
-        .tryGetMap<String, Object?>('org.matrix.msc2965.authentication')
-        ?.tryGet<String>('account');
+    final authMetadata = await Result.capture(client.getAuthMetadata());
+    var accountManageUrl = authMetadata.asValue?.value.accountManagementUri;
     if (accountManageUrl != null) {
-      launchUrlString(accountManageUrl, mode: LaunchMode.inAppBrowserView);
+      final actions =
+          authMetadata.asValue!.value.accountManagementActionsSupported ?? [];
+      final action = devices.length == 1
+          ? AccountManagementActionsSupported.orgMatrixDeviceDelete
+          : AccountManagementActionsSupported.orgMatrixDevicesList;
+      if (actions.contains(action)) {
+        accountManageUrl = accountManageUrl.replace(
+          queryParameters: {
+            ...accountManageUrl.queryParameters,
+            'action': action.name,
+            if (devices.length == 1) 'device_id': devices.single.deviceId,
+          },
+        );
+      }
+      launchUrl(accountManageUrl, mode: LaunchMode.inAppBrowserView);
       return;
     }
     if (!mounted) return;
