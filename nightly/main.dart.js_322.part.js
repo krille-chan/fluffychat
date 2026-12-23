@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJY(){return new B.N5(A.dA("ga"))},
-N5:function N5(d){this.a=d}}
+dKo(){return new B.Nc(A.dA("ga"))},
+Nc:function Nc(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[24],B)
-B.N5.prototype={
+B.Nc.prototype={
 gpy(){return"Cuir \xedomh\xe1 in eagar"},
 grG(){return"Rothlaigh ar chl\xe9"},
 grH(){return"Rothlaigh ar dheis"},
@@ -500,7 +500,7 @@ gmH(){return"D\xe9an teagmh\xe1il le admin an fhreastala\xed"},
 gmI(){return"D\xe9an teagmh\xe1il le sl\xe1nd\xe1il an fhreastala\xed"},
 gm8(){return"Leathanach taca\xedochta"},
 gm1(){return"Eolas freastala\xed:"},
-gc_(d){return"Ainm"},
+gc0(d){return"Ainm"},
 goI(d){return"Leagan"},
 goQ(){return"Su\xedomh Gr\xe9as\xe1in"},
 gmF(){return"Comhbhr\xfaigh"},
@@ -749,8 +749,8 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.N5,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))
+x(B.Nc,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Nc":{"aX":[]}}'))
 var y={a:"Cuir cosc ar an \xfas\xe1ideoir \xe1irithe \xf3n seomra seo"}};
-(a=>{a["HF30IumP8qp9ZEwD5szL0Lpsh04="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pxDBJABNqA7RI4fw96NwXk9WcB0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_322.part.js.map

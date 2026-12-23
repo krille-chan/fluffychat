@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dKd(){return new B.Nl(A.dA("lv"))},
-Nl:function Nl(d){this.a=d}}
+dKE(){return new B.Ns(A.dA("lv"))},
+Ns:function Ns(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[40],B)
-B.Nl.prototype={
+B.Ns.prototype={
 gpy(){return"Labot att\u0113lu"},
 grG(){return"Pagriezt pa kreisi"},
 grH(){return"Pagriezt pa labi"},
@@ -502,7 +502,7 @@ gmH(){return"Sazin\u0101ties ar servera p\u0101rvald\u012bt\u0101ju"},
 gmI(){return"Sazin\u0101ties ar servera dro\u0161\u012bbas uztur\u0113t\u0101jiem"},
 gm8(){return"Atbalsta lapa"},
 gm1(){return"Inform\u0101cija par serveri:"},
-gc_(d){return"Nosaukums"},
+gc0(d){return"Nosaukums"},
 goI(d){return"Versija"},
 goQ(){return"T\u012bmek\u013cvietne"},
 gmF(){return"Saspiest"},
@@ -753,7 +753,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nl,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"Nl":{"aX":[]}}'))};
-(a=>{a["42+CdCEHD5q1dqdMAMzVld0V3mU="]=a.current})($__dart_deferred_initializers__);
+y(B.Ns,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Ns":{"aX":[]}}'))};
+(a=>{a["rvNN0eGxSTR510YhT+gKqRHMGcg="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_355.part.js.map

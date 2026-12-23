@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dK2(){return new B.Na(A.dA("hu"))},
-Na:function Na(d){this.a=d}}
+dKt(){return new B.Nh(A.dA("hu"))},
+Nh:function Nh(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[29],B)
-B.Na.prototype={
+B.Nh.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -500,7 +500,7 @@ gmH(){return"Kapcsolatfelv\xe9tel a szerver adminnal"},
 gmI(){return"Kapcsolatfelv\xe9tel a szerver biztons\xe1ggal"},
 gm8(){return"T\xe1mogat\xe1si oldal"},
 gm1(){return"Szerver inform\xe1ci\xf3:"},
-gc_(d){return"N\xe9v"},
+gc0(d){return"N\xe9v"},
 goI(d){return"Verzi\xf3"},
 goQ(){return"Weboldal"},
 gmF(){return"T\xf6m\xf6r\xedt\xe9s"},
@@ -749,7 +749,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Na,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"Na":{"aX":[]}}'))};
-(a=>{a["R6l6Tzy9YEhVb8+2ClK9aIZmUzg="]=a.current})($__dart_deferred_initializers__);
+y(B.Nh,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Nh":{"aX":[]}}'))};
+(a=>{a["R76Ywuv9eVwks8mBI8ZUmal36O0="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_335.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dKu(){return new B.NB(A.dA("tr"))},
-NB:function NB(d){this.a=d}}
+dKV(){return new B.NI(A.dA("tr"))},
+NI:function NI(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[54],B)
-B.NB.prototype={
+B.NI.prototype={
 gpy(){return"G\xf6rseli d\xfczenle"},
 grG(){return"Sola d\xf6nd\xfcr"},
 grH(){return"Sa\u011fa d\xf6nd\xfcr"},
@@ -501,7 +501,7 @@ gmH(){return"Sunucu y\xf6neticisiyle ileti\u015fime ge\xe7in"},
 gmI(){return"Sunucu g\xfcvenli\u011fiyle ileti\u015fime ge\xe7in"},
 gm8(){return"Destek sayfas\u0131"},
 gm1(){return"Sunucu bilgisi:"},
-gc_(d){return"\u0130sim"},
+gc0(d){return"\u0130sim"},
 goI(d){return"Versiyon"},
 goQ(){return"Web sitesi"},
 gmF(){return"S\u0131k\u0131\u015ft\u0131rma"},
@@ -750,8 +750,8 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.NB,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"NB":{"aX":[]}}'))
+x(B.NI,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"NI":{"aX":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["vNcmQKY5ohU0nUH8msCKt5wGKag="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["k1vDjj6PcOGeJp7vMsGdENn4sEo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_376.part.js.map

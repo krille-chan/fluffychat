@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJL(){return new B.MT(A.dA("cs"))},
-MT:function MT(d){this.a=d}}
+dKb(){return new B.N_(A.dA("cs"))},
+N_:function N_(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[11],B)
-B.MT.prototype={
+B.N_.prototype={
 gpy(){return"Upravit obraz"},
 grG(){return"Oto\u010dit doleva"},
 grH(){return"Oto\u010dit doprava"},
@@ -500,7 +500,7 @@ gmH(){return"Kontaktovat administr\xe1tora serveru"},
 gmI(){return"Contact server security"},
 gm8(){return"Podpora"},
 gm1(){return"Informace o serveru:"},
-gc_(d){return"N\xe1zev"},
+gc0(d){return"N\xe1zev"},
 goI(d){return"Verze"},
 goQ(){return"Webov\xe1 str\xe1nka"},
 gmF(){return"Komprimovat"},
@@ -749,7 +749,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MT,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"MT":{"aX":[]}}'))};
-(a=>{a["eP7aWly6K9/Djo4KYqAOW96WdBU="]=a.current})($__dart_deferred_initializers__);
+y(B.N_,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"N_":{"aX":[]}}'))};
+(a=>{a["YUBflbQmUot/cLfAzx5na78LI8E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_279.part.js.map

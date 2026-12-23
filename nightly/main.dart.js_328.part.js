@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dK1(){return new B.N9(A.dA("hr"))},
-N9:function N9(d){this.a=d}}
+dKs(){return new B.Ng(A.dA("hr"))},
+Ng:function Ng(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[28],B)
-B.N9.prototype={
+B.Ng.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -501,7 +501,7 @@ gmH(){return"Kontaktiraj administratora servera"},
 gmI(){return"Kontaktiraj zadu\u017eene za sigurnost servera"},
 gm8(){return"Stranica podr\u0161ke"},
 gm1(){return"Podaci servera:"},
-gc_(d){return"Ime"},
+gc0(d){return"Ime"},
 goI(d){return"Verzija"},
 goQ(){return"Web-stranica"},
 gmF(){return"Komprimiraj"},
@@ -750,7 +750,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N9,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
-(a=>{a["JMrtNtQ+L7Vlu4D2L97sdYGtNCU="]=a.current})($__dart_deferred_initializers__);
+y(B.Ng,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Ng":{"aX":[]}}'))};
+(a=>{a["QKzTuWAFAumMCj1YPR8wStj2X9M="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_328.part.js.map

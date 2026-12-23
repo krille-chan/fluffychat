@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJV(){return new B.N2(A.dA("fi"))},
-N2:function N2(d){this.a=d}}
+dKl(){return new B.N9(A.dA("fi"))},
+N9:function N9(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[21],B)
-B.N2.prototype={
+B.N9.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -500,7 +500,7 @@ gmH(){return"Ota yhteytt\xe4 palvelimen yll\xe4pit\xe4j\xe4\xe4n"},
 gmI(){return"Ota yhteytt\xe4 palvelimen tietoturvaosastoon"},
 gm8(){return"Tukisivu"},
 gm1(){return"Palvelimen tiedot:"},
-gc_(d){return"Nimi"},
+gc0(d){return"Nimi"},
 goI(d){return"Versio"},
 goQ(){return"Verkkosivu"},
 gmF(){return"Pakkaa"},
@@ -749,7 +749,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.N2,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"N2":{"aX":[]}}'))};
-(a=>{a["PjJCECWeChiaNP1vFh5PwLNVwso="]=a.current})($__dart_deferred_initializers__);
+y(B.N9,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"N9":{"aX":[]}}'))};
+(a=>{a["7phUeZmNDbAbZEfcflhxhu1Un7M="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_314.part.js.map

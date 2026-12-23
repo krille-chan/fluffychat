@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dKe(){return new B.Nm(A.dA("nb"))},
-Nm:function Nm(d){this.a=d}}
+dKF(){return new B.Nt(A.dA("nb"))},
+Nt:function Nt(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[41],B)
-B.Nm.prototype={
+B.Nt.prototype={
 gpy(){return"Rediger bilde"},
 grG(){return"Roter til venstre"},
 grH(){return"Roter til h\xf8yre"},
@@ -501,7 +501,7 @@ gmH(){return"Kontakt serveradministrator"},
 gmI(){return"Kontakt sikkerhetsansvarlig for serveren"},
 gm8(){return"Supportside"},
 gm1(){return"Serverinformasjon:"},
-gc_(d){return"Navn"},
+gc0(d){return"Navn"},
 goI(d){return"Versjon"},
 goQ(){return"Nettside"},
 gmF(){return"Komprimer"},
@@ -750,7 +750,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.Nm,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"Nm":{"aX":[]}}'))};
-(a=>{a["S5iVheCS+8uyIsqdf0DK/mqx60E="]=a.current})($__dart_deferred_initializers__);
+y(B.Nt,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"Nt":{"aX":[]}}'))};
+(a=>{a["Mc8zyW7d2umuHP5KFUFMAu0Hexo="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_356.part.js.map

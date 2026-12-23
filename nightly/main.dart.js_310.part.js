@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJT(){return new B.N0(A.dA("eu"))},
-N0:function N0(d){this.a=d}}
+dKj(){return new B.N7(A.dA("eu"))},
+N7:function N7(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[19],B)
-B.N0.prototype={
+B.N7.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -500,7 +500,7 @@ gmH(){return"Jarri harremanetan zerbitzariaren administratzailearekin"},
 gmI(){return"Jakinarazi segurtasun arazo bat"},
 gm8(){return"Laguntza orria"},
 gm1(){return"Zerbitzariaren informazioa:"},
-gc_(d){return"Izena"},
+gc0(d){return"Izena"},
 goI(d){return"Bertsioa"},
 goQ(){return"Webgunea"},
 gmF(){return"Konprimatu"},
@@ -749,8 +749,8 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.N0,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"N0":{"aX":[]}}'))
+x(B.N7,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"N7":{"aX":[]}}'))
 var y={d:" helbidean. Errorearen mezua ondorengoa da: "}};
-(a=>{a["+GsZeNbKeS7Pdw2ZliVGHR77480="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["GcN2AYH2/XFUPs3ID8/cbSXnIgs="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_310.part.js.map

@@ -1,11 +1,11 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dJR(){return new B.MZ(A.dA("es"))},
-MZ:function MZ(d){this.a=d}}
+dKh(){return new B.N5(A.dA("es"))},
+N5:function N5(d){this.a=d}}
 A=c[0]
 C=c[59]
 B=a.updateHolder(c[17],B)
-B.MZ.prototype={
+B.N5.prototype={
 gpy(){return"Editar imagen"},
 grG(){return"Rotar a la izquierda"},
 grH(){return"Rotar a la derecha"},
@@ -500,7 +500,7 @@ gmH(){return"Contactar con el administrador del servidor"},
 gmI(){return"Contactar con seguridad del servidor"},
 gm8(){return"P\xe1gina de atenci\xf3n"},
 gm1(){return"Informaci\xf3n del servidor:"},
-gc_(d){return"Nombre"},
+gc0(d){return"Nombre"},
 goI(d){return"Versi\xf3n"},
 goQ(){return"Web"},
 gmF(){return"Comprimir"},
@@ -749,7 +749,7 @@ gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.MZ,C.aX)})()
-A.ed(b.typeUniverse,JSON.parse('{"MZ":{"aX":[]}}'))};
-(a=>{a["xu7jLNjEnz+3RNWJqgq+3N6vtq8="]=a.current})($__dart_deferred_initializers__);
+y(B.N5,C.aX)})()
+A.ed(b.typeUniverse,JSON.parse('{"N5":{"aX":[]}}'))};
+(a=>{a["TrWlL7KAGBP1dpHL3wcJ6RjJkWw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_303.part.js.map

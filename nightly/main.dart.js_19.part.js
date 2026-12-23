@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dKh(d){return new A.G4(B.dA(d))},
-dKi(){return new A.Np(B.dA("pt_BR"))},
-dKj(){return new A.Nq(B.dA("pt_PT"))},
-G4:function G4(d){this.a=d},
-Np:function Np(d){this.a=d},
-Nq:function Nq(d){this.a=d}},C
+dKI(d){return new A.G9(B.dA(d))},
+dKJ(){return new A.Nw(B.dA("pt_BR"))},
+dKK(){return new A.Nx(B.dA("pt_PT"))},
+G9:function G9(d){this.a=d},
+Nw:function Nw(d){this.a=d},
+Nx:function Nx(d){this.a=d}},C
 B=c[0]
 A=a.updateHolder(c[4],A)
 C=c[59]
-A.G4.prototype={
+A.G9.prototype={
 gpy(){return"Edit image"},
 grG(){return"Rotate left"},
 grH(){return"Rotate right"},
@@ -505,7 +505,7 @@ gmH(){return"Contact server admin"},
 gmI(){return"Contact server security"},
 gm8(){return"Support page"},
 gm1(){return"Server information:"},
-gc_(d){return"Name"},
+gc0(d){return"Name"},
 goI(d){return"Version"},
 goQ(){return"Website"},
 gmF(){return"Compress"},
@@ -753,7 +753,7 @@ gpa(){return"Spoiler"},
 gpY(){return"Cupcake fan club"},
 B(d,e){return this.gby(this).$1(e)},
 v(d,e){return this.gbu(this).$1(e)}}
-A.Np.prototype={
+A.Nw.prototype={
 glf(){return"Repita a senha"},
 gkP(){return"N\xe3o \xe9 um arquivo de imagem."},
 gby(d){return"Remover"},
@@ -1236,7 +1236,7 @@ gmH(){return"Contatar o administrador do servidor"},
 gmI(){return"Contatar a seguran\xe7a do servidor"},
 gm8(){return"P\xe1gina de ajuda"},
 gm1(){return"Informa\xe7\xf5es do servidor:"},
-gc_(d){return"Nome"},
+gc0(d){return"Nome"},
 goI(d){return"Vers\xe3o"},
 goQ(){return"Site"},
 gmF(){return"Comprimir"},
@@ -1354,7 +1354,7 @@ gp6(){return"Pular backup de conversas"},
 gp7(){return"Tem certeza? Se n\xe3o ativar o backup de conversas, voc\xea pode perder o acesso \xe0s suas mensagens se trocar de dispositivo."},
 pW(d){return"Vers\xe3o: "+d},
 B(d,e){return this.gby(this).$1(e)}}
-A.Nq.prototype={
+A.Nx.prototype={
 glf(){return"Repete a palavra-passe"},
 gkP(){return"N\xe3o \xe9 um ficheiro de imagem."},
 gby(d){return"Remover"},
@@ -1694,9 +1694,9 @@ gkZ(){return"Por favor introduza um n\xfamero maior que 0"},
 gfj(){return"O chat ser\xe1 movido para o arquivo. Outros utilizadores poder\xe3o ver deixou o chat."},
 B(d,e){return this.gby(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.G4,C.aX)
-w(A.G4,[A.Np,A.Nq])})()
-B.ed(b.typeUniverse,JSON.parse('{"G4":{"aX":[]},"Np":{"aX":[]},"Nq":{"aX":[]}}'))
+x(A.G9,C.aX)
+w(A.G9,[A.Nw,A.Nx])})()
+B.ed(b.typeUniverse,JSON.parse('{"G9":{"aX":[]},"Nw":{"aX":[]},"Nx":{"aX":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["aGtQcNubi1V1uwkEKvmbCXpU69U="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["uCDhZL0/CkWNAg6Yn7KEr3g9mCw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_19.part.js.map
