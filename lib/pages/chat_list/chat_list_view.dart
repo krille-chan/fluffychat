@@ -91,6 +91,7 @@ class ChatListView extends StatelessWidget {
                     // The navigation rail already sits at the left edge.
                     child: MediaQuery.removePadding(
                       context: context,
+                      removeTop: oneColumnSpacesMode,
                       removeLeft: oneColumnSpacesMode,
                       child: ChatListViewBody(controller),
                     ),
