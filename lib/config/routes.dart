@@ -38,6 +38,7 @@ import 'package:fluffychat/widgets/layouts/empty_page.dart';
 import 'package:fluffychat/widgets/layouts/two_column_layout.dart';
 import 'package:fluffychat/widgets/log_view.dart';
 import 'package:fluffychat/widgets/matrix.dart';
+import 'package:fluffychat/widgets/root_popup_route.dart';
 import 'package:fluffychat/widgets/share_scaffold_dialog.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -507,7 +508,7 @@ abstract class AppRoutes {
   ) => NoTransitionPage(
     key: state.pageKey,
     restorationId: state.pageKey.value,
-    child: child,
+    child: PopupRouteBackGuard(child: child),
   );
 
   static Page defaultPageBuilder(
@@ -526,7 +527,7 @@ abstract class AppRoutes {
         : MaterialPage(
             key: state.pageKey,
             restorationId: state.pageKey.value,
-            child: child,
+            child: PopupRouteBackGuard(child: child),
           );
   }
 }

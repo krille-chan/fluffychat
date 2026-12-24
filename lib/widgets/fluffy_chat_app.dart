@@ -13,6 +13,7 @@ import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/widgets/app_lock.dart';
 import 'package:fluffychat/widgets/layouts/call_overlay.dart';
+import 'package:fluffychat/widgets/root_popup_route.dart';
 import 'package:fluffychat/widgets/theme_builder.dart';
 import 'package:flutter_localizations/flutter_localizations.dart' as legacy;
 import 'package:go_router/go_router.dart';
@@ -47,7 +48,9 @@ class FluffyChatApp extends StatelessWidget {
   // Router must be outside of build method so that hot reload does not reset
   // the current path.
   static final GoRouter router = GoRouter(
+    navigatorKey: rootNavigatorKey,
     routes: AppRoutes.routes,
+    observers: [rootPopupRouteObserver],
     debugLogDiagnostics: true,
     redirect: (context, state) {
       // Workaround for content sharings passed to go router:
