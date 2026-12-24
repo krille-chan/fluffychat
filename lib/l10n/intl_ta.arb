@@ -2715,5 +2715,155 @@
     "loadingMessages": "செய்திகளை ஏற்றுகிறது...",
     "buildDoesNotSupportFirebase": "இந்த பில்ட் ஃபயர்பேச் முகில் மெசேசிங்கை ஆதரிக்காது.",
     "unableToRegisterDeviceForFirebase": "ஃபயர்பேச் முகில் மெசேசிங்கிற்கான சாதனத்தைப் பதிவு செய்ய முடியவில்லை.",
-    "unifiedPushDistributors": "ஒருங்கிணைந்த புச் விநியோகச்தர்கள்:"
+    "unifiedPushDistributors": "ஒருங்கிணைந்த புச் விநியோகச்தர்கள்:",
+    "preferSpeaker": "",
+    "startCall": "",
+    "shareCrashReportsDescription": "",
+    "missedCall": "",
+    "noImageInClipboard": "",
+    "senderHasInvitedYouToTheChat": "",
+    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "doubleTapToReactDescription": "",
+    "willBeCreatedInSpace": "",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "videoCall": "",
+    "waitingForParticipant": "",
+    "declineAndBlock": "",
+    "incomingCall": "",
+    "toggleCamera": "",
+    "stopScreensharing": "",
+    "raiseHand": "",
+    "stopRaiseHand": "",
+    "accountsAndSettings": "",
+    "@accountsAndSettings": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "senderMessage": "",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "hangUp": "",
+    "serverRespondedWithError": "",
+    "@serverRespondedWithError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "updateAvailable": "",
+    "@updateAvailable": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "selectSpeaker": "",
+    "sendingFilesDoNotExit": "",
+    "@sendingFilesDoNotExit": {
+        "type": "String",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "decline": "",
+    "selectMicrophone": "",
+    "unexpectedErrorOccurded": "",
+    "@unexpectedErrorOccurded": {
+        "placeholders": {
+            "msg": {
+                "type": "String"
+            }
+        }
+    },
+    "doYouAlsoWantToBlock": "",
+    "shareCrashReports": "",
+    "votedInAPoll": "",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "download": "",
+    "incomingCallFrom": "",
+    "@incomingCallFrom": {
+        "placeholders": {
+            "user": {
+                "type": "String"
+            }
+        }
+    },
+    "callBack": "",
+    "voiceCall": "",
+    "countActiveCallMembers": "",
+    "@countActiveCallMembers": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "newGroup": "",
+    "compressingVideo": "",
+    "toggleMicrophone": "",
+    "pasteImage": "",
+    "senderHasInvitedYouToTheSpace": "",
+    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "startScreensharing": "",
+    "doubleTapToReact": "",
+    "add": "",
+    "enterCall": "",
+    "spoiler": "",
+    "noDevicesFound": "",
+    "sharedLocation": "",
+    "startedAPoll": "",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "doubleTapReaction": "",
+    "selectCamera": ""
 }
