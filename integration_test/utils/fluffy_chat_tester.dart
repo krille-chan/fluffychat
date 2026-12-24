@@ -88,6 +88,9 @@ extension type FluffyChatTester(WidgetTester tester) {
     return finder;
   }
 
+  Future<void> wait([Duration duration = const Duration(seconds: 1)]) =>
+      Future.delayed(duration);
+
   Future<void> tapOn(
     Object object, {
     int? index,
