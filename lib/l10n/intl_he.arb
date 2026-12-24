@@ -1153,6 +1153,9 @@
         "placeholders": {}
     },
     "notAnImage": "הקובץ אינו תמונה.",
+    "preferSpeaker": "",
+    "startCall": "",
+    "hugContent": "",
     "@hugContent": {
         "type": "String",
         "placeholders": {
@@ -1161,18 +1164,30 @@
             }
         }
     },
+    "knock": "",
+    "theyMatch": "",
     "@theyMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "@unknownDevice": {
-        "type": "String",
-        "placeholders": {}
-    },
+    "shareCrashReportsDescription": "",
+    "serverInformation": "",
+    "missedCall": "",
+    "appSubtitle": "",
+    "jumpToLastReadMessage": "",
+    "commandHint_ignore": "",
+    "answersVisible": "",
+    "noImageInClipboard": "",
+    "commandHint_cuddle": "",
+    "notificationRuleInviteForMeDescription": "",
+    "notificationRuleMemberEventDescription": "",
+    "blockListDescription": "",
+    "emoteShortcode": "",
     "@emoteShortcode": {
         "type": "String",
         "placeholders": {}
     },
+    "completedKeyVerification": "",
     "@completedKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -1181,18 +1196,65 @@
             }
         }
     },
+    "passphraseNumberRequirement": "",
+    "@passphraseNumberRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "doesNotSeemToBeAValidHomeserver": "",
+    "reportErrorDescription": "",
+    "youAreReadyToStart": "",
+    "initAppError": "",
+    "reply": "",
     "@reply": {
         "type": "String",
         "placeholders": {}
     },
+    "senderHasInvitedYouToTheChat": "",
+    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "restoreCryptoIdentity": "",
+    "@restoreCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "removeYourAvatar": "",
     "@removeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
+    "unsupportedAndroidVersion": "",
+    "save": "",
+    "@save": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "notificationRuleMaster": "",
+    "shareKeysWithDescription": "",
+    "logs": "",
+    "compress": "",
+    "youAreNoLongerParticipatingInThisChat": "",
     "@youAreNoLongerParticipatingInThisChat": {
         "type": "String",
         "placeholders": {}
     },
+    "signIn": "",
+    "globalChatId": "",
+    "notificationRuleEncryptedRoomOneToOneDescription": "",
+    "thisDevice": "",
+    "pollQuestion": "",
+    "resetPin": "",
+    "enterNewChat": "",
+    "reset": "",
+    "synchronizingPleaseWaitCounter": "",
     "@synchronizingPleaseWaitCounter": {
         "type": "String",
         "placeholders": {
@@ -1201,14 +1263,21 @@
             }
         }
     },
+    "verifySuccess": "",
     "@verifySuccess": {
         "type": "String",
         "placeholders": {}
     },
+    "sendFile": "",
     "@sendFile": {
         "type": "String",
         "placeholders": {}
     },
+    "sendCanceled": "",
+    "changeTheCanonicalRoomAlias": "",
+    "knocking": "",
+    "otherNotificationSettings": "",
+    "sentAPicture": "",
     "@sentAPicture": {
         "type": "String",
         "placeholders": {
@@ -1217,10 +1286,25 @@
             }
         }
     },
+    "hideRedactedMessagesBody": "",
+    "repeatPassphrase": "",
+    "@repeatPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "thread": "",
+    "setColorTheme": "",
+    "notificationRuleRoomOneToOneDescription": "",
+    "blur": "",
+    "warning": "",
     "@warning": {
         "type": "String",
         "placeholders": {}
     },
+    "doubleTapToReactDescription": "",
+    "stickerPackName": "",
+    "notificationRuleIsRoomMentionDescription": "",
+    "supposedMxid": "",
     "@supposedMxid": {
         "type": "String",
         "placeholders": {
@@ -1229,14 +1313,21 @@
             }
         }
     },
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
+    "willBeCreatedInSpace": "",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
     },
+    "user": "",
+    "roomVersion": "",
     "@roomVersion": {
         "type": "String",
         "placeholders": {}
     },
+    "sentAFile": "",
     "@sentAFile": {
         "type": "String",
         "placeholders": {
@@ -1245,10 +1336,10 @@
             }
         }
     },
-    "@videoCall": {
-        "type": "String",
-        "placeholders": {}
-    },
+    "videoCall": "",
+    "waitingForParticipant": "",
+    "youAcceptedTheInvitation": "",
+    "userAndOthersAreTyping": "",
     "@userAndOthersAreTyping": {
         "type": "String",
         "placeholders": {
@@ -1260,6 +1351,9 @@
             }
         }
     },
+    "deletePushRuleCanNotBeUndone": "",
+    "youHaveKnocked": "",
+    "youInvitedBy": "",
     "@youInvitedBy": {
         "placeholders": {
             "user": {
@@ -1267,6 +1361,12 @@
             }
         }
     },
+    "declineAndBlock": "",
+    "verifiedDevicesOnly": "",
+    "incomingCall": "",
+    "continueText": "",
+    "toggleCamera": "",
+    "userIsTyping": "",
     "@userIsTyping": {
         "type": "String",
         "placeholders": {
@@ -1275,6 +1375,7 @@
             }
         }
     },
+    "sentAVideo": "",
     "@sentAVideo": {
         "type": "String",
         "placeholders": {
@@ -1283,18 +1384,44 @@
             }
         }
     },
+    "banUserDescription": "",
+    "noDatabaseEncryption": "",
+    "notificationRuleSuppressNoticesDescription": "",
+    "waitingPartnerAcceptRequest": "",
     "@waitingPartnerAcceptRequest": {
         "type": "String",
         "placeholders": {}
     },
+    "createNewTag": "",
+    "remove": "",
     "@remove": {
         "type": "String",
         "placeholders": {}
     },
+    "writeAMessage": "",
     "@writeAMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "stopScreensharing": "",
+    "unlock": "",
+    "@unlock": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "optionalMessage": "",
+    "allDevices": "",
+    "removeDevicesDescription": "",
+    "appLockDescription": "",
+    "notificationRuleRoomServerAcl": "",
+    "resetCryptoIdentity": "",
+    "@resetCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "notificationRuleIsUserMention": "",
+    "tryAgain": "",
+    "youKickedAndBanned": "",
     "@youKickedAndBanned": {
         "placeholders": {
             "user": {
@@ -1302,6 +1429,12 @@
             }
         }
     },
+    "raiseHand": "",
+    "stopRaiseHand": "",
+    "formattedMessages": "",
+    "publicSpaces": "",
+    "unbanUserDescription": "",
+    "isReadyForKeyVerification": "",
     "@isReadyForKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -1310,6 +1443,7 @@
             }
         }
     },
+    "userAndUserAreTyping": "",
     "@userAndUserAreTyping": {
         "type": "String",
         "placeholders": {
@@ -1321,10 +1455,18 @@
             }
         }
     },
+    "unread": "",
+    "saveFile": "",
     "@saveFile": {
         "type": "String",
         "placeholders": {}
     },
+    "restoreBootstrapDevicesDescription": "",
+    "@restoreBootstrapDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "countReplies": "",
     "@countReplies": {
         "type": "int",
         "placeholders": {
@@ -1333,6 +1475,7 @@
             }
         }
     },
+    "versionWithNumber": "",
     "@versionWithNumber": {
         "type": "String",
         "placeholders": {
@@ -1341,18 +1484,53 @@
             }
         }
     },
+    "useAsEmoji": "",
+    "accountsAndSettings": "",
+    "@accountsAndSettings": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "website": "",
+    "youRejectedTheInvitation": "",
+    "messagesStyle": "",
+    "couldNotBeSent": "",
+    "signedDevice": "",
+    "@signedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "hideInvalidOrUnknownMessageFormats": "",
+    "newSpaceDescription": "",
+    "chatDescription": "",
+    "openFile": "",
+    "@openFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "pleaseFollowInstructionsOnWeb": "",
     "@pleaseFollowInstructionsOnWeb": {
         "type": "String",
         "placeholders": {}
     },
+    "shareKeysWith": "",
+    "discardEdits": "",
+    "@discardEdits": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "encryptThisChat": "",
+    "publicRooms": "",
     "@publicRooms": {
         "type": "String",
         "placeholders": {}
     },
+    "takeAPhoto": "",
+    "sendMessages": "",
     "@sendMessages": {
         "type": "String",
         "placeholders": {}
     },
+    "countChats": "",
     "@countChats": {
         "type": "String",
         "placeholders": {
@@ -1361,14 +1539,35 @@
             }
         }
     },
+    "disableBiometrics": "",
+    "blockedUsers": "",
+    "reopenChat": "",
+    "senderMessage": "",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "notificationRuleIsUserMentionDescription": "",
+    "notificationRuleServerAcl": "",
+    "unpin": "",
     "@unpin": {
         "type": "String",
         "placeholders": {}
     },
+    "passwordIsWrong": "",
+    "pleaseEnterYourCurrentPassword": "",
+    "reportMessage": "",
     "@reportMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "userLevel": "",
     "@userLevel": {
         "type": "String",
         "placeholders": {
@@ -1377,14 +1576,23 @@
             }
         }
     },
+    "changelog": "",
+    "clear": "",
+    "@clear": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "removeAllOtherDevices": "",
     "@removeAllOtherDevices": {
         "type": "String",
         "placeholders": {}
     },
+    "unblockDevice": "",
     "@unblockDevice": {
         "type": "String",
         "placeholders": {}
     },
+    "countFiles": "",
     "@countFiles": {
         "placeholders": {
             "count": {
@@ -1392,26 +1600,60 @@
             }
         }
     },
+    "noKeyForThisMessage": "",
+    "shareLocation": "",
     "@shareLocation": {
         "type": "String",
         "placeholders": {}
     },
+    "reason": "",
     "@reason": {
         "type": "String",
         "placeholders": {}
     },
+    "commandHint_markasgroup": "",
+    "sendReadReceipts": "",
+    "pushNotificationsNotAvailable": "",
+    "storeInAppleKeyChain": "",
+    "advancedConfigurations": "",
+    "replaceRoomWithNewerVersion": "",
     "@replaceRoomWithNewerVersion": {
         "type": "String",
         "placeholders": {}
     },
+    "hydrate": "",
+    "biometricsDescription": "",
+    "signUpGreeting": "",
+    "opacity": "",
+    "invalidServerName": "",
+    "chatPermissions": "",
+    "notificationRuleCall": "",
+    "baseUrl": "",
+    "voiceMessage": "",
     "@voiceMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "pause": "",
+    "allowMultipleAnswers": "",
+    "sender": "",
+    "storeInAndroidKeystore": "",
+    "uploading": "",
+    "answersWillBeVisibleWhenPollHasEnded": "",
+    "manageAccount": "",
+    "verifyOtherDevice": "",
+    "appDescription": "",
+    "saveAsFile": "",
+    "@saveAsFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "weSentYouAnEmail": "",
     "@weSentYouAnEmail": {
         "type": "String",
         "placeholders": {}
     },
+    "updateInstalled": "",
     "@updateInstalled": {
         "type": "String",
         "placeholders": {
@@ -1420,14 +1662,25 @@
             }
         }
     },
+    "setWallpaper": "",
+    "makeAdminDescription": "",
+    "notificationRuleContainsDisplayNameDescription": "",
+    "createNewChat": "",
+    "backToMainChat": "",
+    "noEmotesFound": "",
     "@noEmotesFound": {
         "type": "String",
         "placeholders": {}
     },
+    "synchronizingPleaseWait": "",
     "@synchronizingPleaseWait": {
         "type": "String",
         "placeholders": {}
     },
+    "makeModerator": "",
+    "italicText": "",
+    "addAnswerOption": "",
+    "noUsersFoundWithQuery": "",
     "@noUsersFoundWithQuery": {
         "type": "String",
         "placeholders": {
@@ -1436,6 +1689,22 @@
             }
         }
     },
+    "skipChatBackup": "",
+    "hangUp": "",
+    "notificationRuleEncryptedDescription": "",
+    "enableBiometrics": "",
+    "commandHint_unignore": "",
+    "usersMustKnock": "",
+    "whyIsThisMessageEncrypted": "",
+    "serverRespondedWithError": "",
+    "@serverRespondedWithError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "rejectedTheInvitation": "",
     "@rejectedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -1444,6 +1713,8 @@
             }
         }
     },
+    "setChatDescription": "",
+    "userLeftTheChat": "",
     "@userLeftTheChat": {
         "type": "String",
         "placeholders": {
@@ -1452,10 +1723,17 @@
             }
         }
     },
+    "spaceName": "",
     "@spaceName": {
         "type": "String",
         "placeholders": {}
     },
+    "importFromZipFile": "",
+    "answerOption": "",
+    "notificationRuleRoomOneToOne": "",
+    "discover": "",
+    "messageCanOnlyBeReadByUsers": "",
+    "sentVoiceMessage": "",
     "@sentVoiceMessage": {
         "type": "String",
         "placeholders": {
@@ -1467,10 +1745,22 @@
             }
         }
     },
+    "appWantsToUseForLoginDescription": "",
+    "customReaction": "",
+    "dehydrateWarning": "",
+    "noOtherDevicesFound": "",
+    "whoIsAllowedToJoinThisGroup": "",
     "@whoIsAllowedToJoinThisGroup": {
         "type": "String",
         "placeholders": {}
     },
+    "resetAccountWarning": "",
+    "@resetAccountWarning": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "notificationRuleEncryptedRoomOneToOne": "",
+    "redactedBy": "",
     "@redactedBy": {
         "type": "String",
         "placeholders": {
@@ -1479,14 +1769,18 @@
             }
         }
     },
+    "submit": "",
     "@submit": {
         "type": "String",
         "placeholders": {}
     },
+    "videoCallsBetaWarning": "",
+    "unmuteChat": "",
     "@unmuteChat": {
         "type": "String",
         "placeholders": {}
     },
+    "redactedAnEvent": "",
     "@redactedAnEvent": {
         "type": "String",
         "placeholders": {
@@ -1495,10 +1789,20 @@
             }
         }
     },
+    "unableToRegisterDeviceForFirebase": "",
+    "name": "",
+    "displayNavigationRail": "",
+    "tagName": "",
+    "moreEvents": "",
+    "resume": "",
+    "yes": "",
     "@yes": {
         "type": "String",
         "placeholders": {}
     },
+    "commandHint_logoutall": "",
+    "clientWellKnownInformation": "",
+    "startedKeyVerification": "",
     "@startedKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -1507,6 +1811,21 @@
             }
         }
     },
+    "notificationRuleIsRoomMention": "",
+    "inviteOtherUsers": "",
+    "federationBaseUrl": "",
+    "showLess": "",
+    "userSpecificNotificationSettings": "",
+    "updateAvailable": "",
+    "@updateAvailable": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "fileIsTooBigForServer": "",
     "@fileIsTooBigForServer": {
         "type": "String",
         "placeholders": {
@@ -1515,14 +1834,39 @@
             }
         }
     },
+    "notSupportedOnThisDevice": "",
+    "newPassphraseDescription": "",
+    "@newPassphraseDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "setPowerLevelDescription": "",
+    "nothingFound": "",
+    "changeTheVisibilityOfChatHistory": "",
+    "yourGlobalUserIdIs": "",
+    "verified": "",
     "@verified": {
         "type": "String",
         "placeholders": {}
     },
+    "notificationRuleRoomnotif": "",
+    "selectSpeaker": "",
+    "setStatus": "",
     "@setStatus": {
         "type": "String",
         "placeholders": {}
     },
+    "noMessagesYet": "",
+    "sendingFilesDoNotExit": "",
+    "@sendingFilesDoNotExit": {
+        "type": "String",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "adminLevel": "",
     "@adminLevel": {
         "type": "String",
         "placeholders": {
@@ -1531,14 +1875,62 @@
             }
         }
     },
+    "stickerPackNameAlreadyExists": "",
+    "matrixId": "",
+    "decline": "",
+    "readUpToHere": "",
+    "selectMicrophone": "",
+    "customEmojisAndStickers": "",
+    "knownSince": "",
+    "@knownSince": {
+        "type": "String",
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "unexpectedErrorOccurded": "",
+    "@unexpectedErrorOccurded": {
+        "placeholders": {
+            "msg": {
+                "type": "String"
+            }
+        }
+    },
+    "identityServer": "",
+    "accessAndVisibilityDescription": "",
+    "support": "",
+    "version": "",
+    "notificationRuleMessageDescription": "",
+    "waitingForKeys": "",
+    "@waitingForKeys": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "countUnverifiedDevices": "",
+    "@countUnverifiedDevices": {
+        "type": "int",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "doYouAlsoWantToBlock": "",
+    "optionalRedactReason": "",
+    "waitingPartnerEmoji": "",
     "@waitingPartnerEmoji": {
         "type": "String",
         "placeholders": {}
     },
+    "tryToSendAgain": "",
     "@tryToSendAgain": {
         "type": "String",
         "placeholders": {}
     },
+    "createNewAccount": "",
+    "aboutHomeserver": "",
     "@aboutHomeserver": {
         "type": "String",
         "placeholders": {
@@ -1547,36 +1939,82 @@
             }
         }
     },
+    "setPowerLevel": "",
+    "notificationRuleServerAclDescription": "",
+    "publicKey": "",
+    "@publicKey": {
+        "type": "String",
+        "placeholders": {
+            "key": {
+                "type": "String"
+            }
+        }
+    },
+    "dehydrate": "",
+    "pollHasBeenEnded": "",
+    "send": "",
     "@send": {
         "type": "String",
         "placeholders": {}
     },
+    "replyInThread": "",
+    "visibleForAllParticipants": "",
     "@visibleForAllParticipants": {
         "type": "String",
         "placeholders": {}
     },
+    "mute": "",
     "@mute": {
         "description": "This should be a very short string because there is not much space in the button!"
     },
+    "notificationRuleSuppressEdits": "",
+    "sendAsText": "",
     "@sendAsText": {
         "type": "String"
     },
+    "pleaseWaitUntilInvited": "",
+    "archiveRoomDescription": "",
+    "sendRoomNotifications": "",
+    "exportEmotePack": "",
+    "passphrasesMatch": "",
+    "@passphrasesMatch": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "setAsCanonicalAlias": "",
     "@setAsCanonicalAlias": {
         "type": "String",
         "placeholders": {}
     },
+    "whyDoYouWantToReportThis": "",
     "@whyDoYouWantToReportThis": {
         "type": "String",
         "placeholders": {}
     },
-    "@emoteSettings": {
+    "useAsSticker": "",
+    "noMoreResultsFound": "",
+    "longPressToRecordVoiceMessage": "",
+    "createSticker": "",
+    "mirror": "",
+    "@mirror": {
         "type": "String",
         "placeholders": {}
     },
+    "notificationRuleMessage": "",
+    "notificationRuleTombstone": "",
+    "passphraseLengthRequirement": "",
+    "@passphraseLengthRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "removeModeratorRights": "",
+    "supportPage": "",
+    "withTheseAddressesRecoveryDescription": "",
     "@withTheseAddressesRecoveryDescription": {
         "type": "String",
         "placeholders": {}
     },
+    "redactedByBecause": "",
     "@redactedByBecause": {
         "type": "String",
         "placeholders": {
@@ -1588,6 +2026,7 @@
             }
         }
     },
+    "youHaveWithdrawnTheInvitationFor": "",
     "@youHaveWithdrawnTheInvitationFor": {
         "placeholders": {
             "user": {
@@ -1595,18 +2034,49 @@
             }
         }
     },
+    "shareCrashReports": "",
+    "chatPermissionsDescription": "",
+    "encrypting": "",
+    "skip": "",
     "@skip": {
         "type": "String",
         "placeholders": {}
     },
+    "noContactInformationProvided": "",
+    "roomHasBeenUpgraded": "",
     "@roomHasBeenUpgraded": {
         "type": "String",
         "placeholders": {}
     },
+    "enableEmotesGlobally": "",
     "@enableEmotesGlobally": {
         "type": "String",
         "placeholders": {}
     },
+    "votedInAPoll": "",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "contentNotificationSettings": "",
+    "addTag": "",
+    "download": "",
+    "rotateLeft": "",
+    "@rotateLeft": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "newPassword": "",
+    "previous": "",
+    "sendTypingNotificationsDescription": "",
+    "reportUser": "",
+    "files": "",
+    "possibleByYou": "",
+    "unbannedUser": "",
     "@unbannedUser": {
         "type": "String",
         "placeholders": {
@@ -1618,6 +2088,15 @@
             }
         }
     },
+    "verifyOtherUser": "",
+    "passphraseUpperAndLowerCaseRequirement": "",
+    "@passphraseUpperAndLowerCaseRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "confirmEventUnpin": "",
+    "startPoll": "",
+    "youInvitedUser": "",
     "@youInvitedUser": {
         "placeholders": {
             "user": {
@@ -1625,6 +2104,7 @@
             }
         }
     },
+    "fileHasBeenSavedAt": "",
     "@fileHasBeenSavedAt": {
         "type": "String",
         "placeholders": {
@@ -1633,6 +2113,13 @@
             }
         }
     },
+    "verifyOtherUserDescription": "",
+    "disableAppLock": "",
+    "notificationRuleRoomServerAclDescription": "",
+    "notificationRuleInviteForMe": "",
+    "hideRoomsInSpaces": "",
+    "commandHint_sendraw": "",
+    "spaceMemberOfCanKnock": "",
     "@spaceMemberOfCanKnock": {
         "type": "String",
         "placeholders": {
@@ -1641,26 +2128,94 @@
             }
         }
     },
+    "removeAdminRights": "",
+    "redactMessageDescription": "",
+    "loadingMessages": "",
+    "redactMessage": "",
     "@redactMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "invalidInput": "",
+    "removeFromSpaceDescription": "",
+    "undo": "",
+    "@undo": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "incomingCallFrom": "",
+    "@incomingCallFrom": {
+        "placeholders": {
+            "user": {
+                "type": "String"
+            }
+        }
+    },
+    "callBack": "",
+    "newChatRequest": "",
+    "boldText": "",
+    "rotateRight": "",
+    "@rotateRight": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "wrongRecoveryKey": "",
+    "yourPublicKey": "",
     "@yourPublicKey": {
         "type": "String",
         "placeholders": {}
     },
+    "tooManyRequestsWarning": "",
     "@tooManyRequestsWarning": {
         "type": "String",
         "placeholders": {}
     },
+    "owner": "",
+    "powerLevel": "",
+    "swipeRightToLeftToReply": "",
+    "doNotShowAgain": "",
+    "strikeThrough": "",
+    "report": "",
+    "hideRedactedMessages": "",
+    "noCurve25519KeyFound": "",
+    "@noCurve25519KeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "playSoundOnNotification": "",
+    "status": "",
     "@status": {
         "type": "String",
         "placeholders": {}
     },
+    "changedTheChatDescription": "",
+    "skipChatBackupWarning": "",
+    "changeGeneralChatSettings": "",
+    "stickers": "",
+    "verifyStart": "",
     "@verifyStart": {
         "type": "String",
         "placeholders": {}
     },
+    "makeAdmin": "",
+    "noUserKeyFound": "",
+    "@noUserKeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "interactiveVerificationDescription": "",
+    "unverified": "",
+    "eraser": "",
+    "@eraser": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "gallery": "",
+    "more": "",
+    "searchOrEnterHomeserverAddress": "",
+    "deviceIdentityKey": "",
+    "select": "",
+    "sentCallInformations": "",
     "@sentCallInformations": {
         "type": "String",
         "placeholders": {
@@ -1669,6 +2224,9 @@
             }
         }
     },
+    "markAsUnread": "",
+    "notificationRuleSuppressEditsDescription": "",
+    "googlyEyesContent": "",
     "@googlyEyesContent": {
         "type": "String",
         "placeholders": {
@@ -1677,6 +2235,7 @@
             }
         }
     },
+    "youBannedUser": "",
     "@youBannedUser": {
         "placeholders": {
             "user": {
@@ -1684,14 +2243,17 @@
             }
         }
     },
+    "theyDontMatch": "",
     "@theyDontMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "@youHaveBeenBannedFromThisChat": {
-        "type": "String",
-        "placeholders": {}
-    },
+    "notificationRuleJitsi": "",
+    "unsetLowPriority": "",
+    "setLowPriority": "",
+    "notificationRuleContainsUserName": "",
+    "notificationRuleSuppressNotices": "",
+    "sentAnAudio": "",
     "@sentAnAudio": {
         "type": "String",
         "placeholders": {
@@ -1700,6 +2262,8 @@
             }
         }
     },
+    "changeTheDescriptionOfTheGroup": "",
+    "chatSearchedUntil": "",
     "@chatSearchedUntil": {
         "type": "String",
         "placeholders": {
@@ -1708,6 +2272,7 @@
             }
         }
     },
+    "sessionLostBody": "",
     "@sessionLostBody": {
         "type": "String",
         "placeholders": {
@@ -1719,10 +2284,13 @@
             }
         }
     },
+    "thereAreCountUsersBlocked": "",
     "@thereAreCountUsersBlocked": {
         "type": "String",
         "count": {}
     },
+    "yesterday": "",
+    "hasKnocked": "",
     "@hasKnocked": {
         "placeholders": {
             "user": {
@@ -1730,6 +2298,26 @@
             }
         }
     },
+    "useAppLock": "",
+    "openLinkInBrowser": "",
+    "newPassphrase": "",
+    "@newPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "unsignedDevice": "",
+    "@unsignedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "messageInfo": "",
+    "disableEncryptionWarning": "",
+    "checkList": "",
+    "notificationRuleMasterDescription": "",
+    "open": "",
+    "noOneCanJoin": "",
+    "notificationRuleTombstoneDescription": "",
+    "wrongPinEntered": "",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -1738,14 +2326,39 @@
             }
         }
     },
+    "sendTypingNotifications": "",
+    "notificationRuleContainsUserNameDescription": "",
+    "accessAndVisibility": "",
+    "showThumbnailsInTimeline": "",
+    "verifyTitle": "",
     "@verifyTitle": {
         "type": "String",
         "placeholders": {}
     },
+    "forwardCountMessages": "",
+    "@forwardCountMessages": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "messageNotDecryptable": "",
+    "pleaseChooseAStrongPassword": "",
+    "disableAppLockAreYouSure": "",
+    "voiceCall": "",
+    "publicChatAddresses": "",
+    "notificationRuleContainsDisplayName": "",
+    "notificationRuleReaction": "",
+    "blockUsername": "",
+    "calculatingFileSize": "",
+    "unknownEncryptionAlgorithm": "",
     "@unknownEncryptionAlgorithm": {
         "type": "String",
         "placeholders": {}
     },
+    "importEmojis": "",
+    "wasDirectChatDisplayName": "",
     "@wasDirectChatDisplayName": {
         "type": "String",
         "placeholders": {
@@ -1754,22 +2367,64 @@
             }
         }
     },
+    "noChatDescriptionYet": "",
+    "changeTheChatPermissions": "",
+    "endPoll": "",
+    "groupName": "",
+    "whoCanPerformWhichAction": "",
     "@whoCanPerformWhichAction": {
         "type": "String",
         "placeholders": {}
     },
+    "invalidUrl": "",
+    "confirmMatrixId": "",
+    "learnMore": "",
+    "theProcessWasCanceled": "",
+    "you": "",
     "@you": {
         "type": "String",
         "placeholders": {}
     },
+    "countActiveCallMembers": "",
+    "@countActiveCallMembers": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "users": "",
+    "messageCanOnlyBeReadByUser": "",
+    "buildDoesNotSupportFirebase": "",
+    "openGallery": "",
+    "space": "",
+    "chatDescriptionHasBeenChanged": "",
+    "search": "",
     "@search": {
         "type": "String",
         "placeholders": {}
     },
+    "newGroup": "",
+    "pleaseEnter6Digits": "",
+    "setUpCryptoIdentity": "",
+    "@setUpCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "removeFromSpace": "",
+    "leaveEmptyToClearStatus": "",
+    "storeRecoveryKeyDescription": "",
+    "@storeRecoveryKeyDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "sourceCode": "",
     "@sourceCode": {
         "type": "String",
         "placeholders": {}
     },
+    "roomUpgradeDescription": "",
+    "userSentUnknownEvent": "",
     "@userSentUnknownEvent": {
         "type": "String",
         "placeholders": {
@@ -1781,6 +2436,9 @@
             }
         }
     },
+    "joinSpace": "",
+    "unableToJoinChat": "",
+    "unknownPushRule": "",
     "@unknownPushRule": {
         "type": "String",
         "placeholders": {
@@ -1789,6 +2447,8 @@
             }
         }
     },
+    "pleaseEnterANumber": "",
+    "youKicked": "",
     "@youKicked": {
         "placeholders": {
             "user": {
@@ -1796,6 +2456,8 @@
             }
         }
     },
+    "jump": "",
+    "reactedWith": "",
     "@reactedWith": {
         "type": "String",
         "placeholders": {
@@ -1807,6 +2469,19 @@
             }
         }
     },
+    "sorryThatsNotPossible": "",
+    "noMoreChatsFound": "",
+    "sending": "",
+    "crossVerifiedDevices": "",
+    "shareInviteLink": "",
+    "restoreBootstrapEmptyDevicesDescription": "",
+    "@restoreBootstrapEmptyDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "unencryptedMessage": "",
+    "commandHint_markasdm": "",
+    "cuddleContent": "",
     "@cuddleContent": {
         "type": "String",
         "placeholders": {
@@ -1815,14 +2490,27 @@
             }
         }
     },
+    "passwordRecoverySettings": "",
+    "createNewAddress": "",
+    "showMore": "",
+    "waitingPartnerNumbers": "",
     "@waitingPartnerNumbers": {
         "type": "String",
         "placeholders": {}
     },
+    "saveChanges": "",
+    "commandHint_logout": "",
+    "newStickerPack": "",
+    "signInGreeting": "",
+    "oneOfYourDevicesIsNotVerified": "",
+    "resetRecoveryKey": "",
+    "emoteKeyboardNoRecents": "",
     "@emoteKeyboardNoRecents": {
         "type": "String",
         "placeholders": {}
     },
+    "advancedConfigs": "",
+    "startedACall": "",
     "@startedACall": {
         "type": "String",
         "placeholders": {
@@ -1831,6 +2519,7 @@
             }
         }
     },
+    "acceptedKeyVerification": "",
     "@acceptedKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -1839,22 +2528,50 @@
             }
         }
     },
+    "emoteInvalid": "",
     "@emoteInvalid": {
         "type": "String",
         "placeholders": {}
     },
+    "unifiedPushDistributors": "",
+    "noticeChatBackupDeviceVerification": "",
+    "systemTheme": "",
     "@systemTheme": {
         "type": "String",
         "placeholders": {}
     },
+    "notificationRuleMemberEvent": "",
+    "draw": "",
+    "@draw": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "crossVerifiedDevicesIfEnabled": "",
+    "contactServerSecurity": "",
+    "searchForUsers": "",
+    "waitingForServer": "",
+    "edited": "",
+    "visibilityOfTheChatHistory": "",
     "@visibilityOfTheChatHistory": {
         "type": "String",
         "placeholders": {}
     },
+    "settings": "",
     "@settings": {
         "type": "String",
         "placeholders": {}
     },
+    "generatingThumbnail": "",
+    "compressingVideo": "",
+    "youJoinedTheChat": "",
+    "customEmojisAndStickersBody": "",
+    "passphraseSpecialCharactersRequirement": "",
+    "@passphraseSpecialCharactersRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "declineInvitation": "",
+    "chatCanBeDiscoveredViaSearchOnServer": "",
     "@chatCanBeDiscoveredViaSearchOnServer": {
         "type": "String",
         "placeholders": {
@@ -1863,6 +2580,7 @@
             }
         }
     },
+    "canceledKeyVerification": "",
     "@canceledKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -1871,18 +2589,30 @@
             }
         }
     },
+    "statusExampleMessage": "",
     "@statusExampleMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "toggleMicrophone": "",
+    "security": "",
     "@security": {
         "type": "String",
         "placeholders": {}
     },
+    "noKeysTransmitted": "",
+    "@noKeysTransmitted": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "commandHint_roomupgrade": "",
+    "markAsRead": "",
+    "sendAudio": "",
     "@sendAudio": {
         "type": "String",
         "placeholders": {}
     },
+    "sentASticker": "",
     "@sentASticker": {
         "type": "String",
         "placeholders": {
@@ -1891,10 +2621,23 @@
             }
         }
     },
+    "editImage": "",
+    "@editImage": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "pasteImage": "",
+    "roomNotificationSettings": "",
+    "otherPartyNotLoggedIn": "",
+    "notificationRuleReactionDescription": "",
+    "commandHint_hug": "",
+    "replace": "",
+    "reject": "",
     "@reject": {
         "type": "String",
         "placeholders": {}
     },
+    "restoreSessionBody": "",
     "@restoreSessionBody": {
         "type": "String",
         "placeholders": {
@@ -1906,6 +2649,9 @@
             }
         }
     },
+    "loginWithMatrixId": "",
+    "databaseMigrationTitle": "",
+    "youUnbannedUser": "",
     "@youUnbannedUser": {
         "placeholders": {
             "user": {
@@ -1913,10 +2659,31 @@
             }
         }
     },
+    "notificationRuleCallDescription": "",
+    "visibleForEveryone": "",
     "@visibleForEveryone": {
         "type": "String",
         "placeholders": {}
     },
+    "addLink": "",
+    "newSpace": "",
+    "senderHasInvitedYouToTheSpace": "",
+    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "startScreensharing": "",
+    "contactServerAdmin": "",
+    "verifyOtherDeviceDescription": "",
+    "doubleTapToReact": "",
+    "searchMore": "",
+    "unknownEvent": "",
     "@unknownEvent": {
         "type": "String",
         "placeholders": {
@@ -1925,6 +2692,7 @@
             }
         }
     },
+    "appWantsToUseForLogin": "",
     "@appWantsToUseForLogin": {
         "type": "String",
         "placeholders": {
@@ -1933,6 +2701,14 @@
             }
         }
     },
+    "resetAccount": "",
+    "@resetAccount": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "recordAVideo": "",
+    "emojis": "",
+    "unreadChatsInApp": "",
     "@unreadChatsInApp": {
         "type": "String",
         "placeholders": {
@@ -1944,6 +2720,8 @@
             }
         }
     },
+    "removeTag": "",
+    "countVotes": "",
     "@countVotes": {
         "type": "int",
         "placeholders": {
@@ -1952,10 +2730,15 @@
             }
         }
     },
+    "share": "",
     "@share": {
         "type": "String",
         "placeholders": {}
     },
+    "add": "",
+    "commandHint_googly": "",
+    "searchChatsRooms": "",
+    "moderatorLevel": "",
     "@moderatorLevel": {
         "type": "String",
         "placeholders": {
@@ -1964,14 +2747,20 @@
             }
         }
     },
+    "enterCall": "",
+    "notificationRuleJitsiDescription": "",
+    "createGroup": "",
+    "privacy": "",
     "@privacy": {
         "type": "String",
         "placeholders": {}
     },
+    "sendImage": "",
     "@sendImage": {
         "type": "String",
         "placeholders": {}
     },
+    "sendImages": "",
     "@sendImages": {
         "type": "String",
         "placeholders": {
@@ -1980,14 +2769,59 @@
             }
         }
     },
+    "incomingMessages": "",
+    "time": "",
+    "crop": "",
+    "@crop": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "custom": "",
+    "attribution": "",
+    "approve": "",
+    "noBackupWarning": "",
+    "spoiler": "",
+    "notificationRuleRoomnotifDescription": "",
+    "generalNotificationSettings": "",
+    "formattedMessagesDescription": "",
+    "sendVideo": "",
     "@sendVideo": {
         "type": "String",
         "placeholders": {}
     },
+    "interactiveVerification": "",
+    "supportFluffyChat": "",
+    "databaseMigrationBody": "",
+    "unlockWithBiometrics": "",
+    "noDevicesFound": "",
+    "kickUserDescription": "",
+    "sharedLocation": "",
+    "startedAPoll": "",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "notificationRuleEncrypted": "",
+    "sendAMessage": "",
     "@sendAMessage": {
         "type": "String",
         "placeholders": {}
     },
+    "importNow": "",
+    "today": "",
+    "encryptedMessage": "",
+    "pinMessage": "",
+    "noChatsFoundHere": "",
+    "doubleTapReaction": "",
+    "selectCamera": "",
+    "pleaseFillOut": "",
+    "changedTheChatName": "",
+    "invite": "",
+    "countInvited": "",
     "@countInvited": {
         "type": "String",
         "placeholders": {
@@ -1996,6 +2830,7 @@
             }
         }
     },
+    "spaceMemberOf": "",
     "@spaceMemberOf": {
         "type": "String",
         "placeholders": {
@@ -2004,6 +2839,7 @@
             }
         }
     },
+    "requestedKeyVerification": "",
     "@requestedKeyVerification": {
         "type": "String",
         "placeholders": {
@@ -2011,29 +2847,5 @@
                 "type": "String"
             }
         }
-    },
-    "@searchIn": {
-        "type": "String",
-        "placeholders": {
-            "chat": {
-                "type": "String"
-            }
-        }
-    },
-    "@ok": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@sharedTheLocation": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    },
-    "@unbanFromChat": {
-        "type": "String",
-        "placeholders": {}
     }
 }
