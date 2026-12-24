@@ -81,7 +81,7 @@ extension on FluffyChatTester {
     await tapOn('Set power level');
     await enterText(DialogTextField, '30');
     await tapOn('Set power level');
-    await Future.delayed(const Duration(seconds: 1));
+    await wait();
     await tapOn(user2Name);
     // The menu is a snapshot, so reopen it until the new level came via sync:
     for (var i = 0; i < 10 && !await isVisible(' (30)'); i++) {
@@ -93,7 +93,7 @@ extension on FluffyChatTester {
     await tapOn('Set power level');
     await enterText(DialogTextField, '0');
     await tapOn('Set power level');
-    await Future.delayed(const Duration(seconds: 1));
+    await wait();
 
     // Admin rights:
     await tapOn(user2Name);
@@ -138,7 +138,7 @@ extension on FluffyChatTester {
     await tapOn(user2Name);
     await tapOn('Kick from chat');
     await tapOn(Key('ok_cancel_alert_dialog_ok_button'));
-    await Future.delayed(const Duration(seconds: 1));
+    await wait();
     await goBack();
     await waitFor(
       find.textContaining('You have withdrawn the invitation for $user2Name'),

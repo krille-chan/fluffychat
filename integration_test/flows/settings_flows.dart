@@ -36,7 +36,7 @@ extension on FluffyChatTester {
     await tapOn('Set status');
     await enterText(DialogTextField, 'Testing FluffyChat');
     await tapOn('Ok');
-    await Future.delayed(const Duration(seconds: 1));
+    await wait();
     await tapOn(Key('accounts_and_settings_buttons'));
     await tapOn('Set status');
     await waitFor('Testing FluffyChat');
@@ -47,7 +47,7 @@ extension on FluffyChatTester {
     await tapOn(user1Name);
     await enterText(DialogTextField, 'Alice Tester');
     await tapOn('Ok');
-    await Future.delayed(const Duration(seconds: 1));
+    await wait();
     await tapOn('Alice Tester');
     await enterText(DialogTextField, user1Name);
     await tapOn('Ok');
