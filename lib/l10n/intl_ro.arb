@@ -2859,5 +2859,7 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "videoCallsBetaWarning": "",
+    "passwordsDoNotMatch": ""
 }
