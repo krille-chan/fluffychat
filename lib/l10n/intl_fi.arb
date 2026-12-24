@@ -2871,5 +2871,6 @@
     "encryptedMessage": "",
     "doubleTapReaction": "",
     "selectCamera": "",
-    "changedTheChatName": ""
+    "changedTheChatName": "",
+    "videoCallsBetaWarning": ""
 }
