@@ -2860,5 +2860,6 @@
     "today": "",
     "encryptedMessage": "",
     "doubleTapReaction": "",
-    "selectCamera": ""
+    "selectCamera": "",
+    "videoCallsBetaWarning": ""
 }
