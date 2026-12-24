@@ -747,7 +747,7 @@ gbr(d){return"\u6dfb\u52a0"},
 rK(d){return"\u5c06\u5728 "+d+" \u7a7a\u95f4\u4e2d\u521b\u5efa\u3002"},
 gpD(){return"\u65b0\u5efa\u7fa4"},
 gp8(){return"\u5267\u900f"},
-gpU(){return"Cupcake fan club"},
+gpU(){return"Cupcake \u7c89\u4e1d\u4ff1\u4e50\u90e8"},
 A(d,e){return this.gbu(this).$1(e)},
 v(d,e){return this.gbr(this).$1(e)}}
 A.Nx.prototype={
@@ -1313,5 +1313,5 @@ var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(A.FX,C.aW)
 y(A.Nx,A.FX)})()
 B.eb(b.typeUniverse,JSON.parse('{"FX":{"aW":[]},"Nx":{"aW":[]}}'))};
-(a=>{a["BEeHYkM1dRcziRXz0pUNRtywCuQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["J5ZvgYHpyjwpcCr+X9W9cZ9CIqc="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_1.part.js.map
