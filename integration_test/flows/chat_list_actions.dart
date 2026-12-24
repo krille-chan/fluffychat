@@ -51,6 +51,7 @@ extension on FluffyChatTester {
     await tapOn('All');
     await longPressOn(chat);
     await tapOn('Mark as unread');
+    await Future.delayed(const Duration(seconds: 1));
     await tapOn('Unread');
     await waitFor(chat);
     await longPressOn(chat);
@@ -71,6 +72,7 @@ extension on FluffyChatTester {
     await tapOn('Add tag');
     await enterText(DialogTextField, 'Work');
     await tapOn('Ok');
+    await Future.delayed(const Duration(seconds: 1));
     await tapOn('Work');
     await waitFor(chat);
     await longPressOn(chat);
