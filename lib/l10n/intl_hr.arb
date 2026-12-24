@@ -2866,5 +2866,13 @@
         }
     },
     "newGroup": "Nova grupa",
-    "videoCallsBetaWarning": "Videopozivi se nalaze u beta fazi. Moguće su greške ili neočekivano ponašanje. Pošalji nam povratne informacije."
+    "videoCallsBetaWarning": "Videopozivi se nalaze u beta fazi. Moguće su greške ili neočekivano ponašanje. Pošalji nam povratne informacije.",
+    "stopRaiseHand": "",
+    "noCurve25519KeyFound": "",
+    "@noCurve25519KeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "unifiedPushDistributors": "",
+    "spoiler": ""
 }
