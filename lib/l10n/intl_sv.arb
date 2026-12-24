@@ -2872,5 +2872,6 @@
         }
     },
     "doubleTapReaction": "",
-    "selectCamera": ""
+    "selectCamera": "",
+    "videoCallsBetaWarning": ""
 }
