@@ -2876,5 +2876,7 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "sendReadReceiptsDescription": "",
+    "block": ""
 }
