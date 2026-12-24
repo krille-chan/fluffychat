@@ -2873,5 +2873,6 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "videoCallsBetaWarning": ""
 }
