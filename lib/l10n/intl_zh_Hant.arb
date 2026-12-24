@@ -2872,5 +2872,6 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "videoCallsBetaWarning": ""
 }
