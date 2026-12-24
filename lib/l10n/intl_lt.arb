@@ -2880,5 +2880,6 @@
     "sendReadReceiptsDescription": "",
     "block": "",
     "unsetLowPriority": "",
-    "setLowPriority": ""
+    "setLowPriority": "",
+    "inviteGroupChat": ""
 }
