@@ -2681,5 +2681,26 @@
                 "type": "String"
             }
         }
+    },
+    "storeSecurlyOnThisDevice": "",
+    "ok": "",
+    "@ok": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passwordsDoNotMatch": "",
+    "sharedTheLocation": "",
+    "@sharedTheLocation": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "unbanFromChat": "",
+    "@unbanFromChat": {
+        "type": "String",
+        "placeholders": {}
     }
 }
