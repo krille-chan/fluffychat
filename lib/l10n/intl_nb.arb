@@ -2883,5 +2883,13 @@
     },
     "add": "Legg til",
     "newGroup": "Ny gruppe",
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "willBeCreatedInSpace": "",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    }
 }
