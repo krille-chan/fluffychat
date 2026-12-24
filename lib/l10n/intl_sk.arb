@@ -2833,5 +2833,7 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "storeSecurlyOnThisDevice": "",
+    "passwordsDoNotMatch": ""
 }
