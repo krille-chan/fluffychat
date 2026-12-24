@@ -802,7 +802,7 @@
             }
         }
     },
-    "isTyping": "tipka …",
+    "isTyping": "tipka",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
@@ -2441,5 +2441,430 @@
     "logs": "Zapisi",
     "advancedConfigs": "Napredne konfiguracije",
     "advancedConfigurations": "Napredne konfiguracije",
-    "matrixId": "Matrix ID"
+    "matrixId": "Matrix ID",
+    "editImage": "Uredi sliku",
+    "@editImage": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "rotateLeft": "Okreni lijevo",
+    "@rotateLeft": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "rotateRight": "Okreni desno",
+    "@rotateRight": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "mirror": "Zrcali",
+    "@mirror": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "save": "Spremi",
+    "@save": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "draw": "Crtaj",
+    "@draw": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "undo": "Poništi",
+    "@undo": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "clear": "Izbriši",
+    "@clear": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "eraser": "Gumica",
+    "@eraser": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "crop": "Odreži",
+    "@crop": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "accountsAndSettings": "Računi i postavke",
+    "@accountsAndSettings": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "discardEdits": "Imaš nespremljenih promjena. Odbaciti tvoje promjene?",
+    "@discardEdits": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "sendingFilesDoNotExit": "Šalju se {count} datoteke … Nemoj izaći!",
+    "@sendingFilesDoNotExit": {
+        "type": "String",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "compressingVideo": "Komprimiranje videa …",
+    "updateAvailable": "Dostupna je nova verzija {version}",
+    "@updateAvailable": {
+        "type": "String",
+        "placeholders": {
+            "version": {
+                "type": "String"
+            }
+        }
+    },
+    "download": "Preuzmi",
+    "showMore": "Prikaži više",
+    "showLess": "Prikaži manje",
+    "startedAPoll": "{username} je pokrenuo/la anketu",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} je glasao/la u anketi",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "signIn": "Prijavi se",
+    "createNewAccount": "Stvori novi račun",
+    "signUpGreeting": "FluffyChat je decentraliziran! Odaberi server na kojem želiš stvoriti svoj račun i kreni!",
+    "signInGreeting": "Već imaš račun u Matrixu? Dobro došao, dobro došla natrag! Odaberi svoj homeserver i prijavi se.",
+    "theProcessWasCanceled": "Proces je otkazan.",
+    "searchOrEnterHomeserverAddress": "Pretraži ili unesi adresu kućnog servera",
+    "setPowerLevel": "Postavi razinu snage",
+    "makeModerator": "Postavi moderatora",
+    "makeAdmin": "Postavi administratora",
+    "removeModeratorRights": "Ukloni moderatorska prava",
+    "removeAdminRights": "Ukloni administratorska prava",
+    "powerLevel": "Razina snage",
+    "setPowerLevelDescription": "Razine snage definiraju što član smije raditi u ovoj sobi i obično se kreću između 0 i 100.",
+    "owner": "Vlasnik",
+    "mute": "Isključi",
+    "@mute": {
+        "description": "This should be a very short string because there is not much space in the button!"
+    },
+    "createNewChat": "Stvori novi chat",
+    "reset": "Resetiraj",
+    "supportFluffyChat": "Podrži FluffyChat",
+    "support": "Podrška",
+    "setLowPriority": "Postavi niski prioritet",
+    "unsetLowPriority": "Ukloni niski prioritet",
+    "playSoundOnNotification": "Reproduciraj zvuk pri obavijesti",
+    "addTag": "Dodaj oznaku",
+    "removeTag": "Ukloni oznaku",
+    "tagName": "Ime oznake",
+    "createNewTag": "Stvori novu oznaku",
+    "hideRoomsInSpaces": "Sakrij sobe koje se nalaze u prostoru",
+    "possibleByYou": "Ovo je izdanje bilo je moguće samo zahvaljujući tvojoj podršci. FluffyChat ostaje besplatan, otvorenog koda i u potpunosti vođen zajednicom.",
+    "showThumbnailsInTimeline": "Prikaži minijature slika i videa",
+    "appSubtitle": "Sigurna [matrix] komunikacija",
+    "appDescription": "Komuniciraj šifrirano preko decentralizirane [matrix] mreže na jednostavan i dostupan način za sve.",
+    "interactiveVerification": "Interaktivna verifikacija",
+    "interactiveVerificationDescription": "Ako ste jedan do drugoga ili ako komunicirate putem sigurnog kanala, možete istovremeno potvrditi sve uređaje usporedbom sigurnosnog broja ili emojija.",
+    "countUnverifiedDevices": "Broj neprovjerenih uređaja u chatu: {count}.",
+    "@countUnverifiedDevices": {
+        "type": "int",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "encryptedMessage": "Šifrirana poruka",
+    "unencryptedMessage": "Nešifrirana poruka",
+    "messageCanOnlyBeReadByUser": "Tvoja je poruka šifrirana end-to-end metodom i mogu je pročitati samo ovaj korisnik:",
+    "messageCanOnlyBeReadByUsers": "Tvoja je poruka šifrirana end-to-end metodom i mogu je pročitati samo ovi korisnici:",
+    "publicKey": "Javni ključ: {key}",
+    "@publicKey": {
+        "type": "String",
+        "placeholders": {
+            "key": {
+                "type": "String"
+            }
+        }
+    },
+    "deviceIdentityKey": "Ključ identiteta uređaja",
+    "restoreBootstrapEmptyDevicesDescription": "Unesi svoju lozinku ili ključ za oporavak za potvrđivanje ovog uređaja i za dobivanje pristupa sigurnosnoj kopiji šifrirane poruke.",
+    "@restoreBootstrapEmptyDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "restoreBootstrapDevicesDescription": "Odaberi jedan od tvojih drugih uređaja za potvrđivanje ove sesije:",
+    "@restoreBootstrapDevicesDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetAccount": "Resetiraj račun",
+    "@resetAccount": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "restoreCryptoIdentity": "Obnovi kripto identitet",
+    "@restoreCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetCryptoIdentity": "Resetiraj kripto identitet",
+    "@resetCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "setUpCryptoIdentity": "Postavi kripto identitet",
+    "@setUpCryptoIdentity": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "waitingForKeys": "Čekanje na ključeve … Ostavi drugi uređaj aktivnim.",
+    "@waitingForKeys": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "noKeysTransmitted": "Nijedan ključ nije prenesen. Pokušaj ponovo.",
+    "@noKeysTransmitted": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "unlock": "Otključaj",
+    "@unlock": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "openFile": "Otvori datoteku",
+    "@openFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "resetAccountWarning": "Kada resetiraš svoj račun, zauvijek ćeš izgubiti pristup starim porukama. Svi tvoji trenutačni uređaji se moraju ponovo potvrditi. Izvrši ovu radnju samo ako nemaš drugih uređaja za potvrđivanje sesije i kada izgubiš ključ za oporavak i lozinku!",
+    "@resetAccountWarning": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "newPassphraseDescription": "FluffyChat koristi end-to-end šifriranje. Kako se tvoje poruke ne bi izgubile, odaberi snažnu lozinku za zaštitu svog kripto identiteta i sigurnosne kopije šifriranih poruka.",
+    "@newPassphraseDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "newPassphrase": "Nova lozinka",
+    "@newPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "repeatPassphrase": "Ponovi lozinku",
+    "@repeatPassphrase": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphrasesMatch": "Lozinke se podudaraju",
+    "@passphrasesMatch": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseLengthRequirement": "Barem 12 znakova.",
+    "@passphraseLengthRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseUpperAndLowerCaseRequirement": "Sadrži velika i mala slova.",
+    "@passphraseUpperAndLowerCaseRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseSpecialCharactersRequirement": "Sadrži posebne znakove.",
+    "@passphraseSpecialCharactersRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "passphraseNumberRequirement": "Sadrži jedan broj.",
+    "@passphraseNumberRequirement": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "storeRecoveryKeyDescription": "Zabilježi svoj ključ za obnavljanje za vraćanje šifrirane poruke i svog kripto identiteta.",
+    "@storeRecoveryKeyDescription": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "saveAsFile": "Spremi kao datoteku",
+    "@saveAsFile": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "youAreReadyToStart": "Možeš započeti!",
+    "noUserKeyFound": "Nije pronađen korisnički ključ",
+    "@noUserKeyFound": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "knownSince": "Poznato od: {date}",
+    "@knownSince": {
+        "type": "String",
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "unsignedDevice": "Nepotpisani uređaj",
+    "@unsignedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "signedDevice": "Potpisani uređaj",
+    "@signedDevice": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "messageNotDecryptable": "Poruka se ne može dešifrirati",
+    "today": "Danas",
+    "sending": "Slanje",
+    "generatingThumbnail": "Generiranje minijatura",
+    "encrypting": "Šifriranje",
+    "uploading": "Prijenos",
+    "edited": "(uređeno)",
+    "couldNotBeSent": "Nije se moglo poslati",
+    "yesterday": "Jučer",
+    "resetRecoveryKey": "Resetiraj ključ za oporavak",
+    "pleaseEnter6Digits": "Unesi 6 znamenki za aktiviranje zaključavanja aplikacije.",
+    "disableAppLock": "Deaktiviraj zaključavanje aplikacije",
+    "disableAppLockAreYouSure": "Stvarno želiš deaktivirati zaključavanje aplikacije?",
+    "enableBiometrics": "Aktiviraj biometrijsku autentifikaciju",
+    "disableBiometrics": "Deaktiviraj biometrijsku autentifikaciju",
+    "biometricsDescription": "S biometrijskom autentifikacijom možeš otključati aplikaciju s tvojim licem ili otiskom prsta. Mogućnosti ovise o tvom uređaju.",
+    "useAppLock": "Koristi zaključavanje aplikacije",
+    "unlockWithBiometrics": "Otključaj pomoću biometrijske autentifikacije",
+    "resetPin": "Resetiraj pin",
+    "forwardCountMessages": "Proslijediti {count, plural, =1{jednu poruku} few{{count} poruke} other{{count} poruka}}?",
+    "@forwardCountMessages": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "loadingMessages": "Učitavanje poruka …",
+    "buildDoesNotSupportFirebase": "Ova verzija ne podržava razmjenu poruka s firebase oblakom.",
+    "unableToRegisterDeviceForFirebase": "Nije moguće registrirati uređaj za razmjenu poruka s firebase oblakom.",
+    "doubleTapToReact": "Dvostruki dodir za reakciju",
+    "doubleTapToReactDescription": "Dvaput dodirni poruku za reakciju umjesto za biranje teksta",
+    "doubleTapReaction": "Reakcija dvostrukim dodirom",
+    "shareCrashReports": "Dijeli zvještaje o prekidu rada aplikacije",
+    "shareCrashReportsDescription": "Automatski dijeliti izvještaje o prekidima rada aplikacije s programerima?",
+    "countActiveCallMembers": "Broj aktivnih članova poziva: {count}",
+    "@countActiveCallMembers": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "enterCall": "Pridruži se pozivu",
+    "noDevicesFound": "Nije pronađen nijedan uređaj",
+    "incomingCall": "Dolazni poziv",
+    "videoCall": "Video poziv",
+    "voiceCall": "Glasovni poziv",
+    "missedCall": "Propušteni poziv",
+    "callBack": "Povratni poziv",
+    "hangUp": "Prekini vezu",
+    "waitingForParticipant": "Čekanje na sudionike …",
+    "decline": "Odbij",
+    "startCall": "Započni poziv",
+    "selectCamera": "Odaberi kameru",
+    "selectMicrophone": "Odaberi mikrofon",
+    "selectSpeaker": "Odaberi zvučnik",
+    "toggleMicrophone": "Uključi/Isključi mikrofon",
+    "toggleCamera": "Uključi/Isključi kameru",
+    "startScreensharing": "Započni dijeljenje ekrana",
+    "stopScreensharing": "Prekini dijeljenje ekrana",
+    "raiseHand": "Digni ruku",
+    "preferSpeaker": "Preferiraj zvučnik",
+    "unexpectedErrorOccurded": "Nažalost se dogodila neočekivana greška: {msg}",
+    "@unexpectedErrorOccurded": {
+        "placeholders": {
+            "msg": {
+                "type": "String"
+            }
+        }
+    },
+    "incomingCallFrom": "Dolazni poziv od {user}",
+    "@incomingCallFrom": {
+        "placeholders": {
+            "user": {
+                "type": "String"
+            }
+        }
+    },
+    "serverRespondedWithError": "Server je odgovorio s porukom o grešci: {error}",
+    "@serverRespondedWithError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "sharedLocation": "Dijeljena lokacija",
+    "pasteImage": "Umetni sliku",
+    "noImageInClipboard": "U međuspremniku nema slike",
+    "doYouAlsoWantToBlock": "Želiž li i ti blokirati ovog korisnika?",
+    "declineAndBlock": "Odbij i blokiraj",
+    "senderHasInvitedYouToTheChat": "{sender} te je pozvao/la u chat '{nameOrAlias}'.",
+    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderHasInvitedYouToTheSpace": "{sender} te je pozvao/la u prostor '{nameOrAlias}'.",
+    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Dodaj",
+    "willBeCreatedInSpace": "Stvorit će se u prostoru {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Nova grupa",
+    "videoCallsBetaWarning": "Videopozivi se nalaze u beta fazi. Moguće su greške ili neočekivano ponašanje. Pošalji nam povratne informacije."
 }

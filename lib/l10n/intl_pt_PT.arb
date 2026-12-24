@@ -1377,19 +1377,7 @@
     },
     "jumpToLastReadMessage": "Saltar para a última mensagem lida",
     "commandHint_cuddle": "Mandar um carinho",
-    "@completedKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            }
-        }
-    },
     "reportErrorDescription": "😭 Oh não. Ocorreu um problema. Se quiser, pode comunicar este erro aos desenvolvedores.",
-    "@youAreNoLongerParticipatingInThisChat": {
-        "type": "String",
-        "placeholders": {}
-    },
     "globalChatId": "ID global do chat",
     "synchronizingPleaseWaitCounter": " A sincronizar… ({percentage}%)",
     "@synchronizingPleaseWaitCounter": {
@@ -1400,15 +1388,7 @@
             }
         }
     },
-    "@verifySuccess": {
-        "type": "String",
-        "placeholders": {}
-    },
     "setColorTheme": "Definir tema de cor:",
-    "@warning": {
-        "type": "String",
-        "placeholders": {}
-    },
     "supposedMxid": "Isto deve ser {mxid}",
     "@supposedMxid": {
         "type": "String",
@@ -1417,10 +1397,6 @@
                 "type": "String"
             }
         }
-    },
-    "@goToSpace": {
-        "type": "String",
-        "space": {}
     },
     "user": "Utilizador",
     "youAcceptedTheInvitation": "👍 Aceitou o convite",
@@ -1453,27 +1429,11 @@
             }
         }
     },
-    "@waitingPartnerAcceptRequest": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@writeAMessage": {
-        "type": "String",
-        "placeholders": {}
-    },
     "appLockDescription": "Bloqueie a aplicação quando não a usa com um código pin",
     "youKickedAndBanned": "🙅 Deu kick e baniu {user}",
     "@youKickedAndBanned": {
         "placeholders": {
             "user": {
-                "type": "String"
-            }
-        }
-    },
-    "@isReadyForKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
                 "type": "String"
             }
         }
@@ -1491,50 +1451,14 @@
         }
     },
     "unread": "Não lido",
-    "@countReplies": {
-        "type": "int",
-        "placeholders": {
-            "count": {
-                "type": "int"
-            }
-        }
-    },
-    "@versionWithNumber": {
-        "type": "String",
-        "placeholders": {
-            "version": {
-                "type": "String"
-            }
-        }
-    },
     "youRejectedTheInvitation": "Rejeitou o convite",
     "newSpaceDescription": "Espaços permitem-lhe consolidar os seus chats e construir comunidades privadas ou públicas.",
     "encryptThisChat": "Encriptar este chat",
-    "@fromTheInvitation": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@countChats": {
-        "type": "String",
-        "placeholders": {
-            "chats": {
-                "type": "int"
-            }
-        }
-    },
     "reopenChat": "Reabrir chat",
     "unpin": "Desfixar",
     "@unpin": {
         "type": "String",
         "placeholders": {}
-    },
-    "@userLevel": {
-        "type": "String",
-        "placeholders": {
-            "level": {
-                "type": "int"
-            }
-        }
     },
     "unblockDevice": "Desbloquear Dispositivo",
     "@unblockDevice": {
@@ -1558,35 +1482,11 @@
     "commandHint_markasgroup": "Marcar como grupo",
     "storeInAppleKeyChain": "Armazenado na Apple KeyChain",
     "chatPermissions": "Permissões de chat",
-    "@voiceMessage": {
-        "type": "String",
-        "placeholders": {}
-    },
     "storeInAndroidKeystore": "Armazenado em Android KeyStore",
-    "@weSentYouAnEmail": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@updateInstalled": {
-        "type": "String",
-        "placeholders": {
-            "version": {
-                "type": "String"
-            }
-        }
-    },
     "synchronizingPleaseWait": "A sincronizar… Por favor aguarde.",
     "@synchronizingPleaseWait": {
         "type": "String",
         "placeholders": {}
-    },
-    "@noUsersFoundWithQuery": {
-        "type": "String",
-        "placeholders": {
-            "query": {
-                "type": "String"
-            }
-        }
     },
     "usersMustKnock": "Utilizadores têm que bater à porta",
     "whyIsThisMessageEncrypted": "Porque é que esta mensagem é ilegível?",
@@ -1606,30 +1506,7 @@
         "placeholders": {}
     },
     "importFromZipFile": "Importar a partir de um ficheiro .zip",
-    "@sentVoiceMessage": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            },
-            "duration": {
-                "type": "String"
-            }
-        }
-    },
     "noOtherDevicesFound": "Nenhum outro dispositivo encontrado",
-    "@whoIsAllowedToJoinThisGroup": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@redactedBy": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    },
     "submit": "Submeter",
     "@submit": {
         "type": "String",
@@ -1639,18 +1516,6 @@
     "@unmuteChat": {
         "type": "String",
         "placeholders": {}
-    },
-    "@yes": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@startedKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            }
-        }
     },
     "fileIsTooBigForServer": "Não foi possível enviar! O sevidor apenas suporta anexos até {max}.",
     "@fileIsTooBigForServer": {
@@ -1671,19 +1536,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "@adminLevel": {
-        "type": "String",
-        "placeholders": {
-            "level": {
-                "type": "int"
-            }
-        }
-    },
     "readUpToHere": "Lido até aqui",
-    "@waitingPartnerEmoji": {
-        "type": "String",
-        "placeholders": {}
-    },
     "tryToSendAgain": "Tenter enviar novamente",
     "@tryToSendAgain": {
         "type": "String",
@@ -1698,38 +1551,8 @@
             }
         }
     },
-    "@visibleForAllParticipants": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@mute": {
-        "description": "This should be a very short string because there is not much space in the button!"
-    },
     "archiveRoomDescription": "O chat será movido para o arquivo. Outros utilizadores poderão ver deixou o chat.",
     "exportEmotePack": "Exportar pacote de Emotes como .zip",
-    "@setAsCanonicalAlias": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@whyDoYouWantToReportThis": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@withTheseAddressesRecoveryDescription": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@redactedByBecause": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            },
-            "reason": {
-                "type": "String"
-            }
-        }
-    },
     "youHaveWithdrawnTheInvitationFor": "Retirou o convite para o {user}",
     "@youHaveWithdrawnTheInvitationFor": {
         "placeholders": {
@@ -1781,19 +1604,7 @@
             }
         }
     },
-    "@spaceMemberOfCanKnock": {
-        "type": "String",
-        "placeholders": {
-            "spaces": {
-                "type": "String"
-            }
-        }
-    },
     "invalidInput": "Input inválido!",
-    "@yourPublicKey": {
-        "type": "String",
-        "placeholders": {}
-    },
     "tooManyRequestsWarning": "Demasiados pedidos. Por favor tente novamente mais tarde!",
     "@tooManyRequestsWarning": {
         "type": "String",
@@ -1808,19 +1619,7 @@
         "placeholders": {}
     },
     "changedTheChatDescription": "{username} mudou a descrição do chat",
-    "@verifyStart": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unverified": "Não Verificado",
-    "@sentCallInformations": {
-        "type": "String",
-        "placeholders": {
-            "senderName": {
-                "type": "String"
-            }
-        }
-    },
     "googlyEyesContent": "{senderName} enviou-lhe olhos esbugalhados",
     "@googlyEyesContent": {
         "type": "String",
@@ -1842,33 +1641,6 @@
     "@theyDontMatch": {
         "type": "String",
         "placeholders": {}
-    },
-    "@youHaveBeenBannedFromThisChat": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@chatSearchedUntil": {
-        "type": "String",
-        "placeholders": {
-            "time": {
-                "type": "String"
-            }
-        }
-    },
-    "@sessionLostBody": {
-        "type": "String",
-        "placeholders": {
-            "url": {
-                "type": "String"
-            },
-            "error": {
-                "type": "String"
-            }
-        }
-    },
-    "@thereAreCountUsersBlocked": {
-        "type": "String",
-        "count": {}
     },
     "hasKnocked": "🚪 {user} bateu à porta",
     "@hasKnocked": {
@@ -1893,10 +1665,6 @@
     },
     "sendTypingNotifications": "Enviar notificações de digitação",
     "accessAndVisibility": "Acesso e visibilidade",
-    "@verifyTitle": {
-        "type": "String",
-        "placeholders": {}
-    },
     "unknownEncryptionAlgorithm": "Algoritmo de encriptação desconhecido",
     "@unknownEncryptionAlgorithm": {
         "type": "String",
@@ -1912,15 +1680,7 @@
             }
         }
     },
-    "@whoCanPerformWhichAction": {
-        "type": "String",
-        "placeholders": {}
-    },
     "confirmMatrixId": "Por favor confirme o seu Matrix ID para eliminar a sua conta.",
-    "@you": {
-        "type": "String",
-        "placeholders": {}
-    },
     "notAnImage": "Não é um ficheiro de imagem.",
     "users": "Utilizadores",
     "space": "Espaço",
@@ -1941,14 +1701,6 @@
             }
         }
     },
-    "@unknownPushRule": {
-        "type": "String",
-        "placeholders": {
-            "rule": {
-                "type": "String"
-            }
-        }
-    },
     "pleaseEnterANumber": "Por favor introduza um número maior que 0",
     "youKicked": "👞 Deu kick a {user}",
     "@youKicked": {
@@ -1959,17 +1711,6 @@
         }
     },
     "jump": "Saltar",
-    "@reactedWith": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            },
-            "reaction": {
-                "type": "String"
-            }
-        }
-    },
     "sorryThatsNotPossible": "Desculpe... isso não é possível",
     "noMoreChatsFound": "Mais nenhum chat encontrado...",
     "commandHint_markasdm": "Marcar como sala de mensagem direta para o Matrix ID dado",
@@ -1981,10 +1722,6 @@
                 "type": "String"
             }
         }
-    },
-    "@waitingPartnerNumbers": {
-        "type": "String",
-        "placeholders": {}
     },
     "emoteKeyboardNoRecents": "Emotes recentemente utilizados aparecerão aqui...",
     "@emoteKeyboardNoRecents": {
@@ -2000,20 +1737,8 @@
             }
         }
     },
-    "@acceptedKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            }
-        }
-    },
     "systemTheme": "Sistema",
     "@systemTheme": {
-        "type": "String",
-        "placeholders": {}
-    },
-    "@visibilityOfTheChatHistory": {
         "type": "String",
         "placeholders": {}
     },
@@ -2023,22 +1748,6 @@
         "placeholders": {}
     },
     "youJoinedTheChat": "Juntou-se ao chat",
-    "@chatCanBeDiscoveredViaSearchOnServer": {
-        "type": "String",
-        "placeholders": {
-            "server": {
-                "type": "String"
-            }
-        }
-    },
-    "@canceledKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            }
-        }
-    },
     "statusExampleMessage": "Como está hoje?",
     "@statusExampleMessage": {
         "type": "String",
@@ -2047,17 +1756,6 @@
     "commandHint_roomupgrade": "Atualizar esta sala para a versão dada da sala",
     "commandHint_hug": "Enviar um abraço",
     "replace": "Subsituir",
-    "@restoreSessionBody": {
-        "type": "String",
-        "placeholders": {
-            "url": {
-                "type": "String"
-            },
-            "error": {
-                "type": "String"
-            }
-        }
-    },
     "youUnbannedUser": "Levantou o ban a {user}",
     "@youUnbannedUser": {
         "placeholders": {
@@ -2065,10 +1763,6 @@
                 "type": "String"
             }
         }
-    },
-    "@visibleForEveryone": {
-        "type": "String",
-        "placeholders": {}
     },
     "newSpace": "Novo espaço",
     "unknownEvent": "Evento de '{type}' desconhecido",
@@ -2080,62 +1774,15 @@
             }
         }
     },
-    "@appWantsToUseForLogin": {
-        "type": "String",
-        "placeholders": {
-            "server": {
-                "type": "String"
-            }
-        }
-    },
-    "@unreadChatsInApp": {
-        "type": "String",
-        "placeholders": {
-            "appname": {
-                "type": "String"
-            },
-            "unread": {
-                "type": "String"
-            }
-        }
-    },
-    "@countVotes": {
-        "type": "int",
-        "placeholders": {
-            "count": {
-                "type": "int"
-            }
-        }
-    },
     "share": "Partilhar",
     "@share": {
         "type": "String",
         "placeholders": {}
     },
     "commandHint_googly": "Enviar alguns olhos esbugalhados",
-    "@moderatorLevel": {
-        "type": "String",
-        "placeholders": {
-            "level": {
-                "type": "int"
-            }
-        }
-    },
     "createGroup": "Criar grupo",
-    "@sendImages": {
-        "type": "String",
-        "placeholders": {
-            "count": {
-                "type": "int"
-            }
-        }
-    },
     "custom": "Personalizado",
     "noBackupWarning": "Aviso! Sem ativar cópia de segurança de chat, perderá acesso às suas mensagens encriptadas. É altamente recomendado que ative a cópia de segurança de chat primeiro antes de terminar sessão.",
-    "@fromJoining": {
-        "type": "String",
-        "placeholders": {}
-    },
     "importNow": "Importar agora",
     "noChatsFoundHere": "Não foi encontrado nenhum chat aqui. Comece um chat novo com alguém ao usar o botão abaixo. ⤵️",
     "changedTheChatName": "{username} mudou o nome do chat",
@@ -2146,30 +1793,6 @@
         "placeholders": {
             "count": {
                 "type": "int"
-            }
-        }
-    },
-    "@spaceMemberOf": {
-        "type": "String",
-        "placeholders": {
-            "spaces": {
-                "type": "String"
-            }
-        }
-    },
-    "@requestedKeyVerification": {
-        "type": "String",
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            }
-        }
-    },
-    "@searchIn": {
-        "type": "String",
-        "placeholders": {
-            "chat": {
-                "type": "String"
             }
         }
     },

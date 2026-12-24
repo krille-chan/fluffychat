@@ -377,6 +377,12 @@
             "value" : "Mensaxe cifrada"
           }
         },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirana poruka"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -499,6 +505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Recibindo unha chamada de %@"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dolazni poziv od %@"
           }
         },
         "id" : {
@@ -2945,6 +2957,12 @@
             "value" : "%@ creou unha enquisa"
           }
         },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ je pokrenuo/la anketu"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3245,6 +3263,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ votou nunha enquisa"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ je glasao/la u anketi"
           }
         },
         "nb" : {
