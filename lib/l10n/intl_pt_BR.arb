@@ -2871,5 +2871,7 @@
     "encryptedMessage": "",
     "doubleTapReaction": "",
     "selectCamera": "",
-    "videoCallsBetaWarning": ""
+    "videoCallsBetaWarning": "",
+    "theProcessWasCanceled": "",
+    "advancedConfigs": ""
 }
