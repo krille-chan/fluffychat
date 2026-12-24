@@ -2873,5 +2873,6 @@
             }
         }
     },
-    "selectCamera": ""
+    "selectCamera": "",
+    "videoCallsBetaWarning": ""
 }
