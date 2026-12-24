@@ -7,8 +7,9 @@ import 'package:matrix/matrix.dart';
 
 extension Msc4193SpoilerEventExtension on Event {
   bool get isMsc4193Spoiler {
-    if (!{MessageTypes.Image, MessageTypes.Video}.contains(messageType))
+    if (!{MessageTypes.Image, MessageTypes.Video}.contains(messageType)) {
       return false;
+    }
 
     final spoiler = content['page.codeberg.everypizza.msc4193.spoiler'];
 
