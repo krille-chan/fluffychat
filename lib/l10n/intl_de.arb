@@ -2843,45 +2843,5 @@
             }
         }
     },
-    "groupNameHint": "Cupcake-Fanclub",
-    "willBeCreatedInSpace": "",
-    "@willBeCreatedInSpace": {
-        "placeholders": {
-            "space": {
-                "type": "String"
-            }
-        }
-    },
-    "senderMessage": "",
-    "@senderMessage": {
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            },
-            "message": {
-                "type": "String"
-            }
-        }
-    },
-    "votedInAPoll": "",
-    "@votedInAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    },
-    "newGroup": "",
-    "add": "",
-    "spoiler": "",
-    "startedAPoll": "",
-    "@startedAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    }
+    "groupNameHint": "Cupcake-Fanclub"
 }

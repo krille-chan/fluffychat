@@ -2833,45 +2833,5 @@
     },
     "sharedLocation": "Lokasi yang dibagikan",
     "doYouAlsoWantToBlock": "Apakah Anda juga ingin memblokir pengguna ini?",
-    "declineAndBlock": "Tolak dan blokir",
-    "willBeCreatedInSpace": "",
-    "@willBeCreatedInSpace": {
-        "placeholders": {
-            "space": {
-                "type": "String"
-            }
-        }
-    },
-    "senderMessage": "",
-    "@senderMessage": {
-        "placeholders": {
-            "sender": {
-                "type": "String"
-            },
-            "message": {
-                "type": "String"
-            }
-        }
-    },
-    "votedInAPoll": "",
-    "@votedInAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    },
-    "newGroup": "",
-    "add": "",
-    "spoiler": "",
-    "startedAPoll": "",
-    "@startedAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    }
+    "declineAndBlock": "Tolak dan blokir"
 }

@@ -2846,34 +2846,5 @@
                 "type": "String"
             }
         }
-    },
-    "willBeCreatedInSpace": "",
-    "@willBeCreatedInSpace": {
-        "placeholders": {
-            "space": {
-                "type": "String"
-            }
-        }
-    },
-    "votedInAPoll": "",
-    "@votedInAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
-    },
-    "newGroup": "",
-    "add": "",
-    "spoiler": "",
-    "startedAPoll": "",
-    "@startedAPoll": {
-        "type": "String",
-        "placeholders": {
-            "username": {
-                "type": "String"
-            }
-        }
     }
 }
