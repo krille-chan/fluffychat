@@ -4,50 +4,84 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/config/routes.dart';
-import 'package:fluffychat/widgets/root_popup_route.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+Widget _page(BuildContext context, String label, String? next) => Scaffold(
+  body: Column(
+    children: [
+      Text(label),
+      if (next != null)
+        TextButton(
+          onPressed: () => context.go(next),
+          child: const Text('next'),
+        ),
+      TextButton(
+        onPressed: () => showDialog<void>(
+          context: context,
+          builder: (_) => const AlertDialog(content: Text('dialog')),
+        ),
+        child: const Text('open dialog'),
+      ),
+      TextButton(
+        onPressed: () => showModalBottomSheet<void>(
+          context: context,
+          useRootNavigator: true,
+          builder: (_) => const Text('bottom sheet'),
+        ),
+        child: const Text('open bottom sheet'),
+      ),
+    ],
+  ),
+);
+
 GoRouter _buildRouter() => GoRouter(
-  navigatorKey: rootNavigatorKey,
-  observers: [rootPopupRouteObserver],
   initialLocation: '/rooms',
   routes: [
     ShellRoute(
-      navigatorKey: GlobalKey<NavigatorState>(),
-      pageBuilder: AppRoutes.defaultPageBuilder,
+      pageBuilder: AppRoutes.noTransitionPageBuilder,
       routes: [
         GoRoute(
           path: '/rooms',
           pageBuilder: (context, state) => AppRoutes.defaultPageBuilder(
             context,
             state,
-            Scaffold(
-              body: TextButton(
-                onPressed: () => context.go('/rooms/roomid'),
-                child: const Text('chat list'),
-              ),
-            ),
+            _page(context, 'chat list', '/rooms/chat'),
           ),
           routes: [
             GoRoute(
-              path: ':roomid',
+              path: 'chat',
               pageBuilder: (context, state) => AppRoutes.defaultPageBuilder(
                 context,
                 state,
-                Scaffold(
-                  body: TextButton(
-                    onPressed: () => showDialog(
-                      context: context,
-                      builder: (_) =>
-                          const Scaffold(body: Center(child: Text('image'))),
-                    ),
-                    child: const Text('chat'),
-                  ),
-                ),
+                _page(context, 'chat', null),
               ),
+            ),
+            ShellRoute(
+              pageBuilder: AppRoutes.noTransitionPageBuilder,
+              routes: [
+                GoRoute(
+                  path: 'settings',
+                  pageBuilder: (context, state) => AppRoutes.defaultPageBuilder(
+                    context,
+                    state,
+                    _page(context, 'settings', '/rooms/settings/detail'),
+                  ),
+                  routes: [
+                    GoRoute(
+                      path: 'detail',
+                      pageBuilder: (context, state) =>
+                          AppRoutes.defaultPageBuilder(
+                            context,
+                            state,
+                            _page(context, 'settings detail', null),
+                          ),
+                    ),
+                  ],
+                ),
+              ],
             ),
           ],
         ),
@@ -56,76 +90,149 @@ GoRouter _buildRouter() => GoRouter(
   ],
 );
 
-Future<GoRouter> _pumpApp(
-  WidgetTester tester, {
-  required bool openImage,
-}) async {
+Future<GoRouter> _pumpApp(WidgetTester tester, String location) async {
   final router = _buildRouter();
-  await tester.pumpWidget(MaterialApp.router(routerConfig: router));
+  addTearDown(router.dispose);
+  await tester.pumpWidget(
+    MaterialApp.router(
+      theme: ThemeData(platform: TargetPlatform.android),
+      routerConfig: router,
+    ),
+  );
   await tester.pumpAndSettle();
-  await tester.tap(find.text('chat list'));
+  router.go(location);
   await tester.pumpAndSettle();
-  if (openImage) {
-    await tester.tap(find.text('chat'));
-    await tester.pumpAndSettle();
-  }
   return router;
 }
 
-/// Simulates the Android predictive back gesture.
-Future<void> _backGesture(WidgetTester tester) async {
-  final binding = tester.binding;
-  Future<void> send(MethodCall call) async {
-    await binding.defaultBinaryMessenger.handlePlatformMessage(
-      'flutter/backgesture',
-      const StandardMethodCodec().encodeMethodCall(call),
-      (_) {},
-    );
-    await tester.pumpAndSettle();
-  }
-
-  await send(
-    const MethodCall('startBackGesture', <String, dynamic>{
-      'touchOffset': <double>[5.0, 300.0],
-      'progress': 0.0,
-      'swipeEdge': 0,
-    }),
+Future<Object?> _sendGesture(WidgetTester tester, MethodCall call) async {
+  ByteData? response;
+  await tester.binding.defaultBinaryMessenger.handlePlatformMessage(
+    'flutter/backgesture',
+    const StandardMethodCodec().encodeMethodCall(call),
+    (data) => response = data,
   );
-  await send(
+  await tester.pump();
+  final result = response;
+  return result == null
+      ? null
+      : const StandardMethodCodec().decodeEnvelope(result);
+}
+
+Future<bool> _startGesture(WidgetTester tester) async =>
+    await _sendGesture(
+          tester,
+          const MethodCall('startBackGesture', <String, dynamic>{
+            'touchOffset': <double>[5.0, 300.0],
+            'progress': 0.0,
+            'swipeEdge': 0,
+          }),
+        )
+        as bool;
+
+Future<void> _updateGesture(WidgetTester tester) async {
+  await _sendGesture(
+    tester,
     const MethodCall('updateBackGestureProgress', <String, dynamic>{
       'x': 300.0,
       'y': 300.0,
-      'progress': 1.0,
+      'progress': 0.5,
       'swipeEdge': 0,
     }),
   );
-  await send(const MethodCall('commitBackGesture'));
+  await tester.pumpAndSettle();
 }
 
 void main() {
-  testWidgets('The back gesture closes the open image and keeps the chat', (
+  for (final location in ['/rooms/chat', '/rooms/settings/detail']) {
+    for (final popup in ['dialog', 'bottom sheet']) {
+      testWidgets('Back closes $popup over $location without popping it', (
+        tester,
+      ) async {
+        final router = await _pumpApp(tester, location);
+        await tester.tap(find.text('open $popup'));
+        await tester.pumpAndSettle();
+        expect(find.text(popup), findsOneWidget);
+        final pageLabel = location.endsWith('chat')
+            ? 'chat'
+            : 'settings detail';
+        final route = ModalRoute.of(
+          tester.element(find.text(pageLabel, skipOffstage: false)),
+        )!;
+        expect(route.popDisposition, RoutePopDisposition.pop);
+        expect(route.popGestureEnabled, isFalse);
+
+        // Android sends an ordinary back event when no gesture handler accepts.
+        expect(await _startGesture(tester), isFalse);
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+
+        expect(find.text(popup), findsNothing);
+        expect(router.state.uri.toString(), location);
+        expect(find.text(pageLabel), findsOneWidget);
+        expect(await _startGesture(tester), isTrue);
+        await _sendGesture(tester, const MethodCall('cancelBackGesture'));
+        await tester.pumpAndSettle();
+      });
+    }
+  }
+
+  testWidgets('Uncovered page previews, cancels and commits predictive back', (
     tester,
   ) async {
-    final router = await _pumpApp(tester, openImage: true);
-    expect(find.text('image'), findsOneWidget);
+    final router = await _pumpApp(tester, '/rooms/chat');
+    final startOffset = tester.getTopLeft(find.text('chat'));
 
-    await _backGesture(tester);
-
-    expect(find.text('image'), findsNothing);
+    expect(await _startGesture(tester), isTrue);
+    await _updateGesture(tester);
+    expect(
+      tester.getTopLeft(find.text('chat')).dx,
+      greaterThan(startOffset.dx),
+    );
+    expect(router.state.uri.toString(), '/rooms/chat');
+    await _sendGesture(tester, const MethodCall('cancelBackGesture'));
+    await tester.pumpAndSettle();
+    expect(router.state.uri.toString(), '/rooms/chat');
     expect(find.text('chat'), findsOneWidget);
-    expect(router.state.uri.toString(), '/rooms/roomid');
+
+    expect(await _startGesture(tester), isTrue);
+    await _updateGesture(tester);
+    await _sendGesture(tester, const MethodCall('commitBackGesture'));
+    await tester.pumpAndSettle();
+    expect(router.state.uri.toString(), '/rooms');
+    expect(find.text('chat list'), findsOneWidget);
   });
 
-  testWidgets('The back gesture without a dialog pops the chat', (
+  testWidgets('Ordinary back closes the dialog before the page', (
     tester,
   ) async {
-    final router = await _pumpApp(tester, openImage: false);
-    expect(find.text('chat'), findsOneWidget);
+    final router = await _pumpApp(tester, '/rooms/chat');
+    await tester.tap(find.text('open dialog'));
+    await tester.pumpAndSettle();
 
-    await _backGesture(tester);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expect(find.text('dialog'), findsNothing);
+    expect(router.state.uri.toString(), '/rooms/chat');
 
-    expect(find.text('chat'), findsNothing);
-    expect(find.text('chat list'), findsOneWidget);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
     expect(router.state.uri.toString(), '/rooms');
+  });
+
+  testWidgets('Back closes a dialog in column mode', (tester) async {
+    tester.view.physicalSize = const Size(1200, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    final router = await _pumpApp(tester, '/rooms/chat');
+    await tester.tap(find.text('open dialog'));
+    await tester.pumpAndSettle();
+
+    expect(await _startGesture(tester), isFalse);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expect(find.text('dialog'), findsNothing);
+    expect(router.state.uri.toString(), '/rooms/chat');
   });
 }
