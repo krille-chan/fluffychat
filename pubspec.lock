@@ -41,6 +41,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+  android_restore_credentials:
+    dependency: "direct main"
+    description:
+      name: android_restore_credentials
+      sha256: e76810827a3ab7df41e0919ef584ad74c34b29716ad8691bd4ebaed3f3caa6b9
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.0"
   ansicolor:
     dependency: transitive
     description:
