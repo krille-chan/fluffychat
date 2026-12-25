@@ -1057,7 +1057,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "置顶",
+    "pin": "PIN",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1077,7 +1077,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "请输入你的 PIN",
+    "pleaseEnterYourPin": "请输入你的 PIN 码",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
@@ -2079,7 +2079,7 @@
             }
         }
     },
-    "appLockDescription": "用 pin 码在不用 FluffyChat 时锁定它",
+    "appLockDescription": "用 PIN 码在不用 FluffyChat 时锁定它",
     "globalChatId": "全局聊天 ID",
     "accessAndVisibility": "访问和可见性",
     "accessAndVisibilityDescription": "谁可以加入此聊天以及怎样发现该聊天。",
@@ -2661,7 +2661,7 @@
     "biometricsDescription": "借助生物识别身份认证，你可以用脸或指纹解锁应用。该功能是否可用取决于你的设备。",
     "useAppLock": "使用应用锁",
     "unlockWithBiometrics": "用生物识别身份认证解锁",
-    "resetPin": "重置 pin 码",
+    "resetPin": "重置 PIN 码",
     "forwardCountMessages": "转发 {count, plural, =1{条消息} other{{count} 条消息}}？",
     "@forwardCountMessages": {
         "placeholders": {
