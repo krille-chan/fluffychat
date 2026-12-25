@@ -1,4 +1,6 @@
 {
+    "@@locale": "en",
+    "@@last_modified": "2021-08-14 12:38:37.885451",
     "editImage": "Edit image",
     "@editImage": {
         "type": "String",
@@ -49,8 +51,6 @@
         "type": "String",
         "placeholders": {}
     },
-    "@@locale": "en",
-    "@@last_modified": "2021-08-14 12:38:37.885451",
     "repeatPassword": "Repeat password",
     "notAnImage": "Not an image file.",
     "remove": "Remove",
@@ -187,7 +187,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "appLockDescription": "Lock the app when not using with a pin code",
+    "appLockDescription": "Lock the app when not using with a PIN",
     "archive": "Archive",
     "@archive": {
         "type": "String",
@@ -1303,7 +1303,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Pin",
+    "pin": "PIN",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1323,7 +1323,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "Please enter your pin",
+    "pleaseEnterYourPin": "Please enter your PIN",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
@@ -1447,11 +1447,11 @@
         }
     },
     "roomVersion": "Room version",
-    "compressingVideo": "Compressing video...",
     "@roomVersion": {
         "type": "String",
         "placeholders": {}
     },
+    "compressingVideo": "Compressing video...",
     "saveFile": "Save file",
     "@saveFile": {
         "type": "String",
@@ -2044,7 +2044,7 @@
     "invite": "Invite",
     "inviteGroupChat": "📨 Group chat invite",
     "invalidInput": "Invalid input!",
-    "wrongPinEntered": "Wrong pin entered! Try again in {seconds} seconds...",
+    "wrongPinEntered": "Wrong PIN entered! Try again in {seconds} seconds...",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -2743,7 +2743,7 @@
     "biometricsDescription": "With biometric authentication you can unlock the app with your face or your fingerprint. The capabilities depend on your device.",
     "useAppLock": "Use app lock",
     "unlockWithBiometrics": "Unlock with biometric authentication",
-    "resetPin": "Reset pin",
+    "resetPin": "Reset PIN",
     "forwardCountMessages": "Forward {count, plural, =1{one message} other{{count} messages}}?",
     "@forwardCountMessages": {
         "placeholders": {
