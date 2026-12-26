@@ -746,11 +746,11 @@ gbr(d){return"Ajouter"},
 rK(d){return"Va \xeatre cr\xe9\xe9 dans l'espace "+d+"."},
 gpD(){return"Nouveau groupe"},
 gp8(){return"Masqu\xe9"},
-gpU(){return"Cupcake fan club"},
+gpU(){return"Les passionn\xe9s de biscuits"},
 A(d,e){return this.gbu(this).$1(e)},
 v(d,e){return this.gbr(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.MX,C.aW)})()
 A.eb(b.typeUniverse,JSON.parse('{"MX":{"aW":[]}}'))};
-(a=>{a["kp5T5wHN+4+RSVKNOGyo2RI5udU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["25SHxoxVfKPCnJdoTMLZzYU/r7Q="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_319.part.js.map
