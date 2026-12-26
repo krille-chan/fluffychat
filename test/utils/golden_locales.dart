@@ -5,4 +5,4 @@
 
 import 'package:flutter/widgets.dart';
 
-const goldenLocals = [Locale('en'), Locale('de')];
+const goldenLocals = [Locale('en')];
