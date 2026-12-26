@@ -6,6 +6,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:http/http.dart';
 import 'package:matrix/matrix.dart';
@@ -22,6 +23,14 @@ File? _mediaFile(String mediaId) => Directory('test/screenshots/media')
 /// Null without an image file, so the avatar falls back to initials.
 String? _avatar(String mediaId) =>
     _mediaFile(mediaId) == null ? null : 'mxc://example.com/$mediaId';
+
+/// Media id of a user's avatar.
+String _avatarId(String userId) =>
+    userId == _me ? 'alex' : userId.substring(1).split(':').first;
+
+/// Fake camera picture of a user in calls.
+Uint8List screenshotCallVideo(String userId) =>
+    _mediaFile('${_avatarId(userId)}_call')!.readAsBytesSync();
 
 const _names = {
   _me: 'Alex',
@@ -57,9 +66,7 @@ Map<String, dynamic> _member(String userId) => {
   'content': {
     'membership': 'join',
     'displayname': _names[userId],
-    'avatar_url': _avatar(
-      userId == _me ? 'alex' : userId.substring(1).split(':').first,
-    ),
+    'avatar_url': _avatar(_avatarId(userId)),
   },
 };
 

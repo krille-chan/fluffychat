@@ -18,3 +18,5 @@ Users: `alex` (own account), `emma`, `noah`, `mom`, `jonas`, `sophia`, `liam`
 Rooms: `flat`, `games`, `camping`, `gaming`, `turtle`
 
 Chat images: `melon`
+
+Call video frames: `<user>_call`, e.g. `emma_call`
