@@ -253,15 +253,13 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
 
   deploy_ios_appstore:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
           cache: true
-      - name: Use specific XCode version
-        run: sudo xcode-select --switch /Applications/Xcode_26.3.app
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
@@ -284,15 +282,13 @@ jobs:
         working-directory: ios
 
   deploy_macos_appstore:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
           cache: true
-      - name: Use specific XCode version
-        run: sudo xcode-select --switch /Applications/Xcode_26.3.app
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
