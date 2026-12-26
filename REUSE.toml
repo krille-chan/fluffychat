@@ -37,8 +37,8 @@ SPDX-License-Identifier = "AGPL-3.0-or-later"
 path = [
     "assets/sounds/**"
 ]
-SPDX-FileCopyrightText = "Pixabay"
-SPDX-License-Identifier = "CC-BY-4.0"
+SPDX-FileCopyrightText = "Pixabay contributors"
+SPDX-License-Identifier = "LicenseRef-Pixabay-Content-License"
 
 [[annotations]]
 path = [
@@ -72,3 +72,17 @@ path = [
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026-Present Christian Kußowski"
 SPDX-License-Identifier = "LicenseRef-All-Rights-Reserved"
+
+# Screenshot test avatars. Sources:
+# alex.jpg: https://pixabay.com/photos/woman-people-young-portrait-women-3628810/
+# camping.jpg: https://pixabay.com/photos/bonfire-camping-people-fire-1867275/
+# emma.jpg: https://pixabay.com/photos/smile-woman-be-happy-885243/
+# games.jpg: https://pixabay.com/photos/chess-board-game-strategy-toys-3467512/
+# mom.jpg: https://pixabay.com/photos/flowers-tulips-spring-seasonal-4072214/
+# noah.jpg: https://pixabay.com/photos/young-man-people-person-outdoors-3366016/
+[[annotations]]
+path = [
+    "test/screenshots/avatars/*.jpg",
+]
+SPDX-FileCopyrightText = "Pixabay contributors"
+SPDX-License-Identifier = "LicenseRef-Pixabay-Content-License"
