@@ -73,16 +73,27 @@ precedence = "aggregate"
 SPDX-FileCopyrightText = "2026-Present Christian Kußowski"
 SPDX-License-Identifier = "LicenseRef-All-Rights-Reserved"
 
-# Screenshot test avatars. Sources:
+# Screenshot test media. Sources:
 # alex.jpg: https://pixabay.com/photos/woman-people-young-portrait-women-3628810/
 # camping.jpg: https://pixabay.com/photos/bonfire-camping-people-fire-1867275/
 # emma.jpg: https://pixabay.com/photos/smile-woman-be-happy-885243/
 # games.jpg: https://pixabay.com/photos/chess-board-game-strategy-toys-3467512/
+# gaming.jpg: https://pixabay.com/vectors/joystick-icon-game-sign-flat-2389216/
 # mom.jpg: https://pixabay.com/photos/flowers-tulips-spring-seasonal-4072214/
 # noah.jpg: https://pixabay.com/photos/young-man-people-person-outdoors-3366016/
+# melon.jpg: https://pixabay.com/photos/melon-ham-basil-pike-snack-party-1821790/
+# turtle.jpg: https://pixabay.com/vectors/turtle-funny-green-1021521/
 [[annotations]]
 path = [
-    "test/screenshots/avatars/*.jpg",
+    "test/screenshots/media/*.jpg",
 ]
 SPDX-FileCopyrightText = "Pixabay contributors"
 SPDX-License-Identifier = "LicenseRef-Pixabay-Content-License"
+
+# Subset of Noto Color Emoji for screenshot tests
+[[annotations]]
+path = [
+    "test/screenshots/fonts/*.ttf",
+]
+SPDX-FileCopyrightText = "2022 Google Inc."
+SPDX-License-Identifier = "OFL-1.1"

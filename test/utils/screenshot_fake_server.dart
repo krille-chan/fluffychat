@@ -3,15 +3,17 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:http/http.dart';
 import 'package:matrix/matrix.dart';
 
 const _me = '@test:fakeServer.notExisting';
 
-/// Avatars are served from `test/screenshots/avatars/<mediaId>.<ext>`.
-File? _avatarFile(String mediaId) => Directory('test/screenshots/avatars')
+/// Media is served from `test/screenshots/media/<mediaId>.<ext>`.
+File? _mediaFile(String mediaId) => Directory('test/screenshots/media')
     .listSync()
     .whereType<File>()
     .where((f) => f.uri.pathSegments.last.split('.').first == mediaId)
@@ -19,7 +21,7 @@ File? _avatarFile(String mediaId) => Directory('test/screenshots/avatars')
 
 /// Null without an image file, so the avatar falls back to initials.
 String? _avatar(String mediaId) =>
-    _avatarFile(mediaId) == null ? null : 'mxc://example.com/$mediaId';
+    _mediaFile(mediaId) == null ? null : 'mxc://example.com/$mediaId';
 
 const _names = {
   _me: 'Alex',
@@ -61,13 +63,62 @@ Map<String, dynamic> _member(String userId) => {
   },
 };
 
-Map<String, dynamic> _text(String sender, String body, int h, int m) => {
-  'type': 'm.room.message',
+Map<String, dynamic> _event(
+  String sender,
+  Map<String, dynamic> content,
+  int h,
+  int m, {
+  String type = 'm.room.message',
+  String? id,
+}) => {
+  'type': type,
   'sender': sender,
-  'event_id': '\$screenshot${_eventId++}',
+  'event_id': id ?? '\$screenshot${_eventId++}',
   'origin_server_ts': _today(h, m),
-  'content': {'msgtype': 'm.text', 'body': body},
+  'content': content,
 };
+
+Map<String, dynamic> _text(
+  String sender,
+  String body,
+  int h,
+  int m, {
+  String? id,
+  String? replyTo,
+}) => _event(
+  sender,
+  {
+    'msgtype': 'm.text',
+    'body': body,
+    if (replyTo != null)
+      'm.relates_to': {
+        'm.in_reply_to': {'event_id': replyTo},
+      },
+  },
+  h,
+  m,
+  id: id,
+);
+
+Map<String, dynamic> _reaction(
+  String sender,
+  String eventId,
+  String key,
+  int h,
+  int m,
+) => _event(
+  sender,
+  {
+    'm.relates_to': {
+      'rel_type': 'm.annotation',
+      'event_id': eventId,
+      'key': key,
+    },
+  },
+  7,
+  59,
+  type: 'm.reaction',
+);
 
 Map<String, dynamic> _room({
   String? name,
@@ -77,6 +128,8 @@ Map<String, dynamic> _room({
   int unread = 0,
   int highlight = 0,
   String? tag,
+  bool encrypted = true,
+  List<Map<String, dynamic>> extraState = const [],
 }) => {
   'summary': {
     'm.heroes': members.where((m) => m != _me).toList(),
@@ -95,6 +148,17 @@ Map<String, dynamic> _room({
           'origin_server_ts': _today(0, 0),
           'content': {'name': name},
         },
+      // Messages stay unencrypted in the sync, only the room is marked as
+      // encrypted so the UI looks like it does for real users.
+      if (encrypted)
+        {
+          'type': 'm.room.encryption',
+          'state_key': '',
+          'sender': members.first,
+          'event_id': '\$screenshot${_eventId++}',
+          'origin_server_ts': _today(0, 0),
+          'content': {'algorithm': 'm.megolm.v1.aes-sha2'},
+        },
       if (avatar != null && _avatar(avatar) != null)
         {
           'type': 'm.room.avatar',
@@ -104,9 +168,10 @@ Map<String, dynamic> _room({
           'origin_server_ts': _today(0, 0),
           'content': {'url': _avatar(avatar)},
         },
+      ...extraState,
     ],
   },
-  'timeline': {'events': timeline, 'limited': false, 'prev_batch': 't0'},
+  'timeline': {'events': timeline, 'limited': false},
   'unread_notifications': {
     'notification_count': unread,
     'highlight_count': highlight,
@@ -124,6 +189,73 @@ Map<String, dynamic> _room({
     ],
   },
 };
+
+const _gaming = '!gaming:example.com';
+const _general = '!general:example.com';
+const _turtle = '!turtle:example.com';
+
+/// Space id -> its channels and sub-spaces (room id -> name), in display order.
+const _spaceChildren = {
+  _gaming: {
+    _general: '💬 general',
+    '!announcements:example.com': '📢 announcements',
+    '!lfg:example.com': '🎮 looking-for-group',
+    '!memes:example.com': '🤣 memes',
+    '!aoc7:example.com': 'Age of Civilizations 7',
+    '!retro:example.com': 'Retro Corner',
+  },
+  '!aoc7:example.com': {
+    '!aoc7-strategy:example.com': '🧠 strategy-talk',
+    '!aoc7-multiplayer:example.com': '🏆 multiplayer',
+    '!aoc7-mods:example.com': '🔧 mods',
+  },
+  '!retro:example.com': {
+    '!speedruns:example.com': '🏁 speedruns',
+    '!pixel-art:example.com': '🎨 pixel-art',
+  },
+  _turtle: {},
+};
+
+const _channelUnread = {
+  '!lfg:example.com': 3,
+  '!memes:example.com': 12,
+  '!aoc7-multiplayer:example.com': 2,
+};
+
+/// Marks spaces as such and links their children.
+List<Map<String, dynamic>> _spaceState(String roomId) => [
+  if (_spaceChildren[roomId] case final children?) ...[
+    // Created by Noah, so the own user is no admin.
+    {
+      'type': 'm.room.create',
+      'state_key': '',
+      'sender': '@noah:example.com',
+      'event_id': '\$screenshot${_eventId++}',
+      'origin_server_ts': _today(0, 0),
+      'content': {'type': 'm.space'},
+    },
+    // Without power levels anyone may add rooms to the space.
+    {
+      'type': 'm.room.power_levels',
+      'state_key': '',
+      'sender': '@noah:example.com',
+      'event_id': '\$screenshot${_eventId++}',
+      'origin_server_ts': _today(0, 0),
+      'content': {},
+    },
+    for (final child in children.keys)
+      {
+        'type': 'm.space.child',
+        'state_key': child,
+        'sender': _me,
+        'event_id': '\$screenshot${_eventId++}',
+        'origin_server_ts': _today(0, 0),
+        'content': {
+          'via': ['example.com'],
+        },
+      },
+  ],
+];
 
 /// Replaces [FakeMatrixApi.syncResponse] to show inviting, realistic chats in
 /// store screenshots.
@@ -222,18 +354,155 @@ Map<String, dynamic> screenshotSyncResponse() => {
       '!games:example.com': _room(
         name: 'Board Game Night',
         avatar: 'games',
-        members: [
-          _me,
-          '@noah:example.com',
-          '@emma:example.com',
-          '@liam:example.com',
-        ],
+        members: [_me, '@noah:example.com', '@emma:example.com'],
         timeline: [
+          _text(
+            '@emma:example.com',
+            'Who is in for board game night on Friday?',
+            6,
+            40,
+            id: r'$games_invite',
+          ),
+          _text(_me, 'Count me in!', 6, 42, replyTo: r'$games_invite'),
+          _reaction('@noah:example.com', r'$games_invite', '👍', 6, 41),
+          _event(
+            _me,
+            {
+              'msgtype': 'm.audio',
+              'body': 'Voice message.ogg',
+              'url': 'mxc://example.com/voice',
+              'info': {
+                'mimetype': 'audio/ogg',
+                'duration': 14000,
+                'size': 23000,
+              },
+              'org.matrix.msc1767.audio': {
+                'duration': 14000,
+                'waveform': [
+                  for (var i = 0; i < 40; i++)
+                    (300 + 600 * sin(i * 0.7).abs() * sin(i * 0.23).abs())
+                        .round(),
+                ],
+              },
+              'org.matrix.msc3245.voice': {},
+            },
+            6,
+            43,
+          ),
+          _event(
+            '@emma:example.com',
+            {
+              'msgtype': 'm.image',
+              'body': 'I will bring some snacks',
+              'filename': 'melon.jpg',
+              'url': 'mxc://example.com/melon',
+              'info': {
+                'mimetype': 'image/jpeg',
+                'w': 800,
+                'h': 533,
+                'size': _mediaFile('melon')!.lengthSync(),
+              },
+            },
+            7,
+            5,
+            id: r'$games_snacks',
+          ),
+          _reaction(_me, r'$games_snacks', '😋', 7, 6),
+          _reaction('@noah:example.com', r'$games_snacks', '😋', 7, 6),
           _text(
             '@noah:example.com',
             "Next round is at my place, I'll bring Catan!",
             7,
             15,
+          ),
+        ],
+      ),
+      _gaming: _room(
+        name: 'Gaming Lounge',
+        avatar: 'gaming',
+        members: [_me],
+        timeline: [],
+        encrypted: false,
+        extraState: _spaceState(_gaming),
+      ),
+      _turtle: _room(
+        name: 'Turtle Club',
+        avatar: 'turtle',
+        members: [_me],
+        timeline: [],
+        encrypted: false,
+        extraState: [
+          ..._spaceState(_turtle),
+          // Being its own child hides it from the chat list (rooms in spaces
+          // are hidden) but not from the navigation rail (only nested spaces).
+          {
+            'type': 'm.space.child',
+            'state_key': _turtle,
+            'sender': '@noah:example.com',
+            'event_id': r'$turtle_child',
+            'origin_server_ts': _today(0, 0),
+            'content': {
+              'via': ['example.com'],
+            },
+          },
+        ],
+      ),
+      for (final children in _spaceChildren.values)
+        for (final MapEntry(key: id, value: name) in children.entries)
+          if (id != _general)
+            id: _room(
+              name: name,
+              members: [_me],
+              timeline: [],
+              unread: _channelUnread[id] ?? 0,
+              extraState: _spaceState(id),
+            ),
+      _general: _room(
+        name: '💬 general',
+        avatar: 'gaming',
+        members: [_me, '@noah:example.com', '@emma:example.com'],
+        extraState: [
+          {
+            'type': 'm.room.topic',
+            'state_key': '',
+            'sender': '@noah:example.com',
+            'event_id': r'$general_topic',
+            'origin_server_ts': _today(0, 0),
+            'content': {
+              'topic': 'Patch notes, strategies and late-night lobbies',
+            },
+          },
+        ],
+        timeline: [
+          _text(
+            '@noah:example.com',
+            'Age of Civilizations 7 patch notes are out. Naval trade routes are back!',
+            10,
+            12,
+            id: r'$aoc7_patch',
+          ),
+          _reaction(_me, r'$aoc7_patch', '🎉', 10, 12),
+          _reaction('@emma:example.com', r'$aoc7_patch', '🎉', 10, 12),
+          _text(
+            '@emma:example.com',
+            'Finally! My island empire strategy is so back 😂',
+            10,
+            14,
+          ),
+          _text(_me, "Multiplayer tonight? I'll host the lobby.", 10, 15),
+          _text(
+            '@noah:example.com',
+            "I'm in! But no early rush this time, Alex...",
+            10,
+            16,
+            id: r'$aoc7_rush',
+          ),
+          _reaction('@emma:example.com', r'$aoc7_rush', '😂', 10, 16),
+          _text(
+            '@emma:example.com',
+            "I'm going for a culture victory. You two can fight over the map 🙌",
+            10,
+            18,
           ),
         ],
       ),
@@ -275,16 +544,57 @@ class ScreenshotMatrixApi extends FakeMatrixApi {
       'displayname': _names[_me],
       'avatar_url': _avatar('alex'),
     };
+    // Shows the call button in the chat page.
+    api['GET']!['/client/unstable/org.matrix.msc4143/rtc/transports'] = (_) => {
+      'transports': [
+        {'type': 'm.livekit', 'url': 'https://livekit.example.com'},
+      ],
+    };
   }
 
   @override
   Future<StreamedResponse> send(BaseRequest request) async {
+    final spaceId = RegExp(
+      r'/rooms/([^/]+)/hierarchy$',
+    ).firstMatch(request.url.path)?[1];
+    if (spaceId != null) {
+      final children = _spaceChildren[Uri.decodeComponent(spaceId)] ?? {};
+      return StreamedResponse(
+        Stream.value(
+          utf8.encode(
+            jsonEncode({
+              'rooms': [
+                for (final MapEntry(key: id, value: name) in children.entries)
+                  {
+                    'room_id': id,
+                    'name': name,
+                    'num_joined_members': 42,
+                    'world_readable': false,
+                    'guest_can_join': false,
+                    'join_rule': 'public',
+                    'children_state': [],
+                    if (_spaceChildren.containsKey(id)) 'room_type': 'm.space',
+                  },
+              ],
+            }),
+          ),
+        ),
+        200,
+      );
+    }
+    // The sync already contains the whole history.
+    if (request.url.path.endsWith('/messages')) {
+      return StreamedResponse(
+        Stream.value(utf8.encode('{"chunk":[],"start":"t0"}')),
+        200,
+      );
+    }
     final mediaId = RegExp(
       r'/media/(?:download|thumbnail)/[^/]+/([^/]+)$',
     ).firstMatch(request.url.path)?[1];
     if (mediaId == null) return super.send(request);
 
-    final file = _avatarFile(mediaId);
+    final file = _mediaFile(mediaId);
     if (file == null) {
       return StreamedResponse(
         Stream.value('{"errcode":"M_NOT_FOUND"}'.codeUnits),
