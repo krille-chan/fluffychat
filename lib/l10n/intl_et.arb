@@ -1117,7 +1117,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Tõsta esile",
+    "pin": "PIN-kood",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -2885,5 +2885,6 @@
             }
         }
     },
-    "spoiler": "Spoiler"
+    "spoiler": "Spoiler",
+    "groupNameHint": "Sidrunikeeksi fännklubi"
 }
