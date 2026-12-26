@@ -57,7 +57,7 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
   lk.BaseKeyProvider? _keyProvider;
 
   CallViewModel({required this.room}) : super(CallViewModelState()) {
-    _init();
+    init();
   }
 
   void setFocusedTrack(String trackId) {
@@ -176,7 +176,8 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
     );
   }
 
-  Future<void> _init() async {
+  @protected
+  Future<void> init() async {
     _onCallEncryptionKeysSub = room.client.onCallEncryptionKeys.listen(
       _onCallEncryptionKeys,
     );

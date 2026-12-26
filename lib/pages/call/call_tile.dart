@@ -35,6 +35,11 @@ class CallTile extends StatelessWidget {
     required this.isSpeaking,
   });
 
+  /// Screenshot tests replace this, as video can not be rendered there.
+  @visibleForTesting
+  static Widget Function(lk.VideoTrack track, lk.VideoViewFit fit)
+  videoRenderer = (track, fit) => lk.VideoTrackRenderer(track, fit: fit);
+
   @override
   Widget build(BuildContext context) {
     final video = this.video?.track;
@@ -63,7 +68,7 @@ class CallTile extends StatelessWidget {
           child: Stack(
             children: [
               video != null && !video.muted
-                  ? lk.VideoTrackRenderer(video, fit: fit)
+                  ? videoRenderer(video, fit)
                   : Center(
                       child: Avatar(
                         size: 64,

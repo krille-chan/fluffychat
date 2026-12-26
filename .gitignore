@@ -213,3 +213,9 @@ android/app/src/main/kotlin/chat/fluffy/fluffychat/FcmPushService.kt
 
 # Golden test failure output
 test/**/failures/
+
+# Screenshots copied by fastlane from test/metadata
+ios/fastlane/screenshots/
+macos/fastlane/screenshots/
+android/fastlane/metadata/android/en-US/images/tenInchScreenshots/
+android/fastlane/metadata/android/en-US/images/phoneScreenshots/
