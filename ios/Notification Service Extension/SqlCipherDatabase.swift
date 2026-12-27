@@ -20,7 +20,7 @@ final class SqlCipherDatabase {
     }
 
     static func open(path: String, key: String) throws -> SqlCipherDatabase {
-        let libURL = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Frameworks/sqlcipher.framework/sqlcipher")
+        let libURL = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Frameworks/sqlcipher4.framework/sqlcipher4")
         guard let handle = dlopen(libURL.path, RTLD_NOW) else {
             throw SqlCipherError.libraryNotLoaded(dlerror().map { String(cString: $0) } ?? "unknown dlopen error")
         }
