@@ -19,6 +19,16 @@ class NotificationService: UNNotificationServiceExtension {
         withContentHandler contentHandler:
             @escaping (UNNotificationContent) -> Void
     ) {
+        UNUserNotificationCenter.current().getDeliveredNotifications { delivered in
+            self.handle(request, delivered: delivered, contentHandler: contentHandler)
+        }
+    }
+
+    private func handle(
+        _ request: UNNotificationRequest,
+        delivered: [UNNotification],
+        contentHandler: @escaping (UNNotificationContent) -> Void
+    ) {
         self.contentHandler = contentHandler
         bestAttemptContent =
             (request.content.mutableCopy() as? UNMutableNotificationContent)
@@ -30,29 +40,35 @@ class NotificationService: UNNotificationServiceExtension {
         os_log("[FluffyChatPushHelper] New message received")
 
 
-        var unread: Int?
-        if let countsJson = bestAttemptContent.userInfo["counts"] as? String,
-            let counts = try? JSONDecoder().decode(
-                NotificationCounts.self,
-                from: countsJson.data(using: .utf8)!
-            )
-        {
-            unread = counts.unread
-        }
-        if let unread = unread {
-            bestAttemptContent.badge = NSNumber(integerLiteral: unread)
-        }
+        let counts = (bestAttemptContent.userInfo["counts"] as? String)
+            .flatMap { try? JSONDecoder().decode(NotificationCounts.self, from: Data($0.utf8)) }
+        let unread = counts?.unread
+        let pushClientName = (bestAttemptContent.userInfo["devices"] as? String)
+            .flatMap { try? JSONDecoder().decode([NotificationDevice].self, from: Data($0.utf8)) }?
+            .first?.data.client_name
 
         // Check if notification contains room ID and event ID:
         guard let roomId = bestAttemptContent.userInfo["room_id"] as? String,
             let eventId = bestAttemptContent.userInfo["event_id"] as? String
         else {
             os_log("[FluffyChatPushHelper] Room ID or Event ID is missing!")
+            var read: [UNNotification] = []
+            if let counts = counts, (counts.unread ?? 0) == 0, let clientName = pushClientName {
+                read = delivered.filter {
+                    $0.request.content.threadIdentifier.hasPrefix("\(clientName)_")
+                }
+                UNUserNotificationCenter.current().removeDeliveredNotifications(
+                    withIdentifiers: read.map { $0.request.identifier }
+                )
+            }
             let emptyContent = UNMutableNotificationContent()
-            emptyContent.badge = bestAttemptContent.badge
+            emptyContent.badge = NSNumber(value: delivered.count - read.count)
             contentHandler(emptyContent)
             return
         }
+
+        let isReplacement = delivered.contains { $0.request.identifier == request.identifier }
+        bestAttemptContent.badge = NSNumber(value: delivered.count + (isReplacement ? 0 : 1))
 
         // Set thread identifier and fallback body:
         bestAttemptContent.body = String(
@@ -67,14 +83,7 @@ class NotificationService: UNNotificationServiceExtension {
         )
 
         // Fetch the client_name:
-        guard
-            let devicesJson = bestAttemptContent.userInfo["devices"] as? String,
-            let devices = try? JSONDecoder().decode(
-                [NotificationDevice].self,
-                from: devicesJson.data(using: .utf8)!
-            ),
-            let clientName = devices.first?.data.client_name
-        else {
+        guard let clientName = pushClientName else {
             bestAttemptContent.userInfo["error"] = "No client_name found in Push Notification!"
             contentHandler(bestAttemptContent)
             return
