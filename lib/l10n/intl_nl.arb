@@ -1914,7 +1914,7 @@
         "placeholders": {}
     },
     "invalidInput": "Ongeldige invoer!",
-    "wrongPinEntered": "Verkeerde pin ingevoerd! Probeer het nog eens over {seconds} seconden...",
+    "wrongPinEntered": "Verkeerde pincode ingevoerd! Probeer het nog eens over {seconds} seconden...",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -2873,5 +2873,6 @@
             }
         }
     },
-    "newGroup": "Nieuwe groep"
+    "newGroup": "Nieuwe groep",
+    "groupNameHint": "Cupcake fanclub"
 }
