@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dI4(){return new B.MS(A.dz("de"))},
+dHO(){return new B.MS(A.dz("de"))},
 MS:function MS(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -751,7 +751,7 @@ A(d,e){return this.gbu(this).$1(e)},
 v(d,e){return this.gbr(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.MS,C.aW)})()
-A.eb(b.typeUniverse,JSON.parse('{"MS":{"aW":[]}}'))
+A.ea(b.typeUniverse,JSON.parse('{"MS":{"aW":[]}}'))
 var y={b:"Die App versucht nun, deine Sitzung aus der Sicherung wiederherzustellen. Bitte melde diesen Fehler an die Entwickler unter "}};
-(a=>{a["jqRG0t6J03BjEdUpuaISZf17f1I="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["xC17AS/9DRpheui9qBDs4rTYqIw="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_295.part.js.map

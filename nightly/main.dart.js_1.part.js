@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dIR(d){return new A.G4(B.dz(d))},
-dIS(){return new A.ND(B.dz("zh_Hant"))},
+dIA(d){return new A.G4(B.dz(d))},
+dIB(){return new A.ND(B.dz("zh_Hant"))},
 G4:function G4(d){this.a=d},
 ND:function ND(d){this.a=d}},C
 B=c[0]
@@ -1312,6 +1312,6 @@ A(d,e){return this.gbu(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(A.G4,C.aW)
 y(A.ND,A.G4)})()
-B.eb(b.typeUniverse,JSON.parse('{"G4":{"aW":[]},"ND":{"aW":[]}}'))};
-(a=>{a["oqNydxjkRIW1pfB3jDu4r6wnhw4="]=a.current})($__dart_deferred_initializers__);
+B.ea(b.typeUniverse,JSON.parse('{"G4":{"aW":[]},"ND":{"aW":[]}}'))};
+(a=>{a["dIeZdz0v9yZEJNt10a6onwzUrII="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_1.part.js.map
