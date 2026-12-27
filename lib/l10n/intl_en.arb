@@ -2864,5 +2864,7 @@
     },
     "newGroup": "New group",
     "spoiler": "Spoiler",
-    "groupNameHint": "Cupcake fan club"
+    "groupNameHint": "Cupcake fan club",
+    "openPrivacyPolicyTitle": "FluffyChat privacy policy",
+    "openPrivacyPolicyDescription": "Do you want to open the FluffyChat privacy policy in your web browser?"
 }
