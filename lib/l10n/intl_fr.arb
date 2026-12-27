@@ -1118,7 +1118,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Épingler",
+    "pin": "Code PIN",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1970,7 +1970,7 @@
     "usersMustKnock": "Les utilisateurs/trices doivent frapper",
     "noOneCanJoin": "Personne ne peut rejoindre",
     "knock": "Frapper à la porte",
-    "appLockDescription": "Verrouiller l’application avec un code PIN lorsqu’elle n’est pas utilisée",
+    "appLockDescription": "Verrouiller l’application avec un PIN lorsqu’elle n’est pas utilisée",
     "globalChatId": "Identifiant global de la discussion",
     "accessAndVisibility": "Accès et visibilité",
     "accessAndVisibilityDescription": "Qui est autorisé à rejoindre cette discussion et comment la discussion peut être découverte.",
