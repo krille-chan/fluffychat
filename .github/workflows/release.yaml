@@ -304,8 +304,8 @@ jobs:
           FASTLANE_XCODEBUILD_SETTINGS_TIMEOUT: 120
         run: |
           if [[ $GITHUB_REF_NAME == rc* ]]; then
-            fastlane rc internal_only:true
+            fastlane rc
           else
-            fastlane rc # Use `fastlane release` once macOS goes to production
+            fastlane release
           fi
         working-directory: macos
