@@ -45,11 +45,18 @@ extension NotificationResponseJson on NotificationResponse {
   }
 }
 
+/// Waits until a background notification action has released the database.
 Future<void> waitForPushIsolateDone() async {
-  if (IsolateNameServer.lookupPortByName(AppConfig.pushIsolatePortName) !=
+  if (IsolateNameServer.lookupPortByName(AppConfig.pushIsolatePortName) ==
       null) {
-    Logs().i('Wait for Push Isolate to be done...');
-    await Future.delayed(const Duration(milliseconds: 300));
+    return;
+  }
+  Logs().i('Wait for Push Isolate to be done...');
+  final deadline = DateTime.now().add(const Duration(seconds: 30));
+  while (IsolateNameServer.lookupPortByName(AppConfig.pushIsolatePortName) !=
+          null &&
+      DateTime.now().isBefore(deadline)) {
+    await Future.delayed(const Duration(milliseconds: 100));
   }
 }
 
@@ -75,33 +82,38 @@ Future<void> notificationTapBackground(
     AppConfig.pushIsolatePortName,
   );
 
-  if (!_vodInitialized) {
-    await vod.init();
-    _vodInitialized = true;
-  }
-  final store = await AppSettings.init();
-
-  final payload = FluffyChatPushPayload.fromString(
-    notificationResponse.payload ?? '',
-  );
-  final clientName = payload.clientName;
-  final client = clientName == null
-      ? (await ClientManager.getClients(store: store, initialize: false)).first
-      : (await ClientManager.createClient(clientName, store));
-  await client.abortSync();
-  await client.init(
-    waitForFirstSync: false,
-    waitUntilLoadCompletedLoaded: false,
-  );
-
-  if (!client.isLogged()) {
-    throw Exception('Notification tab in background but not logged in!');
-  }
+  Client? client;
   try {
+    if (!_vodInitialized) {
+      await vod.init();
+      _vodInitialized = true;
+    }
+    final store = await AppSettings.init();
+
+    final payload = FluffyChatPushPayload.fromString(
+      notificationResponse.payload ?? '',
+    );
+    final clientName = payload.clientName;
+    client = clientName == null
+        ? (await ClientManager.getClients(
+            store: store,
+            initialize: false,
+          )).first
+        : (await ClientManager.createClient(clientName, store));
+    await client.abortSync();
+    await client.init(
+      waitForFirstSync: false,
+      waitUntilLoadCompletedLoaded: false,
+    );
+
+    if (!client.isLogged()) {
+      throw Exception('Notification tab in background but not logged in!');
+    }
     await notificationTap(notificationResponse, clients: [client]);
   } finally {
-    await client.dispose(closeDatabase: false);
-    pushIsolateReceivePort.sendPort.send('DONE');
+    // Close the database so the main isolate can safely open it afterwards.
+    await client?.dispose(closeDatabase: true);
+    pushIsolateReceivePort.close();
     IsolateNameServer.removePortNameMapping(AppConfig.pushIsolatePortName);
   }
   return;
