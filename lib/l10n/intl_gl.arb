@@ -1117,7 +1117,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Fixar",
+    "pin": "PIN",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1137,7 +1137,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "Escribe o teu pin",
+    "pleaseEnterYourPin": "Escribe o teu PIN",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
@@ -2882,5 +2882,6 @@
             }
         }
     },
-    "spoiler": "Espóiler"
+    "spoiler": "Espóiler",
+    "groupNameHint": "Adoradoras de madalenas"
 }
