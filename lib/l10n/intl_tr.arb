@@ -1993,7 +1993,7 @@
     "searchForUsers": "@kullanıcıları ara...",
     "commandHint_ignore": "Verilen matrix kimliğini görmezden gel",
     "commandHint_unignore": "Verilen matrix kimliğini görmezden gelmeyi iptal et",
-    "appLockDescription": "Kullanılmadığında PIN kodu ile uygulamayı kilitle",
+    "appLockDescription": "PIN ile kullanılmıyorsa uygulamayı kilitle",
     "globalChatId": "Genel sohbet kimliği",
     "accessAndVisibility": "Erişim ve görünürlük",
     "accessAndVisibilityDescription": "Bu sohbete kimlerin katılmasına izin verilir ve sohbet nasıl keşfedilebilir.",
@@ -2846,5 +2846,25 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} bir anket başlattı",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} bir ankette oy kullandı",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Ekle",
+    "newGroup": "Yeni grup"
 }
