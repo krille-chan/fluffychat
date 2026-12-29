@@ -193,7 +193,7 @@ class BackgroundPush {
     if (deviceAppId.length > 64) {
       deviceAppId = deviceAppId.substring(0, 64);
     }
-    final thisAppId = deviceAppId;
+    const thisAppId = AppConfig.pushNotificationsAppId;
     if (gatewayUrl == null || token == null) {
       Logs().w('[Push] Missing required push credentials');
       return;
@@ -222,10 +222,9 @@ class BackgroundPush {
 
     final legacyPushers = pushers.where(
       (pusher) =>
-          pusher.appId == thisAppId || // To migrate older app-id format:
-          ((pusher.appId == 'chat.fluffy.fluffychat.data_message' ||
-                  pusher.appId == 'chat.fluffy.fluffychat') &&
-              pusher.pushkey == token),
+          pusher.pushkey == token ||
+          // To migrate the older per-device app-id format:
+          pusher.appId == deviceAppId,
     );
     for (final pusher in legacyPushers) {
       try {
