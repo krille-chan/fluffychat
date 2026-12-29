@@ -2864,5 +2864,8 @@
     },
     "newGroup": "New group",
     "spoiler": "Spoiler",
-    "groupNameHint": "Cupcake fan club"
+    "groupNameHint": "Cupcake fan club",
+    "minimizeToTray": "Minimize to system tray",
+    "minimizeToTrayDescription": "Keep running in the background when the window is closed, so you continue to receive notifications.",
+    "quit": "Quit"
 }

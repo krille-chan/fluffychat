@@ -10,6 +10,7 @@ import 'package:fluffychat/pages/settings_notifications/push_rule_extensions.dar
 import 'package:fluffychat/utils/notifications/background_push.dart';
 import 'package:fluffychat/utils/notifications/push_helper.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:fluffychat/widgets/desktop_tray.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:fluffychat/widgets/settings_switch_list_tile.dart';
 import 'package:flutter/foundation.dart';
@@ -74,6 +75,13 @@ class SettingsNotificationsView extends StatelessWidget {
                     SettingsSwitchListTile.adaptive(
                       title: L10n.of(context).playSoundOnNotification,
                       setting: AppSettings.webNotificationSound,
+                    ),
+                  if (PlatformInfos.isDesktop)
+                    SettingsSwitchListTile.adaptive(
+                      title: L10n.of(context).minimizeToTray,
+                      subtitle: L10n.of(context).minimizeToTrayDescription,
+                      setting: AppSettings.minimizeToTray,
+                      onChanged: DesktopTray.setEnabled,
                     ),
                   if (pushRules != null)
                     for (final category in pushCategories) ...[

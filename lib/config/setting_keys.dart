@@ -84,7 +84,8 @@ enum AppSettings<T> {
   checkForUpdates<bool>('chat.fluffy.check_for_updates', true),
   lastUpdateCheckDate<String>('chat.fluffy.last_update_check_date', ''),
   fallbackLiveKitInstance<String>('chat.fluffy.fallback_live_kit_instance', ''),
-  roomCreationMaxInvite<int>('chat.fluffy.room_creation_max_invite', 10);
+  roomCreationMaxInvite<int>('chat.fluffy.room_creation_max_invite', 10),
+  minimizeToTray<bool>('chat.fluffy.minimize_to_tray', true);
 
   final String key;
   final T _defaultValue;
