@@ -99,6 +99,8 @@ parts:
       cp -r build/linux/*/release/bundle/* $CRAFT_PART_INSTALL/bin/
     build-packages:
       - libsecret-1-dev
+      - libx11-dev
+      - libxi-dev
       - libjsoncpp-dev
       - libssl-dev
       - curl

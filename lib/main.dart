@@ -23,6 +23,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:universal_html/universal_html.dart' as web;
+import 'package:window_manager/window_manager.dart';
 
 import 'config/setting_keys.dart';
 import 'widgets/fluffy_chat_app.dart';
@@ -132,6 +133,8 @@ Future<void> startGui(List<Client> clients, SharedPreferences store) async {
       Logs().d('Unable to read PIN from Secure storage', e, s);
     }
   }
+
+  if (PlatformInfos.isDesktop) await windowManager.ensureInitialized();
 
   if (PlatformInfos.isLinux || PlatformInfos.isWindows) {
     try {
