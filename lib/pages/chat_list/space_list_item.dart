@@ -7,6 +7,7 @@ import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_list/active_call_indicator.dart';
 import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/utils/string_color.dart';
 import 'package:fluffychat/widgets/avatar.dart';
@@ -42,7 +43,7 @@ class SpaceListItem extends StatelessWidget {
     final displayname =
         item.name ??
         item.canonicalAlias ??
-        joinedRoom?.getLocalizedDisplayname() ??
+        joinedRoom?.localDisplayname() ??
         L10n.of(context).emptyChat;
     final avatarUrl = item.avatarUrl ?? joinedRoom?.avatar;
     if (joinedRoom?.membership == Membership.leave) {

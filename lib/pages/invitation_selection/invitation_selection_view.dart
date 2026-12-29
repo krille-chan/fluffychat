@@ -5,6 +5,7 @@
 
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/invitation_selection/invitation_selection.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:fluffychat/widgets/matrix.dart';
@@ -102,11 +103,10 @@ class InvitationSelectionView extends StatelessWidget {
                               onTap: () => controller.inviteAction(
                                 context,
                                 controller.foundProfiles[i].userId,
-                                controller.foundProfiles[i].displayName ??
-                                    controller
-                                        .foundProfiles[i]
-                                        .userId
-                                        .localpart,
+                                LocalUserNames.instance.displayNameForProfile(
+                                  Matrix.of(context).client,
+                                  controller.foundProfiles[i],
+                                ),
                               ),
                             ),
                       )
@@ -130,17 +130,14 @@ class InvitationSelectionView extends StatelessWidget {
                                   user: contacts[i],
                                   profile: Profile(
                                     avatarUrl: contacts[i].avatarUrl,
-                                    displayName:
-                                        contacts[i].displayName ??
-                                        contacts[i].id.localpart,
+                                    displayName: contacts[i].localDisplayname(),
                                     userId: contacts[i].id,
                                   ),
                                   membership: participants[contacts[i].id],
                                   onTap: () => controller.inviteAction(
                                     context,
                                     contacts[i].id,
-                                    contacts[i].displayName ??
-                                        contacts[i].id.localpart,
+                                    contacts[i].localDisplayname(),
                                   ),
                                 ),
                           );
@@ -176,12 +173,21 @@ class _InviteContactListTile extends StatelessWidget {
     return ListTile(
       leading: Avatar(
         mxContent: profile.avatarUrl,
-        name: profile.displayName,
+        name:
+            user?.localDisplayname() ??
+            LocalUserNames.instance.displayNameForProfile(
+              Matrix.of(context).client,
+              profile,
+            ),
         presenceUserId: profile.userId,
         onTap: () => UserDialog.show(context: context, profile: profile),
       ),
       title: Text(
-        profile.displayName ?? profile.userId.localpart,
+        user?.localDisplayname() ??
+            LocalUserNames.instance.displayNameForProfile(
+              Matrix.of(context).client,
+              profile,
+            ),
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
       ),

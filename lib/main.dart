@@ -11,6 +11,7 @@ import 'package:collection/collection.dart';
 import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/utils/client_manager.dart';
 import 'package:fluffychat/utils/error_reporter.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/notifications/background_push.dart';
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
@@ -86,6 +87,7 @@ void main(List<String> args) => runZonedGuarded(() async {
     await ForegroundServices.startService('background_push');
 
     final clients = await ClientManager.getClients(store: store);
+    await LocalUserNames.instance.initialize();
 
     // Do not send online presences when app is in background fetch mode.
     for (final client in clients) {
@@ -105,6 +107,7 @@ void main(List<String> args) => runZonedGuarded(() async {
   }
 
   final clients = await ClientManager.getClients(store: store);
+  await LocalUserNames.instance.initialize();
 
   // Started in foreground mode.
   Logs().i(

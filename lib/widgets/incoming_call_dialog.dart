@@ -6,6 +6,7 @@
 import 'dart:async';
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/pulsating_widget.dart';
@@ -70,7 +71,7 @@ class _IncomingCallDialogState extends State<IncomingCallDialog> {
 
   @override
   Widget build(BuildContext context) {
-    final displayname = widget.event.room.getLocalizedDisplayname();
+    final displayname = widget.event.room.localDisplayname();
     final avatar = widget.event.room.avatar;
     final theme = Theme.of(context);
     return AlertDialog(

@@ -7,6 +7,7 @@ import 'dart:async';
 
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/invitation_selection/invitation_selection_view.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:material_ui/material_ui.dart';
@@ -47,8 +48,8 @@ class InvitationSelectionController extends State<InvitationSelection> {
         .map((r) => r.unsafeGetUserFromMemoryOrFallback(r.directChatMatrixID!))
         .toList();
     contacts.sort(
-      (a, b) => a.calcDisplayname().toLowerCase().compareTo(
-        b.calcDisplayname().toLowerCase(),
+      (a, b) => a.localDisplayname().toLowerCase().compareTo(
+        b.localDisplayname().toLowerCase(),
       ),
     );
     return contacts;

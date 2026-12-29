@@ -11,6 +11,7 @@ import 'package:fluffychat/config/routes.dart';
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/app_lock.dart';
 import 'package:fluffychat/widgets/layouts/call_overlay.dart';
 import 'package:fluffychat/widgets/theme_builder.dart';
@@ -47,6 +48,7 @@ class FluffyChatApp extends StatelessWidget {
   // the current path.
   static final GoRouter router = GoRouter(
     routes: AppRoutes.routes,
+    refreshListenable: LocalUserNames.instance,
     debugLogDiagnostics: true,
     redirect: (context, state) {
       // Workaround for content sharings passed to go router:
@@ -116,8 +118,14 @@ class FluffyChatApp extends StatelessWidget {
           child: Matrix(
             clients: clients,
             store: store,
-            child: CallOverlay(
-              child: testWidget ?? child ?? const SizedBox.shrink(),
+            child: ListenableBuilder(
+              listenable: LocalUserNames.instance,
+              builder: (context, _) => CallOverlay(
+                child: KeyedSubtree(
+                  key: ValueKey(LocalUserNames.instance.revision),
+                  child: testWidget ?? child ?? const SizedBox.shrink(),
+                ),
+              ),
             ),
           ),
         ),

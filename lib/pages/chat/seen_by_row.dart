@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/config/themes.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/room_status_extension.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/matrix.dart';
@@ -63,7 +64,7 @@ class SeenByRow extends StatelessWidget {
                     .map(
                       (user) => Avatar(
                         mxContent: user.avatarUrl,
-                        name: user.calcDisplayname(),
+                        name: user.localDisplayname(),
                         size: 16,
                       ),
                     ),

@@ -6,6 +6,7 @@
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat/utd_dialog.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:flutter/gestures.dart';
@@ -64,7 +65,7 @@ class StateMessage extends StatelessWidget {
                                   padding: const EdgeInsets.only(right: 4.0),
                                   child: Avatar(
                                     name: event.senderFromMemoryOrFallback
-                                        .calcDisplayname(),
+                                        .localDisplayname(),
                                     size: 14,
                                     mxContent: event
                                         .senderFromMemoryOrFallback

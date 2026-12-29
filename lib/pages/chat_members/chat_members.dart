@@ -5,6 +5,7 @@
 
 import 'dart:async';
 
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 
@@ -52,7 +53,7 @@ class ChatMembersController extends State<ChatMembersPage> {
           members
               ?.where(
                 (user) =>
-                    user.displayName?.toLowerCase().contains(filter) ??
+                    user.localDisplayname().toLowerCase().contains(filter) ||
                     user.id.toLowerCase().contains(filter),
               )
               .toList()

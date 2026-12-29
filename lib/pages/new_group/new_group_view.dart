@@ -7,9 +7,11 @@ import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/new_group/new_group.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
+import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart' show CreateRoomPreset;
@@ -80,7 +82,7 @@ class NewGroupView extends StatelessWidget {
                       padding: const EdgeInsets.all(8.0),
                       child: Text(
                         L10n.of(context).willBeCreatedInSpace(
-                          space.getLocalizedDisplayname(
+                          space.localDisplayname(
                             MatrixLocals(L10n.of(context)),
                           ),
                         ),
@@ -190,7 +192,10 @@ class NewGroupView extends StatelessWidget {
                 separatorBuilder: (_, _) => const SizedBox(width: 8),
                 itemBuilder: (context, i) {
                   final profile = controller.selectedUsers[i];
-                  final name = profile.displayName ?? profile.userId.localpart;
+                  final name = LocalUserNames.instance.displayNameForProfile(
+                    Matrix.of(context).client,
+                    profile,
+                  );
                   return FilterChip(
                     avatar: Avatar(
                       name: name,
@@ -211,10 +216,13 @@ class NewGroupView extends StatelessWidget {
               itemBuilder: (context, i) {
                 final profile = controller.foundUsers[i];
                 final isSelected = controller.selectedUsers.contains(profile);
-                if (!'${profile.displayName ?? ''}${profile.userId}'
-                    .trim()
-                    .toLowerCase()
-                    .contains(filter)) {
+                final name = LocalUserNames.instance.displayNameForProfile(
+                  Matrix.of(context).client,
+                  profile,
+                );
+                if (!'$name${profile.userId}'.trim().toLowerCase().contains(
+                  filter,
+                )) {
                   return const SizedBox.shrink();
                 }
 
@@ -230,15 +238,8 @@ class NewGroupView extends StatelessWidget {
                       ? 1.5
                       : 1.0,
                   controlAffinity: ListTileControlAffinity.trailing,
-                  secondary: Avatar(
-                    name: profile.displayName ?? profile.userId.localpart,
-                    mxContent: profile.avatarUrl,
-                  ),
-                  title: Text(
-                    profile.displayName ?? profile.userId.localpart,
-                    maxLines: 1,
-                    overflow: .ellipsis,
-                  ),
+                  secondary: Avatar(name: name, mxContent: profile.avatarUrl),
+                  title: Text(name, maxLines: 1, overflow: .ellipsis),
                   subtitle: Text(
                     profile.userId,
                     maxLines: 1,

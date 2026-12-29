@@ -7,6 +7,7 @@ import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/utils/date_time_extension.dart';
 import 'package:fluffychat/utils/fluffy_share.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
 import 'package:fluffychat/widgets/avatar.dart';
@@ -46,7 +47,10 @@ class UserDialog extends StatelessWidget {
   Widget build(BuildContext context) {
     final client = Matrix.of(context).client;
     final directChatRoomId = client.getDirectChatFromUserId(profile.userId);
-    final displayname = profile.displayName ?? profile.userId.localpart;
+    final displayname = LocalUserNames.instance.displayNameForProfile(
+      client,
+      profile,
+    );
     var copied = false;
     final theme = Theme.of(context);
     final avatar = profile.avatarUrl;

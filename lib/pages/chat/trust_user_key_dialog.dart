@@ -6,6 +6,7 @@
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/key_verification/key_verification_dialog.dart';
 import 'package:fluffychat/utils/beautify_string_extension.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/dialog_text_field.dart';
 import 'package:fluffychat/widgets/avatar.dart';
@@ -70,14 +71,14 @@ Future<bool> showTrustUserInRoomDialog(BuildContext context, Room room) async {
                   Row(
                     children: [
                       Avatar(
-                        name: user.calcDisplayname(),
+                        name: user.localDisplayname(),
                         mxContent: user.avatarUrl,
                         size: 14,
                       ),
                       const SizedBox(width: 4),
                       Expanded(
                         child: Text(
-                          user.calcDisplayname(),
+                          user.localDisplayname(),
                           style: theme.textTheme.labelSmall,
                           maxLines: 1,
                           textAlign: TextAlign.start,

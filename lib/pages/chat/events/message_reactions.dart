@@ -6,6 +6,7 @@
 import 'package:collection/collection.dart' show IterableExtension;
 import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/matrix.dart';
@@ -214,11 +215,11 @@ class _AdaptableReactorsDialog extends StatelessWidget {
             Chip(
               avatar: Avatar(
                 mxContent: reactor.avatarUrl,
-                name: reactor.displayName,
+                name: reactor.localDisplayname(),
                 client: client,
                 presenceUserId: reactor.stateKey,
               ),
-              label: Text(reactor.calcDisplayname()),
+              label: Text(reactor.localDisplayname()),
             ),
         ],
       ),

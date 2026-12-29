@@ -5,6 +5,7 @@
 
 import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/mxc_image_viewer.dart';
 import 'package:material_ui/material_ui.dart';
@@ -22,7 +23,7 @@ class ChatInvitePreview extends StatelessWidget {
     );
     final sender = room
         .unsafeGetUserFromMemoryOrFallback(inviteState.senderId)
-        .calcDisplayname();
+        .localDisplayname();
     final nameOrAlias = room.name.isNotEmpty
         ? room.name
         : room.canonicalAlias.isNotEmpty
@@ -42,7 +43,7 @@ class ChatInvitePreview extends StatelessWidget {
           children: [
             Avatar(
               mxContent: roomAvatar,
-              name: room.getLocalizedDisplayname(),
+              name: room.localDisplayname(),
               size: Avatar.defaultSize * 2.5,
               onTap: roomAvatar != null
                   ? () => showDialog(

@@ -10,6 +10,7 @@ import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat/events/poll.dart';
 import 'package:fluffychat/pages/chat/events/video_player.dart';
 import 'package:fluffychat/pages/image_viewer/image_viewer.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 
@@ -225,8 +226,8 @@ class MessageContent extends StatelessWidget {
           builder: (context, snapshot) {
             return _ButtonContent(
               label: L10n.of(context).startedACall(
-                snapshot.data?.calcDisplayname() ??
-                    event.senderFromMemoryOrFallback.calcDisplayname(),
+                snapshot.data?.localDisplayname() ??
+                    event.senderFromMemoryOrFallback.localDisplayname(),
               ),
               icon: '📞',
               textColor: buttonTextColor,
@@ -241,8 +242,8 @@ class MessageContent extends StatelessWidget {
           builder: (context, snapshot) {
             return _ButtonContent(
               label: L10n.of(context).userSentUnknownEvent(
-                snapshot.data?.calcDisplayname() ??
-                    event.senderFromMemoryOrFallback.calcDisplayname(),
+                snapshot.data?.localDisplayname() ??
+                    event.senderFromMemoryOrFallback.localDisplayname(),
                 event.type,
               ),
               icon: 'ℹ️',
@@ -277,7 +278,7 @@ class RedactionWidget extends StatelessWidget {
       builder: (context, snapshot) {
         final reason = event.redactedBecause?.content.tryGet<String>('reason');
         final redactedBy =
-            snapshot.data?.calcDisplayname() ??
+            snapshot.data?.localDisplayname() ??
             event.redactedBecause?.senderId.localpart ??
             L10n.of(context).user;
         return _ButtonContent(

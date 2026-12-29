@@ -757,6 +757,26 @@
         "type": "String",
         "placeholders": {}
     },
+    "setLocalName": "Set local name",
+    "@setLocalName": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "localName": "Name",
+    "@localName": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "clearLocalName": "Clear local name",
+    "@clearLocalName": {
+        "type": "String",
+        "placeholders": {}
+    },
+    "localNameUnavailable": "Local names are unavailable",
+    "@localNameUnavailable": {
+        "type": "String",
+        "placeholders": {}
+    },
     "editRoomAliases": "Edit room aliases",
     "@editRoomAliases": {
         "type": "String",

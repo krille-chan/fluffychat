@@ -8,6 +8,7 @@ import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_encryption_settings/chat_encryption_settings.dart';
 import 'package:fluffychat/utils/beautify_string_extension.dart';
 import 'package:fluffychat/utils/date_time_extension.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/layouts/max_width_body.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -118,7 +119,7 @@ class ChatEncryptionSettingsView extends StatelessWidget {
                                   children: [
                                     Expanded(
                                       child: Text(
-                                        user.calcDisplayname(),
+                                        user.localDisplayname(),
                                         maxLines: 1,
                                         overflow: .ellipsis,
                                       ),

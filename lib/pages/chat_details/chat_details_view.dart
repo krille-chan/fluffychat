@@ -8,6 +8,7 @@ import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_details/chat_details.dart';
 import 'package:fluffychat/pages/chat_details/participant_list_item.dart';
 import 'package:fluffychat/pages/settings/settings.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:fluffychat/utils/verified_room_extension.dart';
@@ -75,7 +76,7 @@ class ChatDetailsView extends StatelessWidget {
             (room.summary.mJoinedMemberCount ?? 0);
         final canRequestMoreMembers = members.length < actualMembersCount;
         final iconColor = theme.textTheme.bodyLarge!.color;
-        final displayname = room.getLocalizedDisplayname(
+        final displayname = room.localDisplayname(
           MatrixLocals(L10n.of(context)),
         );
         return Scaffold(
@@ -304,6 +305,13 @@ class ChatDetailsView extends StatelessWidget {
                                   ),
                                   label: L10n.of(context).unmuteChat,
                                   icon: Icons.notifications_off_outlined,
+                                ),
+                              if (room.isDirectChat &&
+                                  room.directChatMatrixID != null)
+                                _MainChatDetailsButton(
+                                  onPressed: controller.setLocalNameAction,
+                                  label: L10n.of(context).localName,
+                                  icon: Icons.badge_outlined,
                                 ),
                             ],
                           ),

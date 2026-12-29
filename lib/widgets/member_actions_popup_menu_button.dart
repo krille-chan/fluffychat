@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/permission_slider_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
@@ -22,7 +23,7 @@ Future<void> showMemberActionsPopupMenu({
   final l10n = L10n.of(context);
   final scaffoldMessenger = ScaffoldMessenger.of(context);
   final theme = Theme.of(context);
-  final displayname = user.calcDisplayname();
+  final displayname = user.localDisplayname();
   final isMe = user.room.client.userID == user.id;
 
   final overlay = Overlay.of(context).context.findRenderObject() as RenderBox;
@@ -63,6 +64,29 @@ Future<void> showMemberActionsPopupMenu({
           ],
         ),
       ),
+      if (!isMe)
+        PopupMenuItem(
+          value: _MemberActions.setLocalName,
+          child: Row(
+            children: [
+              const Icon(Icons.badge_outlined),
+              const SizedBox(width: 18),
+              Text(L10n.of(context).setLocalName),
+            ],
+          ),
+        ),
+      if (LocalUserNames.instance.localNameFor(user.room.client, user.id) !=
+          null)
+        PopupMenuItem(
+          value: _MemberActions.clearLocalName,
+          child: Row(
+            children: [
+              const Icon(Icons.badge_outlined),
+              const SizedBox(width: 18),
+              Text(L10n.of(context).clearLocalName),
+            ],
+          ),
+        ),
       if (onMention != null)
         PopupMenuItem(
           value: _MemberActions.mention,
@@ -218,6 +242,36 @@ Future<void> showMemberActionsPopupMenu({
   if (!context.mounted) return;
 
   switch (action) {
+    case _MemberActions.setLocalName:
+      final localName = await showTextInputDialog(
+        context: context,
+        title: L10n.of(context).setLocalName,
+        message: user.id,
+        initialText: LocalUserNames.instance.localNameFor(
+          user.room.client,
+          user.id,
+        ),
+        okLabel: L10n.of(context).save,
+        cancelLabel: L10n.of(context).cancel,
+      );
+      if (localName == null) return;
+      final saved = await LocalUserNames.instance.setLocalName(
+        client: user.room.client,
+        userId: user.id,
+        name: localName,
+      );
+      if (!saved && context.mounted) {
+        scaffoldMessenger.showSnackBar(
+          SnackBar(content: Text(L10n.of(context).localNameUnavailable)),
+        );
+      }
+      return;
+    case _MemberActions.clearLocalName:
+      await LocalUserNames.instance.clearLocalName(
+        client: user.room.client,
+        userId: user.id,
+      );
+      return;
     case _MemberActions.mention:
       onMention?.call();
       return;
@@ -363,6 +417,8 @@ Future<void> showMemberActionsPopupMenu({
 
 enum _MemberActions {
   info,
+  setLocalName,
+  clearLocalName,
   mention,
   setPowerLevel,
   makeAdmin,

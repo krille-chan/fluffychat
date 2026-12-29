@@ -9,6 +9,7 @@ import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_details/chat_details_view.dart';
 import 'package:fluffychat/pages/settings/settings.dart';
 import 'package:fluffychat/utils/file_selector.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
@@ -48,7 +49,7 @@ class ChatDetailsController extends State<ChatDetails> {
       title: l10n.changeTheNameOfTheGroup,
       okLabel: l10n.ok,
       cancelLabel: l10n.cancel,
-      initialText: room.getLocalizedDisplayname(MatrixLocals(l10n)),
+      initialText: room.localDisplayname(MatrixLocals(l10n)),
     );
     if (input == null) return;
     if (!mounted) return;
@@ -62,6 +63,30 @@ class ChatDetailsController extends State<ChatDetails> {
         SnackBar(content: Text(l10n.displaynameHasBeenChanged)),
       );
     }
+  }
+
+  Future<void> setLocalNameAction() async {
+    final l10n = L10n.of(context);
+    final scaffoldMessenger = ScaffoldMessenger.of(context);
+    final room = Matrix.of(context).client.getRoomById(RoomId(roomId!))!;
+    final userId = room.directChatMatrixID;
+    if (userId == null) return;
+    final input = await showTextInputDialog(
+      context: context,
+      title: l10n.setLocalName,
+      message: userId,
+      okLabel: l10n.save,
+      cancelLabel: l10n.cancel,
+      initialText: LocalUserNames.instance.localNameFor(room.client, userId),
+    );
+    if (input == null) return;
+    final saved = await LocalUserNames.instance.setLocalName(
+      client: room.client,
+      userId: userId,
+      name: input,
+    );
+    if (!saved || !mounted) return;
+    scaffoldMessenger.showSnackBar(SnackBar(content: Text(l10n.setLocalName)));
   }
 
   Future<void> setTopicAction() async {

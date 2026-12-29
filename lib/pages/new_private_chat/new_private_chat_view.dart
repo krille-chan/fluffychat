@@ -7,6 +7,7 @@ import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/new_private_chat/new_private_chat.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:fluffychat/widgets/avatar.dart';
@@ -272,9 +273,11 @@ class NewPrivateChatView extends StatelessWidget {
                             itemCount: result.length,
                             itemBuilder: (context, i) {
                               final contact = result[i];
-                              final displayname =
-                                  contact.displayName ??
-                                  contact.userId.localpart;
+                              final displayname = LocalUserNames.instance
+                                  .displayNameForProfile(
+                                    Matrix.of(context).client,
+                                    contact,
+                                  );
                               return ListTile(
                                 leading: Avatar(
                                   name: displayname,

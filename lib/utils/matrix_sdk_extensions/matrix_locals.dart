@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:matrix/matrix.dart';
 
 /// This is a temporary helper class until there is a proper solution to this with the new system
@@ -187,7 +188,7 @@ class MatrixLocals extends MatrixLocalizations {
   String redactedAnEvent(Event redactedEvent) {
     return l10n.redactedAnEvent(
       redactedEvent.redactedBecause?.senderFromMemoryOrFallback
-              .calcDisplayname() ??
+              .localDisplayname() ??
           l10n.user,
     );
   }
@@ -200,7 +201,7 @@ class MatrixLocals extends MatrixLocalizations {
   @override
   String removedBy(Event redactedEvent) {
     return l10n.redactedBy(
-      redactedEvent.senderFromMemoryOrFallback.calcDisplayname(),
+      redactedEvent.senderFromMemoryOrFallback.localDisplayname(),
     );
   }
 

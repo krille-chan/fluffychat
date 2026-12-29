@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:flutter/widgets.dart';
 import 'package:matrix/matrix.dart';
 
@@ -25,16 +26,16 @@ extension RoomStatusExtension on Room {
       if (typingUsers.first.id != directChatMatrixID) {
         typingText = L10n.of(
           context,
-        ).userIsTyping(typingUsers.first.calcDisplayname());
+        ).userIsTyping(typingUsers.first.localDisplayname());
       }
     } else if (typingUsers.length == 2) {
       typingText = L10n.of(context).userAndUserAreTyping(
-        typingUsers.first.calcDisplayname(),
-        typingUsers[1].calcDisplayname(),
+        typingUsers.first.localDisplayname(),
+        typingUsers[1].localDisplayname(),
       );
     } else if (typingUsers.length > 2) {
       typingText = L10n.of(context).userAndOthersAreTyping(
-        typingUsers.first.calcDisplayname(),
+        typingUsers.first.localDisplayname(),
         (typingUsers.length - 1),
       );
     }

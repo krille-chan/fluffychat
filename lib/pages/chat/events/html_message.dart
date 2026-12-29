@@ -10,6 +10,7 @@ import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/utils/code_highlight_theme.dart';
 import 'package:fluffychat/utils/event_checkbox_extension.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/avatar.dart';
 import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:fluffychat/widgets/mxc_image.dart';
@@ -199,7 +200,7 @@ class HtmlMessage extends StatelessWidget {
             return WidgetSpan(
               child: MatrixPill(
                 key: Key('user_pill_$matrixId'),
-                name: user.calcDisplayname(),
+                name: user.localDisplayname(),
                 avatar: user.avatarUrl,
                 uri: href,
                 outerContext: context,
@@ -214,7 +215,7 @@ class HtmlMessage extends StatelessWidget {
                 : this.room.client.getRoomByAlias(RoomAlias(matrixId));
             return WidgetSpan(
               child: MatrixPill(
-                name: room?.getLocalizedDisplayname() ?? matrixId,
+                name: room?.localDisplayname() ?? matrixId,
                 avatar: room?.avatar,
                 uri: href,
                 outerContext: context,

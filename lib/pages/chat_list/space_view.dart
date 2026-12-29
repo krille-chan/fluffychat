@@ -11,6 +11,7 @@ import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/themes.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_list/space_list_item.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/position_from_build_context.dart';
 import 'package:fluffychat/utils/stream_extension.dart';
@@ -439,7 +440,7 @@ class _SpaceViewState extends State<SpaceView> {
 
     final room = Matrix.of(context).client.getRoomById(RoomId(widget.spaceId));
     final displayname =
-        room?.getLocalizedDisplayname() ?? L10n.of(context).nothingFound;
+        room?.localDisplayname() ?? L10n.of(context).nothingFound;
     const avatarSize = Avatar.defaultSize / 2;
     final isAdmin = room?.canChangeStateEvent(EventTypes.SpaceChild) == true;
     return Scaffold(

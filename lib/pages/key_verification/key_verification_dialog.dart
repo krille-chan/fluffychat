@@ -7,6 +7,7 @@ import 'dart:convert';
 import 'dart:ui';
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:fluffychat/widgets/avatar.dart';
@@ -113,7 +114,7 @@ class KeyVerificationPageState extends State<KeyVerificationDialog> {
           .unsafeGetUserFromMemoryOrFallback(widget.request.userId);
     }
     final displayName =
-        user?.calcDisplayname() ?? widget.request.userId.localpart;
+        user?.localDisplayname() ?? widget.request.userId.localpart;
     var title = Text(L10n.of(context).verifyTitle);
     Widget body;
     final buttons = <Widget>[];

@@ -6,6 +6,7 @@
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/utils/client_download_content_extension.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/utils/notifications/notification_avatar_extension.dart';
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
@@ -59,7 +60,7 @@ Future<void> showLocalNotification(
     }
   }
 
-  final title = event.room.getLocalizedDisplayname(MatrixLocals(l10n));
+  final title = event.room.localDisplayname(MatrixLocals(l10n));
   var body = event.calcLocalizedBody(
     MatrixLocals(l10n),
     plaintextBody: true,
@@ -70,7 +71,7 @@ Future<void> showLocalNotification(
   if (!event.room.isDirectChat) {
     final sender =
         await event.fetchSenderUser() ?? event.senderFromMemoryOrFallback;
-    body = l10n.senderMessage(sender.calcDisplayname(), body);
+    body = l10n.senderMessage(sender.localDisplayname(), body);
   }
   final avatarUrl = event.room.avatar;
 

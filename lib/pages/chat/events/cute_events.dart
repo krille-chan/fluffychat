@@ -7,6 +7,7 @@ import 'dart:math';
 
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 
@@ -71,25 +72,16 @@ class _CuteContentState extends State<CuteContent> {
   }
 
   String? generateLabel(User? user) {
+    final displayname =
+        user?.localDisplayname() ??
+        widget.event.senderFromMemoryOrFallback.localDisplayname();
     switch (widget.event.content['cute_type']) {
       case 'googly_eyes':
-        return L10n.of(context).googlyEyesContent(
-          user?.displayName ??
-              widget.event.senderFromMemoryOrFallback.displayName ??
-              '',
-        );
+        return L10n.of(context).googlyEyesContent(displayname);
       case 'cuddle':
-        return L10n.of(context).cuddleContent(
-          user?.displayName ??
-              widget.event.senderFromMemoryOrFallback.displayName ??
-              '',
-        );
+        return L10n.of(context).cuddleContent(displayname);
       case 'hug':
-        return L10n.of(context).hugContent(
-          user?.displayName ??
-              widget.event.senderFromMemoryOrFallback.displayName ??
-              '',
-        );
+        return L10n.of(context).hugContent(displayname);
     }
     return null;
   }

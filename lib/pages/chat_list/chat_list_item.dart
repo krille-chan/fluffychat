@@ -7,6 +7,7 @@ import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/l10n/l10n.dart';
 import 'package:fluffychat/pages/chat_list/active_call_indicator.dart';
 import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
+import 'package:fluffychat/utils/local_user_names.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
 import 'package:fluffychat/utils/room_status_extension.dart';
@@ -56,9 +57,7 @@ class ChatListItem extends StatelessWidget {
     final backgroundColor = activeChat
         ? theme.colorScheme.secondaryContainer
         : null;
-    final displayname = room.getLocalizedDisplayname(
-      MatrixLocals(L10n.of(context)),
-    );
+    final displayname = room.localDisplayname(MatrixLocals(L10n.of(context)));
     final filter = this.filter;
     if (filter != null && !displayname.toLowerCase().contains(filter)) {
       return const SizedBox.shrink();
@@ -121,7 +120,7 @@ class ChatListItem extends StatelessWidget {
                               ),
                               mxContent: space.avatar,
                               size: Avatar.defaultSize * 0.75,
-                              name: space.getLocalizedDisplayname(),
+                              name: space.localDisplayname(),
                             ),
                           ),
                         ),
@@ -328,10 +327,10 @@ class ChatListItem extends StatelessWidget {
                                   body = L10n.of(context).senderMessage(
                                     lastEvent.senderId == room.client.userID
                                         ? L10n.of(context).you
-                                        : snapshot.data?.calcDisplayname() ??
+                                        : snapshot.data?.localDisplayname() ??
                                               lastEvent
                                                   .senderFromMemoryOrFallback
-                                                  .calcDisplayname(),
+                                                  .localDisplayname(),
                                     body,
                                   );
                                 }
