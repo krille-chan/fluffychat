@@ -20,7 +20,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../utils/custom_scroll_behaviour.dart';
 import 'matrix.dart';
 
 class FluffyChatApp extends StatelessWidget {
@@ -98,7 +97,6 @@ class FluffyChatApp extends StatelessWidget {
           Brightness.dark,
           primaryColor,
         ),
-        scrollBehavior: CustomScrollBehavior(),
         localizationsDelegates: [
           ...L10n.localizationsDelegates,
           ...GlobalMaterialLocalizations.delegates,
