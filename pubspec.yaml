@@ -55,7 +55,7 @@ dependencies:
   highlight: ^0.7.0
   html: ^0.15.8
   http: ^1.7.0
-  image: ^4.13.1
+  image: ^4.15.1
   image_picker: ^1.2.4
   intl: 0.20.3
   just_audio: ^0.10.6
