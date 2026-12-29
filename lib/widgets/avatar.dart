@@ -43,7 +43,7 @@ class Avatar extends StatelessWidget {
   });
 
   String _calcFallbackLetters() {
-    final name = this.name?.trim();
+    final name = this.name?.trim().replaceFirst(RegExp(r'\s+\([^)]*\)$'), '');
     if (name == null || name.isEmpty) return '@';
     final words = name.split(' ');
     if (words.length <= 1) return name.characters.first;
