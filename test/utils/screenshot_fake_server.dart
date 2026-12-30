@@ -552,9 +552,12 @@ class ScreenshotMatrixApi extends FakeMatrixApi {
       'avatar_url': _avatar('alex'),
     };
     // Shows the call button in the chat page.
-    api['GET']!['/client/unstable/org.matrix.msc4143/rtc/transports'] = (_) => {
+    api['GET']!['/client/v1/rtc/transports'] = (_) => {
       'transports': [
-        {'type': 'm.livekit', 'url': 'https://livekit.example.com'},
+        {
+          'type': 'livekit',
+          'livekit_service_url': 'https://livekit.example.com',
+        },
       ],
     };
   }

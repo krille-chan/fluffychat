@@ -1344,10 +1344,11 @@ packages:
   matrix:
     dependency: "direct main"
     description:
-      name: matrix
-      sha256: d94494b14d1300c1f495a16a989fb364f2ba64288e3ef3b8b4d288f9a23de479
-      url: "https://pub.dev"
-    source: hosted
+      path: "."
+      ref: main
+      resolved-ref: "88e9e8752530c27b1a83d519f7b9a2a958d07a2d"
+      url: "https://github.com/famedly/matrix-dart-sdk.git"
+    source: git
     version: "21.0.0"
   media_kit:
     dependency: transitive
