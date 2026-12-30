@@ -6,7 +6,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "accept": "أقبل",
+    "accept": "قبول",
     "@accept": {
         "type": "String",
         "placeholders": {}
@@ -2864,5 +2864,16 @@
     },
     "add": "إضافة",
     "newGroup": "مجموعة جديدة",
-    "spoiler": "حرق"
+    "spoiler": "حرق",
+    "unifiedPushDistributors": "موزّعو خدمة Unified Push:",
+    "preferSpeaker": "تفضيل مكبّر الصوت",
+    "willBeCreatedInSpace": "سيتم إنشاؤه في المساحة {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "groupNameHint": "نادي مُعجبي الكب كيك"
 }
