@@ -13,6 +13,7 @@ environment:
   sdk: ">=3.11.1 <4.0.0"
 
 dependencies:
+  android_restore_credentials: ^0.1.0
   archive: ^4.7.1
   async: ^2.13.1
   badges: ^4.0.1

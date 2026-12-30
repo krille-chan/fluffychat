@@ -10,6 +10,8 @@ import 'package:fluffychat/pages/intro/intro_page.dart';
 import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/oidc_session_json_extension.dart';
+import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:fluffychat/utils/restore_credentials.dart';
 import 'package:fluffychat/utils/sign_in_flows/check_homeserver.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
@@ -28,7 +30,7 @@ class IntroPagePresenter extends StatefulWidget {
 }
 
 class _IntroPagePresenterState extends State<IntroPagePresenter> {
-  bool isLoading = kIsWeb;
+  bool isLoading = kIsWeb || PlatformInfos.isAndroid;
   String? loggingInToHomeserver;
 
   @override
@@ -36,6 +38,17 @@ class _IntroPagePresenterState extends State<IntroPagePresenter> {
     super.initState();
 
     if (kIsWeb) _finishOidcLogin();
+    if (PlatformInfos.isAndroid) _restoreLogin();
+  }
+
+  /// Zero-tap sign-in after moving to a new Android device.
+  Future<void> _restoreLogin() async {
+    final matrix = Matrix.of(context);
+    // Also used to add an account: never restore into an existing login.
+    if (!matrix.widget.clients.any((c) => c.isLogged())) {
+      await RestoreCredentials.restore(await matrix.getLoginClient());
+    }
+    if (mounted) setState(() => isLoading = false);
   }
 
   Future<void> _finishOidcLogin() async {

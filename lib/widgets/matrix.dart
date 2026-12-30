@@ -16,6 +16,7 @@ import 'package:fluffychat/utils/notifications/cancel_notifications_on_sync.dart
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
 import 'package:fluffychat/utils/notifications/show_local_notification.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:fluffychat/utils/restore_credentials.dart';
 import 'package:fluffychat/utils/uia_request_manager.dart';
 import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:fluffychat/widgets/fluffy_chat_app.dart';
@@ -180,6 +181,7 @@ class MatrixState extends State<Matrix> {
   final onReceipts = <String, StreamSubscription>{};
   final onLogoutSub = <String, StreamSubscription<LoginState>>{};
   final onUiaRequest = <String, StreamSubscription<UiaRequest>>{};
+  final onRestoreCredentialsSub = <String, StreamSubscription>{};
 
   String? _cachedPassword;
   Timer? _cachedPasswordClearTimer;
@@ -220,6 +222,13 @@ class MatrixState extends State<Matrix> {
       );
       return;
     }
+    // Syncs catch token refreshes and olm account changes. Only one restore
+    // key per app, so it belongs to the first logged in account.
+    onRestoreCredentialsSub[name] ??= c.onSync.stream.listen((_) {
+      if (widget.clients.firstWhereOrNull((cl) => cl.isLogged()) == c) {
+        RestoreCredentials.store(c);
+      }
+    });
     onRoomKeyRequestSub[name] ??= c.onRoomKeyRequest.stream.listen((
       RoomKeyRequest request,
     ) async {
@@ -263,6 +272,8 @@ class MatrixState extends State<Matrix> {
           widget.clients.remove(c);
           ClientManager.removeClientNameFromStore(c.clientName, store);
           InitWithRestoreExtension.deleteSessionBackup(name);
+          // A remaining account stores its own on its next sync.
+          RestoreCredentials.clear();
 
           if (loggedInWithMultipleClients) {
             final snackbarContext =
@@ -323,6 +334,8 @@ class MatrixState extends State<Matrix> {
     onNotification.remove(name);
     onReceipts[name]?.cancel();
     onReceipts.remove(name);
+    onRestoreCredentialsSub[name]?.cancel();
+    onRestoreCredentialsSub.remove(name);
   }
 
   Future<void> initMatrix() async {
