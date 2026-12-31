@@ -37,7 +37,7 @@ class RestoreBootstrapView extends StatelessWidget {
             ?.map(
               (device) => (
                 title: device.displayname,
-                lastActive: device.lastActive,
+                deviceId: device.deviceId,
                 icon: device.icon,
               ),
             )
@@ -84,27 +84,33 @@ class RestoreBootstrapView extends StatelessWidget {
                 thumbVisibility: true,
                 trackVisibility: true,
                 controller: viewModel.devicesScrollController,
-                child: ListView.builder(
-                  controller: viewModel.devicesScrollController,
-                  shrinkWrap: true,
-                  itemCount: devices.length,
-                  itemBuilder: (context, i) => ListTile(
-                    leading: CircleAvatar(
-                      foregroundColor: theme.colorScheme.onPrimary,
-                      backgroundColor: theme.colorScheme.primary,
-                      child: Icon(devices[i].icon),
-                    ),
-                    title: Text(
-                      devices[i].title,
-                      maxLines: 1,
-                      overflow: .ellipsis,
-                      style: TextStyle(fontSize: 14),
-                    ),
-                    subtitle: Text(
-                      L10n.of(context).lastActiveAgo(
-                        devices[i].lastActive.localizedTime(context),
+                child: FutureBuilder(
+                  future: viewModel.deviceLastSeen,
+                  builder: (context, snapshot) => ListView.builder(
+                    controller: viewModel.devicesScrollController,
+                    shrinkWrap: true,
+                    itemCount: devices.length,
+                    itemBuilder: (context, i) => ListTile(
+                      leading: CircleAvatar(
+                        foregroundColor: theme.colorScheme.onPrimary,
+                        backgroundColor: theme.colorScheme.primary,
+                        child: Icon(devices[i].icon),
                       ),
-                      style: TextStyle(fontSize: 11),
+                      title: Text(
+                        devices[i].title,
+                        maxLines: 1,
+                        overflow: .ellipsis,
+                        style: TextStyle(fontSize: 14),
+                      ),
+                      subtitle: switch (snapshot.data?[devices[i].deviceId]) {
+                        null => null,
+                        final time => Text(
+                          L10n.of(
+                            context,
+                          ).lastActiveAgo(time.localizedTimeShort(context)),
+                          style: TextStyle(fontSize: 11),
+                        ),
+                      },
                     ),
                   ),
                 ),

@@ -26,6 +26,13 @@ class BootstrapViewModel extends ValueNotifier<BootstrapViewModelState> {
   final TextEditingController repeatPassphraseController =
       TextEditingController();
   final ScrollController devicesScrollController = ScrollController();
+  late final deviceLastSeen = client.getDevices().then(
+    (devices) => {
+      for (final device in devices ?? <Device>[])
+        if (device.lastSeenTs case final ts? when ts > 0)
+          device.deviceId: DateTime.fromMillisecondsSinceEpoch(ts),
+    },
+  );
 
   BootstrapViewModel({required this.client, required this.reset})
     : super(BootstrapViewModelState()..reset = reset) {
