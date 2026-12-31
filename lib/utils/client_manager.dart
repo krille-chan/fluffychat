@@ -122,7 +122,10 @@ abstract class ClientManager {
       httpClient: CustomHttpClient.createHTTPClient(),
       verificationMethods: {
         KeyVerificationMethod.numbers,
-        if (kIsWeb || PlatformInfos.isMobile || PlatformInfos.isLinux)
+        if (kIsWeb ||
+            PlatformInfos.isMobile ||
+            PlatformInfos.isLinux ||
+            PlatformInfos.isWindows)
           KeyVerificationMethod.emoji,
       },
       importantStateEvents: <String>{
