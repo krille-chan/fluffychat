@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-dIZ(){return new B.ND(A.dA("tr"))},
+dJ0(){return new B.ND(A.dA("tr"))},
 ND:function ND(d){this.a=d}}
 A=c[0]
 C=c[59]
@@ -753,5 +753,5 @@ var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
 x(B.ND,C.aV)})()
 A.ea(b.typeUniverse,JSON.parse('{"ND":{"aV":[]}}'))
 var y={c:" adresinde geli\u015ftiricilere bildirin. Hata mesaj\u0131: "}};
-(a=>{a["26A7czl63kLH193/Ql5Om7ITMbA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["29vW51pMLdaDIRBdkeHmNVetqqA="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_378.part.js.map
