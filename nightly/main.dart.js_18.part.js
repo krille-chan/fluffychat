@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-dIq(d){return new A.G7(B.dA(d))},
-dIr(){return new A.Np(B.dA("pt_BR"))},
-dIs(){return new A.Nq(B.dA("pt_PT"))},
-G7:function G7(d){this.a=d},
+dIs(d){return new A.G8(B.dA(d))},
+dIt(){return new A.Np(B.dA("pt_BR"))},
+dIu(){return new A.Nq(B.dA("pt_PT"))},
+G8:function G8(d){this.a=d},
 Np:function Np(d){this.a=d},
 Nq:function Nq(d){this.a=d}},C
 B=c[0]
 A=a.updateHolder(c[4],A)
 C=c[59]
-A.G7.prototype={
+A.G8.prototype={
 gpw(){return"Edit image"},
 grw(){return"Rotate left"},
 grz(){return"Rotate right"},
@@ -1694,9 +1694,9 @@ gkW(){return"Por favor introduza um n\xfamero maior que 0"},
 gfh(){return"O chat ser\xe1 movido para o arquivo. Outros utilizadores poder\xe3o ver deixou o chat."},
 A(d,e){return this.gbv(this).$1(e)}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.G7,C.aW)
-w(A.G7,[A.Np,A.Nq])})()
-B.ea(b.typeUniverse,JSON.parse('{"G7":{"aW":[]},"Np":{"aW":[]},"Nq":{"aW":[]}}'))
+x(A.G8,C.aW)
+w(A.G8,[A.Np,A.Nq])})()
+B.ea(b.typeUniverse,JSON.parse('{"G8":{"aW":[]},"Np":{"aW":[]},"Nq":{"aW":[]}}'))
 var y={d:" alterou a visibilidade do hist\xf3rico para: "}};
-(a=>{a["adhxsLl2/x9DWsJma4X5zaZfbzk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["1nfKpSfsuBwlDGtvyqPQRJLD/00="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_18.part.js.map
