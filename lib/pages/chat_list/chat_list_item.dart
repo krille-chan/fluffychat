@@ -59,8 +59,11 @@ class ChatListItem extends StatelessWidget {
     final displayname = room.getLocalizedDisplayname(
       MatrixLocals(L10n.of(context)),
     );
-    final filter = this.filter;
-    if (filter != null && !displayname.toLowerCase().contains(filter)) {
+    final filter = this.filter?.trim().toLowerCase();
+    if (filter != null &&
+        !displayname.toLowerCase().contains(filter) &&
+        room.directChatMatrixID?.toLowerCase().contains(filter) != true &&
+        !room.canonicalAlias.toLowerCase().contains(filter)) {
       return const SizedBox.shrink();
     }
 
