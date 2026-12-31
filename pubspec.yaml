@@ -67,7 +67,10 @@ dependencies:
   lottie: ^3.8.2
   managed_configurations: ^1.2.0
   material_ui: 1.14.0
-  matrix: ^21.0.0
+  matrix: #^21.0.0
+    git:
+      url: https://github.com/famedly/matrix-dart-sdk.git
+      ref: main
   media_kit_libs_linux: ^1.2.1
   media_kit_libs_windows_audio: ^1.0.9
   mime: ^2.1.0

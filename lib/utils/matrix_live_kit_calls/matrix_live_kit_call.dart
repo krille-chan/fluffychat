@@ -14,42 +14,49 @@ import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/call_keys_event_content.dart';
 import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call_member.dart';
 import 'package:matrix/matrix.dart' hide Result;
+// ignore: implementation_imports
+import 'package:matrix/src/utils/request_and_cache.dart';
 
 extension MatrixRtcClientExtension on Client {
   Future<List<String>> getLiveKitServiceUrls() async {
-    final wellKnown = await getWellknown();
+    final (rtcTransports, wellKnown) = await (
+      Result.capture(
+        requestAndCache<List<RtcTransport>>(
+          getRtcTransports,
+          fromJson: (json) => (json['transports'] as List)
+              .map((t) => RtcTransport.fromJson(t as Map<String, Object?>))
+              .toList(),
+          toJson: (transports) => {
+            'transports': transports.map((t) => t.toJson()).toList(),
+          },
+          cacheKey: 'rtc_transports',
+          cacheLifetime: const Duration(days: 1),
+          throwOnUpdateFailure: false,
+        ),
+      ),
+      Result.capture(getWellknown()),
+    ).wait;
 
-    final rtcTransportsResult = await Result.capture(
-      request(.GET, '/client/unstable/org.matrix.msc4143/rtc/transports'),
-    );
-    final rtcTransports =
-        rtcTransportsResult.asValue?.value
-            .tryGetList<Map<String, Object?>>('transports')
-            ?.where((map) => map.tryGet<String>('type') == 'm.livekit')
-            .map((map) => map.tryGet<String>('url'))
-            .whereType<String>()
-            .toList() ??
-        [];
-    if (rtcTransports.isNotEmpty) return rtcTransports;
+    final rtcFoci = wellKnown
+        .asValue
+        ?.value
+        .additionalProperties['org.matrix.msc4143.rtc_foci'];
 
-    final rtcFociMap = wellKnown.additionalProperties
-        .tryGetMap<String, Object?>(
-          'org.matrix.msc4143.rtc_foci',
-          TryGet.silent,
-        ); // Famedly style
-    if (rtcFociMap != null) {
-      return [?rtcFociMap.tryGet<String>('livekit_service_url')];
-    }
-
-    return wellKnown.additionalProperties
-            .tryGetList<Map<String, Object?>>('org.matrix.msc4143.rtc_foci')
-            ?.map((foci) => foci.tryGet<String>('livekit_service_url'))
-            .whereType<String>()
-            .toList() ??
-        [
-          if (AppSettings.fallbackLiveKitInstance.value.isNotEmpty)
-            AppSettings.fallbackLiveKitInstance.value,
-        ];
+    return <String>{
+      ...?rtcTransports.asValue?.value
+          .where((transport) => transport.type == 'livekit')
+          .map(
+            (transport) => transport.additionalProperties.tryGet<String>(
+              'livekit_service_url',
+            ),
+          )
+          .whereType<String>(),
+      // Well-known rtc_foci can be a list or a single object (Famedly style)
+      for (final foci in rtcFoci is List ? rtcFoci : [rtcFoci])
+        if (foci case {'livekit_service_url': final String url}) url,
+      if (AppSettings.fallbackLiveKitInstance.value.isNotEmpty)
+        AppSettings.fallbackLiveKitInstance.value,
+    }.toList();
   }
 
   Stream<CallKeysEvent> get onCallEncryptionKeys => onToDeviceEvent.stream
@@ -74,25 +81,35 @@ extension MatrixRtcRoomExtension on Room {
     final states = this.states[MatrixRtcCallMember.eventType];
     if (states == null) return [];
     // Empty content {} means the member has left — filter those out
-    final activeMemberStates = states.values.where((event) {
-      if (event.content.isEmpty) return false;
-      if (event is! Event) return false;
-      try {
-        final validContent = MatrixRtcCallMember.fromJson(
-          event.content,
-          senderId: event.senderId,
-        );
-        if (validContent.focusActive?.type != 'livekit') return false;
-        final expiresAt = (validContent.createdAt ?? event.originServerTs).add(
-          validContent.expires,
-        );
-        if (expiresAt.isBefore(DateTime.now())) return false;
-        return true;
-      } catch (e, s) {
-        Logs().d('Invalid "org.matrix.msc3401.call.member" event!', e, s);
-        return false;
-      }
-    });
+    final activeMemberStates = states.values
+        .where((event) {
+          if (event.content.isEmpty) return false;
+          if (event is! Event) return false;
+          try {
+            final validContent = MatrixRtcCallMember.fromJson(
+              event.content,
+              senderId: event.senderId,
+            );
+            if (validContent.focusActive?.type != 'livekit') return false;
+            final expiresAt = (validContent.createdAt ?? event.originServerTs)
+                .add(validContent.expires);
+            if (expiresAt.isBefore(DateTime.now())) return false;
+            return true;
+          } catch (e, s) {
+            Logs().d('Invalid "org.matrix.msc3401.call.member" event!', e, s);
+            return false;
+          }
+        })
+        .cast<MatrixEvent>()
+        .toList();
+
+    DateTime sortOrder(MatrixEvent event) =>
+        switch (event.content.tryGet<int>('created_at')) {
+          int ts => DateTime.fromMillisecondsSinceEpoch(ts),
+          _ => event.originServerTs,
+        };
+    activeMemberStates.sort((a, b) => sortOrder(a).compareTo(sortOrder(b)));
+
     return activeMemberStates
         .map(
           (state) => MatrixRtcCallMember.fromJson(
@@ -260,11 +277,12 @@ extension MatrixRtcRoomExtension on Room {
     final hasActiveMatrixRtcCall = this.hasActiveMatrixRtcCall;
 
     urls ??= getActiveMatrixRtcMembers()
-        .map(
-          (state) =>
-              state.fociPreferred.map((focus) => focus.livekitServiceUrl),
+        .expand(
+          (member) =>
+              member.fociPreferred.map((focus) => focus.livekitServiceUrl),
         )
-        .fold<List<String>>([], (urls, foci) => [...urls, ...foci]);
+        .toSet()
+        .toList();
 
     if (urls.isEmpty) {
       urls.addAll(await client.getLiveKitServiceUrls());
@@ -275,41 +293,18 @@ extension MatrixRtcRoomExtension on Room {
       throw Exception('This server does not support livekit calls!');
     }
 
-    Logs().d(
-      '[Join MatrixRtc Call] (2/5) Set "${MatrixRtcCallMember.eventType}" State event...',
-    );
-    await setMatrixRtcMembershipState(
-      urls
-          .map(
-            (url) => MatrixRtcFocusPreferred(
-              type: 'livekit',
-              livekitServiceUrl: url,
-              livekitAlias: id,
-            ),
-          )
-          .toList(),
-      intent: intent,
-    );
-
-    if (!hasActiveMatrixRtcCall) {
-      final dmUserId = directChatMatrixID;
-      if (dmUserId != null) {
-        await sendRtcNotification(type: .ring, userIds: [dmUserId]);
-      } else {
-        await sendRtcNotification(type: .notification, mentionRoom: true);
-      }
-    }
-
-    Logs().v('[Join MatrixRtc Call] (3/5) Request OpenId Token...');
+    Logs().v('[Join MatrixRtc Call] (2/5) Request OpenId Token...');
     final openIdCredentials = await client.requestOpenIdToken(
       client.userID!,
       {},
     );
 
+    String? usedUrl;
+    MatrixRtcCredentials? credentials;
     for (final url in urls) {
       try {
         Logs().d(
-          '[Join MatrixRtc Call] (4/5) Try authenticate to LiveKit instance $url...',
+          '[Join MatrixRtc Call] (3/5) Try authenticate to LiveKit instance $url...',
         );
         final response = await client.httpClient.post(
           Uri.parse('${url.replaceAll(RegExp(r'/+$'), '')}/sfu/get'),
@@ -325,18 +320,46 @@ extension MatrixRtcRoomExtension on Room {
         }
         final json =
             jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, Object?>;
-        Logs().d('Use SFU', url);
-        return MatrixRtcCredentials.fromJson(json);
+        credentials = MatrixRtcCredentials.fromJson(json);
+        usedUrl = url;
+        break;
       } catch (e) {
         Logs().v(
-          '[Join MatrixRtc Call] (4/4) Unable to authenticate to $url',
+          '[Join MatrixRtc Call] (3/5) Unable to authenticate to $url',
           e,
         );
       }
     }
-    throw Exception(
-      'Unable to authenticate to any of the visible LiveKit instances!\nSFU list: $urls\nActive Call: $hasActiveMatrixRtcCall',
+    if (credentials == null || usedUrl == null) {
+      throw Exception(
+        'Unable to authenticate to any of the visible LiveKit instances!\nSFU list: $urls\nActive Call: $hasActiveMatrixRtcCall',
+      );
+    }
+    Logs().d('Use SFU', usedUrl);
+
+    Logs().d(
+      '[Join MatrixRtc Call] (4/5) Set "${MatrixRtcCallMember.eventType}" State event...',
     );
+    // Only publish the SFU we actually authenticated to, so others join the same one.
+    await setMatrixRtcMembershipState([
+      MatrixRtcFocusPreferred(
+        type: 'livekit',
+        livekitServiceUrl: usedUrl,
+        livekitAlias: id,
+      ),
+    ], intent: intent);
+
+    if (!hasActiveMatrixRtcCall) {
+      Logs().v('[Join MatrixRtc Call] (5/5) Send call notification...');
+      final dmUserId = directChatMatrixID;
+      if (dmUserId != null) {
+        await sendRtcNotification(type: .ring, userIds: [dmUserId]);
+      } else {
+        await sendRtcNotification(type: .notification, mentionRoom: true);
+      }
+    }
+
+    return credentials;
   }
 
   /// MSC4140: Schedules our leave on the homeserver, which sends it unless the
