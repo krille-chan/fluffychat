@@ -14,6 +14,7 @@ import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_file_extension.dar
 import 'package:fluffychat/utils/notifications/background_push.dart';
 import 'package:fluffychat/utils/notifications/cancel_notifications_on_sync.dart';
 import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
+import 'package:fluffychat/utils/notifications/push_helper.dart';
 import 'package:fluffychat/utils/notifications/show_local_notification.dart';
 import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:fluffychat/utils/uia_request_manager.dart';
@@ -406,6 +407,7 @@ class MatrixState extends State<Matrix> {
     for (final c in widget.clients) {
       _registerSubs(c.clientName);
     }
+    updateAppBadge(FlutterLocalNotificationsPlugin());
   }
 
   void didChangeAppLifecycleState(AppLifecycleState state) {
@@ -415,6 +417,7 @@ class MatrixState extends State<Matrix> {
       backgroundPush?.openRoomFromNotification(newActivity: true);
     }
     final foreground = state == AppLifecycleState.resumed;
+    if (foreground) updateAppBadge(FlutterLocalNotificationsPlugin());
     for (final client in widget.clients) {
       client.syncPresence = state == AppLifecycleState.resumed
           ? null

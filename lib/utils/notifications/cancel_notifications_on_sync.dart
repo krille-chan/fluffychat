@@ -81,4 +81,5 @@ Future<void> cancelNotificationsOnSync(
       l10n: l10n,
     );
   }
+  await updateAppBadge(flutterLocalNotificationsPlugin);
 }
