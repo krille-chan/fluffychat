@@ -2864,5 +2864,14 @@
     },
     "newGroup": "New group",
     "spoiler": "Spoiler",
+    "callServerDeniedAccess": "The call server {server} does not allow users from your homeserver to join this call. Please ask your homeserver admin to set up their own call server.",
+    "@callServerDeniedAccess": {
+        "type": "String",
+        "placeholders": {
+            "server": {
+                "type": "String"
+            }
+        }
+    },
     "groupNameHint": "Cupcake fan club"
 }

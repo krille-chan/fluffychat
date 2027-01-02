@@ -2843,5 +2843,14 @@
             }
         }
     },
+    "callServerDeniedAccess": "Der Call-Server {server} erlaubt Nutzer:innen deines Homeservers nicht, diesem Anruf beizutreten. Bitte den Admin deines Homeservers, einen eigenen Call-Server einzurichten.",
+    "@callServerDeniedAccess": {
+        "type": "String",
+        "placeholders": {
+            "server": {
+                "type": "String"
+            }
+        }
+    },
     "groupNameHint": "Cupcake-Fanclub"
 }

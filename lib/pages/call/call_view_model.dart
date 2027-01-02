@@ -453,6 +453,8 @@ class CallViewModel extends ValueNotifier<CallViewModelState> {
       value.error = e;
       // Camera or microphone permission denied by the user.
       if (e is String && e.contains('NotAllowedError')) return;
+      // Server-side access restriction, nothing the app can fix.
+      if (e is LiveKitAccessDeniedException) return;
       ErrorReporter(null, 'Unable to connect').onErrorCallback(e, s);
     } finally {
       value.isLoading = false;

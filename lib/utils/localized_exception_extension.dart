@@ -7,6 +7,7 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:fluffychat/l10n/l10n.dart';
+import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
 import 'package:fluffychat/utils/other_party_can_receive.dart';
 import 'package:flutter/services.dart';
 import 'package:http/http.dart';
@@ -39,6 +40,14 @@ extension LocalizedExceptionExtension on Object {
       return L10n.of(
         context,
       ).fileIsTooBigForServer(_formatFileSize(exception.maxFileSize));
+    }
+    if (this is LiveKitAccessDeniedException) {
+      return L10n.of(context).callServerDeniedAccess(
+        (this as LiveKitAccessDeniedException).urls
+            .map((url) => Uri.tryParse(url)?.host ?? url)
+            .toSet()
+            .join(', '),
+      );
     }
     if (this is OtherPartyCanNotReceiveMessages) {
       return L10n.of(context).otherPartyNotLoggedIn;
