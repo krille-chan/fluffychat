@@ -3,6 +3,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/utils/string_color.dart';
 import 'package:fluffychat/widgets/mxc_image.dart';
 import 'package:fluffychat/widgets/presence_builder.dart';
@@ -23,7 +24,7 @@ class Avatar extends StatelessWidget {
   final ShapeBorder? shapeBorder;
   final Color? backgroundColor;
   final Color? textColor;
-  final bool animated;
+  final bool? animated;
 
   const Avatar({
     this.mxContent,
@@ -38,7 +39,7 @@ class Avatar extends StatelessWidget {
     this.icon,
     this.backgroundColor,
     this.textColor,
-    this.animated = false,
+    this.animated,
     super.key,
   });
 
@@ -55,6 +56,7 @@ class Avatar extends StatelessWidget {
     final theme = Theme.of(context);
 
     final fallbackLetters = _calcFallbackLetters();
+    final animated = this.animated ?? AppSettings.autoplayImages.value;
 
     final noPic =
         mxContent == null ||
@@ -85,7 +87,6 @@ class Avatar extends StatelessWidget {
               cacheKey:
                   '${mxContent}_${size}_${animated ? 'animated' : 'static'}',
               uri: mxContent,
-              isThumbnail: !animated,
               animated: animated,
               fit: BoxFit.cover,
               width: size,
