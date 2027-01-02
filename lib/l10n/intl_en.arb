@@ -2680,7 +2680,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "passphraseNumberRequirement": "Contains one numbers.",
+    "passphraseNumberRequirement": "Contains one number.",
     "@passphraseNumberRequirement": {
         "type": "String",
         "placeholders": {}
