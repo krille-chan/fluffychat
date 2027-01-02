@@ -120,7 +120,7 @@ class HtmlMessage extends StatelessWidget {
 
   /// Adding line breaks before block elements.
   List<InlineSpan> _renderWithLineBreaks(
-    dom.NodeList nodes,
+    List<dom.Node> nodes,
     BuildContext context, {
     int depth = 1,
   }) {
@@ -493,6 +493,8 @@ class HtmlMessage extends StatelessWidget {
       case 'hr':
         return const WidgetSpan(child: Divider());
       case 'details':
+        bool isSummary(dom.Node node) =>
+            node is dom.Element && node.localName == 'summary';
         var obscure = true;
         return WidgetSpan(
           child: StatefulBuilder(
@@ -511,22 +513,19 @@ class HtmlMessage extends StatelessWidget {
                         color: textColor,
                       ),
                     ),
-                    if (obscure)
-                      ...node.nodes
-                          .where(
-                            (node) =>
-                                node is dom.Element &&
-                                node.localName == 'summary',
-                          )
-                          .map(
-                            (node) => _renderHtml(node, context, depth: depth),
-                          )
-                    else
+                    ...node.nodes
+                        .where(isSummary)
+                        .map(
+                          (node) => _renderHtml(node, context, depth: depth),
+                        ),
+                    if (!obscure) ...[
+                      const TextSpan(text: '\n'),
                       ..._renderWithLineBreaks(
-                        node.nodes,
+                        node.nodes.whereNot(isSummary).toList(),
                         context,
                         depth: depth,
                       ),
+                    ],
                   ],
                 ),
                 style: TextStyle(fontSize: fontSize, color: textColor),
@@ -571,10 +570,14 @@ class HtmlMessage extends StatelessWidget {
             'a' => linkStyle,
             'strong' || 'b' => const TextStyle(fontWeight: FontWeight.bold),
             'em' || 'i' => const TextStyle(fontStyle: FontStyle.italic),
-            'del' || 's' || 'strikethrough' => const TextStyle(
+            'del' || 's' || 'strikethrough' => TextStyle(
               decoration: TextDecoration.lineThrough,
+              decorationColor: textColor,
             ),
-            'u' => const TextStyle(decoration: TextDecoration.underline),
+            'u' => TextStyle(
+              decoration: TextDecoration.underline,
+              decorationColor: textColor,
+            ),
             'h1' => TextStyle(fontSize: fontSize * 1.6, height: 2),
             'h2' => TextStyle(fontSize: fontSize * 1.5, height: 2),
             'h3' => TextStyle(fontSize: fontSize * 1.4, height: 2),
