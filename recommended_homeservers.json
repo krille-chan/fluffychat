@@ -41,6 +41,17 @@
                 "English",
                 "Deutsch"
             ]
+        },
+        {
+            "name": "fluffy.chat",
+            "website": "https://fluffy.chat",
+            "description": "Experimental homeserver with LiveKit call support.",
+            "reg_method": "oidc",
+            "languages": [
+                "All",
+                "English",
+                "Deutsch"
+            ]
         }
     ]
 }
