@@ -29,6 +29,25 @@ To improve the process please make sure that you read the following guidelines c
 15. Do not add functionality in the platform-directories. We try to not differ from the default as these creates huge conflicts on upgrading Flutter versions. We do not have our own platform channels but abstracted them in external packages. We must try to get rid of existing workarounds and not extend them! Exceptions are for edge cases like the Notification Service Extension on iOS.
 16. Keep all dependencies and external packages minimal. Make sure that new packages are well maintained and no threat to future dependency hell.
 
+## AI Policy
+
+> Please note: This section may change frequently as this whole field is constantly changing and it is hard to keep track on it.
+
+FluffyChat is an "AI sceptical" projekt but **not** a complete anti AI project. We use AI agents, built on LLMs like Claude Code very carefully and deliberately and we expect the same from all contributors.
+
+#### General Guide Lines:
+
+First guide line: Do not use it! Especially if you do not know what you do. Contributions are gate keeped to "real" developers who can develop Flutter applications without AI tools. If you are a developer, use it with care to speed up your performance instead of outsourcing your brain.
+
+1. Do not let AI tools generate code, that you do not understand 100%. You must be able to explain every single line of code, that you contribute! Do not act like you understand it, while you are actually not sure about certain parts.
+2. For small code changes, do not use AI tools at all. They barely safe time.
+3. Do not generate new tests just for the sake of it. Most tests generated from AI tools these days barely have a real benefit.
+4. Be thrifty with tokens. Even if you have enough money, think about the environment! Do not use it, if it does not safe you a significant amount of time. Often you are much faster manually than you think.
+5. Do not use it to generate commit messages, pull request descriptions or any kind of large texts as AI written text is often hard to read.
+6. Do not use it in communication with other people like in PR comments! People must know if they write with a human being or with a bot.
+7. Mark everything which is written with the help of an AI tool. Also add what tool has been used.
+8. Do not use AI tools to let your summarize long texts. You should have learned in primary school how to read. So ... just read! A human being invested time to write it and that should be respected.
+
 # Code Style
 
 FluffyChat tries to be as minimal as possible even in the code style. We try to keep the code clean, simple and easy to read. The source code of the app is under `/lib` with the main entry point `/lib/main.dart`.
