@@ -301,6 +301,7 @@ extension MatrixRtcRoomExtension on Room {
 
     String? usedUrl;
     MatrixRtcCredentials? credentials;
+    var deniedAccessCount = 0;
     for (final url in urls) {
       try {
         Logs().d(
@@ -316,7 +317,8 @@ extension MatrixRtcRoomExtension on Room {
           }),
         );
         if (response.statusCode != 200) {
-          throw Exception(response.reasonPhrase ?? response.body);
+          if ({401, 403}.contains(response.statusCode)) deniedAccessCount++;
+          throw Exception('${response.statusCode}: ${response.body}');
         }
         final json =
             jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, Object?>;
@@ -331,6 +333,9 @@ extension MatrixRtcRoomExtension on Room {
       }
     }
     if (credentials == null || usedUrl == null) {
+      if (deniedAccessCount == urls.length) {
+        throw LiveKitAccessDeniedException(urls);
+      }
       throw Exception(
         'Unable to authenticate to any of the visible LiveKit instances!\nSFU list: $urls\nActive Call: $hasActiveMatrixRtcCall',
       );
@@ -441,4 +446,14 @@ enum MatrixRtcCallIntent {
 
   final int callKitType;
   const MatrixRtcCallIntent({required this.callKitType});
+}
+
+/// Every LiveKit JWT service answered 401/403, usually because it only serves
+/// users of an allowlist of homeservers.
+class LiveKitAccessDeniedException implements Exception {
+  final List<String> urls;
+  const LiveKitAccessDeniedException(this.urls);
+
+  @override
+  String toString() => 'LiveKitAccessDeniedException: $urls';
 }
