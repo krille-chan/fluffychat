@@ -6,7 +6,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "accept": "أقبل",
+    "accept": "قبول",
     "@accept": {
         "type": "String",
         "placeholders": {}
@@ -63,7 +63,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "areGuestsAllowedToJoin": "هل يُسمح للزوار الدخول",
+    "areGuestsAllowedToJoin": "هل يُسمح للزوار الدخول؟",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
@@ -547,7 +547,7 @@
             }
         }
     },
-    "isTyping": "يكتب…",
+    "isTyping": "يكتب",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
@@ -742,7 +742,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "ثبِّت",
+    "pin": "رقم سري",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1682,7 +1682,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "الرجاء إدخال رقم التعريف الشخصي الخاص بك",
+    "pleaseEnterYourPin": "الرجاء إدخال الرقم السري الخاص بك",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
@@ -1702,7 +1702,7 @@
     "markAsRead": "حدد كمقروء",
     "reportUser": "التبيلغ عن المستخدم",
     "pinMessage": "تثبيت في الغرفة",
-    "confirmEventUnpin": "هل أنت متأكد من إلغاء تثبيت الحدث بشكل دائم؟",
+    "confirmEventUnpin": "هل أنت متأكد من رغبتك في إلغاء تثبيت الحدث نهائيًا؟",
     "fileHasBeenSavedAt": "تم حفظ الملف في {path}",
     "@fileHasBeenSavedAt": {
         "type": "String",
@@ -1906,7 +1906,7 @@
         "placeholders": {}
     },
     "invalidInput": "مدخل غير صالح!",
-    "wrongPinEntered": "تم إدخال رمز خاطئ! حاول مرة أخرى خلال {seconds} ثانية...",
+    "wrongPinEntered": "تم إدخال رمز PIN خاطئ! حاول مرة أخرى بعد {seconds} ثانية...",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -2071,7 +2071,7 @@
         }
     },
     "noDatabaseEncryption": "تشفير قاعدة البيانات غير مدعوم على هذا النظام الأساسي",
-    "appLockDescription": "قفل التطبيق عند عدم استخدامه بالرمز السري",
+    "appLockDescription": "اقفل التطبيق عند عدم استخدامه برمز سري",
     "accessAndVisibility": "الوصول والرؤية",
     "customEmojisAndStickers": "الرموز التعبيرية والملصقات المخصصة",
     "hideRedactedMessagesBody": "إذا قام شخص ما بتنقيح رسالة، فلن تكون هذه الرسالة مرئية في المحادثة بعد الآن.",
@@ -2632,7 +2632,7 @@
     "biometricsDescription": "باستخدام المصادقة البيومترية، يمكنك فتح التطبيق باستخدام وجهك أو بصمة إصبعك. وتختلف الإمكانيات المتاحة حسب جهازك.",
     "useAppLock": "استخدم قفل التطبيقات",
     "unlockWithBiometrics": "افتح القفل باستخدام المصادقة البيومترية",
-    "resetPin": "دبوس إعادة الضبط",
+    "resetPin": "إعادة تعيين رمز PIN",
     "notificationRuleJitsi": "جيتسي",
     "notificationRuleTombstone": "علامة القبر",
     "editImage": "تعديل الصورة",
@@ -2767,5 +2767,113 @@
             }
         }
     },
-    "videoCallsBetaWarning": "مكالمات الفيديو ميزة تجريبية (بيتا). قد تواجه بعض الأخطاء أو سلوكيات غير متوقعة. يسعدنا تلقّي ملاحظاتك."
+    "videoCallsBetaWarning": "مكالمات الفيديو ميزة تجريبية (بيتا). قد تواجه بعض الأخطاء أو سلوكيات غير متوقعة. يسعدنا تلقّي ملاحظاتك.",
+    "startedAPoll": "{username} بدأ استطلاعًا للرأي",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} صوّت في استطلاع للرأي",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "doubleTapToReact": "إضغط مرتين للتفاعل",
+    "doubleTapToReactDescription": "إضغط مرتين للتفاعل مع الرسالة بدلًا من تحديد النص",
+    "doubleTapReaction": "التفاعل بالضغط مرتين",
+    "enterCall": "أدخل المكالمة",
+    "noDevicesFound": "لم يتم العثور على اجهزة",
+    "videoCall": "مكالمة فيديو",
+    "voiceCall": "مكالمة صوتية",
+    "callBack": "إعادة الاتصال",
+    "selectSpeaker": "اختيار مخرج الصوت",
+    "startScreensharing": "بدء مشاركة الشاشة",
+    "stopScreensharing": "إيقاف مشاركة الشاشة",
+    "raiseHand": "رفع اليد",
+    "stopRaiseHand": "إنزال اليد",
+    "toggleCamera": "تشغيل/إيقاف الكاميرا",
+    "unexpectedErrorOccurded": "للأسف، حدث خطأ غير متوقع: {msg}",
+    "@unexpectedErrorOccurded": {
+        "placeholders": {
+            "msg": {
+                "type": "String"
+            }
+        }
+    },
+    "incomingCallFrom": "مكالمة واردة من {user}",
+    "@incomingCallFrom": {
+        "placeholders": {
+            "user": {
+                "type": "String"
+            }
+        }
+    },
+    "serverRespondedWithError": "ردّ الخادم برسالة خطأ: {error}",
+    "@serverRespondedWithError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "sharedLocation": "الموقع المُشارَك",
+    "pasteImage": "لصق صورة",
+    "noImageInClipboard": "لا توجد صورة في الحافظة",
+    "doYouAlsoWantToBlock": "هل تريد حظر هذا المستخدم أيضًا؟",
+    "declineAndBlock": "رفض وحظر",
+    "senderHasInvitedYouToTheChat": "{sender} دعاك إلى الدردشة '{nameOrAlias}'.",
+    "@senderHasInvitedYouToTheChat": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderHasInvitedYouToTheSpace": "دعاك {sender} إلى المساحة '{nameOrAlias}'.",
+    "@senderHasInvitedYouToTheSpace": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "nameOrAlias": {
+                "type": "String"
+            }
+        }
+    },
+    "senderMessage": "{sender}: {message}",
+    "@senderMessage": {
+        "placeholders": {
+            "sender": {
+                "type": "String"
+            },
+            "message": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "إضافة",
+    "newGroup": "مجموعة جديدة",
+    "spoiler": "حرق",
+    "unifiedPushDistributors": "موزّعو خدمة Unified Push:",
+    "preferSpeaker": "تفضيل مكبّر الصوت",
+    "willBeCreatedInSpace": "سيتم إنشاؤه في المساحة {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "groupNameHint": "نادي مُعجبي الكب كيك"
 }

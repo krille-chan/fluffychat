@@ -99,7 +99,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Biorán",
+    "pin": "UAP",
     "@pin": {
         "type": "String",
         "placeholders": {}
@@ -1467,7 +1467,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "Cuir isteach do uap le do thoil",
+    "pleaseEnterYourPin": "Cuir isteach do UAP, le do thoil",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
@@ -1837,7 +1837,7 @@
     "jumpToLastReadMessage": "Léim go dtí an teachtaireacht léite is déanaí",
     "readUpToHere": "Léigh suas go dtí seo",
     "openLinkInBrowser": "Oscail nasc sa bhrabhsálaí",
-    "wrongPinEntered": "Tháinig biorán mícheart isteach! Bain triail eile as i {seconds} soicind...",
+    "wrongPinEntered": "Cuireadh UAP mícheart isteach! Bain triail as arís i gceann {seconds} soicind...",
     "@wrongPinEntered": {
         "type": "String",
         "placeholders": {
@@ -2138,7 +2138,7 @@
     "importFromZipFile": "Iompórtáil ó chomhad .zip",
     "exportEmotePack": "Easpórtáil Emote pacáiste mar .zip",
     "replace": "Ionadaigh",
-    "appLockDescription": "Cuir glas ar an aip nuair nach bhfuil sé in úsáid le cód bioráin",
+    "appLockDescription": "Glasáil an aip le UAP nuair nach bhfuil sí in úsáid",
     "swipeRightToLeftToReply": "Svaidhpeáil ar dheis ar chlé chun freagra a thabhairt",
     "commandHint_discardsession": "Scrios an seisiún",
     "@commandHint_discardsession": {
@@ -2667,7 +2667,7 @@
     "biometricsDescription": "Le fíordheimhniú bithmhéadrach is féidir leat an aip a dhíghlasáil le d’aghaidh nó le do mhéarlorg. Braitheann na cumais ar do ghléas.",
     "useAppLock": "Úsáid glas aip",
     "unlockWithBiometrics": "Díghlasáil le fíordheimhniú bithmhéadrach",
-    "resetPin": "Athshocraigh biorán",
+    "resetPin": "Athshocraigh an UAP",
     "forwardCountMessages": "Ar aghaidh {count, plural, =1{teachtaireacht amháin} other{{count} teachtaireachtaí}}?",
     "@forwardCountMessages": {
         "placeholders": {
@@ -2887,5 +2887,7 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "spoiler": "Nochtadh plota",
+    "groupNameHint": "Club lucht leanúna na gcupán cácaí"
 }

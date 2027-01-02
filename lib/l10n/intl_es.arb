@@ -1864,7 +1864,7 @@
             }
         }
     },
-    "emojis": "Emojis",
+    "emojis": "Emoticonos",
     "createGroup": "Crear grupo",
     "custom": "Personalizado",
     "pinMessage": "Anclar a la sala",
@@ -2402,7 +2402,7 @@
     },
     "answersWillBeVisibleWhenPollHasEnded": "Las respuestas serán visibles cuando termine la encuesta",
     "replyInThread": "Contestar en el hilo",
-    "countReplies": "{count, plural, =1{One reply} other{{count} replies}}",
+    "countReplies": "{count, plural, =1{Una respuesta} other{{count} respuestas}}",
     "@countReplies": {
         "type": "int",
         "placeholders": {
@@ -2530,7 +2530,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "mirror": "Espejo",
+    "mirror": "Voltear",
     "@mirror": {
         "type": "String",
         "placeholders": {}
@@ -2853,5 +2853,35 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "startedAPoll": "{username} ha comenzado una encuesta",
+    "@startedAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "votedInAPoll": "{username} ha votado en una encuesta",
+    "@votedInAPoll": {
+        "type": "String",
+        "placeholders": {
+            "username": {
+                "type": "String"
+            }
+        }
+    },
+    "add": "Añadir",
+    "willBeCreatedInSpace": "Se creará en el espacio {space}.",
+    "@willBeCreatedInSpace": {
+        "placeholders": {
+            "space": {
+                "type": "String"
+            }
+        }
+    },
+    "newGroup": "Nuevo grupo",
+    "spoiler": "Spoiler",
+    "groupNameHint": "Club de lectura"
 }
